@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Jo van Gogh-Bonger to Vincent van Gogh. Paris, Friday, 16 August 1889.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let795"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0742V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>795</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>795</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>T15</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>796</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="22.7"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="17.7"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_416" type="person">Jo van Gogh-Bonger</rs>
+               <date when="1889-08-16">Friday, 16 August 1889</date>
+               <placeName>Paris</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0742V1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001001004_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0742V1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001001004_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Parijs 16 Augustus</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">Beste Vincent,</p>
+            <lb type="transcriptional" n="3" xml:id="l-3"/>
+            <p xml:id="p.orig.3" n="3">Je brief voor Cor <lb type="transcriptional" n="4" xml:id="l-4"/>hebben we ontvangen en <lb type="transcriptional" n="5" xml:id="l-5"/>hem van morgen overhandigd <lb type="transcriptional" n="6" xml:id="l-6"/>want hij is al vroeg, om <lb type="transcriptional" n="7" xml:id="l-7"/>6 uur hier aangekomen<c type="kp">.</c>
+               <ptr target="#note-t-1"/>
+               <lb type="transcriptional" n="8" xml:id="l-8"/>We vinden het toch zoo <lb type="transcriptional" n="9" xml:id="l-9"/>prettig dat hij nog zijn <lb type="transcriptional" n="10" xml:id="l-10"/>reis naar Southampton <lb type="transcriptional" n="11" xml:id="l-11"/>over Parijs heeft kunnen <lb type="transcriptional" n="12" xml:id="l-12"/>nemen – naar alle waar<c type="shy">-</c>
+               <lb type="transcriptional" n="13" xml:id="l-13"/>schijnlijkheid is het toch <lb type="transcriptional" n="14" xml:id="l-14"/>voor langen tijd, dat hij <lb type="transcriptional" n="15" xml:id="l-15"/>weggaat en ’t zou Theo <lb type="transcriptional" n="16" xml:id="l-16"/>vooral erg gespeten hebben <lb type="transcriptional" n="17" xml:id="l-17"/>als hij hem niet nog eens <lb type="transcriptional" n="18" xml:id="l-18"/>gezien had. We zijn al 
+<pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+               <lb type="transcriptional" n="19" xml:id="l-19"/>dadelijk van morgen begon<c type="shy">-</c>
+               <lb type="transcriptional" n="20" xml:id="l-20"/>nen hem de stad te <lb type="transcriptional" n="21" xml:id="l-21"/>laten zien, van de Place <lb type="transcriptional" n="22" xml:id="l-22"/>de l’Etoile tot de place <lb type="transcriptional" n="23" xml:id="l-23"/>de la Bastille en hij <lb type="transcriptional" n="24" xml:id="l-24"/>was er erg over verrukt–.<ptr target="#note-t-2"/>
+            </p>
+            <lb type="transcriptional" n="25" xml:id="l-25"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Theo was wel een beetje <lb type="transcriptional" n="26" xml:id="l-26"/>te leur gesteld dat er voor <lb type="transcriptional" n="27" xml:id="l-27"/>hem geen lettertje bij <lb type="transcriptional" n="28" xml:id="l-28"/>was – toe schrijf je hem <lb type="transcriptional" n="29" xml:id="l-29"/>gauw eens – al is ’t maar <lb type="transcriptional" n="30" xml:id="l-30"/>één woordje – we zijn <lb type="transcriptional" n="31" xml:id="l-31"/>zoo verlangend van je <lb type="transcriptional" n="32" xml:id="l-32"/>zelf te hooren, hoe <lb type="transcriptional" n="33" xml:id="l-33"/>het je gaat en hopen <lb type="transcriptional" n="34" xml:id="l-34"/>zoo van harte dat je je <lb type="transcriptional" n="35" xml:id="l-35"/>gauw weer beter zult <lb type="transcriptional" n="36" xml:id="l-36"/>voelen. Je weet niet <lb type="transcriptional" n="37" xml:id="l-37"/>hoe dikwijls er aan 
+<pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+               <lb type="transcriptional" n="38" xml:id="l-38"/>je gedacht en over je <lb type="transcriptional" n="39" xml:id="l-39"/>gesproken wordt. Moe <lb type="transcriptional" n="40" xml:id="l-40"/>schreef ook, dat zij weer <lb type="transcriptional" n="41" xml:id="l-41"/>naar een brief van je <lb type="transcriptional" n="42" xml:id="l-42"/>verlangde – weet je wat <lb type="transcriptional" n="43" xml:id="l-43"/>Cor me van morgen van <lb type="transcriptional" n="44" xml:id="l-44"/>haar meebracht – een <lb type="transcriptional" n="45" xml:id="l-45"/>paar allerliefste kleine <lb type="transcriptional" n="46" xml:id="l-46"/>sokjes voor ons jongentje – <lb type="transcriptional" n="47" xml:id="l-47"/>(want ik blijf er toch <lb type="transcriptional" n="48" xml:id="l-48"/>maar bij, dat het een jongentje <lb type="transcriptional" n="49" xml:id="l-49"/>zal zijn – al lach je er me <lb type="transcriptional" n="50" xml:id="l-50"/>om uit!)<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="51" xml:id="l-51"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Als je kunt laat je Theo <lb type="transcriptional" n="52" xml:id="l-52"/>dan gauw iets van je <lb type="transcriptional" n="53" xml:id="l-53"/>hooren – hij verlangt er <lb type="transcriptional" n="54" xml:id="l-54"/>zoo naar. In gedachten <lb type="transcriptional" n="55" xml:id="l-55"/>een hartelijken handdruk <lb type="transcriptional" n="56" xml:id="l-56"/>van</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="57" xml:id="l-57"/>
+            <p xml:id="p.orig.6" n="6">Je liefhebbende</p>
+            <lb type="transcriptional" n="57*" xml:id="l-57s"/>
+            <p xml:id="p.orig.7" n="7">Jo</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="58" xml:id="l-58"/>
+            <p xml:id="p.orig.8" n="8">Theo is gelukkig weer in orde<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">Paris 16 August</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Dear Vincent,</p>
+            <p xml:id="p.trans.3" corresp="p.orig.3" n="3">We received your letter for <rs type="person" ref="bio.xml#vg_420">Cor</rs> and gave it to him this morning because he arrived here very early, at 6 o’clock.<ptr target="#note-t-1"/> We’re so pleased that he was able to break his journey to Southampton in Paris — in all likelihood he’ll be away for a long time, and Theo, in particular, would have been very sorry if he hadn’t seen him again. We started 
+<pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/> showing him the city straightaway this morning, from place de l’Etoile to place de la Bastille, and he was thrilled with it.<ptr target="#note-t-2"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">Theo was a bit disappointed that there wasn’t a note for him in it — do write to him soon — even if it’s just one little word — we’re so longing to hear how you are from you yourself, and hope so sincerely that you’ll soon feel better again. You don’t know how often 
+<pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/> you are thought about and spoken of. <rs type="person" ref="bio.xml#vg_524">Ma</rs> wrote, too, that she was longing for another letter from you — do you know what <rs type="person" ref="bio.xml#vg_420">Cor</rs> brought me from her this morning? — a pair of the sweetest little socks for our little boy (for I still insist that it will be a little boy — even if you mock me for it!).</p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">Do let Theo hear something from you soon if you can — he so longs for it. A warm handshake in thought from</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.6" corresp="p.orig.6" n="6">Your loving</p>
+            <p xml:id="p.trans.7" corresp="p.orig.7" n="7">
+               <rs type="person" ref="bio.xml#vg_416">Jo</rs>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.8" corresp="p.orig.8" n="8">Happily, Theo is well again.</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Letter headed: ‘Parijs 16 Augustus’. </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Cor’s departure for South Africa <ref target="let784.xml">(784)</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="ogt_2">
+            <p>Jo’s pregnancy <ref target="let786.xml">(786)</ref>
+            </p>
+         </note>
+         <note n="3" xml:id="ogt_3">
+            <p>First attack in Saint-Rémy <ref target="let793.xml">(793)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>Before his departure <rs type="person" ref="bio.xml#vg_420">Cor</rs> spent ‘nearly a week’ with Theo and <rs type="person" ref="bio.xml#vg_416">Jo</rs> in Paris, arriving there on 15 August 1889 (FR b4292). <rs type="person" ref="bio.xml#vg_853">Aunt Cornelie</rs> had given him 500 guilders to travel to Southampton via Paris (FR b4292). Cor had written a letter to Vincent from Breda (FR b2408).</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>
+               <rs type="person" ref="bio.xml#vg_416">Jo</rs> wrote in more detail to <rs type="person" ref="bio.xml#vg_407">Willemien</rs> about <rs type="person" ref="bio.xml#vg_420">Cor</rs>’s visit: ‘It was so very nice to have him here, and the time flew by; at first he liked Paris enough to live here, but in the end he changed his mind – something I can easily understand – I can imagine Cor as a stalwart Transvaler on horseback, with a couple of pistols tucked under his belt, but not as a dandy parading down the boulevards. On Monday we spent a delightful morning together. Theo treated us to an open carriage (which Cor loved as much as I did), then we went briefly to see the Magasin du Louvre, then along the Seine to Sainte Chapelle and the Palais de Justice, afterwards to Notre-Dame – Jardin du Luxembourg, where we couldn’t feast our eyes enough on the magnificent flowers, and then across the place du Carousel and on home. When neither Theo nor I could go along, <rs type="person" ref="bio.xml#vg_1103">Isaäcson</rs> was his travelling companion, and he spent the whole of the last day with him. They only went out in the morning, to see Napoleon’s grave, since Cor preferred to spend the afternoon at home. Theo came home around two o’clock, and so we could sit together pleasantly until dinner time and – then the time to say good-bye had come ... [Vincent] wrote that he had received such nice letters from home – he also wrote an extremely warm-hearted letter to Cor before his departure’ (FR b944, 23 August 1889).</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

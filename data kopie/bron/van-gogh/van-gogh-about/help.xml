@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?editem template="about"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:tei="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="en">Vincent van Gogh: The Letters. Help</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>
+                    <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and
+                        Culture of the Netherlands (KNAW)</name>
+                    <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+                </publisher>
+                <pubPlace>Amsterdam</pubPlace>
+                <date when="2009">2009</date>
+                <availability status="restricted">
+                    <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                        <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+                        </p></licence>
+                </availability>
+                <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+            </publicationStmt>
+            <sourceDesc>
+                <p>Original document</p>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+
+    <text>
+        <body divRole="doc-translations">
+            <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+
+                <head xml:id="head.en.0">Help</head>
+
+                <div xml:id="div.en.1" xml:lang="en">
+                    <head xml:id="head.en.1">Welcome</head>
+                    <p xml:id="p.1" n="1">This edition contains Vincent van Gogh's letters and
+                        related manuscripts, along with introductory texts and background
+                        information. Each letter includes an edited text, an English translation,
+                        facsimiles, editorial annotation, and contextual metadata. You can search,
+                        browse, and filter the materials to suit your research questions or
+                        curiosity.</p>
+                    <p xml:id="p.2" n="2">The interface of this digital edition is optimised for
+                        seamless viewing across desktop, laptop and mobile devices.</p>
+                    <p xml:id="p.3" n="3">For inquiries, feedback, or technical support, you can
+                        find contact information on our <ref target="contact.xml">Contact Page</ref>.</p>
+
+                    <div xml:id="div.en.1.1">
+                        <head xml:id="head.en.1.1" n="1">Edition Content</head>
+                        <p xml:id="p.5" n="5">The edition contains:</p>
+                        <list type="bulleted" xml:id="list.1" n="1">
+                            <item><hi rend="italics">903 letters</hi> with full reading texts,
+                                translations, and annotations.</item>
+                            <item><hi rend="italics">25 Related Manuscripts</hi> – documents with
+                                uncertain dates, unfinished texts, or letters that were never
+                                sent.</item>
+                        </list>
+                        <p xml:id="p.6" n="6">In addition to the letters, the site provides a number of 
+                            supplementary documents, as detailed in <ref target="#div.en.7">Section 7</ref>.</p>
+                    </div>
+                </div>
+
+                <div xml:id="div.en.2" xml:lang="en">
+                    <head xml:id="head.en.2" n="2">Navigating the Edition</head>
+                    <p xml:id="p.7" n="7">The edition's home page describes the content of the edition. It also   
+                        displays a menu bar that is present on all pages of the site. The menu bar 
+                        contains a button <hi rend="italics">Explore the letters</hi> that gives access to the 
+                        Search page, a quick search field that can also be used to navigate to 
+                        an individual letter, and a menu that provides access to the editorial documents. </p>
+                    <p xml:id="p.8" n="8">In the interface, ⓘ icons provide short explanations about
+                        how to use the various elements.</p>
+                    <p xml:id="p.9" n="9">In the translations and the editorial texts, names of people and  
+                        artworks are highlighted. Clicking these entities will
+                        trigger an informational popup window. From within these popups, 
+                        you can choose to either search for the person or artwork
+                        (navigating to a list of all documents where this entity is
+                        mentioned) or view more info on the entity (navigating directly to the
+                        overview pages of persons or artworks).</p>
+
+                    <div xml:id="div.en.3" xml:lang="en">
+                        <head xml:id="head.en.3" n="3">Using Free Search and Facets</head>
+                        <div xml:id="div.en.3.1">
+                            <head xml:id="head.en.3.1" n="3.1">Free Text Search</head>
+                            <p xml:id="p.10" n="10">Type one or more keywords into the search bar to
+                                find matching content. This returns results from the main text,
+                                English translation, and editorial notes. Search queries are not
+                                case-sensitive.</p>
+                            <p xml:id="p.11" n="11"><hi rend="italics">Examples:</hi></p>
+                            <list type="bulleted" xml:id="list.3" n="3">
+                                <item>Search <hi rend="italics">sunflowers</hi> to find all
+                                    references to sunflower paintings and discussions.</item>
+                                <item>Search <hi rend="italics">"wheat fields"</hi> to explore Van
+                                    Gogh's interest in harvest imagery.</item>
+                            </list>
+
+                            <div xml:id="div.en.3.1.1">
+                                <head xml:id="head.en.3.1.1" n="3.1.1">Advanced Search
+                                    Techniques</head>
+                                <p xml:id="p.12" n="12">The full text search supports Boolean
+                                    operators and wildcards for more precise queries:</p>
+                                <list type="gloss" xml:id="list.4" n="4">
+                                    <label>Multiple keywords:</label> 
+                                    <item>typing <hi rend="italics">exhibition sketches</hi> returns results with either
+                                        or both terms.</item> 
+                                    <label>Boolean operators:</label> 
+                                    <item>use AND, OR,
+                                        NOT (in uppercase) — for example, <hi rend="italics">Theo AND Paris</hi>
+                                        finds letters mentioning both. <hi rend="italics">(portrait OR painting) AND Paris</hi> 
+                                        finds all letters that mention <hi rend="italics">Paris</hi> as well as <hi rend="italics">portrait</hi>, <hi rend="italics">painting</hi> or both. </item> 
+                                    <label>Wildcards:</label> 
+                                    <item>use * for multiple characters (paint* matches paint, painter, paintings) or ?
+                                        for a single character (caf? matches café).</item> 
+                                    <label>Exact phrases:</label> <item>use double quotes ("dear Theo"). </item>
+                                    <label>Fuzzy matching:</label> 
+                                    <item>add a tilde and number to allow spelling
+                                        variations (Theo~1 matches Theo and similar spellings). </item></list>
+                                <p xml:id="p.13" n="13"><hi rend="italics">Example:</hi> Search <hi rend="italics">(portrait OR self-portrait) AND Paris</hi> to
+                                    find all portraits discussed in letters that also mention Paris.</p>
+                            </div>
+                        </div>
+                        <div xml:id="div.en.3.1.2">
+                                <head xml:id="head.en.3.1.2" n="3.1.2">Filtering Your Search</head>
+                                <p xml:id="p.14" n="14">Using the button <hi rend="italics">Search only in selected text layers</hi>, 
+                                    you can limit your search to specific
+                                    sections of the edition:</p>
+                                <list type="bulleted" xml:id="list.5" n="5">
+                                    <item><hi rend="italics">Original text (letter):</hi> Search
+                                        only in the (mostly Dutch or French) reading text of the letters.</item>
+                                    <item><hi rend="italics">Translation (letter):</hi> Search only
+                                        in English translations of letters.</item>
+                                    <item><hi rend="italics">Editorial notes (letter):</hi> Search
+                                        in the annotations and contextual notes.</item>
+                                    <item><hi rend="italics">Text (about):</hi> Search in
+                                        introductory and background material.</item>
+                                </list>
+                            </div>
+
+                        <div xml:id="div.en.3.2">
+                            <head xml:id="head.en.3.2" n="3.2">Filter by Facets</head>
+                            <p xml:id="p.15" n="15">Use the facets panel on the left to narrow
+                                results by category. You can combine multiple facets and facet values in a single
+                                search. Click the ⓘ icon next to each facet for specific
+                                guidance. You can select the facets that are displayed under <hi rend="italics">Settings</hi>.</p>
+                            <p xml:id="p.15a" n="15a">In all facets except <hi rend="italics">Date</hi>, check the value(s) that you want to use.</p>
+                            <p xml:id="p.16" n="16">Available facets include:</p>
+                            <list type="gloss" xml:id="list.6" n="6">
+                                <label>Document Type</label>
+                                <item>Filter by document type: edited documents or editorial texts.</item>
+                                <label>Date</label>
+                                <item> Filter by the date a letter was
+                                    written. For letters with uncertain dates, the search result includes
+                                    documents whose estimated date range overlaps with your
+                                    selection.</item>
+                                <label>Persons</label>
+                                <item>Filter by individuals
+                                    mentioned in the letters, editorial notes, and background
+                                    material. Use the facet filter field to locate a specific person
+                                    by name.</item>
+                                <label>Location</label>
+                                <item> Filter by the geographical
+                                    place from which a letter was sent. Begin typing to narrow down
+                                    the list of available locations.</item>
+                                <label>Artworks</label>
+                                <item> Filter by artworks
+                                    referenced in the edition, including paintings, drawings, and
+                                    works discussed in the letters or in the editorial notes.</item>
+                                <label>Letter number</label>
+                                <item>Jump directly to a
+                                    specific letter or select multiple documents by number. 
+                                    (Note that to view an individual letter, it is more efficient to enter 
+                                    the letter number in the quick search field in the Menu bar.) </item>
+                                <label>Recipient</label>
+                                <item>Filter by the person to
+                                    whom a letter was addressed.</item>
+                                <label>Sender</label>
+                                <item>Filter by who wrote the letter. The vast
+                                    majority of letters (820) were written by Vincent van Gogh, but
+                                    a small number (83) were written by others.</item>
+                                <label>Correspondent</label>
+                                <item>Find all letters
+                                    exchanged between Van Gogh and a specific person, regardless of
+                                    direction (letters sent to or received from that person).</item>
+                                <label>Period</label>
+                                <item>Filter by the period in Van Gogh's life in which a letter was written.</item>
+                                <label>Bible quotations</label>
+                                <item>Filter by the Bible passages that Van Gogh cited.</item>
+                                <label>Works read by Van Gogh</label>
+                                <item>Filter by the works that Van Gogh cited.</item>
+                                <label>Periodicals</label>
+                                <item>Filter by the journals that the letters refer to.</item>
+                            </list>
+                        </div>
+
+                        <div xml:id="div.en.3.3">
+                            <head xml:id="head.en.3.3" n="3.3">Search History and Settings</head>
+                            <p xml:id="p.17" n="17">Your recent search queries are saved in the
+                                search history, allowing you to revisit earlier searches
+                                quickly.</p>
+                            <p xml:id="p.18" n="18">Under <hi rend="italics">Settings</hi> you can set the <hi rend="italics">Display Context</hi>: You can
+                                adjust the length of the text snippet surrounding each search result
+                                (Small, Medium, or Large), helping you determine the relevance of a
+                                search result before opening the full document.</p>
+                            <p xml:id="p.19" n="19">Under <hi rend="italics">Settings</hi> you can also select the filters
+                                to be displayed in the left sidebar.</p>
+                        </div>
+                    </div>
+
+                    <div xml:id="div.en.4" xml:lang="en">
+                        <head xml:id="head.en.4" n="4">Sorting the Document List</head>
+                        <p xml:id="p.20" n="20">You can sort your search results in the following
+                            ways:</p>
+                        <list type="bulleted" xml:id="list.7" n="7">
+                            <item><hi rend="italics">By relevance:</hi> Results are sorted based on
+                                how closely documents match your search query, determined by factors
+                                such as keyword frequency and match location.</item>
+                            <item><hi rend="italics">By letter number (ascending or
+                                    descending):</hi> Browse letters in numerical order.</item>
+                            <item><hi rend="italics">By date (ascending or descending):</hi> View
+                                letters ordered chronologically or in reverse chronological
+                                order.</item>
+                        </list>
+                    </div>
+                    <div xml:id="div.en.5" xml:lang="en">
+                        <head xml:id="head.en.5" n="5">Viewing Documents</head>
+                        <p xml:id="p.22" n="22">The detailed page view consists of various elements:</p>
+                        <list type="bulleted" xml:id="list.8" n="8">
+                            <item>The <hi rend="italics">Menu bar</hi>, present on all pages of the site.</item>
+                            <item>The <hi rend="italics">Title bar</hi> that contains the document title 
+                                together with links to the next and previous letters.</item>
+                            <item>The <hi rend="italics">Content area</hi> discussed below.</item>
+                            <item>A <hi rend="italics">Control bar</hi> at the bottom of the window, 
+                                allowing the user to go to the next or previous item in the search and 
+                                to select the required elements for the Content area.</item>
+                        </list>
+                        <p xml:id="p.22a" n="22a">The Content area in turn consists of various panels:</p>
+                        <list type="bulleted" xml:id="list.8a" n="8a">
+                            <item><hi rend="italics">Facsimile</hi>: A zoomable reproduction of the
+                                original letter. The facsimile viewer allows you to zoom in and out, 
+                                to rotate the page, to display the page full-screen or to view other pages 
+                                in the letter.</item>
+                            <item><hi rend="italics">Main text</hi>: The reading text of the
+                                letter.</item>
+                            <item><hi rend="italics">Translation</hi>: A complete
+                                translation of the letter.</item>
+                            <item><hi rend="italics">Info panel</hi>: Editorial annotations, 
+                                split over three tabs: Metadata, Notes and Artworks (a display of artworks and
+                                illustrations referenced in the letter text).</item>
+                        </list>
+                        <p xml:id="p.23" n="23">You can control which elements are visible using the  
+                            Panel view controls in the bottom right corner. Toggled-on items 
+                            have a bold label and have their indicator set to blue.</p>
+                        <p xml:id="p.24" n="24">In the translation, references to persons and
+                            artworks (with blue dotted underlines) are clickable. Click the reference 
+                            for a popup that displays detailed information about that person or
+                            artwork. To go to the artwork or person overview pages, or to search for
+                            other references to them throughout the collection, click the icons in
+                            the popup.</p>
+                    </div>
+
+                    <div xml:id="div.en.6" xml:lang="en">
+                        <head xml:id="head.en.6" n="6">Navigating Between Documents</head>
+                        <p xml:id="p.25" n="25">Use the Next and Previous buttons in the Control bar at the bottom left 
+                            of each letter page to move between documents in your current set of
+                            search results, according to your selected sort order.</p>
+                        <p xml:id="p.25a" n="25a">Use the letter numbers in the Title bar to go to the 
+                            next or previous letter in the collection, ordered by letter number.</p>
+                        <p xml:id="p.25b" n="25b">Go to any other letter by typing in a 
+                            letter number in the Quick search field in the Menu bar.</p>
+                    </div>
+
+                    <div xml:id="div.en.7" xml:lang="en">
+                        <head xml:id="head.en.7" n="7">Background and Supporting Material</head>
+                        <p xml:id="p.27" n="27">The menu options in the Menu bar provide access to introductory
+                            texts and comprehensive reference materials, including:</p>
+                        <list type="gloss" xml:id="list.2" n="2">
+                            <label>Background information</label>
+                            <item>Van Gogh as a
+                                letter-writer, his correspondents, biographical and historical
+                                context, and the publication history of the letters.</item>
+                            <label>Overviews of the letters</label>
+                            <item>A comprehensive index
+                                of all letters, notes on altered composition in letters, and a
+                                concordance with letter numbers of earlier editions.</item>
+                            <label>Supporting material</label>
+                            <item>This section of the menu provides access to a Chronology (a chronicle of the lives of Vincent van Gogh and his brother Theo); 
+                                to a <hi rend="italics">Context</hi> section that shows People mentioned in the
+                                correspondence, Documentation (relevant extracts from the family
+                                correspondence), and Maps and plans; to an <hi rend="italics">Artworks and literature</hi>  
+                                section that contains pages with Works of art mentioned in the
+                                letters and annotations, Sketches, Literature
+                                cited by Van Gogh and a Glossary of materials and techniques Van Gogh
+                                used; to a section <hi rend="italics">Abbreviations</hi> that lists Abbreviations used by Van
+                                Gogh and Abbreviations of books of the Bible; and to a section 
+                                <hi rend="italics">Bibliographical references</hi> that contains the 
+                                Bibliography and Bibliographical abbreviations.</item>
+                            <label>'About' information</label>
+                            <item>About the edition, Updates, information about the Book editions of the material 
+                                available on the site, Credits, Copyright information, Disclaimer, and Contact
+                                information.</item>
+                            <label>Help</label>
+                            <item>This section contains a document answering Frequently Asked Questions and 
+                                (this document) an introduction to the
+                                site's interface, navigation features, search functionality, 
+                                and to using the edition effectively.</item>
+                        </list>
+                    </div>
+                    
+                    <div xml:id="div.en.8" xml:lang="en">
+                        <head xml:id="head.en.8" n="8">Language Note</head>
+                        <p xml:id="p.28" n="28">The original letters are in
+                            Dutch or in French, except for the 10 letters in English. All secondary
+                            content — including English translations, metadata, editorial notes,
+                            introductory material, and reference sections — are in English only.</p>
+                    </div>
+
+                    <div xml:id="div.en.9" xml:lang="en">
+                        <head xml:id="head.en.9" n="9">Mobile version of the site</head>
+                        <p xml:id="p.29" n="29">All content accessible on this site (texts, notes, facsimiles, 
+                            additional material and overviews) is available (with some rough edges) on mobile devices as well. 
+                            In this section, we explain some specific properties of the mobile version of the site.</p>
+                        <list xml:id="list.10" n="10" type="gloss">
+                            <label>Searching</label>
+                            <item>The search facility in the mobile site consists of two separate
+                            windows. One window displays the search field and the filter facets, the other window 
+                            displays the search results. That is the window that opens when you click 'Explore the letters' 
+                            anywhere on the site. Switching between the two views is accomplished using the 
+                            blue button at the bottom of the window. When the text on the button is 'Search facets', 
+                            it will take you to the search field and filter facets. When the text is 'Show results', 
+                            with an indication of the numer of results, it takes you to the list of results. </item>
+                            <label>Letters</label>
+                            <item>On a mobile device, there is usually no room for multiple panels (facsimile, 
+                            text, translation, extra information) next to each other. In the Panel view 
+                            controls you can therefore select one of these panels for display. The display 
+                            opens with the translated text. </item>
+                            <label>Editorial texts</label>
+                            <item>All overviews and editorial content can be accessed using the 'hamburger' menu in 
+                            the top right corner of every window. The overviews of artworks, persons and bibliography 
+                            function as expected. At the moment, however, the window that displays editorial texts 
+                            is initially empty. In the Panel view 
+                            controls at the bottom of the screen you can select for display the Main text.</item>
+                        </list>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+
+    <standOff>
+        <listAnnotation xml:lang="en" type="notes"> </listAnnotation>
+    </standOff>
+
+</TEI>

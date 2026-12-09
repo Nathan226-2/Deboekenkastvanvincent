@@ -1,0 +1,601 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?editem template="about"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Vincent van Gogh: The Letters. Glossary of materials and techniques</title>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Original document</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body divRole="doc-translations">
+         <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            <head xml:id="head.en.0">Glossary of materials and techniques</head>
+            <p xml:id="p.3" n="3">The following definitions describe techniques and materials that
+                occur repeatedly in Van Gogh’s letters and that are not annotated separately.</p>
+            <list xml:id="list.1" n="1" type="unlabeled">
+               <item>
+                  <ref target="#gloss.1">Canvas sizes</ref>
+               </item>
+               <item>
+                  <ref target="#gloss.2">Colours and pigments</ref>
+               </item>
+               <item>
+                  <ref target="#gloss.3">Paint tubes</ref>
+               </item>
+               <item>
+                  <ref target="#gloss.4">Types of paper</ref>
+               </item>
+               <item>
+                  <ref target="#gloss.5">Van Gogh’s terms for techniques and works</ref>
+               </item>
+               <item>
+                  <ref target="#gloss.6">Some of the manuals used by Van Gogh</ref>
+               </item>
+               <item>
+                  <ref target="#gloss.7">Further reading</ref>
+               </item>
+            </list>
+            <p xml:id="p.4" n="4">
+               <term xml:id="t1" xml:lang="en">absorbent canvas</term>
+               <lb type="editorial"/>
+               <gloss target="#t1">Canvas with a ground that absorbs surplus oil, producing a matt
+                    effect (<ref target="bibliolist.xml#Peres1991">Peres 1991</ref>, pp. 26-27). Van Gogh believed that Tasset’s absorbent canvas
+                    was primed with pipeclay. Cf. <ref target="bibliolist.xml#Callen2000">Callen 2000</ref>, pp. 52-70.</gloss>
+            </p>
+            <p xml:id="p.5" n="5">
+               <term xml:id="t2" xml:lang="en">autographic ink</term>
+               <lb type="editorial"/>
+               <gloss target="#t2">An ink used in lithography to transfer a text or composition
+                    from the paper to the stone.</gloss>
+            </p>
+            <p xml:id="p.6" n="6">
+               <term xml:id="t3" xml:lang="en">Black and White</term>
+               <lb type="editorial"/>
+               <gloss target="#t3">The term used for the wood engravings printed black on white and
+                    published between 1870 and 1885 in such magazines as <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The
+                        Graphic</hi></ref> and <ref target="bibliolist.xml#journal_IllustratedLondonNews">
+                     <hi rend="italics">The Illustrated London News</hi>
+                  </ref>. Van
+                    Gogh used ‘Black and White’ in a wider sense for the rendering of depth and
+                    gradations with black drawing materials (see letter <ref target="let297.xml">297</ref>).</gloss>
+            </p>
+            <p xml:id="p.7" n="7">
+               <term xml:id="t4" xml:lang="en">conté</term>
+               <lb type="editorial"/>
+               <gloss target="#t4">A black crayon.</gloss>
+            </p>
+            <p xml:id="p.8" n="8">
+               <term xml:id="t5" xml:lang="en">crépon</term>
+               <lb type="editorial"/>
+               <gloss target="#t5">Although a ‘<hi rend="italics">crépon</hi>’ is strictly speaking
+                    a woodcut printed on crêpe paper or crêpe fabric, Van Gogh used the term for
+                    Japanese prints in general, which he also called ‘japonaiseries’.</gloss>
+            </p>
+            <p xml:id="p.9" n="9">
+               <term xml:id="t6" xml:lang="en">fixing</term> (<term xml:lang="nl">fixeren</term>)<lb type="editorial"/>
+               <gloss target="#t6">A method of treating a drawing so that it no longer smudges;
+                    making it indelible by applying a fixative. Van Gogh fixed his pencil drawings
+                    with milk, sometimes diluted with water, in order to reduce the sheen of the
+                    graphite. He probably read about this method in Cassagne’s <hi rend="italics">Guide pratique pour les différents genre de dessin</hi>. See <ref target="bibliolist.xml#Cat.Amsterdam1996">cat. Amsterdam
+                    1996, pp. 26-27, </ref>and letters <ref target="let210.xml">210</ref>, <ref target="let217.xml">217</ref>, <ref target="let222.xml">222</ref>, <ref target="let297.xml">297</ref>, <ref target="let357.xml">357</ref>, <ref target="let360.xml">360</ref>.</gloss>
+            </p>
+            <p xml:id="p.10" n="10">
+               <term xml:id="t7" xml:lang="en">form</term> (<term xml:lang="fr">modelé</term>)<lb type="editorial"/>
+               <gloss target="#t7">The way in which something is modelled and the relief of shapes
+                    is rendered.</gloss>
+            </p>
+            <p xml:id="p.11" n="11">
+               <term xml:id="t8" xml:lang="en">grain</term> (<term xml:lang="nl">grein</term>)<lb type="editorial"/>
+               <gloss target="#t8">The surface texture of a sheet of paper.</gloss>
+            </p>
+            <p xml:id="p.12" n="12">
+               <term xml:id="t9" xml:lang="en">hatching</term> (<term xml:lang="fr">hachure</term>)<lb type="editorial"/>
+               <gloss target="#t9">A method of shading using short lines.</gloss>
+            </p>
+            <p xml:id="p.13" n="13">
+               <term xml:id="t10" xml:lang="en">heightening</term> (<term xml:lang="nl">hogen</term>)<lb type="editorial"/>
+               <gloss target="#t10">The use of a colour or tint lighter than the underlying one to
+                    make a passage stand out.</gloss>
+            </p>
+            <p xml:id="p.14" n="14">
+               <term xml:id="t11" xml:lang="en">lift</term> (<term xml:lang="nl">uithalen</term>)<lb type="editorial"/>
+               <gloss target="#t11">The use of varnish to brighten up paint that has become dull.
+                    Van Gogh also used the term for adding accents in ink to a drawing (see letter
+                        <ref target="let168.xml">168</ref>).</gloss>
+            </p>
+            <p xml:id="p.15" n="15">
+               <term xml:id="t12" xml:lang="en">lithographic crayon</term>
+               <lb type="editorial"/>
+               <gloss target="#t12">A greasy, deep black crayon used for drawing on the
+                    lithographic stone. Van Gogh also drew with it on paper.</gloss>
+            </p>
+            <p xml:id="p.16" n="16">
+               <term xml:id="t13" xml:lang="en">natural chalk</term> (<term xml:lang="nl">bergkrijt</term>)<lb type="editorial"/>
+               <gloss target="#t13">A natural, soft chalk yielding a warm black or brownish-black
+                    colour. It was little used in Van Gogh’s day and was difficult to
+                    obtain.</gloss>
+            </p>
+            <p xml:id="p.17" n="17">
+               <term xml:id="t14" xml:lang="en">perspective frame</term> (<term xml:lang="nl">perspectiefraam</term>)<lb type="editorial"/>
+               <gloss target="#t14">A wooden or cardboard frame with equally spaced horizontal and
+                    vertical wires that form a grid. The artist draws the same grid on his paper or
+                    canvas and then views his subject through the frame in order to study and
+                    reproduce the proportions and perspectival distortions. See <ref target="bibliolist.xml#Cat.Amsterdam1996">cat. Amsterdam 1996</ref>,
+                    pp. 17-25.</gloss>
+            </p>
+            <p xml:id="p.18" n="18">
+               <term xml:id="t15" xml:lang="en">preparation of canvases</term>
+               <lb type="editorial"/>
+               <gloss target="#t15">In Van Gogh’s day, there were two main procedures for the
+                    preparation of artists’ canvas. On the one hand, lengths of canvas might be
+                    stretched and primed on large frames that in commercial practice traditionally
+                    measured around 10 x 2 m. Once dry, the strips of prepared canvas could be cut
+                    up to make individual picture supports. Alternatively, a piece of canvas was
+                    first cut to size, then individually stretched and primed on the working-size
+                    frame. Both pre-cut canvas, and canvas in rolls, was available with different
+                    types of preparation that offered varied degrees of absorbency. See <ref target="bibliolist.xml#HendriksandGeldof2005">Hendriks and
+                    Geldof 2005, pp. 43-44</ref>.</gloss>
+            </p>
+            <p xml:id="p.19" n="19">
+               <term xml:id="t16" xml:lang="en">sink in</term> (<term xml:lang="nl">inschieten</term>)<lb type="editorial"/>
+               <gloss target="#t16">To dry and become matt, to lose force.</gloss>
+            </p>
+            <p xml:id="p.20" n="20">
+               <term xml:id="t17" xml:lang="en">strainer, stretcher</term> ((<term xml:lang="nl">spie- of span)raam</term>)<lb type="editorial"/>
+               <gloss target="#t17">There are two kinds of stretching frame: a strainer, which has
+                    no keys, and a stretcher, which can be be enlarged using keys to tap out the
+                    corners. Van Gogh almost always uses the term ‘stretching frame’ (‘raam’ in
+                    Dutch and ‘chassis’ in French), without any further specification. Based on the
+                    ones that have survived, we know that he sometimes used stretchers and sometimes
+                    strainers.</gloss>
+            </p>
+            <p xml:id="p.21" n="21">
+               <term xml:id="t18" xml:lang="en">wash</term> (<term xml:lang="nl">wassen/wassing</term>, <term xml:lang="fr">lavis</term>)<lb type="editorial"/>
+               <gloss target="#t18">To colour a drawing by means of several thin, transparent
+                    layers of Indian ink, sepia, bistre or watercolour.</gloss>
+            </p>
+            <p xml:id="p.22" n="22">
+               <term xml:id="t19" xml:lang="en">work up, make more intense</term> ((<term xml:lang="nl">hoger) opvoeren</term>)<lb type="editorial"/>
+               <gloss target="#t19">To apply specific improvements in order to make a composition
+                    more forceful.</gloss>
+            </p>
+            <div xml:id="gloss.1">
+                <head xml:id="h.1">canvas sizes</head>
+               <p xml:id="p.23" n="23"> In his letters written in French, Van Gogh refers to
+                        numbered canvas sizes. In Van Gogh’s day, commercially primed canvases could
+                        be bought ready-stretched on standard-sized wooden frames (either fixed
+                        strainers, or stretchers that could be enlarged by tapping out). The three
+                        basic rectangular shapes available in France were known as <hi rend="italics">figure</hi>, <hi rend="italics">paysage</hi> and <hi rend="italics">marine</hi> (figure, landscape and seascape). For each
+                        numbered size, the three shapes would have one dimension the same, but the
+                        other would differ, <hi rend="italics">figure</hi> being the widest and <hi rend="italics">marine</hi> the narrowest. </p>
+               <p rend="indent" xml:id="p.24" n="24"> By ‘toile de 25 carrée’ (square no. 25
+                        canvas), ‘30 carrée’ (30 square) etc., Van Gogh meant the squarest variant
+                        of that particular size, those being ‘toile de 25 figure’, ‘30 figure’, etc.
+                        (81 x 65 cm and 92 x 73 cm respectively).<lb type="editorial"/> Standard French canvas sizes,
+                        in centimetres (as listed in <ref target="bibliolist.xml#BourgeoisAîné1906">Bourgeois Aîné 1906</ref>): </p>
+               <table>
+                  <row role="label">
+                     <cell>Size number</cell>
+                     <cell> Figure</cell>
+                     <cell> Landscape</cell>
+                     <cell> Marine</cell>
+                  </row>
+                  <row>
+                     <cell>1</cell>
+                     <cell>22 x 16</cell>
+                     <cell>22 x 14</cell>
+                     <cell>22 x 12</cell>
+                  </row>
+                  <row>
+                     <cell>2</cell>
+                     <cell>24 x 19</cell>
+                     <cell>24 x 16</cell>
+                     <cell>24 x 14</cell>
+                  </row>
+                  <row>
+                     <cell>3</cell>
+                     <cell>27 x 22</cell>
+                     <cell>27 x 19</cell>
+                     <cell>27 x 16</cell>
+                  </row>
+                  <row>
+                     <cell>4</cell>
+                     <cell>33 x 24</cell>
+                     <cell>33 x 22</cell>
+                     <cell>33 x 19</cell>
+                  </row>
+                  <row>
+                     <cell>5</cell>
+                     <cell>35 x 27</cell>
+                     <cell>35 x 24</cell>
+                     <cell>35 x 22</cell>
+                  </row>
+                  <row>
+                     <cell>6</cell>
+                     <cell>41 x 33</cell>
+                     <cell>41 x 27</cell>
+                     <cell>41 x 24</cell>
+                  </row>
+                  <row>
+                     <cell>8</cell>
+                     <cell>46 x 38</cell>
+                     <cell>46 x 33</cell>
+                     <cell>46 x 27</cell>
+                  </row>
+                  <row>
+                     <cell>10</cell>
+                     <cell>55 x 46</cell>
+                     <cell>55 x 38</cell>
+                     <cell>55 x 33</cell>
+                  </row>
+                  <row>
+                     <cell>12</cell>
+                     <cell>60 x 50</cell>
+                     <cell>60 x 46</cell>
+                     <cell>60 x 38</cell>
+                  </row>
+                  <row>
+                     <cell>15</cell>
+                     <cell>65 x 54</cell>
+                     <cell>65 x 50</cell>
+                     <cell>65 x 46</cell>
+                  </row>
+                  <row>
+                     <cell>20</cell>
+                     <cell>73 x 60</cell>
+                     <cell>73 x 54</cell>
+                     <cell>73 x 50</cell>
+                  </row>
+                  <row>
+                     <cell>25</cell>
+                     <cell>81 x 65</cell>
+                     <cell>81 x 60</cell>
+                     <cell>81 x 54</cell>
+                  </row>
+                  <row>
+                     <cell>30</cell>
+                     <cell>92 x 73</cell>
+                     <cell>92 x 65</cell>
+                     <cell>92 x 60</cell>
+                  </row>
+                  <row>
+                     <cell>40</cell>
+                     <cell>100 x 81</cell>
+                     <cell>100 x 73</cell>
+                     <cell>100 x 65</cell>
+                  </row>
+                  <row>
+                     <cell>50</cell>
+                     <cell>116 x 89</cell>
+                     <cell>116 x 81</cell>
+                     <cell>116 x 73</cell>
+                  </row>
+                  <row>
+                     <cell>60</cell>
+                     <cell>130 x 97</cell>
+                     <cell>130 x 89</cell>
+                     <cell>130 x 81</cell>
+                  </row>
+                  <row>
+                     <cell>80</cell>
+                     <cell>146 x 114</cell>
+                     <cell>146 x 97</cell>
+                     <cell>146 x 89</cell>
+                  </row>
+                  <row>
+                     <cell>100</cell>
+                     <cell>162 x 130</cell>
+                     <cell>162 x 114</cell>
+                     <cell>162 x 97</cell>
+                  </row>
+                  <row>
+                     <cell>120</cell>
+                     <cell>195 x 130</cell>
+                     <cell>195 x 114</cell>
+                     <cell>195 x 97</cell>
+                  </row>
+               </table>
+               <p xml:id="p.25" n="25">See also <ref target="bibliolist.xml#Callen2000">Callen 2000</ref>; <ref target="bibliolist.xml#Carlyle2001">Carlyle 2001</ref>, and <ref target="bibliolist.xml#HendriksandGeldof2005">Hendriks and
+                        Geldof 2005</ref> (which lists of all the traceable dealers from whom Van Gogh
+                        bought canvas in Paris).</p>
+            </div>
+            <div xml:id="gloss.2">
+                <head xml:id="h.2">colours and pigments</head>
+                <p xml:id="p.26" n="26">(cf. <ref target="bibliolist.xml#Blanc1870">Blanc 1870</ref>, pp. 601 ff.) Listed below are some of the
+                    less common pigments used by Van Gogh that he mentions in his letters.</p>
+               <p xml:id="p.27" n="27">
+                  <term xml:id="t22" xml:lang="en">bistre</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t22">A rusty brown pigment obtained from the soot of burnt
+                        wood.</gloss>
+               </p>
+               <p xml:id="p.28" n="28">
+                  <term xml:id="t23" xml:lang="en">bitumen</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t23">A dark brown composed of asphalt, resin and linseed
+                        oil.</gloss>
+               </p>
+               <p xml:id="p.29" n="29">
+                  <term xml:id="t24" xml:lang="en">Cassel earth</term> (<term xml:lang="nl">Cassels aarde</term>)<lb type="editorial"/>
+                  <gloss target="#t24">A brown lignite-based pigment (see letter <ref target="let322.xml">322</ref>).</gloss>
+               </p>
+               <p xml:id="p.30" n="30">
+                  <term xml:id="t25" xml:lang="en">cerulean blue</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t25">A greenish-blue pigment composed of cobalt stannate,
+                        introduced in 1860 (also called ‘caeruleum’, ‘<hi rend="italics">bleu
+                            céleste</hi>’). See <ref target="bibliolist.xml#Exhib.cat.London1990">exhib. cat. London 1990</ref>, p. 211.</gloss>
+               </p>
+               <p xml:id="p.31" n="31">
+                  <term xml:id="t26" xml:lang="en">Chinese white</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t26">A solid colour that mixes well with other colours; Cassagne
+                        regarded it as the best white for watercolours (<ref target="bibliolist.xml#Cassagne1875">Cassagne 1875</ref>).</gloss>
+               </p>
+               <p xml:id="p.32" n="32">
+                  <term xml:id="t27" xml:lang="en">chrome I, II, III</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t27">Chrome yellow is a lead chromate, commonly referred to with
+                        the numbers 1 (lemon), 2 (yellow) and 3 (orange).</gloss>
+               </p>
+               <p xml:id="p.33" n="33">
+                  <term xml:id="t28" xml:lang="en">gamboge</term> (<term xml:lang="nl">guttegom</term>)<lb type="editorial"/>
+                  <gloss target="#t28">Paint with a golden yellow colour obtained from gum
+                        resin.</gloss>
+               </p>
+               <p xml:id="p.34" n="34">
+                  <term xml:id="t29" xml:lang="en">lampblack</term> (<term xml:lang="nl">lampezwart</term>, <term xml:lang="fr">noir de bougie</term>)<lb type="editorial"/>
+                  <gloss target="#t29">Contains a fine-grained, deep black pigment.</gloss>
+               </p>
+               <p xml:id="p.35" n="35">
+                  <term xml:id="t30" xml:lang="en">madder</term> (<term xml:lang="nl">kraplak</term>)<lb type="editorial"/>
+                  <gloss target="#t30">A pigment consisting of a compound of alizarin, the red
+                        colourant extracted from the madder plant (but now made synthetically) and a
+                        metallic salt. Different salts yield different colours. Used on its own it
+                        refers to the red variant.</gloss>
+               </p>
+               <p xml:id="p.36" n="36">
+                  <term xml:id="t31" xml:lang="en">neutral tint</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t31">A composite watercolour pigment.</gloss>
+               </p>
+               <p xml:id="p.37" n="37">
+                  <term xml:id="t32" xml:lang="en">Prussian blue</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t32">A synthetic dark blue pigment (ferric ferrocyanide)
+                        invented in Berlin c. 1704-1710, also called ‘Berlin blue’, ‘Paris blue’.
+                        There were various qualities and names for this blue pigment, mainly
+                        depending on particle size. Prussian blue is one of the very fine, dark
+                        types. See <ref target="bibliolist.xml#Exhib.cat.Amsterdam1993">exhib. cat. Amsterdam 1993</ref>, p. 68 (n. 21).</gloss>
+               </p>
+               <p xml:id="p.38" n="38">
+                  <term xml:id="t33" xml:lang="fr">vert éméraude</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t33">viridian (hydrated chrome oxide green). In this edition
+                        ‘vert éméraude’ is translated literally as ‘emerald green’.</gloss>
+               </p>
+               <p xml:id="p.39" n="39">
+                  <term xml:id="t34" xml:lang="fr">vert Véronèse</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t34">emerald green (copper acetoarsenite green). In this edition
+                        ‘vert Véronèse’ is translated literally as 'Veronese green'.</gloss>
+               </p>
+            </div>
+            <div xml:id="gloss.3">
+                <head xml:id="h.3">paint tubes</head>
+                <p xml:id="p.40" n="40"> Van Gogh often ordered tubes of paint in various sizes
+                        from Theo. He lists them as ‘gros’ (large), ‘demi-gros’ (half-size),
+                        ‘doubles’ (‘double’, probably twice the size of a small tube, i.e.
+                        quarter-size) and ‘petites’ (small) tubes. It is likely Van Gogh was
+                        referring to tube sizes originating with the British model, since these
+                        references clearly cannot be immediately correlated with the numbering
+                        system (1 to 10) used in the Bourgeois Aîné catalogue. If he was accustomed
+                        to ordering in numbered sizes, then he would have specified tube numbers.
+                        Throughout the 1880s, Winsor &amp; Newton offered their oil paint in 2-inch
+                        (for the most expensive), 3-inch and 4-inch tubes. At the bottom of their
+                        lists, they noted: ‘All colours are also supplied in double, treble and
+                        quadruple tubes.’ With thanks to Leslie Carlyle, author of <hi rend="italics">The artist’s assistant. Oil painting instruction manuals
+                            and handbooks in Britain 1800-1900</hi>. London 2001. See also <ref target="bibliolist.xml#BourgeoisAîné1906">Bourgeois Aîné 1906</ref>, p. 148. </p>
+               <p rend="indent" xml:id="p.41" n="41"> Lead white was sold in the largest tubes,
+                        because it was used in larger quantities (in the Winsor &amp; Newton
+                        catalogue it was available in a half-pound tube). </p>
+            </div>
+            <div xml:id="gloss.4">
+                <head xml:id="h.4">types of paper</head>
+                <p xml:id="p.42" n="42">Van Gogh would have known of the different types of paper
+                    from Armand Cassagne’s <hi rend="italics">Traité d’aquarelle</hi> (see letter
+                        <ref target="let168.xml">168</ref>), as well as from the shops at which he
+                    bought his drawing materials. Cassagne’s book has a whole chapter on paper in
+                    which various types are discussed (<ref target="bibliolist.xml#Cassagne1875">Cassagne 1875</ref>, pp. 25-39). It also contains
+                    samples of several types, including two of Harding and of Whatman (unpaginated,
+                    at the back of the book).</p>
+               <p xml:id="p.43" n="43">
+                  <term xml:id="t37" xml:lang="en">Bristol</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t37">Bristol board (also referred to as ‘Bristol paper’) is a
+                        heavyweight paper used for drawings. The paper, originally made from rags,
+                        came from Bristol, England.</gloss>
+               </p>
+               <p xml:id="p.44" n="44">
+                  <term xml:id="t38" xml:lang="en">Harding</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t38">The Excello Mill, built in 1865 by the Harding Paper Co.,
+                        produced fine writing paper; Van Gogh used Harding paper for his
+                        drawings.</gloss>
+               </p>
+               <p xml:id="p.45" n="45">
+                  <term xml:id="t39" xml:lang="en">Honig paper</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t39">Probably paper from the Honig paper mill in Zaanstad, which
+                        was well-known for its printing, writing and drawing papers. See Henk Voorn,
+                            <hi rend="italics">De geschiedenis der Nederlandse papierindustrie I: De
+                            papiermolens in de provincie Noord-Holland</hi>. Haarlem 1960, and P.
+                        Boorsma, <hi rend="italics">Bijzonderheden betreffende molens der familie
+                            Honig</hi>. Koog aan de Zaan 1975.</gloss>
+               </p>
+               <p xml:id="p.46" n="46">
+                  <term xml:id="t40" xml:lang="en">Ingres</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t40">A French mould-made paper that comes in various thicknesses
+                        and is particularly suitable for drawings. It is a mingle-coloured paper,
+                        with a special grain and watermark (see <ref target="bibliolist.xml#Heenk1995">Heenk 1995</ref>, p. 27). In Van Gogh’s
+                        terminology, ‘Ingres’ stands for any kind of laid paper, but that is an
+                        incorrect widening of the meaning.</gloss>
+               </p>
+               <p xml:id="p.47" n="47">
+                  <term xml:id="t41" xml:lang="en">mature paper</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t41">‘Paper that has been kept in stock for a considerable
+                        period before use, by which many papers are greatly improved. Newly made
+                        papers tend to fluff, cockle and stretch.’ See <hi rend="italics">Elsevier’s
+                            dictionary of the printing and allied industries</hi>. Amsterdam, London
+                        and New York 1967. Its pleasant surface texture would also have appealed to
+                        Van Gogh.</gloss>
+               </p>
+               <p xml:id="p.48" n="48">
+                  <term xml:id="t42" xml:lang="fr">papier de la forme</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t42">Mould-made paper (<ref target="bibliolist.xml#Cassagne1875">Cassagne 1875</ref>, p. 38).</gloss>
+               </p>
+               <p xml:id="p.49" n="49">
+                  <term xml:id="t43" xml:lang="fr">papier sans fin</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t43">A machine-made paper that comes in rolls. Unlike mould-made
+                        paper, it has a uniform surface structure (‘fin’) with little
+                        variation.</gloss>
+               </p>
+               <p xml:id="p.50" n="50">
+                  <term xml:id="t44" xml:lang="en">torchon</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t44">A coarse type of paper incorporating rags that is used
+                        especially for gouaches and watercolours (<ref target="bibliolist.xml#Cassagne1875">Cassagne 1875</ref>, pp. 26-27). Van
+                        Gogh also impregnated it with oil so as to work on it with oil
+                        paint.</gloss>
+               </p>
+               <p xml:id="p.51" n="51">
+                  <term xml:id="t45" xml:lang="en">transfer paper</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t45">Paper for transferring a composition onto another support,
+                        such as canvas or a lithographic stone.</gloss>
+               </p>
+               <p xml:id="p.52" n="52">
+                  <term xml:id="t46" xml:lang="en">Whatman</term>
+                  <lb type="editorial"/>
+                  <gloss target="#t46">Made since the eighteenth century in Springfield, Kent,
+                        Whatman paper, which took its name from James Whatman, the paper mill’s
+                        founder, set the standard for superior quality drawing, writing and printing
+                        paper. It became enormously popular with artists such as J.M.W.
+                        Turner.</gloss>
+               </p>
+            </div>
+            <div xml:id="gloss.5">
+                <head xml:id="h.5">Van Gogh’s terms for techniques and works</head>
+                <list type="bulleted" xml:id="list.2" n="2">
+                  <item>aquatint (aquatint)</item>
+                  <item>croquis (croquis)</item>
+                  <item>eauforte, ets (etching)</item>
+                  <item>fusain (charcoal drawing)</item>
+                  <item>gravure (engraving)</item>
+                  <item>houtgravure (wood engraving)</item>
+                  <item>houtsnede (woodcut)</item>
+                  <item>krabbel (scratch)</item>
+                  <item>schets (sketch)</item>
+                  <item>schilderij, tableau (painting)</item>
+                  <item>studie, étude (study)</item>
+               </list>
+            </div>
+            <div xml:id="gloss.6">
+                <head xml:id="h.6">Some of the manuals used by Van Gogh</head>
+                <list type="bulleted" xml:id="list.3" n="3">
+                  <item>Charles Bargue, <hi rend="italics">Cours de dessin</hi>. Paris 1868-1870
+                        (Van Gogh Museum Library, shelf mark BVG 8348).</item>
+                  <item>Charles Bargue, <hi rend="italics">Exercises au fusain pour préparer à
+                            l’étude de l’académie d’après nature</hi>. Paris 1871. (Van Gogh Museum
+                        Library, shelf mark BVG 3297).</item>
+                  <item>Charles Blanc, <hi rend="italics">Grammaire des arts du dessin,
+                            architecture, sculpture, peinture</hi>. Paris 1870 (Van Gogh Museum
+                        Library, shelf mark BVG 1429).</item>
+                  <item>Charles Blanc, <hi rend="italics">Les artistes de mon temps</hi>. Paris
+                        1876 (Van Gogh Museum Library, shelf mark BVG 2410).</item>
+                  <item>Félix Bracquemond, <hi rend="italics">Du dessin et de la couleur</hi>.
+                        Paris 1885 (Van Gogh Museum Library, shelf mark BVG 1688).</item>
+                  <item>Armand-Théophile Cassagne, <hi rend="italics">Traité d’aquarelle</hi>.
+                        Paris 1875 (Van Gogh Museum Library, shelf mark BVG 1524).</item>
+                  <item>Armand-Théophile Cassagne, <hi rend="italics">Guide de l’alphabet du
+                            dessin ou l’art d’apprendre et d’enseigner les principes rationnels du
+                            dessin d’après nature</hi>. Paris 1880 (Van Gogh Museum Library, shelf
+                        mark BVG 11986).</item>
+                  <item>John Marshall, <hi rend="italics">Anatomy for artists. Illustrated by two
+                            hundred original drawings by J.S. Cuthbert</hi>. London 1878 (2nd
+                        edition, 1883; Van Gogh Museum Library, shelf mark BVG 12146).</item>
+                  <item>Karl Robert, <hi rend="italics">Le fusain sans maitre: traité pratique et
+                            complet sur l’étude du paysage au fusain</hi>. Paris 1874 (Van Gogh
+                        Museum Library, shelf mark BVG 12279).</item>
+                  <item>A. de Zahn [Albert von Zahn], <hi rend="italics">Esquisses anatomiques à
+                            l’usage des artistes pour servir aux études d’après nature et d’après
+                            l’antique</hi>. Leipzig 1865.</item>
+               </list>
+            </div>
+            <div xml:id="gloss.7">
+                <head xml:id="h.7">Further reading</head>
+                <list type="bulleted" xml:id="list.4" n="4">
+                  <item>
+                     <ref target="bibliolist.xml#BourgeoisAîné1906">Bourgeois Aîné 1906</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Callen2000">Callen 2000</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Carlyle2001">Carlyle 2001</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Cat.Amsterdam1996">Cat. Amsterdam 1996</ref>, pp. 12-37</item>
+                  <item>
+                     <ref target="bibliolist.xml#Exhib.cat.Amsterdam1993">Exhib. cat. Amsterdam 1993</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Exhib.cat.London1990">Exhib. cat. London 1990</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Exhib.cat.Otterlo1990">Exhib. cat. Otterlo 1990</ref>, pp. 28-40</item>
+                  <item>
+                     <ref target="bibliolist.xml#Heenk1995">Heenk 1995</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#HendriksandGeldof2005">Hendriks and Geldof 2005</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Peres1991">Peres 1991</ref>
+                  </item>
+               </list>
+            </div>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="notes">
+                    
+                </listAnnotation>
+   </standOff>
+</TEI>

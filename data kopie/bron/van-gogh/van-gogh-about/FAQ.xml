@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?editem template="about"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="en">Vincent van Gogh: The Letters. Frequently asked questions</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>
+                    <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and
+                        Culture of the Netherlands (KNAW)</name>
+                    <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+                </publisher>
+                <pubPlace>Amsterdam</pubPlace>
+                <date when="2009">2009</date>
+                <availability status="restricted">
+                    <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                        <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+                        </p></licence>
+                </availability>
+                <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+            </publicationStmt>
+            <sourceDesc>
+                <p>Original document</p>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+
+    <text>
+        <body divRole="doc-translations">
+            <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+
+                <head xml:id="head.en.0">Frequently asked questions</head>
+
+                <div xml:id="div.en.1" xml:lang="en">
+                    <head xml:id="head.en.1" n="1">Supporting Materials and Reference
+                        Resources</head>
+
+                    <div xml:id="div.en.1.1">
+                        <head xml:id="head.en.1.1" n="1.1">Glossary and Technical Terms</head>
+                        <p xml:id="p.1" n="1">
+                            <hi rend="italics">Q: Where can I find explanations of technical art
+                                terminology and materials mentioned in the letters?</hi></p>
+                        <p xml:id="p.1a" n="1a">  <hi rend="italics">A:</hi> The edition contains a comprehensive glossary
+                            of materials and techniques to avoid burdening the annotations with
+                            repeated explanations. Access it by clicking the <hi rend="italics">Supporting material</hi> menu, then selecting <hi rend="italics">Artworks and literature</hi>,
+                            and <hi rend="italics">Glossary of materials and techniques</hi>. </p>
+                    </div>
+
+                    <div xml:id="div.en.1.2">
+                        <head xml:id="head.en.1.2" n="1.2">Maps and Plans</head>
+                        <p xml:id="p.2" n="2">
+                            <hi rend="italics">Q: How can I access maps and plans of places where
+                                Van Gogh lived?</hi></p>
+                        <p xml:id="p.2a" n="2a"><hi rend="italics">A:</hi> Maps and plans of the regions and cities
+                            where Van Gogh lived are accessible through the <hi rend="italics">Supporting material</hi> menu,
+                            under <hi rend="italics">Context</hi>, and <hi rend="italics">Maps and
+                                plans</hi>. </p>
+                    </div>
+
+                    <div xml:id="div.en.1.3">
+                        <head xml:id="head.en.1.3" n="1.3">Chronology</head>
+                        <p xml:id="p.3" n="3">
+                            <hi rend="italics">Q: How can I access a chronology of Van Gogh's
+                                life?</hi></p>
+                            <p xml:id="p.3a" n="3a"> <hi rend="italics">A:</hi> A detailed chronology of Van Gogh's life is
+                                available through the <hi rend="italics">Supporting material</hi> menu. 
+                                The chronology describes important events
+                            in Van Gogh's life and is hyperlinked to the letters in which Vincent
+                            discusses these events. This provides a way of exploring the
+                            correspondence in relation to the chronology of his life. </p>
+                    </div>
+                </div>
+
+                <div xml:id="div.en.2" xml:lang="en">
+                    <head xml:id="head.en.2" n="2">Finding and Searching Letters</head>
+
+                    <div xml:id="div.en.2.1">
+                        <head xml:id="head.en.2.1" n="2.1">Correspondents and People</head>
+                        <p xml:id="p.5" n="5">
+                            <hi rend="italics">Q: How can I find out which people Van Gogh
+                                corresponded with?</hi></p>
+                        <p xml:id="p.5a" n="5a"> <hi rend="italics">A:</hi> If you are not already on the Search page,
+                            click <hi rend="italics">Explore the letters</hi>. 
+                            Then use the <hi rend="italics">Correspondent</hi>
+                            facet on the left sidebar to find all letters exchanged between Van Gogh
+                            and a specific person. Alternatively, access the <hi rend="italics">People mentioned in the correspondence</hi> through the 
+                            <hi rend="italics">Supporting material</hi> menu
+                            to view information about all individuals mentioned in the
+                            correspondence. For statistics on the numbers of letters exchanged,
+                            visit the <hi rend="italics">Overview of the letters</hi> accessible
+                            through the <hi rend="italics">Overview</hi> menu. </p>
+                    </div>
+
+                    <div xml:id="div.en.2.2">
+                        <head xml:id="head.en.2.2" n="2.2">Letter Numbers from Earlier
+                            Editions</head>
+                        <p xml:id="p.6" n="6">
+                            <hi rend="italics">Q: How can I find a letter using the letter numbers
+                                from an earlier edition?</hi></p>
+                            <p xml:id="p.6a" n="6a"> <hi rend="italics">A:</hi> Use the <hi rend="italics">Concordance</hi>
+                            document accessible through the <hi rend="italics">Overview</hi> menu, which provides a
+                            cross-reference with letter numbers from earlier editions.</p>
+                    </div>
+
+                    <div xml:id="div.en.2.3">
+                        <head xml:id="head.en.2.3" n="2.3">Letters with Sketches</head>
+                        <p xml:id="p.7" n="7">
+                            <hi rend="italics">Q: How can I see which letters include sketches?</hi></p>
+                        <p xml:id="p.7a" n="7a"> <hi rend="italics">A:</hi> Search for "letter sketch" using the 
+                            search field in the menu
+                            bar. You can also access an organized overview by going to the <hi rend="italics">Supporting material</hi> menu,
+                            then selecting <hi rend="italics">Sketches</hi> under <hi rend="italics">Artworks and Literature</hi>.  
+                            Alternatively, when viewing a specific letter, in the <hi rend="italics">Info</hi> panel on the right-hand side of the window, click
+                            the <hi rend="italics">Artworks</hi> tab to see all artworks and
+                            sketches mentioned or drawn within that letter. </p>
+                    </div>
+
+                    <div xml:id="div.en.2.4">
+                        <head xml:id="head.en.2.4" n="2.4">Works of Art</head>
+                        <p xml:id="p.8" n="8">
+                            <hi rend="italics">Q: How can I find letters that mention a specific
+                                work of art, such as Rembrandt's <hi rend="italics">Jewish
+                                    Bride</hi>?</hi></p>
+                        <p xml:id="p.8a" n="8a">  <hi rend="italics">A:</hi> Type the artist's name or a word from the
+                            title into the search field in the menu bar (e.g., "Rembrandt" or "Jewish Bride").
+                            You can also use the <hi rend="italics">Artworks</hi> facet on the left
+                            sidebar of the Search window (access the Search window by clicking 
+                            <hi rend="italics">Explore the letters</hi> in the menu bar) to filter by specific works. Type at least three letters of the
+                            artist's name or a word from the title to narrow down the list of
+                            available artworks. Finally, you can access the Artwork page through the 
+                            <hi rend="italics">Supporting material</hi> menu, selecting first <hi rend="italics">Artworks and literature</hi> and then 
+                            <hi rend="italics">Works of art mentioned in the letters (illustrated)</hi>. Here, you can filter the artworks by name of the 
+                            artist, title of the work or any displayed data field. </p>
+                    </div>
+
+                    <div xml:id="div.en.2.5">
+                        <head xml:id="head.en.2.5" n="2.5">Catalogue Numbers (F and JH)</head>
+                        <p xml:id="p.9" n="9">
+                            <hi rend="italics">Q: If I know the F or JH number of a Van Gogh 
+                                painting, how can I use that to search for the work?</hi></p>
+                        <p xml:id="p.9a" n="9a">   <hi rend="italics">A:</hi> 
+                            Access the Artwork page through the 
+                            <hi rend="italics">Supporting material</hi> menu, selecting first <hi rend="italics">Artworks and literature</hi> and then 
+                            <hi rend="italics">Works of art mentioned in the letters (illustrated)</hi>. Here, you can filter by typing in the 
+                            filter field e.g. <hi rend="italics">F 394</hi> or <hi rend="italics">JH 1379</hi> (no quotes). 
+                            Then you can access the letters that mention the work by clicking the loupe icon. 
+                            Alternatively, type the number directly into the 
+                            search field in the menu bar with quotation marks, for example, <hi rend="italics">"F 394"</hi> or
+                                <hi rend="italics">"JH 1379"</hi>. Be aware, however, that highlighting of the 
+                            search phrase in the letter does not at the moment work in combination with search phrases 
+                            between double quotes. </p>
+                    </div>
+
+                    <div xml:id="div.en.2.6">
+                        <head xml:id="head.en.2.6" n="2.6">Returning to Search Results</head>
+                        <p xml:id="p.10" n="10">
+                            <hi rend="italics">Q: How can I go back to my search results?</hi></p>
+                        <p xml:id="p.10a" n="10a"> <hi rend="italics">A:</hi> Click <hi rend="italics">Search</hi> in the
+                            bottom menu bar to return to your current search results at any time
+                            while browsing individual letters. </p>
+                    </div>
+
+                    <div xml:id="div.en.2.7">
+                        <head xml:id="head.en.2.7" n="2.7">Sorting Results</head>
+                        <p xml:id="p.11" n="11">
+                            <hi rend="italics">Q: How can I sort my search results?</hi></p>
+                        <p xml:id="p.11a" n="11a"><hi rend="italics">A:</hi> Search results can be sorted by letter number
+                            (ascending or descending), by date (ascending or descending), or by
+                            relevance to your search query. Select your preferred sort order using
+                            the sort field in the top right corner of the results interface. When navigating between results,
+                            you will move through letters in your chosen sort order, skipping
+                            letters that do not match your search criteria. </p>
+                    </div>
+
+                    <div xml:id="div.en.2.8">
+                        <head xml:id="head.en.2.8" n="2.8">Advanced Search Techniques</head>
+                        <p xml:id="p.12" n="12">
+                            <hi rend="italics">Q: Can I use special operators in my search?</hi></p>
+                        <p xml:id="p.12a" n="12a"> <hi rend="italics">A:</hi> Yes, the search supports several advanced
+                            techniques:</p>
+                        <list type="gloss" xml:id="list.12b" n="12b">                            
+                            <label>Multiple keywords:</label> 
+                            <item>typing <hi rend="italics">exhibition sketches</hi> returns results with either
+                            or both terms.</item> 
+                            <label>Boolean operators:</label> 
+                            <item>use AND, OR,
+                            NOT (in uppercase) — for example, <hi rend="italics">Theo AND Paris</hi>
+                                finds letters mentioning both. <hi rend="italics">(portrait OR painting) AND Paris</hi> 
+                                finds all letters that mention <hi rend="italics">Paris</hi> as well as <hi rend="italics">portrait</hi>, <hi rend="italics">painting</hi> or both. </item> 
+                            <label>Wildcards:</label> 
+                            <item>use * for multiple characters (paint* matches paint, painter, paintings) or ?
+                            for a single character (caf? matches café).</item> 
+                            <label>Exact phrases:</label> <item>use double quotes ("dear Theo"). </item>
+                            <label>Fuzzy matching:</label> 
+                            <item>add a tilde and number to allow spelling
+                            variations (Theo~1 matches Theo and similar spellings). </item></list>
+                    </div>
+                </div>
+
+                <div xml:id="div.en.3" xml:lang="en">
+                    <head xml:id="head.en.3" n="3">Viewing and Navigating Individual Letters</head>
+
+                    <div xml:id="div.en.3.1">
+                        <head xml:id="head.en.3.1" n="3.1">Viewing the Original Handwriting</head>
+                        <p xml:id="p.14" n="14">
+                            <hi rend="italics">Q: How can I view the letter in Van Gogh's own
+                                handwriting?</hi></p>
+                        <p xml:id="p.14a" n="14a">  <hi rend="italics">A:</hi> When you open a letter, the <hi rend="italics">Facsimile</hi> 
+                            tab is automatically displayed. The facsimile viewer allows you to zoom in and out, 
+                            to rotate the page, to display the page full-screen or to view other pages 
+                            in the letter. You can also select a page you are interested in from the display 
+                            of the Main or Translated text. If you want to
+                            hide the facsimile, click the <hi rend="italics">Facsimile</hi> option
+                            in the <hi rend="italics">Panel view controls</hi> in the bottom right. </p>
+                    </div>
+
+                    <div xml:id="div.en.3.2">
+                        <head xml:id="head.en.3.2" n="3.2">Additional Letter Details and
+                            Metadata</head>
+                        <p xml:id="p.15" n="15">
+                            <hi rend="italics">Q: Where can I find additional information about a letter? </hi></p>
+                        <p xml:id="p.15a" n="15a">
+                            <hi rend="italics">A:</hi> Click the <hi rend="italics">Metadata</hi>
+                            tab in the Info panel to view detailed information about the letter,
+                            including the letter ID, date, dating justifications, 
+                            correspondents, location, and other contextual details. Click the <hi rend="italics">Notes</hi> tab to see editorial annotations and
+                            commentary, and <hi rend="italics">Artworks</hi> to see the artworks
+                            mentioned in the letter.  </p>
+                    </div>
+
+                    <div xml:id="div.en.3.3">
+                        <head xml:id="head.en.3.3" n="3.3">Ongoing Topics and
+                            Cross-References</head>
+                        <p xml:id="p.16" n="16">
+                            <hi rend="italics">Q: If a topic discussed in a letter is not explained
+                                in the letter itself, where can I find an explanation?</hi></p>
+                        <p xml:id="p.16a" n="16a"> <hi rend="italics">A:</hi> A topic might be an ongoing discussion
+                            covered in earlier letters. Click <hi rend="italics">Notes</hi> in
+                            the Info panel to view <hi rend="italics">Ongoing topic(s)</hi> if
+                            applicable. They provide cross-references to those earlier letters
+                            where the discussion begins or continues. </p>
+                    </div>
+
+                    <div xml:id="div.en.3.4">
+                        <head xml:id="head.en.3.4" n="3.4">Artworks in Letters</head>
+                        <p xml:id="p.17" n="17">
+                            <hi rend="italics">Q: How can I see which works of art are discussed in the letter I am reading?</hi></p>
+                        <p xml:id="p.17a" n="17a">  <hi rend="italics">A:</hi> Click the <hi rend="italics">Artworks</hi>
+                            tab in the Info panel to view all artworks and sketches mentioned in
+                            the letter. For each work, you will see a thumbnail image and the
+                            creator's name. You can browse the list, or copy a title or artist name
+                            to include in a new search throughout the edition. </p>
+                    </div>
+
+                    <div xml:id="div.en.3.5">
+                        <head xml:id="head.en.3.5" n="3.5">Clicking on Names and Titles</head>
+                        <p xml:id="p.18" n="18">
+                            <hi rend="italics">Q: What happens when I click on a person's name or an
+                                artwork title in the letter?</hi></p>
+                        <p xml:id="p.18a" n="18a">   <hi rend="italics">A:</hi> Names of persons 
+                            and references to artworks are marked with blue dotted underlines. References 
+                            to artworks also have an artwork icon. Clicking
+                            these will open an informational popup displaying details about that
+                            person or artwork. From within the popup, you can choose to search for
+                            that entity (navigating to a list of all letters where it is mentioned)
+                            or view more information (navigating to a dedicated page with
+                            comprehensive metadata). </p>
+                    </div>
+
+                    <div xml:id="div.en.3.6">
+                        <head xml:id="head.en.3.6" n="3.6">Controlling What You See</head>
+                        <p xml:id="p.19" n="19">
+                            <hi rend="italics">Q: Can I choose what type of information about a letter to display or
+                                hide?</hi></p>
+                        <p xml:id="p.19a" n="19a">  <hi rend="italics">A:</hi> Yes. Use the <hi rend="italics">Panel view controls</hi> in the bottom
+                            right corner of the letter view to toggle the visibility of different
+                            elements such as the main text, translation, facsimile, and info panel.
+                            Toggled-on items are bold and the indicator turns blue. This allows you to customize the
+                            display to suit your research needs. </p>
+                    </div>
+                </div>
+
+                <div xml:id="div.en.4" xml:lang="en">
+                    <head xml:id="head.en.4" n="4">Using Filters and Navigation Features</head>
+
+                    <div xml:id="div.en.4.1">
+                        <head xml:id="head.en.4.1" n="4.1">Filtering by Date</head>
+                        <p xml:id="p.23" n="23">
+                            <hi rend="italics">Q: Can I filter letters by the year they were
+                                written?</hi></p>
+                        <p xml:id="p.23a" n="23a"> <hi rend="italics">A:</hi> Yes. Use the <hi rend="italics">Date</hi>
+                            facet on the left sidebar on the Search page to filter by the year a letter was written.
+                            For letters with uncertain dates, the edition includes documents whose
+                            estimated date range overlaps with your selection, allowing you to
+                            explore uncertain chronologies. </p>
+                    </div>
+
+                    <div xml:id="div.en.4.2">
+                        <head xml:id="head.en.4.2" n="4.2">Filtering by Location</head>
+                        <p xml:id="p.24" n="24">
+                            <hi rend="italics">Q: Can I find letters written from a specific
+                                place?</hi></p>
+                        <p xml:id="p.24a" n="24a"> <hi rend="italics">A:</hi> Yes. Use the <hi rend="italics">Location</hi>
+                            facet on the left sidebar on the Search page to filter by the geographical place from which
+                            a letter was sent. Begin typing to narrow down the list of available
+                            locations. </p>
+                    </div>
+
+                    <div xml:id="div.en.4.3">
+                        <head xml:id="head.en.4.3" n="4.3">Filtering by Sender and Recipient</head>
+                        <p xml:id="p.25" n="25">
+                            <hi rend="italics">Q: How can I distinguish between letters written by
+                                Van Gogh and letters written to him?</hi></p>
+                        <p xml:id="p.25a" n="25a">  <hi rend="italics">A:</hi> Use the <hi rend="italics">Sender</hi> facet on the Search page 
+                            to filter by who wrote the letter. The vast majority of letters (820)
+                            were written by Vincent van Gogh, but a small number (83) were written
+                            by others. Alternatively, use the <hi rend="italics">Recipient</hi>
+                            facet to filter by who a letter was addressed to, allowing you to find
+                            all correspondence with a specific individual. </p>
+                    </div>
+
+                    <div xml:id="div.en.4.4">
+                        <head xml:id="head.en.4.4" n="4.4">Filtering by Period</head>
+                        <p xml:id="p.26" n="26">
+                            <hi rend="italics">Q: Can I filter by broader time periods of Van Gogh's
+                                life?</hi></p>
+                        <p xml:id="p.26a" n="26a"> <hi rend="italics">A:</hi> Yes. Use the <hi rend="italics">Period</hi>
+                            facet on the left sidebar of the Search page to filter by the broader period when a letter
+                            was written, such as his years in Belgium, Paris, the South of France,
+                            etc. </p>
+                    </div>
+
+                    <div xml:id="div.en.4.5">
+                        <head xml:id="head.en.4.5" n="4.5">Navigating Between Letters in Your
+                            Results</head>
+                        <p xml:id="p.27" n="27">
+                            <hi rend="italics">Q: How do I move between letters when I have filtered
+                                my search results?</hi></p>
+                        <p xml:id="p.27a" n="27a">  <hi rend="italics">A:</hi> Use the Next and Previous buttons 
+                            in the <hi rend="italics">Navigate search results</hi> bar at the
+                            bottom left of each letter page to move between documents according to
+                            your current search results and chosen sort order. You will navigate
+                            through matching letters only, skipping documents that do not meet your
+                            search or filter criteria. </p>
+                        <p xml:id="p.27b" n="27b">Note that, regardless of a preceding search, you can always go 
+                            to the next letter or previous letter in the correspondence by clicking the corresponding 
+                            letter number in the title bar.</p>
+                    </div>
+                </div>
+                <div xml:id="div.en.5" xml:lang="en">
+                    <head xml:id="head.en.5" n="5">Browsers and platforms</head>
+                    
+                    <div xml:id="div.en.5.1">
+                        <head xml:id="head.en.5.1" n="5.1">Supported browsers</head>
+                        <p xml:id="p.28" n="28">
+                            <hi rend="italics">Q: What browsers do you support?</hi></p>
+                        <p xml:id="p.29" n="29"> <hi rend="italics">A:</hi> All modern browsers, such as Chrome, Edge, Firefox and Safari, are supported.</p>
+                    </div>
+                    
+                    <div xml:id="div.en.5.2">
+                        <head xml:id="head.en.5.2" n="5.2">Mobile version</head>
+                        <p xml:id="p.30" n="30">
+                            <hi rend="italics">Q: Is there a mobile version of this site?</hi></p>
+                        <p xml:id="p.31" n="31"> <hi rend="italics">A:</hi> Yes. The site automaticaly adapts to the screen 
+                            size of your device. All content accessible on this site (texts, notes, facsimiles, 
+                            additional material and overviews) is available (with some rough edges) on mobile devices as well.
+                            For advice about using the mobile version, go to the <ref target="help.xml">Help</ref> information, 
+                            <ref target="help.xml#div.en.9">Mobile version of the site</ref>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+
+    <standOff>
+        <listAnnotation xml:lang="en" type="notes"> </listAnnotation>
+    </standOff>
+
+</TEI>

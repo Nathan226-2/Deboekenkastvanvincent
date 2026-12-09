@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Theo van Gogh to Vincent van Gogh. The Hague, Tuesday, 7 September 1875.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let045"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0046V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>045</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>045</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>36a</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>045</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="28"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="21.8"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+               <date when="1875-09-07">Tuesday, 7 September 1875</date>
+               <placeName>The Hague</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0046V1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000048_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0046V1962r (v)" xml:id="surf-pb-1v">
+         <graphic url="VGM001000048_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">den Haag 7 Sept: 1875</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">Waarde Vincent,</p>
+            <lb type="transcriptional" n="3" xml:id="l-3"/>
+            <p xml:id="p.orig.3" n="3">Verleden voorjaar stierf <lb type="transcriptional" n="4" xml:id="l-4"/>Weehuizen. Ik dacht, dat gij het wist. <lb type="transcriptional" n="5" xml:id="l-5"/>Hij stierf zeer plotseling, na een paar da<c type="shy">-</c>
+               <lb type="transcriptional" n="6" xml:id="l-6"/>gen ziek geweest te zijn. Hij is in het <lb type="transcriptional" n="7" xml:id="l-7"/>gasthuis gestorven zonder dat er iemand <lb type="transcriptional" n="8" xml:id="l-8"/>bij was. Het heeft mij zeer gespeten, dat <lb type="transcriptional" n="9" xml:id="l-9"/>ik niet bij hem was. In de tijd te voren, <lb type="transcriptional" n="10" xml:id="l-10"/>was ik veel met hem geweest. Hij had het <lb type="transcriptional" n="11" xml:id="l-11"/>boek van Michelet “l’amour” gelezen<ptr target="#note-t-1"/> &amp; veel <lb type="transcriptional" n="12" xml:id="l-12"/>met mij er over gesproken, hij vond het zoo <lb type="transcriptional" n="13" xml:id="l-13"/>mooi, &amp; hij hield zoo veel van de natuur 
+<pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+               <lb type="transcriptional" n="14" xml:id="l-14"/>en zocht er de stille weemoed in.</p>
+            <lb type="transcriptional" n="15" xml:id="l-15"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Verleden Zondag hoorde ik een mooie <lb type="transcriptional" n="16" xml:id="l-16"/>preek. Jezus weende.<ptr target="#note-t-2"/>
+            </p>
+            <lb type="transcriptional" n="17" xml:id="l-17"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Ik dank U voor de lithographiën &amp; het <lb type="transcriptional" n="18" xml:id="l-18"/>boek van Michel, dat gij mij belooft,<ptr target="#note-t-3"/> ik <lb type="transcriptional" n="19" xml:id="l-19"/>ben benieuwd, om ze te zien.</p>
+            <lb type="transcriptional" n="20" xml:id="l-20"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Ik heb Uw brief bij Borchers bezorgd<c type="kk">,</c> dat <lb type="transcriptional" n="21" xml:id="l-21"/>zien er goede menschen uit. Ik hoop <lb type="transcriptional" n="22" xml:id="l-22"/>er meer te komen. Vandaag ontvingen <lb type="transcriptional" n="23" xml:id="l-23"/>wij de nouveautés waarbij de prent naar <lb type="transcriptional" n="24" xml:id="l-24"/>Rembrandt.<ptr target="#note-t-4"/> Die ziet er mooi uit, vooral <lb type="transcriptional" n="25" xml:id="l-25"/>het figuur van Jezus is mooi &amp; het geheel <lb type="transcriptional" n="26" xml:id="l-26"/>is nobel. Adieu<c type="kk">,</c> heb het goed<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="27" xml:id="l-27"/>
+            <p xml:id="p.orig.7" n="7">Uw liefhebbende</p>
+            <lb type="transcriptional" n="28" xml:id="l-28"/>
+            <p xml:id="p.orig.8" n="8">Theo</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="29" xml:id="l-29"/>
+            <p xml:id="p.orig.9" n="9">De lijsten voor de gravures van Moe’s ver<c type="shy">-</c>
+               <lb type="transcriptional" n="30" xml:id="l-30"/>jaardag<ptr target="#note-t-5"/> kosten f<c type="kp">.</c> 4.- het stuk<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">The Hague, 7 Sept. 1875</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">My dear Vincent,</p>
+            <p xml:id="p.trans.3" corresp="p.orig.3" n="3">
+               <rs type="person" ref="bio.xml#vg_819">Weehuizen</rs> died last spring. I thought you knew. He died very suddenly, after being ill for a couple of days. He died in hospital without anyone with him. I very much regretted not being with him. I had been with him a lot before then. He had read the book by <rs type="person" ref="bio.xml#vg_707">Michelet</rs>, ‘L’amour’,<ptr target="#note-t-1"/> and had talked a lot about it with me; he thought it so beautiful, and he loved nature so much 
+<pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/> and sought in it a quiet melancholy.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">Last Sunday I heard a beautiful sermon. Jesus wept.<ptr target="#note-t-2"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">I thank you for the lithographs and the book by <rs type="person" ref="bio.xml#vg_1228">Michel</rs> that you’ve promised me;<ptr target="#note-t-3"/> I’m eager to see them.</p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">I gave your letter to <rs type="person" ref="bio.xml#vg_298">Borchers</rs>, they look like good people. I hope to go there more often. Today we received the <hi rend="italics">nouveautés</hi>, which included the print after <rs type="person" ref="bio.xml#vg_1295">Rembrandt</rs>.<ptr target="#note-t-4"/> It looks beautiful, the figure of Jesus, in particular, is beautiful, and the whole is noble. Adieu, I wish you well.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.7" corresp="p.orig.7" n="7">Your loving</p>
+            <p xml:id="p.trans.8" corresp="p.orig.8" n="8">Theo</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.9" corresp="p.orig.9" n="9">The frames for the engravings for <rs type="person" ref="bio.xml#vg_524">Ma</rs>’s birthday<ptr target="#note-t-5"/> cost 4 guilders apiece.</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Letter headed: ‘den Haag 7 Sept: 1875’.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Death of Weehuizen <ref target="let042.xml">(42)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>On <rs type="person" ref="bio.xml#vg_707">Michelet</rs>’s <ref target="bibliolist.xml#_lit_11">
+                  <hi rend="italics">L’amour</hi>
+               </ref>, cf. <ref target="let026.xml#note-t-6">letter 26, n. 6.</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>
+               <ref cRef="bible-John/11/35/">John 11:35</ref>.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>Regarding <ref target="bibliolist.xml#_lit_40">
+                  <hi rend="italics">Etude sur George Michel</hi>
+               </ref> by <rs type="person" ref="bio.xml#vg_737">Alfred Sensier</rs>, <ref target="let044.xml#note-t-2">see letter 44, n. 2.</ref>
+            </p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>On <rs type="person" ref="bio.xml#vg_1295">Rembrandt</rs>’s <rs type="artwork" ref="artwork.xml#ill_1735">
+                  <hi rend="italics">The pilgrims at Emmaus</hi>
+               </rs>, <ref target="let042.xml#note-t-9">see letter 42, n. 9.</ref>
+            </p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>Regarding this birthday, <ref target="let041.xml#note-t-9">see letter 41, n. 9.</ref>
+            </p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

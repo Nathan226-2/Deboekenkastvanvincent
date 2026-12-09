@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh XML to another format.
+            The processed document came from file:/Users/feniam/Library/CloudStorage/OneDrive-KNAW/Documents/Van%20Gogh/tei/about/overview.xml 
+            It is work in progress. 
+            The conversion was done at 2026-02-05T14:00:39.060326+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="about"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Vincent van Gogh: The Letters. Overview of all the letters</title>
+         </titleStmt>
+
+
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture
+                  of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+                  </p></licence>
+            </availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Original document</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+
+   <text>
+      <body divRole="doc-translations">
+         <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+
+            <head xml:id="head.en.0">Overview of all the letters</head>
+
+            <div xml:id="overview.0">
+               <head xml:id="head.1">
+                  <hi rend="sc">The correspondents: an overview in numbers</hi>
+               </head>
+
+               <p xml:id="p.3" n="3">Total of the surviving correspondence: 903</p>
+
+               <p xml:id="p.4" n="4">Letters <hi rend="italics">by</hi> Van Gogh: 820</p>
+
+               <p xml:id="p.5" n="5">Letters <hi rend="italics">to</hi> Van Gogh: 83</p>
+            </div>
+            <div xml:id="overview.1">
+               <head xml:id="head.2">
+                  <hi rend="sc">1</hi>
+                  <hi rend="bold">The number of surviving letters <hi rend="italics"> by</hi>
+                     Vincent van Gogh</hi>
+               </head>
+               <table>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_421 bio.xml#vg_416">659</ed:search></cell>
+                     <cell>to Theo van Gogh and <rs type="person" ref="bio.xml#vg_416">Jo van
+                           Gogh-Bonger</rs>, brother and sister-in-law (651 to Theo, 1 to Jo, 7 to
+                        Theo and Jo)</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_1306">58</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_1306">Anthon van Rappard</rs>, Dutch
+                        artist whom Van Gogh met in Brussels</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_831">22</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_831">Emile Bernard</rs>, French
+                        artist whom Van Gogh met in Paris</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_407">21</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_407">Willemien van Gogh</rs>,
+                        sister</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_524">12</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_524">Anna van Gogh-Carbentus</rs>,
+                        mother (8 to her, 1 to her and Theo, 3 to her and <rs type="person" ref="bio.xml#vg_407">Willemien</rs>)</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_760 bio.xml#vg_761">6</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_760">Willem van Stockum</rs> and <rs type="person" ref="bio.xml#vg_761">Caroline van Stockum-Haanebeek</rs>,
+                        acquaintances in The Hague (4 to Caroline and Willem, 2 to Caroline)</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_526 bio.xml#vg_524">5</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_526">Theodorus van Gogh</rs> and <rs type="person" ref="bio.xml#vg_524">Anna van Gogh-Carbentus</rs>,
+                        parents</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_475">5</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_475">Anton Kerssemakers</rs>, an
+                        amateur artist to whom Van Gogh gave lessons in Nuenen</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_1039">4</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_1039">Paul Gauguin</rs>, French
+                        artist whom Van Gogh met in Paris</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_382 bio.xml#vg_383">4</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_382">Joseph Ginoux</rs> and <rs type="person" ref="bio.xml#vg_383">Marie Ginoux-Julien</rs>, managers of
+                        the Café de la Gare in Arles (2 to Joseph and Marie, 2 to Joseph)</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_812">4</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_812">Michiel de Zwart</rs>, Van
+                        Gogh’s landlord in The Hague</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_1334">3</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_1334">John Peter Russell</rs>,
+                        Australian artist whom Van Gogh met in Paris</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_422">2</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_422">Cornelis Marinus van Gogh</rs>,
+                        uncle</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_125">2</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_125">Arnold Hendrik Koning</rs>,
+                        Dutch artist whom Van Gogh met in Paris</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_297">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_297">Charles Angrand</rs>, French
+                        artist whom Van Gogh met in Paris</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_521">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_521">Albert Aurier</rs>, French art
+                        critic</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_869">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_869">Eugène Boch</rs>, Belgian
+                        artist whom Van Gogh met in Arles</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_298">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_298">Egbert Borchers</rs>,
+                        acquaintance in The Hague</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_370">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_370">Hendrik Jan Furnée</rs>, seller
+                        of artists’ materials in The Hague</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_371">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_371">Antoine Philippe Furnée</rs>,
+                        surveyor, amateur artist to whom Van Gogh gave lessons in The Hague (son of
+                        the above)</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_450">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_450">Johannes van Hombergh</rs>,
+                        mayor of Nuenen</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_142">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_142">Horace Mann Livens</rs>,
+                        English artist whom Van Gogh met in Antwerp</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_505">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_505">Octave Maus</rs>, secretary of
+                        the avant-garde <hi rend="italics">Les Vingt</hi> artists’ society,
+                        Brussels</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_1350">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_1350">Paul Signac</rs>, French
+                        artist whom Van Gogh met in Paris</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_787">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_787">Hermanus Gijsbertus
+                           Tersteeg</rs>, Vincent and Theo’s superior at <rs type="person" ref="bio.xml#vg_825">Goupil &amp; Cie</rs> in The Hague</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_789">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_789">Betsy Tersteeg</rs>, daughter
+                        of the above</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="recipient" target="bio.xml#vg_1924">1</ed:search></cell>
+                     <cell>to <rs type="person" ref="bio.xml#vg_1924">Hendrik Verzijl</rs>, retired
+                        tutor of Helvoirt</cell>
+                  </row>
+               </table>
+            </div>
+            <div xml:id="overview.2">
+               <head xml:id="head.3">
+                  <hi rend="sc">2</hi>
+                  <hi rend="bold">The number of surviving letters <hi rend="italics">to</hi> Vincent
+                     van Gogh</hi>
+               </head>
+               <table>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_416 bio.xml#vg_421">46</ed:search></cell>
+                     <cell>from Theo van Gogh and <rs type="person" ref="bio.xml#vg_416">Jo van
+                           Gogh-Bonger</rs> (39 from Theo, 2 from Theo and Jo, 5 from Jo)</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_1039">16</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_1039">Paul Gauguin</rs>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_647">4</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_647">Joseph Roulin</rs>, postal
+                        worker in Arles and Marseille</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_382 bio.xml#vg_383">2</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_382">Joseph Ginoux</rs> and <rs type="person" ref="bio.xml#vg_383">Marie Ginoux-Julien</rs> (1 from
+                        Joseph, 1 from Marie)</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_125">2</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_125">Arnold Hendrik Koning</rs>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_1350">2</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_1350">Paul Signac</rs>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_407">1</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_407">Willemien van Gogh</rs>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_412">1</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_412">Anna van Gogh</rs>,
+                        sister</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_22 bio.xml#vg_23 bio.xml#vg_524">1</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_22">Hendrik Bonger</rs> and <rs type="person" ref="bio.xml#vg_23">Hermine Bonger-Weismann</rs> (Jo’s
+                        parents) and <rs type="person" ref="bio.xml#vg_524">Anna van
+                           Gogh-Carbentus</rs>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_132">1</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_132">Henriette
+                        Lamblot-Gaudin</rs>, bookseller in Arles</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_505">1</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_505">Octave Maus</rs>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_515">1</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_515">Paul Eugène Milliet</rs>,
+                        French soldier whom Van Gogh met in Arles</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_1233">1</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_1233">Christian
+                           Mourier-Petersen</rs>, Danish artist whom Van Gogh met in Arles</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_568">1</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_568">Théophile Peyron</rs>,
+                        medical director of the asylum in Saint-Rémy</cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_1306">1</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_1306">Anthon van Rappard</rs>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_1334">1</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_1334">John Peter Russell</rs>
+                     </cell>
+                  </row>
+                  <row>
+                     <cell><ed:search facetID="sender" target="bio.xml#vg_663">1</ed:search></cell>
+                     <cell>from <rs type="person" ref="bio.xml#vg_663">Frédéric Salles</rs>,
+                        clergyman in Arles</cell>
+                  </row>
+               </table>
+            </div>
+            <div xml:id="overview.3">
+               <head xml:id="head.4">
+                  <hi rend="sc">3</hi>
+                  <hi rend="bold">Related manuscripts</hi>
+               </head>
+
+               <p xml:id="p.6" n="6">Included in this edition are 25 letters that are either
+                  unfinished, crossed out, incomplete and/or were not sent which have been grouped
+                  together in this edition as ‘Related manuscripts’: a <ref target="RM22.xml">one-line note</ref> from <rs type="person" ref="bio.xml#vg_389">Paul
+                     Gachet</rs>, Van Gogh’s doctor in Auvers, and 24 letters by Van Gogh.
+                     <ed:search facetID="recipient" target="bio.xml#vg_421">Thirteen</ed:search> of
+                  the latter were addressed to Theo, <ed:search facetID="recipient" target="bio.xml#vg_421 bio.xml#vg_416">two</ed:search> to Theo and <rs type="person" ref="bio.xml#vg_416">Jo</rs>, <ed:search facetID="recipient" target="bio.xml#vg_407">one</ed:search> to <rs type="person" ref="bio.xml#vg_407">Willemien</rs>, <ed:search facetID="recipient" target="bio.xml#vg_1334">one</ed:search> to <rs type="person" ref="bio.xml#vg_1334">Russell</rs>, <ed:search facetID="recipient" target="bio.xml#vg_1103">one</ed:search> to the Dutch art critic <rs type="person" ref="bio.xml#vg_1103">Joseph Isaäcson</rs>, and <ed:search facetID="recipient" target="bio.xml#vg_370">one</ed:search> to <rs type="person" ref="bio.xml#vg_370">Hendrik Jan Furnée</rs>. The addressee of
+                  one fragment, <ref target="RM14.xml">RM14</ref>, is not known. Another fragment of
+                  a letter and a copied-out poem (<ref target="RM01.xml">RM1</ref> and <ref target="RM12.xml">RM12</ref>) may have been intended for Vincent’s sister <rs type="person" ref="bio.xml#vg_412">Anna</rs>.</p>
+            </div>
+            <div xml:id="overview.4">
+               <head xml:id="head.5">
+                  <hi rend="sc">4</hi>
+                  <hi rend="bold">The unknown letters</hi>
+               </head>
+
+               <p xml:id="p.7" n="7">In addition to the 903 surviving letters there must have been
+                  at least 550 to Van Gogh and 290 from him that we no longer have. Van Gogh is
+                  known to have corresponded with the people listed below, but the letters have not
+                  survived. That they must have existed at one time is clear from remarks in Van
+                  Gogh’s own correspondence, that of the family, or other sources. The list below offers 
+                  a closer look at this group of correspondents.</p>
+               <div>
+                  <head xml:id="head.6">
+                     <hi rend="bold">Known correspondents whose letters to Van Gogh (and vice versa)
+                        are lost</hi>
+                  </head>
+                  <list xml:id="list.2" type="bulleted" n="2">
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_267">Margot Begemann</rs>, girlfriend in
+                        Nuenen</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_501">Elisabeth Petronella van der
+                           Burg</rs>, acquaintance in Zundert</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_499">Louise Christina van der Burg</rs>,
+                        acquaintance in Zundert</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_587">Edouard Dujardin</rs>, French writer
+                        and art critic</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_69">Lodewijk Cornelis Enthoven</rs>,
+                        factory owner in The Hague</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_82">Dimmen Gestel</rs>, amateur artist to
+                        whom Van Gogh gave lessons in Nuenen</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_394">Harry Gladwell</rs>, colleague at <rs type="person" ref="bio.xml#vg_825">Goupil &amp; Cie</rs> in Paris</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_396">Henry William Gladwell</rs>, father
+                        of the above</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_420">Cor van Gogh</rs>, brother</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_401">Lies van Gogh</rs>, sister</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_399">Hein van Gogh</rs>, uncle</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_410">Jan van Gogh</rs>, uncle</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_423">Vincent van Gogh</rs> and <rs type="person" ref="bio.xml#vg_853">Cornelie van Gogh-Carbentus</rs>,
+                        uncle and aunt</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_442">Carl Adolph Haanebeek</rs>, uncle by
+                        marriage</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_463">Sien Hoornik</rs>, girlfriend in The
+                        Hague</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_460">Nicolaas de Jonge</rs>, clergyman in
+                        Brussels</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_491">Wilhelmus Johannes Leurs</rs>, seller
+                        of artists’ materials in The Hague</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_507">Nico Mager</rs>, colleague at the <rs type="person" ref="bio.xml#vg_291">Blussé &amp; Van Braam</rs> bookshop
+                        in Dordrecht</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_323">Anton Mauve</rs> and <rs type="person" ref="bio.xml#vg_321">Jet Mauve-Carbentus</rs>, cousin by
+                        marriage and cousin</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_520">Maurits Benjamin Mendes da
+                        Costa</rs>, teacher in Amsterdam</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_547">Charles Obach</rs>, manager of <rs type="person" ref="bio.xml#vg_825">Goupil &amp; Cie</rs> in London</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_601">Alphonse Portier</rs>, art dealer in
+                        Paris</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_183">Frans Alexander Lodewijk van
+                           Rappard</rs>, father of <rs type="person" ref="bio.xml#vg_1306">Anthon
+                           van Rappard</rs>
+                     </item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_187">Emile Rochedieu</rs>, clergyman and
+                        chairman of the Comité d’Evangélisation in Laeken (Brussels)</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_642">Willem Marinus Roos</rs>, with whom
+                        Vincent and Theo lodged in The Hague</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_1354">Charles Emmanuel Serret</rs>, French
+                        artist, acquaintance of Theo in Paris</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_682">Thomas Slade-Jones</rs>, schoolmaster
+                        and clergyman in Isleworth and his wife, <rs type="person" ref="bio.xml#vg_201">Annie Slade-Jones-Dawson</rs>
+                     </item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_762">Maria van Stockum</rs>, acquaintance
+                        in The Hague, sister of <rs type="person" ref="bio.xml#vg_760">Willem van
+                           Stockum</rs>
+                     </item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_767">Marinus van Stockum</rs>,
+                        acquaintance in The Hague, brother of <rs type="person" ref="bio.xml#vg_760">Willem van Stockum</rs>
+                     </item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_764">William Port Stokes</rs>,
+                        schoolmaster and clergyman in Ramsgate</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_318">Johannes Paulus Stricker</rs> and <rs type="person" ref="bio.xml#vg_317">Mina Stricker-Carbentus</rs>, uncle
+                        and aunt</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_785">Guillaume Charles Tasset</rs>, seller
+                        of artists’ materials in Paris</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_1392">Henri de Toulouse-Lautrec</rs>,
+                        French artist whom Van Gogh met in Paris</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_802">Willem Valkis</rs>, fellow lodger
+                        with <rs type="person" ref="bio.xml#vg_642 bio.xml#vg_643">the Roos
+                           family</rs> in The Hague</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_776">Kee Vos</rs>, cousin</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_605">Abraham van der Waeyen
+                           Pieterszen</rs>, clergyman in Mechelen</item>
+                  </list>
+               </div>
+               <div>
+                  <head xml:id="head.7">
+                     <hi rend="bold">Possible correspondents</hi>
+                  </head>
+                  <list type="bulleted" xml:id="list.3" n="3">
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_903">George Hendrik Breitner</rs>, Dutch
+                        artist whom Van Gogh met in The Hague</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_910">Félix Hilaire Buhot</rs>, French
+                        artist, acquaintance of Theo in Paris</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_472">Willem Kiesenberg</rs>, acquaintance
+                        of Van Gogh in The Hague</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_758">Frans Soek</rs>, colleague at <rs type="person" ref="bio.xml#vg_825">Goupil &amp; Cie</rs> in Paris</item>
+                     <item>
+                        <rs type="person" ref="bio.xml#vg_821">Elbert-Jan van Wisselingh</rs>, Dutch
+                        art dealer in London, Paris and The Hague</item>
+                  </list>
+               </div>
+            </div>
+
+         </div>
+      </body>
+   </text>
+
+   <standOff>
+      <listAnnotation xml:lang="en" type="notes"> </listAnnotation>
+   </standOff>
+
+</TEI>

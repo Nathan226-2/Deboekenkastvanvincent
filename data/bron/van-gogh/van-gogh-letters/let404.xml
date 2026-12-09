@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. Nieuw-Amsterdam, on or about Thursday, 8 November 1883.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let404"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0364V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>404</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>404</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>339b</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>406</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="26.7"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="21"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1883-11-08">on or about Thursday, 8 November 1883</date>
+               <placeName>Nieuw-Amsterdam</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0364V1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000472_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-1r-4" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="b0364V1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000472_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Theo,</p>
+            <lb type="transcriptional" n="1*" xml:id="l-1s"/>
+            <p xml:id="p.orig.2" n="2">ik heb nu sedert een poos ondanks <lb type="transcriptional" n="2" xml:id="l-2"/>me zelf mijn gedachten laten gaan over <lb type="transcriptional" n="3" xml:id="l-3"/>een &amp; ander. <hi rend="italics">Coming events cast their</hi>
+               <lb type="transcriptional" n="4" xml:id="l-4"/>
+               <hi rend="italics">shadows before</hi>
+               <ptr target="#note-t-1"/> en <hi rend="italics">We know not what</hi>
+               <lb type="transcriptional" n="5" xml:id="l-5"/>
+               <hi rend="italics">a day may bring forth</hi><c type="kp">.</c>–<ptr target="#note-t-2"/> Genoeg<c type="kk">,</c> ik <lb type="transcriptional" n="6" xml:id="l-6"/>voor mij heb een voorgevoel dat het blijken <lb type="transcriptional" n="7" xml:id="l-7"/>zal gij weggaat bij G&amp;C<hi rend="super">ie</hi> omdat G&amp;C<hi rend="super">ie</hi>
+               <lb type="transcriptional" n="8" xml:id="l-8"/>onuitstaanbaar<c type="kk">,</c> overmoedig<c type="kk">,</c> heel leelijk <lb type="transcriptional" n="9" xml:id="l-9"/>zullen doen<c type="kk">,</c> enfin doorzetten zullen ’t er <lb type="transcriptional" n="10" xml:id="l-10"/>op te brengen ’t u onmogelijk te maken. <lb type="transcriptional" n="11" xml:id="l-11"/>Tenminste dat’s de historie van ’t weggaan <lb type="transcriptional" n="12" xml:id="l-12"/>van de eerlijke lui die bij G&amp;C<hi rend="super">ie</hi> niet gebleven <lb type="transcriptional" n="13" xml:id="l-13"/>zijn – ook niet al waren zij nog zoo gehecht aan <lb type="transcriptional" n="14" xml:id="l-14"/>het huis. Enfin<c type="kp">.</c> Wacht den loop der dingen <lb type="transcriptional" n="15" xml:id="l-15"/>af maar vlei U zelf niet met veel hoop <lb type="transcriptional" n="16" xml:id="l-16"/>op verzoening<c type="kp">.</c>– Theo met mij zelf is het zoo <lb type="transcriptional" n="17" xml:id="l-17"/>dat ik altijd hoop op verzoening in 1000 gevallen <lb type="transcriptional" n="18" xml:id="l-18"/>van ’t leven niet kan laten te hebben<c type="kk">,</c> doch mijn ervaring zegt mij <lb type="transcriptional" n="19" xml:id="l-19"/>dat <hi rend="italics">meestal</hi><c type="kk">,</c> ook niet als er alle redenen <lb type="transcriptional" n="20" xml:id="l-20"/>zijn om iets op te maken en veel verkeerds in <lb type="transcriptional" n="21" xml:id="l-21"/>het verzuimen van ’t op te maken – mijn ervaring <lb type="transcriptional" n="22" xml:id="l-22"/>zegt me dat <hi rend="italics">meestal</hi> ’t niet gebeurt<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="23" xml:id="l-23"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Nu kerel<c type="kk">,</c> als het dus eens gebeurde dat <lb type="transcriptional" n="24" xml:id="l-24"/>binnen kort<c type="kk">,</c> als door een plotseling <lb type="transcriptional" n="25" xml:id="l-25"/>verbazende proporties aangenomen hebbenden <lb type="transcriptional" n="26" xml:id="l-26"/>storm gij op een goeden morgen U <lb type="transcriptional" n="27" xml:id="l-27"/>ontworteld bevondt en hoe langer hoe <lb type="transcriptional" n="28" xml:id="l-28"/>meer begont te voelen dat het U diep <lb type="transcriptional" n="29" xml:id="l-29"/>geknakt had kerel<c type="kk">,</c> want zoo iets is ontzettend<c type="kk">,</c>
+               <lb type="transcriptional" n="30" xml:id="l-30"/>en zoudt zelf beginnen te twijfelen of gij <lb type="transcriptional" n="31" xml:id="l-31"/>nog hart hadt voor handel –</p>
+            <lb type="transcriptional" n="32" xml:id="l-32"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Wees gij dan wijs<c type="kk">,</c> wees gij dan kalm<c type="kk">,</c> wees <lb type="transcriptional" n="33" xml:id="l-33"/>gij dan verstandig en luister naar wat ik U zeg <lb type="transcriptional" n="34" xml:id="l-34"/>van het doornige paadje van schilderen<c type="kk">,</c> dat <lb type="transcriptional" n="35" xml:id="l-35"/>aanvankelijk allerlei vernedering meebrengt enz<c type="kp">.</c> doch <lb type="transcriptional" n="36" xml:id="l-36"/>evenwel op een solide overwinning en meer definitieven <lb type="transcriptional" n="37" xml:id="l-37"/>vrede dan den handel ooit geven kan<c type="kk">,</c> uitloopt.</p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="38" xml:id="l-38"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Gij en ik zijn broers en wat meer is<c type="kk">,</c> vrienden<c type="kk">,</c>
+               <lb type="transcriptional" n="39" xml:id="l-39"/>en als nu het <hi rend="italics">ongeluk</hi> die banden eens nog <lb type="transcriptional" n="40" xml:id="l-40"/>een beetje sterker toehaalde en ons meer tot <lb type="transcriptional" n="41" xml:id="l-41"/>elkaar bragt<c type="kk">,</c> ik zou daar zoo magtig veel <lb type="transcriptional" n="42" xml:id="l-42"/>goede kanten aan zien dat het mij alles <lb type="transcriptional" n="43" xml:id="l-43"/>in een ander licht dan een ongeluk zou <lb type="transcriptional" n="44" xml:id="l-44"/>voorkomen.</p>
+            <lb type="transcriptional" n="45" xml:id="l-45"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Theo ik heb wel eens gedacht dat de grootste <lb type="transcriptional" n="46" xml:id="l-46"/>armoede als artist dragelijk zou zijn en productief ook<c type="kk">,</c> als men <lb type="transcriptional" n="47" xml:id="l-47"/>maar niet alleen was<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="48" xml:id="l-48"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">Weet het wel<c type="kk">,</c> dit voorgevoel dat gij niet zult blijven bij <lb type="transcriptional" n="49" xml:id="l-49"/>G&amp;C<hi rend="super">ie</hi> heb ik sedert ik U ’t eerst schreef <lb type="transcriptional" n="50" xml:id="l-50"/>coming events cast their shadows before<c type="kk">,</c> voortdurend gehad<c type="kk">,</c>
+               <lb type="transcriptional" n="51" xml:id="l-51"/>niet tegenstaande ik mij zelf opdrong “zoo zal het niet <lb type="transcriptional" n="52" xml:id="l-52"/>loopen<c type="kk">,</c> hij zal er in blijven”<c type="kp">.</c> En tevens is het idee fixe <lb type="transcriptional" n="53" xml:id="l-53"/>geworden dat gij U zòò ontworteld<c type="kk">,</c> zoo gedesorienteerd<c type="kk">,</c>
+               <lb type="transcriptional" n="54" xml:id="l-54"/>zoo <hi rend="italics">défait</hi> zult voelen<c type="kk">,</c> dat om weer achter een <lb type="transcriptional" n="55" xml:id="l-55"/>andere toonbank te gaan staan gij eenvoudig zult voelen <lb type="transcriptional" n="56" xml:id="l-56"/>“ik kan niet”<c type="kk">,</c> “het zou me toch mislukken”<c type="kk">,</c>
+               <lb type="transcriptional" n="57" xml:id="l-57"/>“voor handelaar deug ik nu niet meer”<c type="kk">,</c> “’t was goed bij G&amp;C<hi rend="super">ie</hi>
+               <lb type="transcriptional" n="58" xml:id="l-58"/>waar ik van jongs af was<c type="kk">,</c>
+               <hi rend="italics">doch nu is ’t UIT ook</hi>”.</p>
+            <lb type="transcriptional" n="59" xml:id="l-59"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">Ziedaar<c type="kk">,</c> mijn voorgevoel zegt me dat <lb type="transcriptional" n="60" xml:id="l-60"/>ongeveer zoo au fond ge U voelen zult<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="61" xml:id="l-61"/>
+            <p rend="indent" xml:id="p.orig.9" n="9">In dat geval zie ik er niets roekeloos’<c type="kk">,</c> niets <lb type="transcriptional" n="62" xml:id="l-62"/>onpraktisch<c type="kk">,</c> niets mals in dat gij <lb type="transcriptional" n="63" xml:id="l-63"/>en ik onze energie<c type="kk">,</c> ons zelf <lb type="transcriptional" n="64" xml:id="l-64"/>eens voelen<c type="kk">,</c> onze liefde tot de kunst ons <lb type="transcriptional" n="65" xml:id="l-65"/>inboezeme een foi de charbonnier<ptr target="#note-t-3"/> om <lb type="transcriptional" n="66" xml:id="l-66"/>te zeggen wat anderen vòòr ons zeiden en <lb type="transcriptional" n="67" xml:id="l-67"/>nog na ons zeggen zullen<c type="kp">.</c>– Namelijk dat <lb type="transcriptional" n="68" xml:id="l-68"/>al zijn de omstandigheden onheilspellend en al zijn <lb type="transcriptional" n="69" xml:id="l-69"/>we heel arm &amp;c<c type="kp">.</c> &amp;c.<c type="kk">,</c>
+               <hi rend="italics">wij toch een enkel ding vast</hi>
+               <lb type="transcriptional" n="70" xml:id="l-70"/>
+               <hi rend="italics">ons op rigten</hi><c type="kk">,</c>
+               <hi rend="italics"> op schilderen natuurlijkerwijs</hi>.</p>
+            <lb type="transcriptional" n="71" xml:id="l-71"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">Ik heb wel alle gevoel over wat gij zegt<c type="kk">,</c> dat ter wille <lb type="transcriptional" n="72" xml:id="l-72"/>van zoo veel dingen gij uw hart getrokken voelt <lb type="transcriptional" n="73" xml:id="l-73"/>om op nieuw u in de zaken te werpen<c type="kk">,</c> niet zoo zeer <lb type="transcriptional" n="74" xml:id="l-74"/>voor Uw pleizier als voor veel anderer welzijn. 
+<pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+               <lb type="transcriptional" n="75" xml:id="l-75"/>Goed<c type="kk">,</c> maar mijns inziens houden die verplichtingen <lb type="transcriptional" n="76" xml:id="l-76"/>op om zoo te doen<c type="kk">,</c> als de handelsgeest U ontzinken <lb type="transcriptional" n="77" xml:id="l-77"/>zou. En nu<c type="kk">,</c> mijn voorgevoel is kerel, zelfs <lb type="transcriptional" n="78" xml:id="l-78"/>ondanks me zelf, dat die geest van U zal <lb type="transcriptional" n="79" xml:id="l-79"/>veranderen en dat juist uw pligt U zal <lb type="transcriptional" n="80" xml:id="l-80"/>brengen op het andere.</p>
+            <lb type="transcriptional" n="81" xml:id="l-81"/>
+            <p rend="indent" xml:id="p.orig.11" n="11">Beste broer gij hoeft Uw streven om <lb type="transcriptional" n="82" xml:id="l-82"/>in ’t algemeen al wat ons t’huis is er boven <lb type="transcriptional" n="83" xml:id="l-83"/>op te houden<c type="kk">,</c> in ’t allerminst niet op te <lb type="transcriptional" n="84" xml:id="l-84"/>geven. Integendeel<c type="kk">,</c> ofschoon tot nu toe <lb type="transcriptional" n="85" xml:id="l-85"/>ik niet vond dat ik in de termen viel er een <lb type="transcriptional" n="86" xml:id="l-86"/>woord in mee te spreken<c type="kk">,</c> de tegenwoordige stand <lb type="transcriptional" n="87" xml:id="l-87"/>der zaken doet mij komen op het voorstel dat <lb type="transcriptional" n="88" xml:id="l-88"/>gij en ik voortaan zamen het eens een keer meer over <lb type="transcriptional" n="89" xml:id="l-89"/>die dingen zullen hebben<c type="kp">.</c>– Wij geven niets van <lb type="transcriptional" n="90" xml:id="l-90"/>het onderhanden zijnde op maar iedereen t’huis<c type="kk">,</c>
+               <lb type="transcriptional" n="91" xml:id="l-91"/>Pa<c type="kk">,</c> Moe<c type="kk">,</c> Wil<c type="kk">,</c> Marie en wij zelf ook moeten <lb type="transcriptional" n="92" xml:id="l-92"/>een ding goed begrijpen<c type="kp">.</c> Dat wij zamen moeten <lb type="transcriptional" n="93" xml:id="l-93"/>werken en door de calamiteit G&amp;C<hi rend="super">ie</hi> op dit moment <lb type="transcriptional" n="94" xml:id="l-94"/>staan voor een paar jaar waarin wij moeten:</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="95" xml:id="l-95"/>
+            <p xml:id="p.orig.12" n="12">
+               <hi rend="italics">Stoop to conquer</hi><c type="kp">.</c>–<ptr target="#note-t-4"/>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="96" xml:id="l-96"/>
+            <p xml:id="p.orig.13" n="13">In die paar jaar moeten wij het er op brengen dat <lb type="transcriptional" n="97" xml:id="l-97"/>aan ’t eind er van gij en ik zamen weer even veel <lb type="transcriptional" n="98" xml:id="l-98"/>verdienen als gij nu alleen. En al moet nu de tusschenruimte <lb type="transcriptional" n="99" xml:id="l-99"/>voor ons allen een beetje een mauvais passage <lb type="transcriptional" n="100" xml:id="l-100"/>zijn<c type="kk">,</c> wij moeten dat dan maar door wat <lb type="transcriptional" n="101" xml:id="l-101"/>hartelijkheid en liefde onder elkaar zoeken goed <lb type="transcriptional" n="102" xml:id="l-102"/>te maken.</p>
+            <lb type="transcriptional" n="103" xml:id="l-103"/>
+            <p rend="indent" xml:id="p.orig.14" n="14">Doch ik zie er geen heil in gij U zoudt forceeren <lb type="transcriptional" n="104" xml:id="l-104"/>tot nieuw werk tegen Uw zin<c type="kk">,</c> integendeel <lb type="transcriptional" n="105" xml:id="l-105"/>ik zie dat uit zou loopen op een mislukken <lb type="transcriptional" n="106" xml:id="l-106"/>van den heelen boel<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="107" xml:id="l-107"/>
+            <p rend="indent" xml:id="p.orig.15" n="15">maar gij moet hebben FOI DE <lb type="transcriptional" n="108" xml:id="l-108"/>CHARBONNIER – brutaal beginnen <lb type="transcriptional" n="109" xml:id="l-109"/>met IDEE FIXE SCHILDER<c type="kp">.</c>–</p>
+            <pb f="1r" n="4" xml:id="pb-orig-1r-4" facs="#zone-pb-1r-4"/>
+            <lb type="transcriptional" n="110" xml:id="l-110"/>
+            <p rend="indent" xml:id="p.orig.16" n="16">Ik zou vreezen kerel<c type="kk">,</c> dat indien gij in nieuwe dingen U steekt <lb type="transcriptional" n="111" xml:id="l-111"/>gij primo tijd zult verliezen<c type="kk">,</c> secundo ’t U mislukken zal daar <lb type="transcriptional" n="112" xml:id="l-112"/>de schok van ontworteling U te sterk zal blijken<c type="kk">,</c> tertio ge zult er <lb type="transcriptional" n="113" xml:id="l-113"/>meer aan verspelen dan verdienen.– Wilt gij nu toch dien <lb type="transcriptional" n="114" xml:id="l-114"/>weg gaan en op nieuw U in Parijsche<c type="kk">,</c> amerikaansche of <lb type="transcriptional" n="115" xml:id="l-115"/>wat voor ook handelszaken ook steken<c type="kk">,</c> wel dan zou ik <lb type="transcriptional" n="116" xml:id="l-116"/>U stilletjes Uw gang laten gaan<c type="kk">,</c> doch mijn voorgevoelens <lb type="transcriptional" n="117" xml:id="l-117"/>daaromtrent zeg ik duidelijk genoeg op ommezijde<c type="kp">.</c>– <lb type="transcriptional" n="118" xml:id="l-118"/>Maak gij het uit voor U zelf of ik dat mis zie<c type="kk">,</c> voor mij is <lb type="transcriptional" n="119" xml:id="l-119"/>het tamelijk klaar en duidelijk dat die consequenties <lb type="transcriptional" n="120" xml:id="l-120"/>hoogst waarschijnlijk zijn<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="121" xml:id="l-121"/>
+            <p rend="indent" xml:id="p.orig.17" n="17">Nu kerel<c type="kk">,</c> het is iets heel nieuws dat ik U aanraad. <lb type="transcriptional" n="122" xml:id="l-122"/>
+               <hi rend="italics">Foi de charbonnier in de kunst</hi> in plaats van dat <lb type="transcriptional" n="123" xml:id="l-123"/>(voor mij is het een gezanik) ik kan niets<c type="kk">,</c> ik ben geen artist<c type="kk">,</c>
+               <lb type="transcriptional" n="124" xml:id="l-124"/>schrijf mij geen kwaliteiten toe die ik niet heb<c type="kk">,</c> en wat dies meer zij. <lb type="transcriptional" n="125" xml:id="l-125"/>Ik zeg<c type="kk">,</c>
+               <hi rend="italics">dat</hi> is een zinsbegoocheling<c type="kk">,</c> en nu <lb type="transcriptional" n="126" xml:id="l-126"/>kerel<c type="kk">,</c> de dingen zijn zóó serieus en Uw en mijn toekomst <lb type="transcriptional" n="127" xml:id="l-127"/>hangen er zoo almagtig van af dat gij het mij niet <lb type="transcriptional" n="128" xml:id="l-128"/>kwalijk moet nemen als ik het een beetje bar zeg dat <lb type="transcriptional" n="129" xml:id="l-129"/>de regte weg is in gegeven omstandigheden met <lb type="transcriptional" n="130" xml:id="l-130"/>foi de charbonnier doorzetten met schilderen<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="131" xml:id="l-131"/>
+            <p rend="indent" xml:id="p.orig.18" n="18">T’huis moet men weten één ding – dat U en mij <lb type="transcriptional" n="132" xml:id="l-132"/>bij alles zal voor oogen zweven hetzelfde doel van nu<c type="kk">,</c> n.l. <lb type="transcriptional" n="133" xml:id="l-133"/>niet alleen ons zelf maar ook de dingen in ’t algemeen <lb type="transcriptional" n="134" xml:id="l-134"/>er boven op te houden. Maar dat een weg ons is afgesneden <lb type="transcriptional" n="135" xml:id="l-135"/>en wij ons een nieuwen moeten créeeren en daarvoor <lb type="transcriptional" n="136" xml:id="l-136"/>noodig hebben hun er over stil zwijgen en ons <lb type="transcriptional" n="137" xml:id="l-137"/>niet van streek brengen en integendeel ons er mee <lb type="transcriptional" n="138" xml:id="l-138"/>helpen als het mogt te pas komen. Ons plan <lb type="transcriptional" n="139" xml:id="l-139"/>moet t’huis gerespecteerd worden en niet er aan <lb type="transcriptional" n="140" xml:id="l-140"/>getornd. Ziedaar kerel<c type="kk">,</c> ik kan niet anders <lb type="transcriptional" n="141" xml:id="l-141"/>spreken. Het laat mij rust noch duur dat <lb type="transcriptional" n="142" xml:id="l-142"/>ik U niet mag vleijen met te zeggen <lb type="transcriptional" n="143" xml:id="l-143"/>andere dingen teregt zullen komen<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="144" xml:id="l-144"/>
+            <p rend="indent" xml:id="p.orig.19" n="19">Het is misschien<c type="kk">,</c> of liever zeker<c type="kk">,</c> een vergissing van <lb type="transcriptional" n="145" xml:id="l-145"/>ons geweest wij niet vroeger begonnen doch die <lb type="transcriptional" n="146" xml:id="l-146"/>vergissing is begrijpelijk uit onze opvoeding en invloeden <lb type="transcriptional" n="147" xml:id="l-147"/>waaronder wij stonden en nu is dat eenvoudig een <lb type="transcriptional" n="148" xml:id="l-148"/>reden <hi rend="italics">nu</hi> te werk te gaan met eene vastheid en <lb type="transcriptional" n="149" xml:id="l-149"/>beslistheid welke in jonger dagen ik betwijfel ons <lb type="transcriptional" n="150" xml:id="l-150"/>eigen zou zijn geweest<c type="kp">.</c>– Dus het doet zich aan <lb type="transcriptional" n="151" xml:id="l-151"/>mij voor in den vorm dat alle kracht moet <lb type="transcriptional" n="152" xml:id="l-152"/>geconcentreerd worden in rigting schilderen. met de meeste <lb type="transcriptional" n="153" xml:id="l-153"/>vastberadenheid en als zijnde het vlot om aan wal te komen na <lb type="transcriptional" n="154" xml:id="l-154"/>de schipbreuk. Het ondernemen in volle opgewektheid. Adieu kerel<c type="kk">,</c>
+               <lb type="transcriptional" n="155" xml:id="l-155"/>met een hartelijken handdruk<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="155*" xml:id="l-155s"/>
+            <p xml:id="p.orig.20" n="20">t. à t.</p>
+            <lb type="transcriptional" n="155**" xml:id="l-155ss"/>
+            <p xml:id="p.orig.21" n="21">Vincent.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">Theo,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">For a while now, despite myself, I’ve let my thoughts go over one thing and another. <hi rend="italics">Coming events cast their shadows before</hi>
+               <ptr target="#note-t-1"/>
+                and <hi rend="italics">We know not what a day may bring forth.</hi>
+               <ptr target="#note-t-2"/>
+                Enough, for myself I have a presentiment that it will come to pass that you leave G&amp;Cie because G&amp;Cie will behave intolerably, recklessly, really badly, in short will do everything they can to make it impossible for you. At least that’s the story of the departure of the honest people who didn’t stay with G&amp;Cie — no matter how attached they were to the house. Anyway. Wait and see what transpires, but don’t flatter yourself with much hope of reconciliation. As for me, Theo, the fact is that I can’t help but have hope for reconciliation in 1,000 cases in life, but my experience tells me that <hi rend="italics">usually</hi>, even if there’s every reason to patch something up and much wrong in failing to patch it up — my experience tells me that it <hi rend="italics">usually</hi> doesn’t happen.</p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">Well, old chap, if it should come to pass that you find yourself uprooted one fine morning before long, as if by a storm that has suddenly assumed amazing proportions, and increasingly start to feel that it had harmed you deeply, old chap, because something like that is terrible, and should yourself begin to doubt whether you still had the heart for trade —</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">Then you be wise, then you be calm, then you be sensible and listen to what I tell you about the thorny path of painting, which initially involves all sorts of humiliation etc., but nonetheless leads to a solid victory and more definite peace than the trade can ever give. 
+</p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">You and I are brothers and, what’s more, friends, and if <hi rend="italics">misfortune</hi> were to pull those ties a little bit tighter and bring us closer together, I’d see so very many good sides to it that for me it would put everything in a light different from misfortune.</p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">Theo, I’ve sometimes thought that the greatest poverty as an artist would be bearable, and productive too, if only one weren’t alone.</p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">You should realize, I’ve had that presentiment that you won’t stay with G&amp;Cie constantly since I first wrote to you, coming events cast their shadows before, notwithstanding that I kept telling myself ‘that’s not going to happen, he’ll stay there’. And it has also become a fixed idea that you’ll feel <hi rend="italics">so</hi> uprooted, so disoriented, so <hi rend="italics">shattered</hi>, that at the thought of standing behind another counter again you’ll simply feel ‘I can’t’, ‘it wouldn’t be any good’, ‘I’m no use as a dealer any more’, ‘it was good at G&amp;Cie, where I was since I was a boy, <hi rend="italics">but now it’s all <hi rend="sc">over</hi>
+               </hi>’.</p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">There you have it, my presentiment tells me that <hi rend="italics">au fond</hi> you’ll feel something like that.</p>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">In that case, I see nothing reckless, nothing impractical, nothing foolish in that you and I should just feel our energy, ourselves, that our love for art might inspire in us a collier’s faith<ptr target="#note-t-3"/> to say what others have said before and will say again after us. Namely that even if the situation is ominous, and even if we’re very poor &amp;c. &amp;c., <hi rend="italics">yet we</hi>
+               <hi rend="italics">firmly concentrate on one single thing, on painting, naturally</hi>.</p>
+            <p rend="indent" xml:id="p.trans.10" corresp="p.orig.10" n="10">I do have every sympathy for what you say, that for the sake of so many things you feel your heart pulled towards throwing yourself back into the business, not so much for your pleasure as for the welfare of many others. 
+<pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/> Very well, but in my view those obligations to act thus would cease if the spirit of commerce were to fail you. And now, old chap, my presentiment, even despite myself, is that this spirit of yours will change and that your duty itself will bring you to the other thing.</p>
+            <p rend="indent" xml:id="p.trans.11" corresp="p.orig.11" n="11">Dear brother, you don’t in the least have to abandon your endeavours in general to keep the whole family going. On the contrary, although I didn’t feel until now that I was entitled to put in a word here, the current state of affairs leads me to propose that in future you and I will talk about these things further. We give up nothing of what we have in hand, but everyone at home, <rs type="person" ref="bio.xml#vg_526">Pa</rs>, <rs type="person" ref="bio.xml#vg_524">Ma</rs>, <rs type="person" ref="bio.xml#vg_407">Wil</rs>, <rs type="person" ref="bio.xml#vg_508">Marie</rs> and we ourselves, too, have to understand something clearly. That we’ll have to work together and that, because of the G&amp;Cie debacle, we’re facing a few years when we’ll have to:</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.12" corresp="p.orig.12" n="12">
+               <hi rend="italics">Stoop to conquer.</hi>
+               <ptr target="#note-t-4"/>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.13" corresp="p.orig.13" n="13">In those few years we’ll have to see to it that at the end of it you and I together are earning as much as you now earn alone. And even if the intervening period is a bit of a rough ride for us all, we’ll just have to try to make up for it with a little warmth and love between us.</p>
+            <p rend="indent" xml:id="p.trans.14" corresp="p.orig.14" n="14">But I see no good in your forcing yourself to take a new job against your inclination; on the contrary, I foresee that it would end in the whole thing coming to grief.</p>
+            <p rend="indent" xml:id="p.trans.15" corresp="p.orig.15" n="15">But you must have collier’s faith — begin boldly with the fixed idea: painter. 
+</p><pb f="1r" n="4" xml:id="pb-trans-1r-4" facs="#zone-pb-1r-4"/>
+            <p rend="indent" xml:id="p.trans.16" corresp="p.orig.16" n="16">I’m afraid, old chap, that if you get involved in new things, firstly you’ll waste time, secondly it will be a failure because the shock of being uprooted will be too much for you, thirdly you’ll lose more by it than you gain. If you still want to take this route and engage in Parisian or American or whatever business again, well then I would quietly let you go your own way, but I’ve stated my presentiments about this clearly enough overleaf. You decide for yourself whether I’ve got this wrong, to me it’s pretty obvious and clear that these consequences are highly likely.</p>
+            <p rend="indent" xml:id="p.trans.17" corresp="p.orig.17" n="17">Well, old chap, I’m advising you to do something altogether new. <hi rend="italics">Collier’s faith in art</hi> instead of saying (to me it’s whining) I can’t do anything, I’m not an artist, don’t attribute qualities to me that I don’t have, and all the rest of it. I say <hi rend="italics">that</hi> is a delusion, and now, old chap, things are <hi rend="italics">so</hi> serious and your future and mine are so mightily dependent on them that you mustn’t take it amiss of me if I say a bit bluntly that the right way, in the circumstances, is to persevere with painting, with collier’s faith.</p>
+            <p rend="indent" xml:id="p.trans.18" corresp="p.orig.18" n="18">They’ll have to understand one thing at home — that, come what may, you and I will always have the same goal in view as we have now, namely to keep things going, not only ourselves but things in general. But that one path has been closed to us and we have to create a new one for ourselves, and for that we need them to keep quiet about it and not upset us, and on the contrary help us with it should that be needed. Our plan must be respected at home and not interfered with. There you have it, old chap, I can say no different. It unsettles me that I may not flatter you by saying that other things will work out well.</p>
+            <p rend="indent" xml:id="p.trans.19" corresp="p.orig.19" n="19">It was perhaps, or rather certainly, a mistake on our part not to begin sooner, but it’s an understandable mistake given our upbringing and the influences we were subject to, and now it’s simply a reason to set to work <hi rend="italics">now</hi> with a steadfastness and resolve that I doubt we’d have had when we were younger. So it seems to me that all our forces must be concentrated in the direction of painting, with the greatest determination and as being the raft to get ashore after the shipwreck. Undertaking it in all cheerfulness. Adieu, old chap, with a hearty handshake.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.20" corresp="p.orig.20" n="20">Ever yours,</p>
+            <p xml:id="p.trans.21" corresp="p.orig.21" n="21">Vincent.</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>See <hi rend="italics">Date</hi> in the notes to <ref target="let403.xml">letter 403</ref>.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Tensions between Theo and his employers <ref target="let392.xml">(392)</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="ogt_2">
+            <p>Theo’s idea of going to America <ref target="let392.xml">(392)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>See for this saying: <ref target="let393.xml#note-t-4">letter 393, n. 4.</ref> Van Gogh refers to this earlier letter again later in the present letter.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>Cf. <ref cRef="bible-Prov/27/1/">Prov. 27:1</ref>.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>See for ‘collier’s faith’: <ref target="let286.xml#note-t-17">letter 286, n. 17.</ref>
+            </p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>See for this expression <ref target="let127.xml#note-t-24">letter 127, n. 24.</ref>
+            </p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

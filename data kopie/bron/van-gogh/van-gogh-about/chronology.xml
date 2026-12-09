@@ -1,0 +1,2601 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh XML to another format.
+            The processed document came from file:/Users/feniam/Downloads/remaining%20VG%20intros/chronology.xml 
+            It is work in progress. 
+            The conversion was done at 2025-11-27T09:56:52.936188+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-timeline.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-timeline.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="timeline"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem"
+   xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions"
+   xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Vincent van Gogh: The Letters. Chronology</title>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture
+                  of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+               <licence
+                  target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Original document</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body divRole="doc-translations">
+         <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            <head xml:id="head.en.0">Chronology</head>
+            <div xml:id="chronology.intro">
+               <p xml:id="p.3" n="3">This is a chronicle of the lives of Vincent van Gogh and his
+                  brother Theo.</p>
+               <p rend="indent" xml:id="p.4" n="4">In addition to biographical information, such as
+                  dates of employment and changes of address, it also lists Vincent ’s visits to
+                  museums and exhibitions, his meetings with artists and others who played an
+                  important part in the correspondence, as well as a selection of the books he read
+                  (see the Bibliography and <ref target="bibliolist.xml#VanderVeen2007">Van der Veen
+                     2007</ref>, Annexe III, for an extensive list of the authors and books
+                  mentioned by Van Gogh).</p>
+               <p rend="indent" xml:id="p.5" n="5">The Chronology also records sales and exhibitions
+                  of Van Gogh’s work during his lifetime and consignments of drawings and paintings
+                  sent to Theo and others.</p>
+               <p rend="indent" xml:id="p.6" n="6">Numbers in brackets refer to the relevant letter
+                  or its annotations. FR (Family Records) refers to the family correspondence that
+                  is preserved in the Van Gogh Museum. </p>
+               <p rend="indent" xml:id="p.7" n="7">Use has also been made of the following sources
+                  and publications:</p>
+               <list rend="plain" xml:id="list.1" n="1" type="unlabeled">
+                  <item>
+                     <ref target="bibliolist.xml#Cat.Amsterdam1996">Cat. Amsterdam 1996</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Cat.Amsterdam2001">Cat. Amsterdam 2001</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Exhib.cat.Brussels1987">Exhib. cat. Brussels
+                        1987</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Exhib.cat.London1992">Exhib. cat. London 1992</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Cat.Amsterdam1999">Exhib. cat. Amsterdam 1999</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Exhib.cat.SaintLouis2001">Exhib. cat. Saint Louis
+                        2001</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Exhib.cat.Amsterdam2003">Exhib. cat. Amsterdam
+                        2003</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Exhib.cat.Breda2003">Exhib. cat. Breda 2003</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Grandregistre">
+                        <hi rend="italics">Le grand registre de l’asile de Saint-Rémy</hi>
+                     </ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#LettresàBernard1911">
+                        <hi rend="italics">Lettres à Bernard</hi> 1911</ref>
+                  </item>
+                  <item>Jo van Gogh-Bonger’s ‘Memoir’ in <ref
+                        target="bibliolist.xml#Thecompleteletters1958">
+                        <hi rend="italics">Complete letters</hi> 1958</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Coquiot1923">Coquiot 1923</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Stokvis1926">Stokvis 1926</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Fels1928">Fels 1928</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Hartrick1939">Hartrick 1939</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Fénéon1970">Fénéon 1970</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#DeBrouwer1984">De Brouwer 1984</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Pabst1988">Pabst 1988</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Meyers1989">Meyers 1989</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Hulsker1990-1">Hulsker 1990-1</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Kools1990">Kools 1990</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Bernard1994">Bernard 1994</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Briefhappiness1999">
+                        <hi rend="italics">Brief happiness</hi> 1999</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#DijkandVanderSluis2001">Dijk and Van der Sluis
+                        2001</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#Accountbook">
+                        <hi rend="italics">Account book</hi> 2002</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#HendriksandVanTilborgh2006">Hendriks and Van
+                        Tilborgh 2006</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#VanderVeen2007">Van der Veen 2007</ref>
+                  </item>
+                  <item>
+                     <ref target="bibliolist.xml#VanderVeen2009">Van der Veen 2009</ref>
+                  </item>
+               </list>
+            </div>
+            <div n="1853" xml:id="y1853">
+               <head xml:id="head.en.1">1853</head>
+               <listEvent xml:id="list.2">
+                  <event when="1853-03-30" xml:id="e1853.001">
+                     <label>30 March</label>
+                     <p>Vincent Willem van Gogh is born in Groot-Zundert, Markt 26, eldest son of
+                        the Reverend <rs type="person" ref="bio.xml#vg_526">Theodorus van Gogh</rs>
+                        and <rs type="person" ref="bio.xml#vg_524">Anna Cornelia van
+                           Gogh-Carbentus</rs>.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1855" xml:id="y1855">
+               <head xml:id="head.en.2">1855</head>
+               <listEvent xml:id="list.3">
+                  <event when="1855-02-17" xml:id="e1855.001">
+                     <label>17 February</label>
+                     <p>His sister <rs type="person" ref="bio.xml#vg_412">Anna</rs> is born.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1857" xml:id="y1857">
+               <head xml:id="head.en.3">1857</head>
+               <listEvent xml:id="list.4">
+                  <event when="1857-05-01" xml:id="e1857.001">
+                     <label>1 May</label>
+                     <p>His brother <rs type="person" ref="bio.xml#vg_421">Theo</rs> is born.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1859" xml:id="y1859">
+               <head xml:id="head.en.4">1859</head>
+               <listEvent xml:id="list.5">
+                  <event when="1859-05-16" xml:id="e1859.001">
+                     <label>16 May</label>
+                     <p>His sister <rs type="person" ref="bio.xml#vg_401">Elisabeth</rs> (Lies) is
+                        born.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1861" xml:id="y1861">
+               <head xml:id="head.en.5">1861</head>
+               <listEvent xml:id="list.6">
+                  <event cert="low" xml:id="e1861.001" notBefore="1861-01" notAfter="1861-10">
+                     <label>January-October (?)</label>
+                     <p>Vincent attends the village school in Zundert.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1862" xml:id="y1862">
+               <head xml:id="head.en.6">1862</head>
+               <listEvent xml:id="list.7">
+                  <event when="1862-03-16" xml:id="e1862.001">
+                     <label>16 March</label>
+                     <p>His sister <rs type="person" ref="bio.xml#vg_407">Willemien</rs> (Wil) is
+                        born.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1864" xml:id="y1864">
+               <head xml:id="head.en.7">1864</head>
+               <listEvent xml:id="list.8">
+                  <event cert="low" xml:id="e1864.001" notBefore="1864-10-01" notAfter="1866-08-31">
+                     <label>1864 (1 October)-1866 (31 August)</label>
+                     <p>Vincent attends <rs type="person" ref="bio.xml#vg_576">Jan Provily</rs>’s
+                        boarding school for boys at Zandweg A40 in Zevenbergen.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1866" xml:id="y1866">
+               <head xml:id="head.en.8">1866</head>
+               <listEvent xml:id="list.9">
+                  <event cert="low" xml:id="e1866.001" notBefore="1866-09-03" notAfter="1868-03-19">
+                     <label>1866 (3 September)-1868 (19 March)</label>
+                     <p>Attends the Willem II high school in Tilburg. Lodges with the Hannik family,
+                        Korvel 57.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1867" xml:id="y1867">
+               <head xml:id="head.en.9">1867</head>
+               <listEvent xml:id="list.10">
+                  <event when="1867-05-17" xml:id="e1867.001">
+                     <label>17 May</label>
+                     <p>His brother <rs type="person" ref="bio.xml#vg_420">Cornelis</rs> (Cor) is
+                        born.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1868" xml:id="y1868">
+               <head xml:id="head.en.10">1868</head>
+               <listEvent xml:id="list.11">
+                  <event when="1868-03-19" xml:id="e1868.001">
+                     <label>19 March</label>
+                     <p>Vincent returns home.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1869" xml:id="y1869">
+               <head xml:id="head.en.11">1869</head>
+               <listEvent xml:id="list.12">
+                  <event when="1869-07-30" xml:id="e1869.001">
+                     <label>30 July</label>
+                     <p>Is appointed junior apprentice at <rs type="person" ref="bio.xml#vg_825"
+                           >Goupil &amp; Cie</rs> in The Hague, Plaats 14. His superior is <rs
+                           type="person" ref="bio.xml#vg_787">H.G. Tersteeg</rs>. Lodges with <rs
+                           type="person" ref="bio.xml#vg_642">Willem</rs> and <rs type="person"
+                           ref="bio.xml#vg_643">Dina Roos</rs> at Lange Beestenmarkt 32 (1).</p>
+                  </event>
+                  <event when="1869-07-30" type="eventbook" xml:id="e1869.002">
+                     <label>30 July</label>
+                     <p>Starts collecting photographs, photo-engravings and prints sold by
+                        Goupil.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1871" xml:id="y1871">
+               <head xml:id="head.en.12">1871</head>
+               <listEvent xml:id="list.13">
+                  <event when="1871-01-29" xml:id="e1871.001">
+                     <label>29 January</label>
+                     <p>The Van Gogh family moves from Zundert to Helvoirt, where the <rs
+                           type="person" ref="bio.xml#vg_526">Reverend Van Gogh</rs> has been
+                        called. They live at Torenstraat 47. Theo attends secondary school in
+                        Oisterwijk until the end of 1872.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1872" xml:id="y1872">
+               <head xml:id="head.en.13">1872</head>
+               <listEvent xml:id="list.14">
+                  <event when="1872-09-29" xml:id="e1872.001">
+                     <label>29 September</label>
+                     <p>Vincent’s (surviving) correspondence with Theo begins. Theo has just stayed
+                        with him for a few days in The Hague (<ref target="let001.xml">1</ref>).</p>
+                  </event>
+                  <event when="1872-10" xml:id="e1872.002">
+                     <label>October</label>
+                     <p>Visits the auction of books which took place from 21 to 29 October 1872 at
+                        the premises of <rs type="person" ref="bio.xml#vg_768">W.P. van Stockum</rs>
+                           (<ref target="let001a.xml">1a</ref>)</p>
+                  </event>
+                  <event cert="low" type="eventmuseum" xml:id="e1872.003" notBefore="1872-08"
+                     notAfter="1872-10">
+                     <label>Mid-August - mid-October</label>
+                     <p>Visits the Salon in Brussels (<ref target="let004.xml">4</ref>).</p>
+                  </event>
+                  <event when="1872-12" xml:id="e1872.004">
+                     <label>December</label>
+                     <p>Spends Christmas in Helvoirt (<ref target="let003.xml">3</ref>).</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1873" xml:id="y1873">
+               <head xml:id="head.en.14">1873</head>
+               <listEvent xml:id="list.15">
+                  <event when="1873-01-06" xml:id="e1873.001">
+                     <label>6 January</label>
+                     <p>Theo takes a job with <rs type="person" ref="bio.xml#vg_825">Goupil &amp;
+                           Cie</rs> in Brussels, 58 rue Montagne de la Cour (FR b1896); he lodges
+                        with the Reverend <rs type="person" ref="bio.xml#vg_313">Hendrik van den
+                           Brink</rs>, 5 place Sainte-Cathérine (FR b2594).</p>
+                  </event>
+                  <event notBefore="1873-01-26" notAfter="1873-01-27" type="eventmuseum"
+                     xml:id="e1873.002">
+                     <label>26-27 January</label>
+                     <p>Vincent visits Uncle Cor, the art dealer <rs type="person"
+                           ref="bio.xml#vg_422">Cornelis Marinus van Gogh</rs>, in Amsterdam. Views
+                        his collection of paintings and drawings, and goes to museums, among them
+                        the Trippenhuis (<ref target="let004.xml">4</ref>).</p>
+                  </event>
+                  <event when="1873-02-15" xml:id="e1873.003">
+                     <label>15 February</label>
+                     <p>Drafted for military service; the <rs type="person" ref="bio.xml#vg_526"
+                           >Reverend Van Gogh</rs> finds a replacement for him (FR b2604).</p>
+                  </event>
+                  <event when="1873-03-02" type="eventmuseum" xml:id="e1873.004">
+                     <label>2 March</label>
+                     <p>Sees the Dutch contribution to the upcoming World Exhibition in Vienna at
+                        the artists’ society Arti et Amicitiae in Amsterdam (<ref
+                           target="let005.xml">5</ref>).</p>
+                  </event>
+                  <event when="1873-04-13" xml:id="e1873.005">
+                     <label>13 April</label>
+                     <p>Spends Easter at home in Helvoirt. Theo is also there (FR b2616-b2617).</p>
+                  </event>
+                  <event when="1873-05" xml:id="e1873.006">
+                     <label>May</label>
+                     <p>Visits the artist <rs type="person" ref="bio.xml#vg_1443">J.H.
+                           Weissenbruch</rs> in his studio in The Hague (<ref target="let125.xml"
+                           >125</ref>).</p>
+                  </event>
+                  <event when="1873-05-12" type="eventmuseum" xml:id="e1873.007">
+                     <label>12 May</label>
+                     <p>Leaves Helvoirt for Paris (FR b2626), where he stays for several days before
+                        his transfer to Goupil’s London branch. Visits the <rs type="person"
+                           ref="bio.xml#vg_825">Goupil</rs> galleries, the Salon,<hi rend="bold"
+                        > </hi>the Louvre and the Musée du Luxembourg (<ref target="let009.xml"
+                           >9</ref>).</p>
+                  </event>
+                  <event cert="low" when="1873-05-19" xml:id="e1873.008">
+                     <label>About 19 May</label>
+                     <p>Starts work at <rs type="person" ref="bio.xml#vg_825">Goupil &amp; Co.</rs>
+                        in London, 17 Southampton Street, The Strand. His superior is <rs
+                           type="person" ref="bio.xml#vg_547">Charles Obach</rs>. Finds lodgings in
+                        a London suburb, address unknown (<ref target="let009.xml">9</ref>).</p>
+                  </event>
+                  <event cert="low" when="1873-05-19" type="eventmuseum" xml:id="e1873.009">
+                     <label>About 19 May</label>
+                     <p>During his stay in London he visits the British Museum, the National
+                        Gallery, the Wallace Collection and the South Kensington Museum (now the
+                        Victoria and Albert Museum) (</p>
+                  </event>
+                  <event cert="low" when="1873-05-19" type="eventbook" xml:id="e1873.010">
+                     <label>About 19 May</label>
+                     <p>Reads poetry by <rs type="person" ref="bio.xml#vg_680">Keats</rs>, <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_14">Musées de la Hollande</ref>
+                        </hi> by <rs type="person" ref="bio.xml#vg_554">Thoré-Bürger</rs> and <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_139">Cromwell</ref>
+                        </hi> by <rs type="person" ref="bio.xml#vg_685">Lamartine</rs> (<ref
+                           target="let012.xml">12</ref>, <ref target="let015.xml">15</ref>, <ref
+                           target="let119.xml">119</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1873-06" notAfter="1873-06" xml:id="e1873.011">
+                     <label>Early June</label>
+                     <p>Theo moves to the <rs type="person" ref="bio.xml#vg_825">Goupil &amp;
+                           Cie</rs> building at 58 rue Montagne de la Cour, where he lodges with his
+                        superior, <rs type="person" ref="bio.xml#vg_624">Tobias Schmidt</rs> (<ref
+                           target="let009.xml">9</ref>, FR b2632).</p>
+                  </event>
+                  <event when="1873-08" type="eventmuseum" xml:id="e1873.012">
+                     <label>August</label>
+                     <p>Visits the Dulwich Picture Gallery and the Royal Academy Summer Exhibition
+                           (<ref target="let012.xml">12</ref>, <ref target="let013.xml"
+                        >13</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1873-08" notAfter="1873-08" xml:id="e1873.014">
+                     <label>End of August</label>
+                     <p>Moves to 87 Hackford Road, Brixton, where he lodges with <rs type="person"
+                           ref="bio.xml#vg_497">Ursula Loyer</rs> and her daughter <rs type="person"
+                           ref="bio.xml#vg_498">Eugenie</rs> (<ref target="let013.xml"
+                        >13</ref>).</p>
+                  </event>
+                  <event when="1873-09-12" type="eventmuseum" xml:id="e1873.015">
+                     <label>12 September</label>
+                     <p>Views work by Belgian artists at the London International Exhibition (<ref
+                           target="let013.xml">13</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventbook" xml:id="e1873.016" notBefore="1873-09"
+                     notAfter="1873-11">
+                     <label>Autumn</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_707">Michelet</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_11">L’amour</ref>
+                        </hi> (<ref target="let014.xml">14</ref>).</p>
+                  </event>
+                  <event when="1873-10" type="eventbook" xml:id="e1873.017">
+                     <label>October</label>
+                     <p>Re-reads the poems of <rs type="person" ref="bio.xml#vg_696">Longfellow</rs>
+                           (<ref target="let014.xml">14</ref>).</p>
+                  </event>
+                  <event when="1873-11-12" xml:id="e1873.018">
+                     <label>12 November</label>
+                     <p>Theo is transferred to <rs type="person" ref="bio.xml#vg_825">Goupil</rs>’s
+                        branch in The Hague, at Plaats 14. He lodges with the <rs type="person"
+                           ref="bio.xml#vg_642 bio.xml#vg_643">Roos family</rs> at Lange
+                        Beestenmarkt 32, as Vincent had done before him (<ref target="let016.xml"
+                           >16</ref>, FR b2674).</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1874" xml:id="y1874">
+               <head xml:id="head.en.15">1874</head>
+               <listEvent xml:id="list.16">
+                  <event cert="low" notBefore="1874-06" notAfter="1874-06" type="eventmuseum"
+                     xml:id="e1874.001">
+                     <label>First half of June</label>
+                     <p>Vincent visits the Royal Academy Summer Exhibition (<ref target="let023.xml"
+                           >23</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1874.002" notBefore="1874-06-27" notAfter="1874-07-14">
+                     <label>27 June-14 July</label>
+                     <p>Stays in Helvoirt and spends a few days with Theo in The Hague (<ref
+                           target="let023.xml">23</ref>, <ref target="let025.xml">25</ref>, FR
+                        b2709-b2710). His sister <rs type="person" ref="bio.xml#vg_412">Anna</rs>
+                        travels back to London with him and also lodges with <rs type="person"
+                           ref="bio.xml#vg_497 bio.xml#vg_1857 bio.xml#vg_498">the Loyers</rs>.</p>
+                  </event>
+                  <event cert="low" notBefore="1874-08-10" notAfter="1874-08-12" xml:id="e1874.003">
+                     <label>Shortly after 10 August</label>
+                     <p>He and <rs type="person" ref="bio.xml#vg_412">Anna</rs> go to live with <rs
+                           type="person" ref="bio.xml#vg_561">John Parker</rs> and his family at 395
+                        Kennington Road in South London (<ref target="let028.xml">28</ref>, FR
+                        b2715).</p>
+                  </event>
+                  <event when="1874-08-24" xml:id="e1874.004">
+                     <label>24 August</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_412">Anna</rs> moves to Welwyn to take up
+                        a position as a teacher (FR b2715).</p>
+                  </event>
+                  <event when="1874-10-26" xml:id="e1874.005">
+                     <label>26 October</label>
+                     <p>Vincent is temporarily transferred to <rs type="person" ref="bio.xml#vg_825"
+                           >Goupil</rs>’s headquarters in Paris, 9 rue Chaptal (FR b2728).</p>
+                  </event>
+                  <event cert="low" notBefore="1874-12" notAfter="1874-12" xml:id="e1874.006">
+                     <label>End of December</label>
+                     <p>Spends Christmas in Helvoirt, as does Theo (<ref target="let089.xml"
+                           >89</ref>, FR b2737).</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1875" xml:id="y1875">
+               <head xml:id="head.en.16">1875</head>
+               <listEvent xml:id="list.17">
+                  <event when="1875-01" xml:id="e1875.001">
+                     <label>January</label>
+                     <p>Goes to work at the <rs type="person" ref="bio.xml#vg_1791">Holloway &amp;
+                           Sons</rs> gallery at 25 Bedford Street, London, which has been taken over
+                        by <rs type="person" ref="bio.xml#vg_825">Goupil</rs>’s.</p>
+                  </event>
+                  <event notBefore="1875-01" notAfter="1875-02" type="eventmuseum"
+                     xml:id="e1875.002">
+                     <label>January-February</label>
+                     <p>Visits the Annual Winter Exhibition of Old Masters at the Royal Academy
+                           (<ref target="let029.xml">29</ref>).</p>
+                  </event>
+                  <event when="1875-02" type="eventbook" xml:id="e1875.003">
+                     <label>February</label>
+                     <p>Compiles a scrapbook for Theo of poems and prose fragments by <rs
+                           type="person" ref="bio.xml#vg_654">Heine</rs>, <rs type="person"
+                           ref="bio.xml#vg_841">Uhland</rs>, <rs type="person" ref="bio.xml#vg_736"
+                           >Sainte-Beuve</rs>, <rs type="person" ref="bio.xml#vg_563">Carlyle</rs>,
+                           <rs type="person" ref="bio.xml#vg_707">Michelet</rs> and <rs
+                           type="person" ref="bio.xml#vg_611">Goethe</rs>, among others.</p>
+                  </event>
+                  <event cert="low" xml:id="e1875.004" notBefore="1875-05" notAfter="1875-05">
+                     <label>Mid-May</label>
+                     <p>Is transferred back to <rs type="person" ref="bio.xml#vg_825">Goupil</rs>’s
+                           headquarters<hi rend="bold"/> in Paris (FR b2338). Lives in a small room
+                        in Montmartre, address unknown (<ref target="let037.xml">37</ref>). Visits
+                        the Salon (<ref target="let034.xml">34</ref>).</p>
+                  </event>
+                  <event when="1875-05-30" type="eventmuseum" xml:id="e1875.005">
+                     <label>30 May</label>
+                     <p>Visits the <rs type="person" ref="bio.xml#vg_971">Corot</rs> retrospective
+                        at the Ecole Nationale des Beaux-Arts (<ref target="let034.xml"
+                        >34</ref>).</p>
+                  </event>
+                  <event when="1875-05-30" type="eventmuseum" xml:id="e1875.006">
+                     <label>30 May</label>
+                     <p>During his stay in the French capital, he frequents the Louvre and the Musée
+                        du Luxembourg (<ref target="let042.xml">42</ref>) Is in touch with the Dutch
+                        artist <rs type="person" ref="bio.xml#vg_1202">Matthijs Maris</rs>, who is
+                        also living in Paris (<ref target="let318.xml">318</ref>, <ref
+                           target="let394.xml">394</ref>).</p>
+                  </event>
+                  <event when="1875-05-30" type="eventbook" xml:id="e1875.007">
+                     <label>30 May</label>
+                     <p>He puts together a scrapbook for <rs type="person" ref="bio.xml#vg_1202"
+                           >Maris</rs>, with poems by <rs type="person" ref="bio.xml#vg_841"
+                           >Uhland</rs>, <rs type="person" ref="bio.xml#vg_654">Heine</rs> and <rs
+                           type="person" ref="bio.xml#vg_611">Goethe</rs>, and fairytales by <rs
+                           type="person" ref="bio.xml#vg_512">Andersen</rs> in verse.</p>
+                  </event>
+                  <event cert="low" type="eventmuseum" xml:id="e1875.008" notBefore="1875-06-11"
+                     notAfter="1875-06-12">
+                     <label>11 or 12 June</label>
+                     <p>Admires drawings and pastels by <rs type="person" ref="bio.xml#vg_1226"
+                           >Millet</rs> from the <rs type="person" ref="bio.xml#vg_1790">Gavet</rs>
+                        Collection at the sale exhibition held at the Hôtel Drouot (<ref
+                           target="let036.xml">36</ref>).</p>
+                  </event>
+                  <event when="1875-07-25" type="eventmuseum" xml:id="e1875.009">
+                     <label>25 July</label>
+                     <p>Spends the day in Ville-d’Avray, where he see murals by <rs type="person"
+                           ref="bio.xml#vg_971">Corot</rs> in the village church (<ref
+                           target="let040.xml">40</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1875.010" notBefore="1875-09" notAfter="1875-11">
+                     <label>Autumn</label>
+                     <p>Befriends <rs type="person" ref="bio.xml#vg_394">Harry Gladwell</rs>, a
+                        fellow lodger who also works for <rs type="person" ref="bio.xml#vg_825"
+                           >Goupil</rs>.</p>
+                  </event>
+                  <event when="1875-10-18" xml:id="e1875.011">
+                     <label>18 October</label>
+                     <p>The <rs type="person" ref="bio.xml#vg_526 bio.xml#vg_524">Van Gogh
+                           family</rs> moves to Etten, where the <rs type="person"
+                           ref="bio.xml#vg_526">Reverend Van Gogh</rs> has been called. They live at
+                        Roosendaalseweg 4 (FR b2366).</p>
+                  </event>
+                  <event cert="low" xml:id="e1875.012" notBefore="1875-12-24" notAfter="1876-01-03">
+                     <label>24 December-3 January</label>
+                     <p>Spends Christmas and New Year in Etten. Theo is also there (<ref
+                           target="let062.xml">62</ref>, FR b2385, b2224).</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1876" xml:id="y1876">
+               <head xml:id="head.en.17">1876</head>
+               <listEvent xml:id="list.18">
+                  <event when="1876-01-04" xml:id="e1876.001">
+                     <label>4 January</label>
+                     <p>On his return to Paris learns that <rs type="person" ref="bio.xml#vg_825"
+                           >Goupil</rs> is dismissing him as from 1 April (<ref target="let065.xml"
+                           >65</ref>, FR b2227).</p>
+                  </event>
+                  <event cert="low" type="eventbook" xml:id="e1876.002" notBefore="1876-01"
+                     notAfter="1876-01">
+                     <label>Mid-January</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_590">George Eliot</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_570">Felix Holt, the radical</ref>
+                        </hi> (<ref target="let066.xml">66</ref>).</p>
+                  </event>
+                  <event when="1876-02" type="eventbook" xml:id="e1876.003">
+                     <label>February</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_590">Eliot</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_65">Scenes of clerical life</ref>
+                        </hi>(<ref target="let070.xml">70</ref>).</p>
+                  </event>
+                  <event notBefore="1876-04-01" notAfter="1876-04-14" xml:id="e1876.004">
+                     <label>1-14 April</label>
+                     <p>Is in Etten. Theo joins him there on 8 April (<ref target="let074.xml"
+                           >74</ref>, FR b956).</p>
+                  </event>
+                  <event when="1876-04-14" xml:id="e1876.005">
+                     <label>14 April</label>
+                     <p>Leaves for Ramsgate to take up a position as an assistant teacher at <rs
+                           type="person" ref="bio.xml#vg_764">William Stokes</rs>’s boarding school
+                        for boys. Lodges at 11 Spencer Square.</p>
+                  </event>
+                  <event notBefore="1876-06-12" notAfter="1876-06-17" xml:id="e1876.006">
+                     <label>12-17 June</label>
+                     <p>Walks to London, where he stays for two days before visiting <rs
+                           type="person" ref="bio.xml#vg_412">Anna</rs> in Welwyn (<ref
+                           target="let084.xml">84</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1876-06" notAfter="1876-06" xml:id="e1876.007">
+                     <label>Last week of June</label>
+                     <p>Moves to Isleworth (near London), Linkfield House, 183 Twickenham Road,
+                        where <rs type="person" ref="bio.xml#vg_764">Stokes</rs> has opened his new
+                        school (<ref target="let085.xml">85</ref>, FR b2756).</p>
+                  </event>
+                  <event cert="low" notBefore="1876-07" notAfter="1876-07" xml:id="e1876.008">
+                     <label>Early July</label>
+                     <p>Moves and takes up a position as a teacher at the school run by the Reverend
+                           <rs type="person" ref="bio.xml#vg_682">Thomas Slade-Jones</rs> at Holme
+                        Court, 158 Twickenham Road, Isleworth (<ref target="let086.xml"
+                        >86</ref>).</p>
+                  </event>
+                  <event when="1876-10" type="eventbook" xml:id="e1876.009">
+                     <label>October</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_744">Souvestre</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_92">Le philosophe sous les toits</ref>
+                        </hi> (<ref target="let093.xml">93</ref>).</p>
+                  </event>
+                  <event when="1876-10-13" type="eventbook" xml:id="e1876.010">
+                     <label>13 October</label>
+                     <p>Cites poems by <rs type="person" ref="bio.xml#vg_615">De Génestet</rs>, a
+                        poet he quotes from quite often in this period (<ref target="let094.xml"
+                           >94</ref>).</p>
+                  </event>
+                  <event when="1876-10-29" xml:id="e1876.011">
+                     <label>29 October</label>
+                     <p>Delivers his first sermon at the Wesleyan Methodist Church in Richmond (<ref
+                           target="let096.xml">96</ref>).</p>
+                  </event>
+                  <event when="1876-11-19" xml:id="e1876.012">
+                     <label>19 November</label>
+                     <p>Is appointed a volunteer worker at <rs type="person" ref="bio.xml#vg_682"
+                           >Slade-Jones</rs>’s Congregational Church in Turnham Green, where he
+                        preaches and teaches Sunday school. He also preaches in Petersham (<ref
+                           target="let098.xml">98</ref>).</p>
+                  </event>
+                  <event when="1876-12-20" xml:id="e1876.013">
+                     <label>20 December</label>
+                     <p>He and <rs type="person" ref="bio.xml#vg_412">Anna</rs> travel back to Etten
+                        together from England. Theo is also there for Christmas (FR
+                        b2802-b2804).</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1877" xml:id="y1877">
+               <head xml:id="head.en.18">1877</head>
+               <listEvent xml:id="list.19">
+                  <event when="1877-01-09" xml:id="e1877.001">
+                     <label>9 January</label>
+                     <p>Becomes a general assistant in the <rs type="person" ref="bio.xml#vg_291"
+                           >Blussé &amp; Van Braam</rs> bookshop in Dordrecht. Lodges with the corn
+                        chandler <rs type="person" ref="bio.xml#vg_633">Pieter Rijken</rs> in
+                        Tolbrugstraat A312; his fellow lodger is <rs type="person"
+                           ref="bio.xml#vg_397">P. C. Görlitz</rs> (<ref target="let101.xml"
+                           >101</ref>, <ref target="let102.xml">102</ref>).</p>
+                  </event>
+                  <event when="1877-02-16" type="eventmuseum" xml:id="e1877.002">
+                     <label>16 February</label>
+                     <p>Visits the Dordrechts Museum with his <rs type="person" ref="bio.xml#vg_526"
+                           >father</rs> (FR b2507). He goes again on 25 February with Theo (<ref
+                           target="let103.xml">103</ref>).</p>
+                  </event>
+                  <event when="1877-03-18" type="eventmuseum" xml:id="e1877.003">
+                     <label>18 March</label>
+                     <p>Vincent and Theo visit the Museum Van der Hoop in Amsterdam (<ref
+                           target="let108.xml">108</ref>, <ref target="let111.xml">111</ref>).</p>
+                  </event>
+                  <event when="1877-04-01" xml:id="e1877.004">
+                     <label>1 April</label>
+                     <p>Vincent and Theo spend Easter in Etten (FR b2519).</p>
+                  </event>
+                  <event notBefore="1877-04-08" notAfter="1877-04-09" xml:id="e1877.005">
+                     <label>8-9 April</label>
+                     <p>Vincent is in Zundert and Etten (<ref target="let110.xml">110</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1877-05-02" notAfter="1877-05-14" xml:id="e1877.006">
+                     <label>About 2-14 May</label>
+                     <p>Is in Etten. Spends a day with Theo in The Hague, where they visit their
+                        cousin by marriage, the painter <rs type="person" ref="bio.xml#vg_323">Anton
+                           Mauve</rs> (<ref target="let114.xml">114</ref>, <ref target="let137.xml"
+                           >137</ref>).</p>
+                  </event>
+                  <event when="1877-05-14" xml:id="e1877.007">
+                     <label>14 May</label>
+                     <p>Moves to Amsterdam to prepare himself for his theological studies (FR b959).
+                        Is taught Latin and Greek by <rs type="person" ref="bio.xml#vg_520">Maurits
+                           Mendes da Costa</rs> (<ref target="let120.xml">120</ref>). Lives with his
+                        uncle, <rs type="person" ref="bio.xml#vg_410">Jan van Gogh</rs>, director of
+                        the naval dockyard, at Grote Kattenburgerstraat 3.</p>
+                  </event>
+                  <event when="1877-08" type="eventbook" xml:id="e1877.008">
+                     <label>August</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_597">Fénelon</rs>’s<hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_143">Les aventures de Télémaque</ref>
+                        </hi> (<ref target="let125.xml">125</ref>).</p>
+                  </event>
+                  <event when="1877-09" type="eventbook" xml:id="e1877.009">
+                     <label>September</label>
+                     <p>Transcribes the whole French edition of <rs type="person"
+                           ref="bio.xml#vg_679">Thomas a Kempis</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_35">De imitatione Christi</ref>
+                        </hi> and reads <rs type="person" ref="bio.xml#vg_542">Bossuet</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_72">Oraisons funèbres</ref>
+                        </hi> (<ref target="let129.xml">129</ref>).</p>
+                  </event>
+                  <event when="1877-09-07" type="eventmuseum" xml:id="e1877.010">
+                     <label>7 September</label>
+                     <p>Visits the Trippenhuis (twice) (<ref target="let130.xml">130</ref>).</p>
+                  </event>
+                  <event when="1877-09-18" type="eventmuseum" xml:id="e1877.011">
+                     <label>18 September</label>
+                     <p>Visits the Trippenhuis to see the etchings by <rs type="person"
+                           ref="bio.xml#vg_1295">Rembrandt</rs> (<ref target="let131.xml"
+                        >131</ref>).</p>
+                  </event>
+                  <event when="1877-09-20" type="eventmuseum" xml:id="e1877.012">
+                     <label>20 September</label>
+                     <p>Visits the Trippenhuis again and leaves his signature in the visitors’ book
+                           (<ref target="let131.xml">131</ref>).</p>
+                  </event>
+                  <event when="1877-10" type="eventbook" xml:id="e1877.013">
+                     <label>October</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_580">Dickens</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_164">A tale of two cities</ref>
+                        </hi> and <rs type="person" ref="bio.xml#vg_563">Carlyle</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_163">The French Revolution</ref>
+                        </hi> (<ref target="let132.xml">132</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1877-10" notAfter="1877-10" xml:id="e1877.014">
+                     <label>Early October</label>
+                     <p>Theo is on a business trip and visits Vincent in Amsterdam (FR b2562).</p>
+                  </event>
+                  <event cert="low" xml:id="e1877.015" notBefore="1876-12" notAfter="1877-01-07">
+                     <label>End of December-7 January</label>
+                     <p>Vincent is in Etten. Theo is also there for Christmas (<ref
+                           target="let138.xml">138</ref>).</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1878" xml:id="y1878">
+               <head xml:id="head.en.19">1878</head>
+               <listEvent xml:id="list.20">
+                  <event when="1878-01-07" xml:id="e1878.001">
+                     <label>7 January</label>
+                     <p>Vincent returns to Amsterdam, visiting Theo in The Hague on the way (<ref
+                           target="let139.xml">139</ref>, FR b960).</p>
+                  </event>
+                  <event when="1878-04" type="eventbook" xml:id="e1878.002">
+                     <label>April</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_707">Michelet</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_162">L’histoire de la Révolution
+                              française</ref>
+                        </hi> (<ref target="let143.xml">143</ref>).</p>
+                  </event>
+                  <event when="1878-05-01" xml:id="e1878.003">
+                     <label>1 May</label>
+                     <p>Theo is temporarily transferred to <rs type="person" ref="bio.xml#vg_825"
+                           >Goupil</rs>’s place de l’Opéra branch in Paris. He works at the World
+                        Exhibition and rents a room from <rs type="person" ref="bio.xml#vg_1867">Mrs
+                           Remilleret</rs>, 46 rue de la Tour d’Auvergne (FR b997, b2439).</p>
+                  </event>
+                  <event when="1878-07-05" xml:id="e1878.004">
+                     <label>5 July</label>
+                     <p>Vincent returns to Etten (FR b984).</p>
+                  </event>
+                  <event notBefore="1878-07-16" notAfter="1878-07-17" xml:id="e1878.005">
+                     <label>16-17 July</label>
+                     <p>Travels to Brussels with his <rs type="person" ref="bio.xml#vg_526"
+                           >father</rs> and the <rs type="person" ref="bio.xml#vg_682">Reverend
+                           Slade-Jones</rs> to discuss the possibility of his attending the Flemish
+                        training college for evangelists (<ref target="let145.xml">145</ref>, FR
+                        b985).</p>
+                  </event>
+                  <event when="1878-08-26" xml:id="e1878.006">
+                     <label>26 August</label>
+                     <p>Moves to Laken, Brussels, for a three-month trial period training to be an
+                        evangelist (FR b2433). Lodges with <rs type="person" ref="bio.xml#vg_161"
+                           >Plugge</rs> family, 6 chemin de Halage (<ref target="let148.xml"
+                           >148</ref>, FR b2446).</p>
+                  </event>
+                  <event cert="low" when="1878-11-13" xml:id="e1878.007">
+                     <label>About 13 November</label>
+                     <p>Theo returns to the Netherlands from Paris, and visits Vincent in
+                        Brussels.</p>
+                  </event>
+                  <event cert="low" when="1878-11-13" type="eventmuseum" xml:id="e1878.008">
+                     <label>About 13 November</label>
+                     <p>Together they visit the Musée des Beaux-Arts (<ref target="let148.xml"
+                           >148</ref>).</p>
+                  </event>
+                  <event when="1878-11-25" xml:id="e1878.009">
+                     <label>25 November</label>
+                     <p>Vincent’s trial period comes to an end. He is not accepted (FR b2446).</p>
+                  </event>
+                  <event cert="low" notBefore="1878-12" notAfter="1878-12" xml:id="e1878.010">
+                     <label>Early December</label>
+                     <p>Leaves for Pâturages in the Borinage (Hainaut), a mining area. Lodges until
+                        the end of December with the evangelist-colporteur <rs type="person"
+                           ref="bio.xml#vg_801">Benjamin Vanderhaegen</rs>, 39 rue de l’Eglise (<ref
+                           target="let149.xml">149</ref>, FR b2452), and then with the farmer <rs
+                           type="person" ref="bio.xml#vg_346">Jean-Baptiste Denis</rs>, 81 rue du
+                        Petit-Wasmes in Wasmes (<ref target="let151.xml">151</ref>).</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1879" xml:id="y1879">
+               <head xml:id="head.en.20">1879</head>
+               <listEvent xml:id="list.21">
+                  <event cert="low" xml:id="e1879.001" notBefore="1879-01" notAfter="1879-01">
+                     <label>Mid-January</label>
+                     <p>Is appointed for six months as an evangelist in the Borinage, starting on 1
+                        February. He is to give Bible readings, teach and visit the sick (FR
+                        b2456-b2457).</p>
+                  </event>
+                  <event when="1879-06" type="eventbook" xml:id="e1879.002">
+                     <label>June</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_1465">Beecher Stowe</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_192">Uncle Tom’s cabin</ref>
+                        </hi> and <rs type="person" ref="bio.xml#vg_580">Dickens</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_196">Hard times</ref>
+                        </hi> (<ref target="let152.xml">152</ref>, <ref target="let153.xml"
+                           >153</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1879-08" notAfter="1879-08" xml:id="e1879.003">
+                     <label>Early August</label>
+                     <p>Leaves for Cuesmes, where he lodges with the evangelist-miner <rs
+                           type="person" ref="bio.xml#vg_360">Edouard Joseph Francq</rs>, 5 rue du
+                        Pavillon (<ref target="let153.xml">153</ref>). He is now mainly preoccupied
+                        with drawing.</p>
+                  </event>
+                  <event cert="low" notBefore="1879-08" notAfter="1879-08" type="eventconsign"
+                     xml:id="e1879.004">
+                     <label>Early August</label>
+                     <p>Sends his first drawings to <rs type="person" ref="bio.xml#vg_787"
+                           >Tersteeg</rs> (<ref target="let221.xml">221</ref>).</p>
+                  </event>
+                  <event when="1879-08-10" xml:id="e1879.005">
+                     <label>10 August</label>
+                     <p>Visit from Theo (<ref target="let154.xml">154</ref>). There is no more
+                        contact between the brothers until June 1880 as a result of a difference of
+                        opinion over Vincent’s future (<ref target="let155.xml">155</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1879.006" notBefore="1879-08-15" notAfter="1879-08-19">
+                     <label>15-after 19 August</label>
+                     <p>In Etten, where he spends his time reading <rs type="person"
+                           ref="bio.xml#vg_580">Dickens</rs> (FR b2492).</p>
+                  </event>
+                  <event cert="low" when="1879-11-01" xml:id="e1879.007">
+                     <label>About 1 November</label>
+                     <p>Theo moves to Paris, where he is given a permanent position with <rs
+                           type="person" ref="bio.xml#vg_825">Goupil &amp; Cie</rs>. He again rents
+                        a room from <rs type="person" ref="bio.xml#vg_1867">Mrs Remilleret</rs>, 46
+                        rue de la Tour d’Auvergne (FR b3106).</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1880" xml:id="y1880">
+               <head xml:id="head.en.21">1880</head>
+               <listEvent xml:id="list.22">
+                  <event cert="low" type="eventbook" xml:id="e1880.001" notBefore="1880-12"
+                     notAfter="1881-02">
+                     <label>Winter</label>
+                     <p>Vincent reads <rs type="person" ref="bio.xml#vg_666">Hugo</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_205">Le dernier jour d’un condamné</ref>
+                        </hi> and <rs type="person" ref="bio.xml#vg_735">Shakespeare</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_200">Henry IV</ref>
+                        </hi> and <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_201">King Lear</ref>
+                        </hi> (<ref target="let158.xml">158</ref>).</p>
+                  </event>
+                  <event cert="low" when="1880-03" xml:id="e1880.002">
+                     <label>Early March</label>
+                     <p>Travels on foot to Courrières in northern France and sees the studio of <rs
+                           type="person" ref="bio.xml#vg_899">Jules Breton</rs>, but does not dare
+                        make himself known (<ref target="let158.xml">158</ref>, <ref
+                           target="let391.xml">391</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1880.003" notBefore="1880-03-11" notAfter="1880-06-30">
+                     <label>11 March-May or June (?)</label>
+                     <p>In Etten (FR b2496).</p>
+                  </event>
+                  <event when="1880-06" xml:id="e1880.004">
+                     <label>June</label>
+                     <p>Theo makes a financial contribution to Vincent’s upkeep, which Vincent does
+                        not acknowledge until June (<ref target="let155.xml">155</ref>).</p>
+                  </event>
+                  <event notBefore="1880-07" notAfter="1880-07" xml:id="e1880.005">
+                     <label>July</label>
+                     <p>Vincent lodges with the mine-worker <rs type="person" ref="bio.xml#vg_340"
+                           >Charles Decrucq</rs>, 3 rue du Pavillon in Cuesmes (<ref
+                           target="let155.xml">155</ref>, <ref target="let156.xml">156</ref>).</p>
+                  </event>
+                  <event notBefore="1880-08" notAfter="1880-08" xml:id="e1880.006">
+                     <label>August</label>
+                     <p>Finally decides to become an artist, probably on Theo’s advice (<ref
+                           target="let156.xml">156</ref>, <ref target="let214.xml">214</ref>).</p>
+                  </event>
+                  <event notBefore="1880-08" notAfter="1880-08" type="eventbook" xml:id="e1880.007">
+                     <label>August</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_922">Cassagne</rs>, <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_213">Guide de l’alphabet du dessin</ref>
+                        </hi> (<ref target="let158.xml">158</ref>).</p>
+                  </event>
+                  <event notBefore="1880-10" notAfter="1880-10" xml:id="e1880.008">
+                     <label>October</label>
+                     <p>Moves to Brussels, 72 boulevard du Midi (<ref target="let159.xml"
+                        >159</ref>). On Theo’s advice pays visits to the painters <rs type="person"
+                           ref="bio.xml#vg_1318">Willem Roelofs</rs> and <rs type="person"
+                           ref="bio.xml#vg_1306">Anthon van Rappard</rs>, who are living in Brussels
+                           (<ref target="let160.xml">160</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1880-10" notAfter="1880-10" type="eventconsign"
+                     xml:id="e1880.009">
+                     <label>End of October</label>
+                     <p>Sends two drawings to his <rs type="person" ref="bio.xml#vg_526">father</rs>
+                           (<ref target="let160.xml">160</ref>).</p>
+                  </event>
+                  <event when="1880-12-15" xml:id="e1880.010">
+                     <label>15 December</label>
+                     <p>Enrols for the drawing course at the Académie Royale des Beaux-Arts in
+                        Brussels (<ref target="let160.xml">160</ref>). It is not known whether he
+                        ever attended any lessons.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1881" xml:id="y1881">
+               <head xml:id="head.en.22">1881</head>
+               <listEvent xml:id="list.23">
+                  <event when="1881-02-01" xml:id="e1881.001">
+                     <label>1 February</label>
+                     <p>Theo is appointed manager of the <rs type="person" ref="bio.xml#vg_825"
+                           >Goupil</rs> branch at 19 boulevard Montmartre in Paris, and assumes
+                        responsibility for Vincent’s upkeep by sending money to his parents (FR
+                        b2235).</p>
+                  </event>
+                  <event cert="low" xml:id="e1881.002" notBefore="1881-02" notAfter="1881-02">
+                     <label>Mid-February</label>
+                     <p>Takes drawing lessons from a painter, probably <rs type="person"
+                           ref="bio.xml#vg_1187">Jan Madiol</rs> (<ref target="let163.xml"
+                        >163</ref>, <ref target="let164.xml">164</ref>, FR b2235).</p>
+                  </event>
+                  <event cert="low" xml:id="e1881.003" notBefore="1881-03" notAfter="1881-04">
+                     <label>End of March - end of April</label>
+                     <p>Works in <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs>’s studio
+                           (<ref target="let164.xml">164</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventmuseum" xml:id="e1881.004" notBefore="1881-03"
+                     notAfter="1881-04">
+                     <label>End of March - end of April</label>
+                     <p>Visits the Musée des Beaux-Arts in Brussels (<ref target="let164.xml"
+                           >164</ref>).</p>
+                  </event>
+                  <event notBefore="1881-04-12" notAfter="1881-04-17" xml:id="e1881.005">
+                     <label>12-17 April</label>
+                     <p>In Etten (<ref target="let165.xml">165</ref>). Theo is also there for Easter
+                           (<ref target="let165.xml">165</ref>, <ref target="let166.xml"
+                        >166</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1881-04" notAfter="1881-04" type="eventmuseum"
+                     xml:id="e1881.006">
+                     <label>End of April</label>
+                     <p>Visits the exhibition of the Société Royale Belge des Aquarellistes in the
+                        Palais des Beaux-Arts. Moves from Brussels back home to Etten (<ref
+                           target="let166.xml">166</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventbook" xml:id="e1881.007" notBefore="1881-03"
+                     notAfter="1881-08">
+                     <label>Spring-Summer</label>
+                     <p>Reads a number of French and English novels, among them <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_216">Shirley</ref>
+                        </hi> and <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_217">Jane Eyre</ref>
+                        </hi> by <rs type="person" ref="bio.xml#vg_534">Charlotte Brontë</rs>, <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_218">Illusions perdues</ref>
+                        </hi> and <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_220">Le père Goriot</ref>
+                        </hi> by <rs type="person" ref="bio.xml#vg_519">Balzac</rs>, and the <rs
+                           type="person" ref="bio.xml#vg_1779">Goncourts</rs>’ <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_224">Gavarni - l’homme et l’oeuvre</ref>
+                        </hi>(<ref target="let174.xml">174</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1881.008" notBefore="1881-06" notAfter="1881-06">
+                     <label>Around mid-June</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> comes to stay in
+                        Etten for 12 days (<ref target="let168.xml">168</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1881-07" notAfter="1881-07" xml:id="e1881.009">
+                     <label>Last weeks of July</label>
+                     <p>Theo is in Etten (<ref target="let170.xml">170</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1881.010" notBefore="1881-06" notAfter="1881-08">
+                     <label>Summer</label>
+                     <p>Falls in love with his cousin <rs type="person" ref="bio.xml#vg_776">Kee
+                           Vos</rs> (<rs type="person" ref="bio.xml#vg_318">Uncle Stricker</rs>’s
+                        widowed daughter), who is staying in the parsonage with the <rs
+                           type="person" ref="bio.xml#vg_526 bio.xml#vg_524">Van Gogh family</rs>.
+                        He makes a marriage proposal to her, but she turns him down (<ref
+                           target="let179.xml">179</ref>, <ref target="let180.xml">180</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventbook" xml:id="e1881.011" notBefore="1881-06"
+                     notAfter="1881-08">
+                     <label>Summer</label>
+                     <p>Re-reads <rs type="person" ref="bio.xml#vg_707">Michelet</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_11">L’amour</ref>
+                        </hi> and <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_12">La femme</ref>
+                        </hi> (<ref target="let186.xml">186</ref>).</p>
+                  </event>
+                  <event notBefore="1881-08-23" notAfter="1881-08-25" xml:id="e1881.012">
+                     <label>23-25 August</label>
+                     <p>Visits <rs type="person" ref="bio.xml#vg_323">Mauve</rs> in The Hague. Meets
+                           <rs type="person" ref="bio.xml#vg_868">Théophile de Bock</rs> and shows
+                        his studies to <rs type="person" ref="bio.xml#vg_884">Johannes
+                        Bosboom</rs>.</p>
+                  </event>
+                  <event notBefore="1881-08-23" notAfter="1881-08-25" type="eventmuseum"
+                     xml:id="e1881.013">
+                     <label>23-25 August</label>
+                     <p>Goes with <rs type="person" ref="bio.xml#vg_868">De Bock</rs> to see the
+                        Panorama Mesdag and the sixth exhibition of the Hollandsche
+                        Teeken-Maatschappij (Dutch drawing society). Travels on to Dordrecht and
+                        visits the Schielandhuis in Rotterdam (<ref target="let175.xml"
+                        >175</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1881-10" notAfter="1881-10" xml:id="e1881.014">
+                     <label>End of October</label>
+                     <p>Visit from <rs type="person" ref="bio.xml#vg_1306">Anthon van Rappard</rs>
+                           (<ref target="let176.xml">176</ref>, <ref target="let178.xml"
+                        >178</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventconsign" xml:id="e1881.015" notBefore="1881-11-10"
+                     notAfter="1881-11-11">
+                     <label>10 or 11 November</label>
+                     <p>Vincent sends Theo several drawings (<ref target="let182.xml"
+                        >182</ref>).</p>
+                  </event>
+                  <event when="1881-11-23" type="eventconsign" xml:id="e1881.016">
+                     <label>23 November</label>
+                     <p>Tells Theo he has sent <rs type="person" ref="bio.xml#vg_323">Mauve</rs> a
+                        drawing (<ref target="let189.xml">189</ref>).</p>
+                  </event>
+                  <event notBefore="1881-11-24" notAfter="1881-11-27" xml:id="e1881.017">
+                     <label>24-27 November</label>
+                     <p>In Amsterdam, where he visits his <rs type="person" ref="bio.xml#vg_318"
+                           >uncle</rs> and <rs type="person" ref="bio.xml#vg_317">aunt
+                        Stricker</rs>, and tries in vain to see <rs type="person"
+                           ref="bio.xml#vg_776">Kee Vos</rs> (<ref target="let193.xml"
+                        >193</ref>).</p>
+                  </event>
+                  <event notBefore="1881-11-24" notAfter="1881-11-27" type="eventbook"
+                     xml:id="e1881.018">
+                     <label>24-27 November</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_707">Michelet</rs>, <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_235">Du prêtre, de la femme, de la
+                              famille</ref>
+                        </hi> (<ref target="let193.xml">193</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1881.019" notBefore="1881-11-27" notAfter="1881-12-21">
+                     <label>27 November-about 21 December</label>
+                     <p>Stays in The Hague. <rs type="person" ref="bio.xml#vg_323">Mauve</rs> gives
+                        him lessons in watercolouring and painting in oils (<ref target="let191.xml"
+                           >191</ref>, <ref target="let192.xml">192</ref>).</p>
+                  </event>
+                  <event cert="low" when="1881-12-22" xml:id="e1881.020">
+                     <label>About 22 December</label>
+                     <p>Back in Etten (<ref target="let193.xml">193</ref>).</p>
+                  </event>
+                  <event when="1881-12-25" xml:id="e1881.021">
+                     <label>25 December</label>
+                     <p>Moves to The Hague following a furious row with his <rs type="person"
+                           ref="bio.xml#vg_526">father</rs> (<ref target="let194.xml">194</ref>).
+                        From now on receives his allowance directly and solely from Theo.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1882" xml:id="y1882">
+               <head xml:id="head.en.23">1882</head>
+               <listEvent xml:id="list.24">
+                  <event when="1882-01-01" xml:id="e1882.001">
+                     <label>1 January</label>
+                     <p>Rents rooms in Schenkweg 138, where he sets up his studio (<ref
+                           target="let196.xml">196</ref>, <ref target="let198.xml">198</ref>).</p>
+                  </event>
+                  <event when="1882-01" xml:id="e1882.002">
+                     <label>January</label>
+                     <p>Takes lessons in drawing and watercolouring with <rs type="person"
+                           ref="bio.xml#vg_323">Mauve</rs>. Joins the Pulchri Studio artists’
+                        society in order to draw from the clothed model there (<ref
+                           target="let202.xml">202</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1882-01" notAfter="1882-01" xml:id="e1882.003">
+                     <label>End of January</label>
+                     <p>Meets the pregnant ex-prostitute <rs type="person" ref="bio.xml#vg_463">Sien
+                           Hoornik</rs>, who becomes his regular model (<ref target="let224.xml"
+                           >224</ref>, <ref target="let228.xml">228</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1882.004" notBefore="1882-02" notAfter="1882-02">
+                     <label>Mid-February</label>
+                     <p>Sells a drawing to <rs type="person" ref="bio.xml#vg_787">Tersteeg</rs>
+                           (<ref target="let205.xml">205</ref>).</p>
+                  </event>
+                  <event notBefore="1882-02" notAfter="1882-04" xml:id="e1882.005">
+                     <label>February-April</label>
+                     <p>Is in touch with the artists <rs type="person" ref="bio.xml#vg_1443"
+                           >Weissenbruch</rs>, <rs type="person" ref="bio.xml#vg_868">De Bock</rs>,
+                           <rs type="person" ref="bio.xml#vg_1342">Jules van de Sande Bakhuyzen</rs>
+                        and <rs type="person" ref="bio.xml#vg_872">Bernardus Blommers</rs> (<ref
+                           target="let204.xml">204</ref>, <ref target="let210.xml">210</ref>, <ref
+                           target="let214.xml">214</ref>). Befriends <rs type="person"
+                           ref="bio.xml#vg_903">George Breitner</rs> (<ref target="let204.xml"
+                           >204</ref>).</p>
+                  </event>
+                  <event notBefore="1882-03" notAfter="1882-03" type="eventbook" xml:id="e1882.006">
+                     <label>March</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_737">Sensier</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_238">La vie et l’oeuvre de J.F.
+                              Millet</ref>
+                        </hi> (<ref target="let210.xml">210</ref>).</p>
+                  </event>
+                  <event notBefore="1882-03-11" notAfter="1882-03-24" xml:id="e1882.007">
+                     <label>11-24 March</label>
+                     <p>Draws 12 views of The Hague that have been commissioned by his <rs
+                           type="person" ref="bio.xml#vg_422">Uncle Cor</rs> (<ref
+                           target="let210.xml">210</ref>, <ref target="let213.xml">213</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1882-04" notAfter="1882-04" xml:id="e1882.008">
+                     <label>Early April</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_422">Uncle Cor</rs> commissions a second
+                        series of cityscapes (<ref target="let214.xml">214</ref>). Theo moves to 25
+                        rue Laval in Montmartre (<ref target="let218.xml">218</ref>, <ref
+                           target="let223.xml">223</ref>).</p>
+                  </event>
+                  <event cert="low" when="1882-04-10" type="eventconsign" xml:id="e1882.009">
+                     <label>About 10 April</label>
+                     <p>Sends Theo a drawing (<ref target="let216.xml">216</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventconsign" xml:id="e1882.010" notBefore="1882-04-18"
+                     notAfter="1882-04-19">
+                     <label>18 or 19 April</label>
+                     <p>Sends Theo a drawing (<ref target="let218.xml">218</ref>).</p>
+                  </event>
+                  <event when="1882-05-02" type="eventconsign" xml:id="e1882.011">
+                     <label>2 May</label>
+                     <p>Sends Theo a drawing (<ref target="let223.xml">223</ref>).</p>
+                  </event>
+                  <event cert="low" when="1882-05-07" type="eventconsign" xml:id="e1882.012">
+                     <label>About 7 May</label>
+                     <p>Sends Theo 3 drawings (<ref target="let224.xml">224</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventconsign" xml:id="e1882.013" notBefore="1882-05-12"
+                     notAfter="1882-05-13">
+                     <label>12 or 13 May</label>
+                     <p>Sends Theo ‘two dozen’ drawings (<ref target="let226.xml">226</ref>, <ref
+                           target="let231.xml">231</ref>).</p>
+                  </event>
+                  <event when="1882-05-27" xml:id="e1882.014">
+                     <label>27 May</label>
+                     <p>Visit from <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> (<ref
+                           target="let231.xml">231</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1882-05" notAfter="1882-05" type="eventconsign"
+                     xml:id="e1882.015">
+                     <label>End of May</label>
+                     <p>Sends the second series of cityscapes (7 drawings) to <rs type="person"
+                           ref="bio.xml#vg_422">Uncle Cor</rs> (<ref target="let232.xml"
+                        >232</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1882-05" notAfter="1882-05" type="eventconsign"
+                     xml:id="e1882.016">
+                     <label>End of May</label>
+                     <p>Sends Theo a drawing (<ref target="let233.xml">233</ref>, <ref
+                           target="let234.xml">234</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventbook" xml:id="e1882.017" notBefore="1882-06"
+                     notAfter="1882-08">
+                     <label>Summer</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_836">Zola</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_244">Une page d’amour</ref>
+                        </hi>, quickly followed by <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_246">Le ventre de Paris</ref>
+                        </hi>, <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_247">Nana</ref>
+                        </hi>, <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_248">La curée</ref>
+                        </hi>, <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_253">La faute de l’abbé Mouret</ref>
+                        </hi>, <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_254">Son Excellence Eugène Rougon</ref>
+                        </hi> and <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_255">L’assommoir</ref>
+                        </hi> (<ref target="let244.xml">244</ref>, <ref target="let245.xml"
+                           >245</ref>, <ref target="let250.xml">250</ref>, <ref target="let255.xml"
+                           >255</ref>, <ref target="let259.xml">259</ref>, <ref target="let260.xml"
+                           >260</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1882.018" notBefore="1882-06-01" notAfter="1882-06-02">
+                     <label>1 or 2 June</label>
+                     <p>Reports to Theo that his collection now comprises more than 1,000 prints,
+                        mainly from English and French illustrated magazines (<ref
+                           target="let234.xml">234</ref>).</p>
+                  </event>
+                  <event when="1882-06-03" type="eventconsign" xml:id="e1882.019">
+                     <label>3 June</label>
+                     <p>Sends Theo 2 drawings (<ref target="let235.xml">235</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1882.020" notBefore="1882-06-07" notAfter="1882-07-01">
+                     <label>7 June-1 July</label>
+                     <p>In the Municipal Hospital in The Hague to be treated for gonorrhoea (<ref
+                           target="let237.xml">237</ref>, <ref target="let241.xml">241</ref>).</p>
+                  </event>
+                  <event when="1882-07-04" xml:id="e1882.021">
+                     <label>4 July</label>
+                     <p>Moves to Schenkweg 136 (<ref target="let243.xml">243</ref>, <ref
+                           target="let245.xml">245</ref>).</p>
+                  </event>
+                  <event when="1882-07-07" type="eventconsign" xml:id="e1882.022">
+                     <label>7 July</label>
+                     <p>Sends his <rs type="person" ref="bio.xml#vg_151">doctor</rs> a watercolour
+                        as thanks for his treatment (<ref target="let245.xml">245</ref>).</p>
+                  </event>
+                  <event cert="low" when="1882-07-09" type="eventmuseum" xml:id="e1882.023">
+                     <label>Shortly before 9 July</label>
+                     <p>Visits an exhibition of French art from private collections at the Academie
+                        van Beeldende Kunsten in The Hague (<ref target="let246.xml">246</ref>).</p>
+                  </event>
+                  <event when="1882-07-15" xml:id="e1882.024">
+                     <label>15 July</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_463">Sien</rs>, her five-year-old daughter
+                           <rs type="person" ref="bio.xml#vg_467">Maria</rs> and her newborn son <rs
+                           type="person" ref="bio.xml#vg_466">Willem</rs> move in with him (<ref
+                           target="let246.xml">246</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1882-08" notAfter="1882-08" xml:id="e1882.025">
+                     <label>Early August</label>
+                     <p>His <rs type="person" ref="bio.xml#vg_526 bio.xml#vg_524">parents</rs> move
+                        from Etten to Nuenen, to which the <rs type="person" ref="bio.xml#vg_526"
+                           >Reverend Van Gogh</rs> has been called. They live at De Berg F523.</p>
+                  </event>
+                  <event cert="low" notBefore="1882-08-02" notAfter="1882-08-04" xml:id="e1882.026">
+                     <label>About 2-4 August</label>
+                     <p>Visit from Theo (<ref target="let252.xml">252</ref>).</p>
+                  </event>
+                  <event notBefore="1882-08" notAfter="1882-08" type="eventmuseum"
+                     xml:id="e1882.027">
+                     <label>August</label>
+                     <p>Visits the seventh exhibition of the Hollandsche Teeken-Maatschappij (<ref
+                           target="let256.xml">256</ref>), and a showing of works from the
+                        Koninklijk Genootschap van Nederlandsche Aquarellisten (Royal Dutch Society
+                        of Watercolourists) (<ref target="let265.xml">265</ref> and <ref
+                           target="let267.xml">267</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventbook" xml:id="e1882.028" notBefore="1882-09"
+                     notAfter="1882-11">
+                     <label>Autumn</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_594 bio.xml#vg_591"
+                           >Erckmann-Chatrian</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_260">Les deux frères</ref>
+                        </hi>, <rs type="person" ref="bio.xml#vg_583">Daudet</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_264">Les rois en exil</ref>
+                        </hi> and <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_306">Le Nabab</ref>
+                        </hi>, <rs type="person" ref="bio.xml#vg_666">Hugo</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_278">Quatre-vingt-treize</ref>
+                        </hi> and <rs type="person" ref="bio.xml#vg_836">Zola</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_274">Pot-bouille</ref>
+                        </hi> (<ref target="let265.xml">265</ref>, <ref target="let274.xml"
+                           >274</ref>, <ref target="let286.xml">286</ref>, <ref target="let292.xml"
+                           >292</ref>)</p>
+                  </event>
+                  <event when="1882-09-25" type="eventconsign" xml:id="e1882.029">
+                     <label>25 September</label>
+                     <p>Sends Theo a painting (<ref target="let269.xml">269</ref>).</p>
+                  </event>
+                  <event when="1882-11" xml:id="e1882.030">
+                     <label>November</label>
+                     <p>Practices lithography in the hope of finding work as an illustrator.</p>
+                  </event>
+                  <event when="1882-11" type="eventconsign" xml:id="e1882.031">
+                     <label>November</label>
+                     <p>Sends Theo and <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs>
+                        impressions of his lithographs (<ref target="let281.xml">281</ref>, <ref
+                           target="let283.xml">283</ref>, <ref target="let284.xml">284</ref>, <ref
+                           target="let289.xml">289</ref>).</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1883" xml:id="y1883">
+               <head xml:id="head.en.24">1883</head>
+               <listEvent xml:id="list.25">
+                  <event when="1883-01-03" type="eventconsign" xml:id="e1883.001">
+                     <label>3 January</label>
+                     <p>Sends Theo 2 drawings (<ref target="let298.xml">298</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventconsign" xml:id="e1883.002" notBefore="1883-01-05"
+                     notAfter="1883-01-06">
+                     <label>5 or 6 January</label>
+                     <p>Sends Theo 5 drawings (<ref target="let299.xml">299</ref>, <ref
+                           target="let300.xml">300</ref>).</p>
+                  </event>
+                  <event when="1883-02-03" type="eventconsign" xml:id="e1883.003">
+                     <label>3 February</label>
+                     <p>Has sent his <rs type="person" ref="bio.xml#vg_526">father</rs> a drawing
+                           (<ref target="let306.xml">306</ref>).</p>
+                  </event>
+                  <event cert="low" when="1883-03-01" type="eventconsign" xml:id="e1883.004">
+                     <label>About 1 March</label>
+                     <p>Sends Theo a watercolour (<ref target="let322.xml">322</ref>).</p>
+                  </event>
+                  <event cert="low" when="1883-03-04" type="eventconsign" xml:id="e1883.005">
+                     <label>About 4 March</label>
+                     <p>Sends Theo a drawing (<ref target="let324.xml">324</ref>).</p>
+                  </event>
+                  <event cert="low" when="1883-03-21" type="eventbook" xml:id="e1883.006">
+                     <label>About 21 March</label>
+                     <p>Re-reads <rs type="person" ref="bio.xml#vg_590">George Eliot</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_57">Felix Holt, the radical</ref>
+                        </hi> (<ref target="let332.xml">332</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventbook" xml:id="e1883.007" notBefore="1883-03-01"
+                     notAfter="1883-05-31">
+                     <label>Spring</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_590">Eliot</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_327">Middlemarch</ref>
+                        </hi> (<ref target="let316.xml">316</ref>). Re-reads <rs type="person"
+                           ref="bio.xml#vg_563">Carlyle</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_197">Sartor resartus</ref>
+                        </hi> (<ref target="let274.xml">274</ref>, <ref target="let325.xml"
+                           >325</ref>) and <rs type="person" ref="bio.xml#vg_666">Hugo</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_331">Notre-Dame de Paris</ref>
+                        </hi> and <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_310">Les misérables</ref>
+                        </hi> (<ref target="let318.xml">318</ref>, <ref target="let333.xml"
+                           >333</ref>).</p>
+                  </event>
+                  <event cert="low" when="1883-05-20" xml:id="e1883.008">
+                     <label>Shortly before 20 May</label>
+                     <p>Visit from <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> (<ref
+                           target="let343.xml">343</ref>).</p>
+                  </event>
+                  <event cert="low" when="1883-05-21" xml:id="e1883.009">
+                     <label>About 21 May</label>
+                     <p>Visits <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> at his
+                        studio in Utrecht (<ref target="let344.xml">344</ref>).</p>
+                  </event>
+                  <event notBefore="1883-05" notAfter="1883-07" xml:id="e1883.010">
+                     <label>May-July</label>
+                     <p>Paints with <rs type="person" ref="bio.xml#vg_1440">Herman van der
+                           Weele</rs> in the dunes, and works in <rs type="person"
+                           ref="bio.xml#vg_868">De Bock</rs>’s studio in Scheveningen (<ref
+                           target="let347.xml">347</ref>, <ref target="let360.xml">360</ref>).</p>
+                  </event>
+                  <event cert="low" when="1883-07-25" xml:id="e1883.011">
+                     <label>About 25 July</label>
+                     <p>Writes to tell Theo that all his paintings and drawings are henceforth
+                        Theo’s property (<ref target="let367.xml">367</ref>).</p>
+                  </event>
+                  <event when="1883-08" type="eventmuseum" xml:id="e1883.012">
+                     <label>August</label>
+                     <p>Visits the second exhibition of work from the Koninklijk Genootschap van
+                        Nederlandsche Aquarellisten (<ref target="let370.xml">370</ref>).</p>
+                  </event>
+                  <event when="1883-08-17" xml:id="e1883.013">
+                     <label>17 August</label>
+                     <p>Visit from Theo (<ref target="let373.xml">373</ref>).</p>
+                  </event>
+                  <event cert="low" when="1883-08-21" xml:id="e1883.014">
+                     <label>Shortly before 21 August</label>
+                     <p>Visit from <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> (<ref
+                           target="let378.xml">378</ref>).</p>
+                  </event>
+                  <event notBefore="1883-08-23" notAfter="1883-08-29" type="eventconsign"
+                     xml:id="e1883.015">
+                     <label>23-29 August</label>
+                     <p>Sends more than 20 drawings to <rs type="person" ref="bio.xml#vg_422">Uncle
+                           Cor</rs>, who takes them on commission (<ref target="let379.xml"
+                           >379</ref>, <ref target="let380.xml">380</ref>, <ref target="let384.xml"
+                           >384</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1883-09" notAfter="1883-09" xml:id="e1883.016">
+                     <label>Early September</label>
+                     <p>Decides to leave The Hague for the countryside, and ends his relationship
+                        with <rs type="person" ref="bio.xml#vg_463">Sien</rs> (<ref
+                           target="let382.xml">382</ref>, <ref target="let383.xml">383</ref>).</p>
+                  </event>
+                  <event when="1883-09-11" xml:id="e1883.017">
+                     <label>11 September</label>
+                     <p>Departs for Hoogeveen, Drenthe, where he stays in <rs type="person"
+                           ref="bio.xml#vg_452">Albertus Hartsuiker</rs>’s lodging-house, Grote
+                        Kerksteeg 51 (<ref target="let385.xml">385</ref>).</p>
+                  </event>
+                  <event when="1883-09-24" type="eventconsign" xml:id="e1883.018">
+                     <label>24 September</label>
+                     <p>Sends Theo 3 paintings (<ref target="let389.xml">389</ref>).</p>
+                  </event>
+                  <event when="1883-10" type="eventbook" xml:id="e1883.019">
+                     <label>October</label>
+                     <p>Re-reads <rs type="person" ref="bio.xml#vg_563">Carlyle</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_364">On heroes, hero-worship and the
+                              heroic in history</ref>
+                        </hi> (<ref target="let395.xml">395</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1883.020" notBefore="1883-10-02" notAfter="1883-12-04">
+                     <label>2 October-4 December</label>
+                     <p>Stays in Nieuw-Amsterdam/Veenoord in the lodging-house run by <rs
+                           type="person" ref="bio.xml#vg_195">Hendrik Scholte</rs>, E34 (<ref
+                           target="let392.xml">392</ref>, <ref target="let409.xml">409</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventconsign" xml:id="e1883.021" notBefore="1883-11-12"
+                     notAfter="1883-11-13">
+                     <label>12 or 13 November</label>
+                     <p>Sends Theo 6 paintings to be shown to the art dealer <rs type="person"
+                           ref="bio.xml#vg_821">E.J. van Wisselingh</rs> (<ref target="let406.xml"
+                           >406</ref>).</p>
+                  </event>
+                  <event when="1883-12-05" xml:id="e1883.022">
+                     <label>5 December</label>
+                     <p>Goes to live with his <rs type="person" ref="bio.xml#vg_526 bio.xml#vg_524"
+                           >parents</rs> once again. They are now living in Nuenen, where they had
+                        moved the previous year (<ref target="let409.xml">409</ref>).</p>
+                  </event>
+                  <event when="1883-12-07" type="eventconsign" xml:id="e1883.023">
+                     <label>7 December</label>
+                     <p>Sends Theo 2 drawings (FR b2248).</p>
+                  </event>
+                  <event cert="low" xml:id="e1883.024" notBefore="1883-12" notAfter="1883-12">
+                     <label>Mid-December</label>
+                     <p>The mangle room is turned into his studio (<ref target="let413.xml"
+                           >413</ref>).</p>
+                  </event>
+                  <event notBefore="1883-12-20" notAfter="1883-12-24" xml:id="e1883.025">
+                     <label>20-24 December</label>
+                     <p>Visits <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> in Utrecht.
+                        Travels on to The Hague to collect drawings and studies and to see <rs
+                           type="person" ref="bio.xml#vg_463">Sien</rs> (<ref target="let416.xml"
+                           >416</ref>, FR b2250).</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1884" xml:id="y1884">
+               <head xml:id="head.en.25">1884</head>
+               <listEvent xml:id="list.26">
+                  <event when="1884-01-15" xml:id="e1884.001">
+                     <label>15 January</label>
+                     <p>Proposes to Theo that he accept the works he sends him as his own property.
+                        In return, Vincent will henceforth consider his monthly allowance as ‘money
+                        I’ve earned’ (<ref target="let422.xml">422</ref>).</p>
+                  </event>
+                  <event when="1884-02-13" type="eventconsign" xml:id="e1884.002">
+                     <label>13 February</label>
+                     <p>Sends Theo 3 paintings and 9 watercolours (<ref target="let429.xml"
+                           >429</ref>).</p>
+                  </event>
+                  <event notBefore="1884-02" notAfter="1884-03" type="eventbook" xml:id="e1884.003">
+                     <label>February-March</label>
+                     <p>Transcribes poems by <rs type="person" ref="bio.xml#vg_570">François
+                           Coppée</rs> and <rs type="person" ref="bio.xml#vg_899">Jules Breton</rs>
+                        in letters to Theo and <rs type="person" ref="bio.xml#vg_1306">Van
+                           Rappard</rs> (<ref target="let430.xml">430</ref>, <ref
+                           target="let433.xml">433</ref>, <ref target="let435.xml">435</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1884-02" notAfter="1884-02" type="eventconsign"
+                     xml:id="e1884.004">
+                     <label>End of February</label>
+                     <p>Sends Theo a watercolour and 5 drawings (<ref target="let432.xml"
+                        >432</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1884-03" notAfter="1884-03" type="eventconsign"
+                     xml:id="e1884.005">
+                     <label>Early March</label>
+                     <p>Sends <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> several
+                        drawings (<ref target="let437.xml">437</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventconsign" xml:id="e1884.006" notBefore="1884-03"
+                     notAfter="1884-03">
+                     <label>Second week of March</label>
+                     <p>Sends Theo a drawing (<ref target="let434.xml">434</ref>).</p>
+                  </event>
+                  <event cert="low" when="1884-03-13" type="eventconsign" xml:id="e1884.007">
+                     <label>About 13 March</label>
+                     <p>Sends <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> 7 drawings
+                           (<ref target="let437.xml">437</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1884-03-21" notAfter="1884-03-28" type="eventconsign"
+                     xml:id="e1884.008">
+                     <label>About 21-28 March</label>
+                     <p>Sends <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> 3 drawings
+                           (<ref target="let441.xml">441</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1884-05" notAfter="1884-05" xml:id="e1884.009">
+                     <label>First half of May</label>
+                     <p>Rents studio space from the Catholic sacristan <rs type="person"
+                           ref="bio.xml#vg_667">Johannes Schafrat</rs> at Heieind 540 in Nuenen
+                           (<ref target="let446.xml">446</ref>).</p>
+                  </event>
+                  <event cert="low" when="1884-05-17" xml:id="e1884.010">
+                     <label>About 17 May</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> comes to stay in
+                        Nuenen for around ten days (<ref target="let446.xml">446</ref>, <ref
+                           target="let447.xml">447</ref>).</p>
+                  </event>
+                  <event cert="low" when="1884-05-28" type="eventconsign" xml:id="e1884.011">
+                     <label>About 28 May</label>
+                     <p>Sends Theo the drawings that <rs type="person" ref="bio.xml#vg_1306">Van
+                           Rappard</rs> has returned (<ref target="let447.xml">447</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventbook" xml:id="e1884.012" notBefore="1884-03"
+                     notAfter="1884-08">
+                     <label>Spring-Summer</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_546">Blanc</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_403">Les artistes de mon temps</ref>
+                        </hi> and <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_48">Grammaire des arts du dessin,
+                              architecture, sculpture, peinture</ref>
+                        </hi>, and <rs type="person" ref="bio.xml#vg_1019">Fromentin</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_404">Les maîtres d’autrefois</ref>
+                        </hi> (<ref target="let449.xml">449</ref>, <ref target="let454.xml"
+                           >454</ref>, <ref target="let450.xml">450</ref>).</p>
+                  </event>
+                  <event when="1884-06-01" xml:id="e1884.013">
+                     <label>1 June</label>
+                     <p>Theo spends Whitsun in Nuenen (<ref target="let449.xml">449</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1884.014" notBefore="1884-06" notAfter="1884-08">
+                     <label>Summer</label>
+                     <p>Has a relationship with a neighbour, <rs type="person" ref="bio.xml#vg_267"
+                           >Margot Begemann</rs>, who has taken over his <rs type="person"
+                           ref="bio.xml#vg_524">mother</rs>’s sewing class while she is recovering
+                        from a broken leg (<ref target="let469.xml">469</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1884-08" notAfter="1884-08" xml:id="e1884.015">
+                     <label>Early August</label>
+                     <p>Retired goldsmith <rs type="person" ref="bio.xml#vg_449">Antoon Hermans</rs>
+                        commissions a series of paintings from him (<ref target="let453.xml"
+                           >453</ref>).</p>
+                  </event>
+                  <event when="1884-08" xml:id="e1884.016">
+                     <label>August</label>
+                     <p>Gives painting lessons to <rs type="person" ref="bio.xml#vg_82">Dimmen
+                           Gestel</rs> (FR b3039).</p>
+                  </event>
+                  <event cert="low" notBefore="1884-08-15" notAfter="1884-08-20" xml:id="e1884.017">
+                     <label>About 15-20 August</label>
+                     <p>Theo is in Nuenen (<ref target="let453.xml">453</ref>, b2256).</p>
+                  </event>
+                  <event cert="low" xml:id="e1884.018" notBefore="1884-09" notAfter="1884-10">
+                     <label>Mid-September-early October</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_267">Margot</rs> tries to commit suicide
+                        and is taken to a doctor in Utrecht. Vincent visits her there and thinks of
+                        marrying her (<ref target="let456.xml">456</ref>, <ref target="let458.xml"
+                           >458</ref>, <ref target="let469.xml">469</ref>, FR b2257).</p>
+                  </event>
+                  <event cert="low" notBefore="1884-10" notAfter="1884-10" type="eventbook"
+                     xml:id="e1884.019">
+                     <label>Early October</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_836">Zola</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_275">Au bonheur des dames</ref>
+                        </hi> (<ref target="let464.xml">464</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1884.020" notBefore="1884-10-14" notAfter="1884-11-01">
+                     <label>About 14 October-1 November</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> comes to stay in
+                        Nuenen (FR b2259, b2260).</p>
+                  </event>
+                  <event cert="low" xml:id="e1884.021" notBefore="1884-11" notAfter="1884-11">
+                     <label>Mid-November</label>
+                     <p>Gives lessons in still-life painting to <rs type="person"
+                           ref="bio.xml#vg_449">Hermans</rs>, <rs type="person" ref="bio.xml#vg_475"
+                           >Anton Kerssemakers</rs>, a tanner, and <rs type="person"
+                           ref="bio.xml#vg_816">Willem van de Wakker</rs>, telegraph operator (<ref
+                           target="let469.xml">469</ref>, <ref target="let471.xml">471</ref>).</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1885" xml:id="y1885">
+               <head xml:id="head.en.26">1885</head>
+               <listEvent xml:id="list.27">
+                  <event when="1885-03-26" xml:id="e1885.001">
+                     <label>26 March</label>
+                     <p>The <rs type="person" ref="bio.xml#vg_526">Reverend Van Gogh</rs> dies (<ref
+                           target="let486.xml">486</ref>, <ref target="let487.xml">487</ref>, <ref
+                           target="let488.xml">488</ref>, FR b4536).</p>
+                  </event>
+                  <event cert="low" xml:id="e1885.002" notBefore="1885-03-28" notAfter="1885-04-01">
+                     <label>28 March-1 April</label>
+                     <p>Theo is in Nuenen for the funeral, which takes place on 30 March (FR b1811,
+                        bd16).</p>
+                  </event>
+                  <event cert="low" type="eventconsign" xml:id="e1885.003" notBefore="1885-03-28"
+                     notAfter="1885-04-01">
+                     <label>28 March-1 April</label>
+                     <p>He takes several of Vincent’s paintings back to Paris (<ref
+                           target="let489.xml">489</ref>).</p>
+                  </event>
+                  <event when="1885-04" type="eventbook" xml:id="e1885.004">
+                     <label>April</label>
+                     <p>Vincent has read <rs type="person" ref="bio.xml#vg_613">Gigoux</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_407">Causeries sur les artistes de mon
+                              temps</ref>
+                        </hi> (<ref target="let492.xml">492</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1885-04" notAfter="1885-04" type="eventconsign"
+                     xml:id="e1885.005">
+                     <label>Second half of April</label>
+                     <p>Sends impressions of his lithograph <hi rend="italics">
+                           <rs type="artwork" ref="artwork.xml#ill_2135">The potato eaters</rs>
+                        </hi> to Theo (<ref target="let494.xml">494</ref>, <ref target="let495.xml"
+                           >495</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1885-05" notAfter="1885-05" xml:id="e1885.006">
+                     <label>Early May</label>
+                     <p>Leaves the family home after an argument with his sister <rs type="person"
+                           ref="bio.xml#vg_412">Anna</rs> and goes to live in the studio he rents
+                        from <rs type="person" ref="bio.xml#vg_667">Schafrat</rs> (<ref
+                           target="let501.xml">501</ref>).</p>
+                  </event>
+                  <event when="1885-05-06" type="eventconsign" xml:id="e1885.007">
+                     <label>6 May</label>
+                     <p>Sends Theo his painting of <hi rend="italics">
+                           <rs type="artwork" ref="artwork.xml#ill_2510">The potato eaters</rs>
+                        </hi> and a dozen painted studies (<ref target="let500.xml">500</ref>, <ref
+                           target="let501.xml">501</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1885-05" notAfter="1885-05" type="eventbook"
+                     xml:id="e1885.008">
+                     <label>End of May</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_836">Zola</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_413">Germinal</ref>
+                        </hi> (<ref target="let505.xml">505</ref>).</p>
+                  </event>
+                  <event notBefore="1885-05" notAfter="1885-06" type="eventconsign"
+                     xml:id="e1885.009">
+                     <label>May-June</label>
+                     <p>Sends impressions of his lithograph <hi rend="italics">
+                           <rs type="artwork" ref="artwork.xml#ill_2135">The potato eaters</rs>
+                        </hi> to <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> and <rs
+                           type="person" ref="bio.xml#vg_821">Van Wisselingh</rs> (<ref
+                           target="let503.xml">503</ref>, <ref target="let509.xml">509</ref>).</p>
+                  </event>
+                  <event cert="low" when="1885-06-09" type="eventconsign" xml:id="e1885.010">
+                     <label>About 9 June</label>
+                     <p>Sends Theo 14 paintings and 2 watercolours (<ref target="let506.xml"
+                           >506</ref>, <ref target="let507.xml">507</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1885.011" notBefore="1885-07-29" notAfter="1885-08-07">
+                     <label>29 July-7 August</label>
+                     <p>Theo is in the Netherlands and visits the family in Nuenen (<ref
+                           target="let522.xml">522</ref>, FR b889). He meets <rs type="person"
+                           ref="bio.xml#vg_416">Jo Bonger</rs> in Amsterdam the day before he
+                        returns to Paris.</p>
+                  </event>
+                  <event cert="low" notBefore="1885-08" notAfter="1885-08" type="eventbook"
+                     xml:id="e1885.012">
+                     <label>Early August</label>
+                     <p>Vincent reads <rs type="person" ref="bio.xml#vg_742">Silvestre</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_415">Eugène Delacroix. Documents
+                              nouveaux</ref>
+                        </hi> and <rs type="person" ref="bio.xml#vg_894">Bracquemond</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_418">Du dessin et de la couleur</ref>
+                        </hi> (<ref target="let526.xml">526</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1885-08-21" notAfter="1885-08-26" type="eventconsign"
+                     xml:id="e1885.013">
+                     <label>About 21-26 August</label>
+                     <p>Sends 19 paintings to <rs type="person" ref="bio.xml#vg_491">Leurs</rs>, a
+                        supplier of artist’s materials in The Hague, to exhibit in his shop window
+                           (<ref target="let529.xml">529</ref>, <ref target="let530.xml"
+                        >530</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1885-08-21" notAfter="1885-08-26" type="eventconsign"
+                     xml:id="e1885.014">
+                     <label>About 21-26 August</label>
+                     <p>Sends Theo several drawings (<ref target="let530.xml">530</ref>).</p>
+                  </event>
+                  <event notBefore="1885-10" notAfter="1885-10" type="eventbook" xml:id="e1885.015">
+                     <label>October</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_617">Edmond the Goncourt</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_422">Chérie</ref>
+                        </hi> (<ref target="let534.xml">534</ref>).</p>
+                  </event>
+                  <event notBefore="1885-10-06" notAfter="1885-10-08" xml:id="e1885.016">
+                     <label>6-8 October</label>
+                     <p>Vincent and <rs type="person" ref="bio.xml#vg_475">Kerssemakers</rs> go to
+                        Amsterdam for three days.</p>
+                  </event>
+                  <event notBefore="1885-10-06" notAfter="1885-10-08" type="eventmuseum"
+                     xml:id="e1885.017">
+                     <label>6-8 October</label>
+                     <p>They visit the newly opened Rijksmuseum and the Fodor Collection (<ref
+                           target="let534.xml">534</ref>).</p>
+                  </event>
+                  <event cert="low" when="1885-10-10" type="eventconsign" xml:id="e1885.018">
+                     <label>About 10 October</label>
+                     <p>Sends Theo at least 9 paintings (<ref target="let534.xml">534</ref>).</p>
+                  </event>
+                  <event when="1885-11" xml:id="e1885.019">
+                     <label>November</label>
+                     <p>Reads the <rs type="person" ref="bio.xml#vg_1779">Brothers Goncourt</rs>’s
+                           <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_426">L’art du dix-huitième siècle</ref>
+                        </hi> (<ref target="let539.xml">539</ref>).</p>
+                  </event>
+                  <event when="1885-11-24" xml:id="e1885.020">
+                     <label>24 November</label>
+                     <p>Moves to Antwerp, where he rents a room at Lange Beeldekensstraat 194 (<ref
+                           target="let543.xml">543</ref>, <ref target="let544.xml">544</ref>).</p>
+                  </event>
+                  <event when="1885-11-24" type="eventconsign" xml:id="e1885.021">
+                     <label>24 November</label>
+                     <p>Takes 3 paintings, a few small studies and drawings to Antwerp (<ref
+                           target="let542.xml">542</ref>, <ref target="let545.xml">545</ref>). At
+                        least 100 paintings and a mass of drawings are left behind in Nuenen.</p>
+                  </event>
+                  <event cert="low" when="1885-11-25" type="eventmuseum" xml:id="e1885.022">
+                     <label>About 25 November</label>
+                     <p>Sees the mural paintings by <rs type="person" ref="bio.xml#vg_1176"
+                           >Leys</rs> in the dining room of the artist’s house, and visits the Musée
+                        Ancien and the Musée Moderne (<ref target="let544.xml">544</ref>).</p>
+                  </event>
+                  <event when="1885-12" type="eventmuseum" xml:id="e1885.023">
+                     <label>December</label>
+                     <p>Regularly visits the Musée Ancien. Sees two collections of modern art: one
+                        of paintings bought by the organizers of the Antwerp World Exhibition to be
+                        sold in a lottery at the end of the show, and another of works for general
+                        sale (<ref target="let547.xml">547</ref>).</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1886" xml:id="y1886">
+               <head xml:id="head.en.27">1886</head>
+               <listEvent xml:id="list.28">
+                  <event cert="low" when="1886-01-02" type="eventmuseum" xml:id="e1886.001">
+                     <label>About 2 January</label>
+                     <p>Views the recent acquisitions of the Musée Moderne (<ref target="let551.xml"
+                           >551</ref>).</p>
+                  </event>
+                  <event when="1886-01-10" type="eventmuseum" xml:id="e1886.002">
+                     <label>10 January</label>
+                     <p>Visits the Cathedral to see the paintings by <rs type="person"
+                           ref="bio.xml#vg_1336">Rubens</rs> (<ref target="let552.xml"
+                        >552</ref>).</p>
+                  </event>
+                  <event when="1886-01-18" xml:id="e1886.003">
+                     <label>18 January</label>
+                     <p>Enrols in the Koninklijke Academie voor Beeldende Kunsten. Attends lessons
+                        in figure painting from <rs type="person" ref="bio.xml#vg_1420">Karel
+                           Verlat</rs> by day, and in drawing after plaster casts from <rs
+                           type="person" ref="bio.xml#vg_1419">François Vinck</rs> in the evenings
+                           (<ref target="let553.xml">553</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1886-01" notAfter="1886-01" xml:id="e1886.004">
+                     <label>End of January</label>
+                     <p>Joins two drawing clubs in order to draw from the model in the evenings. At
+                        the end of the painting course he joins the daytime drawing class given by
+                           <rs type="person" ref="bio.xml#vg_1351">Eugène Siberdt</rs> (<ref
+                           target="let555.xml">555</ref>, <ref target="let557.xml">557</ref>).</p>
+                  </event>
+                  <event cert="low" when="1886-02-28" xml:id="e1886.005">
+                     <label>About 28 February</label>
+                     <p>Arrives in Paris and moves in with Theo, 25 rue Laval in Montmartre (<ref
+                           target="let567.xml">567</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1886.006" notBefore="1886-03" notAfter="1886-06">
+                     <label>Early March-early June</label>
+                     <p>Works at the studio of <rs type="person" ref="bio.xml#vg_944">Fernand
+                           Cormon</rs> at 104 boulevard de Clichy, where he meets <rs type="person"
+                           ref="bio.xml#vg_1334">John Peter Russell</rs>, <rs type="person"
+                           ref="bio.xml#vg_831">Emile Bernard</rs>, <rs type="person"
+                           ref="bio.xml#vg_328">Louis Anquetin</rs> and <rs type="person"
+                           ref="bio.xml#vg_1392">Henri de Toulouse-Lautrec</rs>, among others (<ref
+                           target="let569.xml">569</ref>).</p>
+                  </event>
+                  <event when="1886-03-30" xml:id="e1886.007">
+                     <label>30 March</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_524">Mrs Van Gogh</rs> and <rs
+                           type="person" ref="bio.xml#vg_407">Willemien</rs> move to Breda, Nieuwe
+                        Ginnekenstraat 649bis.</p>
+                  </event>
+                  <event cert="low" type="eventmuseum" xml:id="e1886.008" notBefore="1886-05-01"
+                     notAfter="1886-06-30">
+                     <label>1 May-30 June</label>
+                     <p>Visits the Salon, and lists the names of 21 painters who exhibited there in
+                        his sketchbook of the period (Amsterdam, Van Gogh Museum).</p>
+                  </event>
+                  <event cert="low" type="eventmuseum" xml:id="e1886.009" notBefore="1886-05-15"
+                     notAfter="1886-06-15">
+                     <label>15 May-15 June</label>
+                     <p>Visits the eighth and last Impressionist exhibition (<ref
+                           target="let569.xml">569</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1886-06" notAfter="1886-06" xml:id="e1886.010">
+                     <label>Early June</label>
+                     <p>Vincent and Theo move to 54 rue Lepic in Montmartre (<ref
+                           target="let569.xml">569</ref>, FR b727).</p>
+                  </event>
+                  <event when="1886-06-05" type="eventmuseum" xml:id="e1886.011">
+                     <label>5 June</label>
+                     <p>Vincent and Theo visit the exhibition of works for sale, the Saulnier
+                        Collection in the Hôtel Drouot (<ref target="let668.xml">668</ref>, <ref
+                           target="let676.xml">676</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventmuseum" xml:id="e1886.012" notBefore="1886-06-15"
+                     notAfter="1886-07-15">
+                     <label>15 June-15 July</label>
+                     <p>Vincent probably visits the ‘V<hi rend="super">e </hi>Exposition
+                        internationale de peinture et sculpture’ at the Georges Petit gallery (<ref
+                           target="let569.xml">569</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventbook" xml:id="e1886.013" notBefore="1886-08"
+                     notAfter="1886-08">
+                     <label>Mid-August</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_708">Maupassant</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_446">Bel-ami</ref>
+                        </hi> (<ref target="let568.xml">568</ref>).</p>
+                  </event>
+                  <event cert="low" when="1886-08-18" type="eventbook" xml:id="e1886.014">
+                     <label>About 18 August</label>
+                     <p>Cites from <rs type="person" ref="bio.xml#vg_844">Voltaire</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_445">Candide</ref>
+                        </hi>, which he had probably just finished reading (<ref target="let568.xml"
+                           >568</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1886.015" notBefore="1886-08" notAfter="1886-08-26">
+                     <label>Mid-August-26 August</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_282">Andries Bonger</rs> stays with
+                        Vincent while Theo is away in the Netherlands (<ref target="let568.xml"
+                           >568</ref>, FR b1844).</p>
+                  </event>
+                  <event cert="low" type="eventmuseum" xml:id="e1886.016" notBefore="1886-08-20"
+                     notAfter="1886-09-21">
+                     <label>20 August-21 September</label>
+                     <p>Probably visits the ‘II<hi rend="super">e</hi> Exposition de la Société des
+                        Artistes Indépendants’.</p>
+                  </event>
+                  <event notBefore="1886-09" notAfter="1886-10" xml:id="e1886.017">
+                     <label>September-October</label>
+                     <p>Exhibits works at the shop of the colourman <rs type="person"
+                           ref="bio.xml#vg_772">Julien ‘Père’ Tanguy</rs>, the galleries of the art
+                        dealers <rs type="person" ref="bio.xml#vg_503">Pierre Firmin Martin</rs> and
+                           <rs type="person" ref="bio.xml#vg_780">Georges Thomas</rs>, and of a
+                        fourth dealer, possibly <rs type="person" ref="bio.xml#vg_601">Alphonse
+                           Portier</rs> (<ref target="let569.xml">569</ref>, <ref
+                           target="let718.xml">718</ref>). Sells at least one painting to <rs
+                           type="person" ref="bio.xml#vg_772">Tanguy</rs> during his time in Paris
+                           (<ref target="let638.xml">638</ref>). Beginning of his friendship with
+                           <rs type="person" ref="bio.xml#vg_831">Emile Bernard</rs> after meeting
+                        him again in <rs type="person" ref="bio.xml#vg_772">Tanguy</rs>’s shop. Gets
+                        to know <rs type="person" ref="bio.xml#vg_328">Louis Anquetin</rs> through
+                           <rs type="person" ref="bio.xml#vg_831">Bernard</rs>. Also meets <rs
+                           type="person" ref="bio.xml#vg_297">Charles Angrand</rs> (<ref
+                           target="let570.xml">570</ref>).</p>
+                  </event>
+                  <event notBefore="1886-11" notAfter="1886-11" xml:id="e1886.018">
+                     <label>November</label>
+                     <p>Meets <rs type="person" ref="bio.xml#vg_1868">Archibald Standish
+                           Hartrick</rs> in <rs type="person" ref="bio.xml#vg_1334">Russell</rs>’s
+                        studio.</p>
+                  </event>
+                  <event cert="low" xml:id="e1886.019" notBefore="1886-09" notAfter="1887-02">
+                     <label>Autumn-Winter</label>
+                     <p>Is in regular touch with <rs type="person" ref="bio.xml#vg_1392"
+                           >Toulouse-Lautrec</rs> and attends the weekly meetings of artists in his
+                        studio.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1887" xml:id="y1887">
+               <head xml:id="head.en.28">1887</head>
+               <listEvent xml:id="list.29">
+                  <event when="1887-02" xml:id="e1887.001">
+                     <label>February</label>
+                     <p>Befriends the art dealer <rs type="person" ref="bio.xml#vg_623">Alexander
+                           Reid</rs>.</p>
+                  </event>
+                  <event cert="low" notBefore="1887-02" notAfter="1887-03" xml:id="e1887.002">
+                     <label>About February-March</label>
+                     <p>Organizes an exhibition of Japanese prints from his own collection at Le
+                        Tambourin, the restaurant managed by his girlfriend <rs type="person"
+                           ref="bio.xml#vg_749">Agostina Segatori</rs> (<ref target="let640.xml"
+                           >640</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1887-03" notAfter="1887-03" xml:id="e1887.003">
+                     <label>End of March</label>
+                     <p>The studies that he had left behind and his collection of magazine
+                        illustrations are moved from Nuenen to his <rs type="person"
+                           ref="bio.xml#vg_524">mother</rs>’s house in Breda (FR b909).</p>
+                  </event>
+                  <event cert="low" type="eventmuseum" xml:id="e1887.004" notBefore="1887-03-26"
+                     notAfter="1887-05-03">
+                     <label>26 March-3 May</label>
+                     <p>Probably visits the ‘III<hi rend="super">e</hi> Exposition de la Société des
+                        Artistes Indépendants’.</p>
+                  </event>
+                  <event cert="low" type="eventmuseum" xml:id="e1887.005" notBefore="1887-05-01"
+                     notAfter="1887-06-30">
+                     <label>1 May-30 June</label>
+                     <p>Probably visits the Salon.</p>
+                  </event>
+                  <event when="1887-05" xml:id="e1887.006">
+                     <label>May</label>
+                     <p>Is in touch with <rs type="person" ref="bio.xml#vg_1350">Paul Signac</rs> in
+                        Asnières.</p>
+                  </event>
+                  <event notBefore="1887-05" notAfter="1887-06" type="eventmuseum"
+                     xml:id="e1887.007">
+                     <label>May-June</label>
+                     <p>Vincent and Theo visit the ‘VI<hi rend="super">e</hi> Exposition
+                        internationale de peinture et sculpture’ at the Georges Petit gallery (<ref
+                           target="let798.xml">798</ref>). Visits the <rs type="person"
+                           ref="bio.xml#vg_1226">Millet</rs> retrospective at the Ecole Nationale
+                        des Beaux-Arts (<ref target="let822.xml">822</ref>).</p>
+                  </event>
+                  <event notBefore="1887-05" notAfter="1887-07" xml:id="e1887.008">
+                     <label>May-July</label>
+                     <p>Is in touch with <rs type="person" ref="bio.xml#vg_1268">Camille
+                           Pissarro</rs> and his son <rs type="person" ref="bio.xml#vg_1267"
+                           >Lucien</rs> (FR b886).</p>
+                  </event>
+                  <event when="1887-07" xml:id="e1887.009">
+                     <label>July</label>
+                     <p>Exhibits a recent painting in <rs type="person" ref="bio.xml#vg_772"
+                           >Tanguy</rs>’s shop window (<ref target="let572.xml">572</ref>). His
+                        relationship with <rs type="person" ref="bio.xml#vg_749">Agostina
+                           Segatori</rs> is over, and there is an argument about his paintings that
+                        hang in her restaurant (<ref target="let571.xml">571</ref>, <ref
+                           target="let572.xml">572</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1887.010" notBefore="1887-09" notAfter="1887-11">
+                     <label>Autumn</label>
+                     <p>Works with <rs type="person" ref="bio.xml#vg_831">Bernard</rs> at the
+                        latter’s studio in Asnières.</p>
+                  </event>
+                  <event cert="low" notBefore="1887-10" notAfter="1887-10" type="eventbook"
+                     xml:id="e1887.011">
+                     <label>End of October</label>
+                     <p>Lists contemporary French authors and books that he considers important: <rs
+                           type="person" ref="bio.xml#vg_836">Zola</rs> (<hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_408">La joie de vivre</ref>
+                        </hi>, <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_255">L’assommoir</ref>
+                        </hi>), <rs type="person" ref="bio.xml#vg_596">Flaubert</rs>, <rs
+                           type="person" ref="bio.xml#vg_708">Maupassant</rs> (<hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_446">Bel-ami</ref>
+                        </hi>), the <rs type="person" ref="bio.xml#vg_1779">Goncourts</rs> (<hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_449">Germinie Lacerteux</ref>
+                        </hi>, <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_450">La fille Elisa</ref>
+                        </hi>), <rs type="person" ref="bio.xml#vg_727">Richepin</rs>, <rs
+                           type="person" ref="bio.xml#vg_583">Daudet</rs> and <rs type="person"
+                           ref="bio.xml#vg_672">Huysmans</rs>. Has just read <rs type="person"
+                           ref="bio.xml#vg_708">Maupassant</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_458">Mont Oriol</ref>
+                        </hi> and <rs type="person" ref="bio.xml#vg_829">Tolstoy</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_457">A la recherche du bonheur</ref>
+                        </hi> (<ref target="let574.xml">574</ref>).</p>
+                  </event>
+                  <event notBefore="1887-11" notAfter="1887-12" xml:id="e1887.012">
+                     <label>November-December</label>
+                     <p>Organizes an exhibition at the Grand Bouillon-Restaurant du Chalet, 43
+                        avenue de Clichy, with work by <rs type="person" ref="bio.xml#vg_328"
+                           >Anquetin</rs>, <rs type="person" ref="bio.xml#vg_831">Bernard</rs>, <rs
+                           type="person" ref="bio.xml#vg_125">Arnold Koning</rs>, <rs type="person"
+                           ref="bio.xml#vg_1392">Toulouse-Lautrec</rs> and himself. He meets <rs
+                           type="person" ref="bio.xml#vg_1353">Georges Seurat</rs> and <rs
+                           type="person" ref="bio.xml#vg_1039">Paul Gauguin</rs> there. Makes
+                        regular visits to <rs type="person" ref="bio.xml#vg_1065">Armand
+                           Guillaumin</rs> in his studio (<ref target="let575.xml">575</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventmuseum" xml:id="e1887.013" notBefore="1887-11-20"
+                     notAfter="1887-12-20">
+                     <label>20 November-20 December</label>
+                     <p>Together with Theo visits the <rs type="person" ref="bio.xml#vg_1286">Puvis
+                           de Chavannes</rs> retrospective at the <rs type="person"
+                           ref="bio.xml#vg_359">Durand-Ruel</rs> gallery (<ref target="let829.xml"
+                           >829</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1887.014" notBefore="1887-12" notAfter="1888-05">
+                     <label>Winter-Spring 1888</label>
+                     <p>Exhibits a painting at the Théâtre Libre in Paris (<ref target="let592.xml"
+                           >592</ref>).</p>
+                  </event>
+                  <event when="1887-12" type="eventmuseum" xml:id="e1887.015">
+                     <label>December</label>
+                     <p>Probably visits the exhibition of work by <rs type="person"
+                           ref="bio.xml#vg_1039">Gauguin</rs>, <rs type="person"
+                           ref="bio.xml#vg_1065">Guillaumin</rs> and <rs type="person"
+                           ref="bio.xml#vg_1268">Camille Pissarro</rs> organized by Theo at the <rs
+                           type="person" ref="bio.xml#vg_797">Boussod, Valadon &amp; Cie</rs>
+                        gallery on the boulevard Montmartre, and probably also the exhibition of
+                        work by <rs type="person" ref="bio.xml#vg_328">Anquetin</rs>, <rs
+                           type="person" ref="bio.xml#vg_1268">Camille Pissarro</rs> and <rs
+                           type="person" ref="bio.xml#vg_1353">Seurat</rs> at the offices of <ref
+                           target="bibliolist.xml#journal_RevueIndependante">
+                           <hi rend="italics">La Revue Indépendante</hi>
+                        </ref>.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1888" xml:id="y1888">
+               <head xml:id="head.en.29">1888</head>
+               <listEvent xml:id="list.30">
+                  <event when="1888-01" type="eventmuseum" xml:id="e1888.001">
+                     <label>January</label>
+                     <p>Probably visits the exhibition of pastels by <rs type="person"
+                           ref="bio.xml#vg_981">Edgar Degas</rs> and paintings by <rs type="person"
+                           ref="bio.xml#vg_1039">Gauguin</rs> organized by Theo at <rs type="person"
+                           ref="bio.xml#vg_797">Boussod, Valadon &amp; Cie</rs>.</p>
+                  </event>
+                  <event notBefore="1888-01" notAfter="1888-02" type="eventmuseum"
+                     xml:id="e1888.002">
+                     <label>January-February</label>
+                     <p>Probably visits the exhibition of work by <rs type="person"
+                           ref="bio.xml#vg_297">Angrand</rs>, <rs type="person"
+                           ref="bio.xml#vg_1353">Seurat</rs> and <rs type="person"
+                           ref="bio.xml#vg_1350">Signac</rs> at the offices of <ref
+                           target="bibliolist.xml#journal_RevueIndependante">
+                           <hi rend="italics">La Revue Indépendante</hi>
+                        </ref>.</p>
+                  </event>
+                  <event when="1888-02-19" xml:id="e1888.003">
+                     <label>19 February</label>
+                     <p>Together with Theo visits <rs type="person" ref="bio.xml#vg_1353"
+                           >Seurat</rs>’s studio to see his most recent work; a few hours later he
+                        leaves for Arles (<ref target="let695.xml">695</ref>).</p>
+                  </event>
+                  <event when="1888-02-20" xml:id="e1888.004">
+                     <label>20 February</label>
+                     <p>On arriving in Arles he takes a room in the hotel and restaurant Carrel, at
+                        30 rue Amédée-Pichot (formerly rue de la Cavalerie), run by <rs
+                           type="person" ref="bio.xml#vg_42">Albert Carrel</rs> and his wife <rs
+                           type="person" ref="bio.xml#vg_43">Catherine</rs> (<ref
+                           target="let577.xml">577</ref>).</p>
+                  </event>
+                  <event when="1888-02-20" type="eventmuseum" xml:id="e1888.005">
+                     <label>20 February</label>
+                     <p>In Arles visits the Musée Réattu and the antiquities museum (<ref
+                           target="let578.xml">578</ref>).</p>
+                  </event>
+                  <event when="1888-02-20" type="eventbook" xml:id="e1888.006">
+                     <label>20 February</label>
+                     <p>Has read <rs type="person" ref="bio.xml#vg_583">Daudet</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_459">Aventures prodigieuses de Tartarin
+                              de Tarascon</ref>
+                        </hi> and soon begins <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_460">Tartarin sur les Alpes</ref>
+                        </hi> (<ref target="let578.xml">578</ref>, <ref target="let583.xml"
+                           >583</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1888.007" notAfter="1888-03-10">
+                     <label>Before 10 March</label>
+                     <p>Meets the Danish painter <rs type="person" ref="bio.xml#vg_1233">Christian
+                           Mourier-Petersen</rs> (<ref target="let584.xml">584</ref>).</p>
+                  </event>
+                  <event cert="low" when="1888-03-21" type="eventbook" xml:id="e1888.008">
+                     <label>About 21 March</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_708">Maupassant</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_463">Pierre et Jean</ref>
+                        </hi> (<ref target="let588.xml">588</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1888.009" notBefore="1888-03-22" notAfter="1888-05-03">
+                     <label>22 March-about 3 May</label>
+                     <p>Represented with three paintings at the ‘IV<hi rend="super">e</hi>
+                        Exposition de la Société des Artistes Indépendants’ in Paris (<ref
+                           target="let582.xml">582</ref>, <ref target="let584.xml">584</ref>).</p>
+                  </event>
+                  <event when="1888-04-15" xml:id="e1888.010">
+                     <label>15 April</label>
+                     <p>Meets the American artist <rs type="person" ref="bio.xml#vg_1189">Dodge
+                           MacKnight</rs>, who is staying in Fontvieille near Arles (<ref
+                           target="let598.xml">598</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventconsign" xml:id="e1888.011" notBefore="1888-04"
+                     notAfter="1888-04">
+                     <label>Mid-April</label>
+                     <p>Sends 2 drawings to Theo (<ref target="let600.xml">600</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1888.012" notBefore="1888-04-22" notAfter="1888-05-12">
+                     <label>22 April-12 May</label>
+                     <p>Theo is on a working trip to Brussels (<ref target="let600.xml"
+                        >600</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1888-04" notAfter="1888-04" xml:id="e1888.013">
+                     <label>End of April</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_524">Mrs Van Gogh</rs> and <rs
+                           type="person" ref="bio.xml#vg_407">Willemien</rs> move to Nieuwe Haagdijk
+                        in Breda. The works that Vincent had left behind in Nuenen are put in
+                        storage with a carpenter in Breda.</p>
+                  </event>
+                  <event when="1888-05-01" xml:id="e1888.014">
+                     <label>1 May</label>
+                     <p>Rents the east wing of the ‘Yellow House’ (2 place Lamartine), and sets up
+                        his studio there (<ref target="let602.xml">602</ref>).</p>
+                  </event>
+                  <event when="1888-05-01" type="eventconsign" xml:id="e1888.015">
+                     <label>1 May</label>
+                     <p>Sends around 12 drawings to Theo (<ref target="let602.xml">602</ref>).</p>
+                  </event>
+                  <event when="1888-05-03" xml:id="e1888.016">
+                     <label>3 May</label>
+                     <p>Visits <rs type="person" ref="bio.xml#vg_1189">MacKnight</rs> in Fontvieille
+                           (<ref target="let603.xml">603</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1888-05" notAfter="1888-05" type="eventconsign"
+                     xml:id="e1888.017">
+                     <label>First week of May</label>
+                     <p>Sends 2 drawings to Theo (<ref target="let594.xml">594</ref>).</p>
+                  </event>
+                  <event when="1888-05-07" xml:id="e1888.018">
+                     <label>7 May</label>
+                     <p>Takes a room in the Café de la Gare run by <rs type="person"
+                           ref="bio.xml#vg_382">Joseph</rs> and <rs type="person"
+                           ref="bio.xml#vg_383">Marie Ginoux</rs>, 30 place Lamartine (<ref
+                           target="let606.xml">606</ref>).</p>
+                  </event>
+                  <event when="1888-05-07" type="eventconsign" xml:id="e1888.019">
+                     <label>7 May</label>
+                     <p>Sends 7 drawings to Theo (<ref target="let605.xml">605</ref>).</p>
+                  </event>
+                  <event when="1888-05-10" type="eventconsign" xml:id="e1888.020">
+                     <label>10 May</label>
+                     <p>Sends at least 26 paintings to Theo (<ref target="let606.xml">606</ref>,
+                           <ref target="let607.xml">607</ref>).</p>
+                  </event>
+                  <event when="1888-05-26" type="eventconsign" xml:id="e1888.021">
+                     <label>26 May</label>
+                     <p>Sends several drawings to Theo (<ref target="let613.xml">613</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventconsign" xml:id="e1888.022" notBefore="1888-05-29"
+                     notAfter="1888-05-30">
+                     <label>29 or 30 May</label>
+                     <p>Sends a drawing to Theo (<ref target="let617.xml">617</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1888.023" notBefore="1888-05-30" notAfter="1888-06-05">
+                     <label>30 or 31 May-4 or 5 June</label>
+                     <p>Visits Les Saintes-Maries-de-la-Mer (<ref target="let617.xml"
+                        >617</ref>).</p>
+                  </event>
+                  <event cert="low" when="1888-06-05" type="eventconsign" xml:id="e1888.024">
+                     <label>About 5 June</label>
+                     <p>Sends several drawings to Theo (<ref target="let620.xml">620</ref>).</p>
+                  </event>
+                  <event cert="low" when="1888-06-15" xml:id="e1888.025">
+                     <label>About 15 June</label>
+                     <p>Meets the Belgian painter <rs type="person" ref="bio.xml#vg_869">Eugène
+                           Boch</rs> through <rs type="person" ref="bio.xml#vg_1189">MacKnight</rs>
+                           (<ref target="let625.xml">625</ref>). Gives drawing lessons to <rs
+                           type="person" ref="bio.xml#vg_515">Paul Eugène Milliet</rs>, a lieutenant
+                        in the Zouaves (<ref target="let628.xml">628</ref>).</p>
+                  </event>
+                  <event cert="low" when="1888-06-15" type="eventconsign" xml:id="e1888.026">
+                     <label>About 15 June</label>
+                     <p>Sends 3 drawings to Theo (<ref target="let625.xml">625</ref>).</p>
+                  </event>
+                  <event notBefore="1888-06-15" notAfter="1888-06-19" type="eventconsign"
+                     xml:id="e1888.027">
+                     <label>15-19 June</label>
+                     <p>Sends a drawing to <rs type="person" ref="bio.xml#vg_407">Willemien</rs>
+                           (<ref target="let626.xml">626</ref>).</p>
+                  </event>
+                  <event cert="low" when="1888-06-19" type="eventbook" xml:id="e1888.028">
+                     <label>About 19 June</label>
+                     <p>Has read <rs type="person" ref="bio.xml#vg_704">Loti</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_481">Madame Chrysanthème</ref>
+                        </hi> (<ref target="let628.xml">628</ref>).</p>
+                  </event>
+                  <event when="1888-06-23" type="eventconsign" xml:id="e1888.029">
+                     <label>23 June</label>
+                     <p>Sends a drawing to Theo (<ref target="let630.xml">630</ref>).</p>
+                  </event>
+                  <event when="1888-07" type="eventbook" xml:id="e1888.030">
+                     <label>July</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_519">Balzac</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_488">César Birotteau</ref>
+                        </hi>. Decides to re-read all of <rs type="person" ref="bio.xml#vg_519"
+                           >Balzac</rs>’s novels (<ref target="let636.xml">636</ref>, <ref
+                           target="let637.xml">637</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1888.031" notBefore="1888-07-08" notAfter="1888-07-09">
+                     <label>8 or 9 July</label>
+                     <p>Is in Fontvieille (<ref target="let638.xml">638</ref>).</p>
+                  </event>
+                  <event cert="low" when="1888-07-13" type="eventconsign" xml:id="e1888.032">
+                     <label>About 13 July</label>
+                     <p>Sends 5 drawings to Theo (<ref target="let639.xml">639</ref>).</p>
+                  </event>
+                  <event notBefore="1888-07-15" notAfter="1888-07-20" type="eventconsign"
+                     xml:id="e1888.033">
+                     <label>15-20 July</label>
+                     <p>Sends 15 drawings to <rs type="person" ref="bio.xml#vg_831">Bernard</rs>,
+                        and receives drawings in exchange (<ref target="let641.xml">641</ref>, <ref
+                           target="let643.xml">643</ref>, <ref target="let650.xml">650</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1888-08" notAfter="1888-08" type="eventconsign"
+                     xml:id="e1888.034">
+                     <label>Early August</label>
+                     <p>Sends 12 drawings to <rs type="person" ref="bio.xml#vg_1334">Russell</rs>
+                           (<ref target="let654.xml">654</ref>).</p>
+                  </event>
+                  <event when="1888-08-08" type="eventconsign" xml:id="e1888.035">
+                     <label>8 August</label>
+                     <p>Sends several drawings to Theo (<ref target="let657.xml">657</ref>).</p>
+                  </event>
+                  <event when="1888-08-17" type="eventconsign" xml:id="e1888.036">
+                     <label>17 August</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_515">Milliet</rs> brings Theo 36 paintings
+                        and a drawing by Vincent (<ref target="let660.xml">660</ref>, <ref
+                           target="let662.xml">662</ref>).</p>
+                  </event>
+                  <event when="1888-09-09" type="eventconsign" xml:id="e1888.037">
+                     <label>9 September</label>
+                     <p>Sends 2 drawings to Theo (<ref target="let677.xml">677</ref>).</p>
+                  </event>
+                  <event when="1888-09-17" xml:id="e1888.038">
+                     <label>17 September</label>
+                     <p>Moves into the Yellow House (<ref target="let682.xml">682</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1888-10" notAfter="1888-10" xml:id="e1888.039">
+                     <label>Early October</label>
+                     <p>Theo sells a study to the Paris art dealer <rs type="person"
+                           ref="bio.xml#vg_254">Bague</rs> (<ref target="let699.xml">699</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1888-10" notAfter="1888-10" type="eventconsign"
+                     xml:id="e1888.040">
+                     <label>Early October</label>
+                     <p>Vincent sends 2 paintings to <rs type="person" ref="bio.xml#vg_831"
+                           >Bernard</rs> and <rs type="person" ref="bio.xml#vg_1049">Gauguin</rs>,
+                        who are in Pont-Aven, and adds another 5 for <rs type="person"
+                           ref="bio.xml#vg_831">Bernard</rs>, <rs type="person"
+                           ref="bio.xml#vg_1148">Charles Laval</rs>, <rs type="person"
+                           ref="bio.xml#vg_1237">Hanri Moret</rs> and <rs type="person"
+                           ref="bio.xml#vg_936">Ernest de Chamaillard</rs> (<ref target="let680.xml"
+                           >680</ref>, <ref target="let698.xml">698</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1888-10" notAfter="1888-10" type="eventconsign"
+                     xml:id="e1888.041">
+                     <label>Early October</label>
+                     <p>Sends a drawing to Theo (<ref target="let700.xml">700</ref>).</p>
+                  </event>
+                  <event when="1888-10-23" xml:id="e1888.042">
+                     <label>23 October</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_1049">Gauguin</rs> arrives in Arles and
+                        moves into the Yellow House (<ref target="let712.xml">712</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1888-10" notAfter="1888-10" type="eventbook"
+                     xml:id="e1888.043">
+                     <label>End of October</label>
+                     <p>Reads <rs type="person" ref="bio.xml#vg_836">Zola</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_279">Le rêve</ref>
+                        </hi> (<ref target="let716.xml">716</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1888.044" notBefore="1888-12-16" notAfter="1888-12-17">
+                     <label>16 or 17 December</label>
+                     <p>Together with <rs type="person" ref="bio.xml#vg_1049">Gauguin</rs> visits
+                        the Musée Fabre in Montpellier (<ref target="let726.xml">726</ref>).</p>
+                  </event>
+                  <event when="1888-12-23" xml:id="e1888.045">
+                     <label>23 December</label>
+                     <p>Suffers his first mental breakdown. Cuts off his ear and is admitted to
+                        hospital the next day (<ref target="let728.xml">728</ref>). His doctor is
+                           <rs type="person" ref="bio.xml#vg_637">Félix Rey</rs>.</p>
+                  </event>
+                  <event when="1888-12-24" xml:id="e1888.046">
+                     <label>24 December</label>
+                     <p>Theo travels to Arles, visits Vincent in the hospital, and returns to Paris
+                        the next day with <rs type="person" ref="bio.xml#vg_1049">Gauguin</rs>.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1889" xml:id="y1889">
+               <head xml:id="head.en.30">1889</head>
+               <listEvent xml:id="list.31">
+                  <event notBefore="1889-01-05" notAfter="1889-01-13" xml:id="e1889.001">
+                     <label>5-13 January</label>
+                     <p>Theo is in the Netherlands. His engagement to <rs type="person"
+                           ref="bio.xml#vg_416">Jo Bonger</rs> takes place on 9 January (FR b2023,
+                        b4250).</p>
+                  </event>
+                  <event when="1889-01-07" xml:id="e1889.002">
+                     <label>7 January</label>
+                     <p>Vincent leaves the hospital (<ref target="let732.xml">732</ref>).</p>
+                  </event>
+                  <event cert="low" when="1889-02-04" xml:id="e1889.003">
+                     <label>About 4 February</label>
+                     <p>Suffers his second mental breakdown.</p>
+                  </event>
+                  <event notBefore="1889-02-07" notAfter="1889-02-18" xml:id="e1889.004">
+                     <label>7-18 February</label>
+                     <p>Returns to hospital (<ref target="let747.xml">747</ref>).</p>
+                  </event>
+                  <event when="1889-02-26" xml:id="e1889.005">
+                     <label>26 February</label>
+                     <p>Committed to the hospital, although a petition by his neighbours sanctioned
+                        by the mayor advised that he should be taken to an asylum (<ref
+                           target="let750.xml">750</ref>, FR b1047).</p>
+                  </event>
+                  <event notBefore="1889-03-23" notAfter="1889-03-24" xml:id="e1889.006">
+                     <label>23-24 March</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_1350">Signac</rs> visits him in Arles
+                           (<ref target="let752.xml">752</ref>, FR b640).</p>
+                  </event>
+                  <event cert="low" type="eventbook" xml:id="e1889.007" notBefore="1889-03"
+                     notAfter="1889-05-08">
+                     <label>End of March-8 May</label>
+                     <p>Remains in the hospital, but is allowed out with an escort in the daytime
+                           (<ref target="let753.xml">753</ref>). Reads <rs type="person"
+                           ref="bio.xml#vg_580">Dickens</rs>’s <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_119">Christmas books</ref>
+                        </hi>, and re-reads <rs type="person" ref="bio.xml#vg_1465">Beecher
+                           Stowe</rs>’s <hi rend="italics">
+                           <rs type="person" ref="bio.xml#vg_192">Uncle Tom’s cabin</rs>
+                        </hi> (<ref target="let753.xml">753</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1889.008" notBefore="1889-03-30" notAfter="1889-04-19">
+                     <label>30 March-19 April</label>
+                     <p>Theo is in the Netherlands for his marriage to <rs type="person"
+                           ref="bio.xml#vg_416">Jo</rs> on 18 April in Amsterdam (<ref
+                           target="let759.xml">759</ref>). In Paris they move to 8 cité Pigalle.</p>
+                  </event>
+                  <event cert="low" notBefore="1889-05" notAfter="1889-05" type="eventconsign"
+                     xml:id="e1889.009">
+                     <label>Early May</label>
+                     <p>Vincent sends at least 30 paintings and a drawing to Theo (<ref
+                           target="let767.xml">767</ref>).</p>
+                  </event>
+                  <event when="1889-05-08" xml:id="e1889.010">
+                     <label>8 May</label>
+                     <p>Has himself admitted to the Saint-Paul-de-Mausole asylum in Saint-Rémy (<ref
+                           target="let769.xml">769</ref>). His doctor is <rs type="person"
+                           ref="bio.xml#vg_568">Théophile Peyron</rs>.</p>
+                  </event>
+                  <event cert="low" when="1889-06-18" type="eventconsign" xml:id="e1889.011">
+                     <label>About 18 June</label>
+                     <p>Sends 6 drawings to Theo (<ref target="let782.xml">782</ref>, <ref
+                           target="let790.xml">790</ref>).</p>
+                  </event>
+                  <event notBefore="1889-06" notAfter="1889-07" type="eventbook" xml:id="e1889.012">
+                     <label>June-July</label>
+                     <p>Re-reads <rs type="person" ref="bio.xml#vg_844">Voltaire</rs>’s <hi
+                           rend="italics">
+                           <ref target="bibliolist.xml#_lit_445">Zadig ou la destinée</ref>
+                        </hi> and reads <rs type="person" ref="bio.xml#vg_735">Shakespeare</rs>’s
+                        history plays and <hi rend="italics">
+                           <ref target="bibliolist.xml#_lit_89">Measure for measure</ref>
+                        </hi> (<ref target="let783.xml">783</ref>, <ref target="let785.xml"
+                           >785</ref>, <ref target="let787.xml">787</ref>).</p>
+                  </event>
+                  <event when="1889-07-02" type="eventconsign" xml:id="e1889.013">
+                     <label>2 July</label>
+                     <p>Sends 11 drawings to Theo (<ref target="let784.xml">784</ref>).</p>
+                  </event>
+                  <event when="1889-07-07" xml:id="e1889.014">
+                     <label>7 July</label>
+                     <p>Travels to Arles with an escort to collect paintings (<ref
+                           target="let787.xml">787</ref>, <ref target="let789.xml">789</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventconsign" xml:id="e1889.015" notBefore="1889-07-15"
+                     notAfter="1889-07-16">
+                     <label>15 or 16 July</label>
+                     <p>Sends 11 paintings to Theo (<ref target="let789.xml">789</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1889.016" notBefore="1889-07-16" notAfter="1889-08">
+                     <label>16 or 17 July-end of August</label>
+                     <p>Suffers a mental breakdown (<ref target="let793.xml">793</ref>, <ref
+                           target="let798.xml">798</ref>).</p>
+                  </event>
+                  <event notBefore="1889-09" notAfter="1889-10" xml:id="e1889.017">
+                     <label>September-October</label>
+                     <p>Represented with two paintings at the ‘V<hi rend="super">e</hi> Exposition
+                        de la Société des Artistes Indépendants’.</p>
+                  </event>
+                  <event cert="low" when="1889-09-20" type="eventconsign" xml:id="e1889.018">
+                     <label>About 20 September</label>
+                     <p>Sends 8 paintings to Theo (<ref target="let805.xml">805</ref>).</p>
+                  </event>
+                  <event when="1889-09-28" type="eventconsign" xml:id="e1889.019">
+                     <label>28 September</label>
+                     <p>Sends 11 paintings to Theo (<ref target="let806.xml">806</ref>).</p>
+                  </event>
+                  <event when="1889-11-02" xml:id="e1889.020">
+                     <label>2 November</label>
+                     <p>
+                        <rs type="person" ref="bio.xml#vg_524">Mrs Van Gogh</rs> and <rs
+                           type="person" ref="bio.xml#vg_407">Willemien</rs> move to Leiden,
+                        Herengracht 100.</p>
+                  </event>
+                  <event cert="low" xml:id="e1889.021" notBefore="1889-11" notAfter="1889-11">
+                     <label>Mid-November</label>
+                     <p>Visits Arles (<ref target="let820.xml">820</ref>).</p>
+                  </event>
+                  <event when="1889-12-06" type="eventconsign" xml:id="e1889.022">
+                     <label>6 December</label>
+                     <p>Sends Theo 7 paintings for his <rs type="person" ref="bio.xml#vg_524"
+                           >mother</rs> and <rs type="person" ref="bio.xml#vg_407">Willemien</rs>,
+                        as well several other paintings (<ref target="let824.xml">824</ref>).</p>
+                  </event>
+                  <event cert="low" when="1889-12-18" type="eventconsign" xml:id="e1889.023">
+                     <label>About 18 December</label>
+                     <p>Sends 3 paintings and 2 drawings to Theo (<ref target="let829.xml"
+                        >829</ref>).</p>
+                  </event>
+                  <event cert="low" notBefore="1889-12-24" notAfter="1889-12-30" xml:id="e1889.024">
+                     <label>About 24-30 December</label>
+                     <p>Suffers a mental breakdown (<ref target="let833.xml">833</ref>, <ref
+                           target="let836.xml">836</ref>). Tries to poison himself by eating
+                        paint.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1890" xml:id="y1890">
+               <head xml:id="head.en.31">1890</head>
+               <listEvent xml:id="list.32">
+                  <event when="1890-01-03" type="eventconsign" xml:id="e1890.001">
+                     <label>3 January</label>
+                     <p>Sends 11 paintings and at least 1 drawing to Theo (<ref target="let834.xml"
+                           >834</ref>).</p>
+                  </event>
+                  <event cert="low" type="eventconsign" xml:id="e1890.002" notBefore="1890-01"
+                     notAfter="1890-01">
+                     <label>Mid-January</label>
+                     <p>Sends 2 drawings to <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>
+                           (<ref target="let840.xml">840</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1890.003" notBefore="1890-01-18" notAfter="1890-01-19">
+                     <label>18 or 19 January</label>
+                     <p>Visits Arles (<ref target="let841.xml">841</ref>).</p>
+                  </event>
+                  <event cert="low" xml:id="e1890.004" notBefore="1890-01-20" notAfter="1890-01-31">
+                     <label>20 or 21 January-31 January</label>
+                     <p>Suffers a mental breakdown (<ref target="let846.xml">846</ref>, FR
+                        b1061).</p>
+                  </event>
+                  <event cert="low" xml:id="e1890.005" notBefore="1890-01-28" notAfter="1890-02-23">
+                     <label>28 January-23 February</label>
+                     <p>Represented with 6 paintings at the ‘VII<hi rend="super">e</hi> Exposition
+                        des Vingt’ in Brussels (<ref target="let820.xml">820</ref>). The Belgian
+                        artist <rs type="person" ref="bio.xml#vg_870">Anna Boch</rs> buys his
+                        painting <hi rend="italics">
+                           <rs type="artwork" ref="artwork.xml#ill_2745">The red vineyard</rs>
+                        </hi> (<ref target="let855.xml">855</ref>).</p>
+                  </event>
+                  <event when="1890-01-31" xml:id="e1890.006">
+                     <label>31 January</label>
+                     <p>Birth of <rs type="person" ref="bio.xml#vg_418">Vincent Willem</rs>, the son
+                        of Theo and <rs type="person" ref="bio.xml#vg_416">Jo</rs>.</p>
+                  </event>
+                  <event cert="low" xml:id="e1890.007" notBefore="1890-02-22" notAfter="1890-03-17">
+                     <label>22 February-about 17 March</label>
+                     <p>Suffers a mental breakdown (<ref target="let857.xml">857</ref>, FR
+                        b1062).</p>
+                  </event>
+                  <event cert="low" xml:id="e1890.008" notBefore="1890-03-20" notAfter="1890-04-27">
+                     <label>20 March-27 April</label>
+                     <p>Represented with 10 paintings at the ‘VI<hi rend="super">e</hi> Exposition
+                        de la Société des Artistes Indépendants’ in Paris (<ref target="let854.xml"
+                           >854</ref>).</p>
+                  </event>
+                  <event when="1890-04-29" type="eventconsign" xml:id="e1890.009">
+                     <label>29 April</label>
+                     <p>Sends at least 30 paintings to Theo (<ref target="let863.xml">863</ref>,
+                           <ref target="let867.xml">867</ref>).</p>
+                  </event>
+                  <event when="1890-05-16" xml:id="e1890.010">
+                     <label>16 May</label>
+                     <p>Leaves the asylum.</p>
+                  </event>
+                  <event notBefore="1890-05-17" notAfter="1890-05-19" xml:id="e1890.011">
+                     <label>17-19 May</label>
+                     <p>With Theo and <rs type="person" ref="bio.xml#vg_416">Jo</rs> in Paris (FR
+                        b2012).</p>
+                  </event>
+                  <event notBefore="1890-05-17" notAfter="1890-05-19" type="eventmuseum"
+                     xml:id="e1890.012">
+                     <label>17-19 May</label>
+                     <p>Visits the Salon of the Société Nationale des Beaux-Arts (<ref
+                           target="let879.xml">879</ref>), the Japanese prints exhibition (<ref
+                           target="let870.xml">870</ref>) and the Salon des Artistes français (<ref
+                           target="let890.xml">890</ref>).</p>
+                  </event>
+                  <event when="1890-05-20" xml:id="e1890.013">
+                     <label>20 May</label>
+                     <p>Travels on to Auvers-sur-Oise, where he lodges at the Auberge Ravoux, place
+                        de la Mairie. Meets <rs type="person" ref="bio.xml#vg_389">Dr Paul
+                           Gachet</rs> (<ref target="let873.xml">873</ref>, <ref target="let874.xml"
+                           >874</ref>).</p>
+                  </event>
+                  <event when="1890-06-08" xml:id="e1890.014">
+                     <label>8 June</label>
+                     <p>Visit from Theo, <rs type="person" ref="bio.xml#vg_416">Jo</rs> and the
+                        infant <rs type="person" ref="bio.xml#vg_418">Vincent</rs> (<ref
+                           target="let881.xml">881</ref>, FR b1853).</p>
+                  </event>
+                  <event when="1890-07-06" xml:id="e1890.015">
+                     <label>6 July</label>
+                     <p>Pays a brief visit to Theo in Paris, and also meets the art critic <rs
+                           type="person" ref="bio.xml#vg_521">Albert Aurier</rs> and <rs
+                           type="person" ref="bio.xml#vg_1392">Toulouse-Lautrec</rs>. Returns to
+                        Auvers the same evening.</p>
+                  </event>
+                  <event notBefore="1890-07-15" notAfter="1890-07-18" xml:id="e1890.016">
+                     <label>15-18 July</label>
+                     <p>Theo is in the Netherlands.</p>
+                  </event>
+                  <event when="1890-07-27" xml:id="e1890.017">
+                     <label>27 July</label>
+                     <p>Vincent shoots himself in the chest.</p>
+                  </event>
+                  <event when="1890-07-28" xml:id="e1890.018">
+                     <label>28 July</label>
+                     <p>Theo receives the news and travels to Auvers.</p>
+                  </event>
+                  <event when="1890-07-29" xml:id="e1890.019">
+                     <label>29 July</label>
+                     <p>Vincent dies of his wounds with Theo by his bedside.</p>
+                  </event>
+                  <event when="1890-07-30" xml:id="e1890.020">
+                     <label>30 July</label>
+                     <p>Is buried in Auvers.</p>
+                  </event>
+                  <event when="1890-09" xml:id="e1890.021">
+                     <label>September</label>
+                     <p>Theo’s health deteriorates rapidly. He is suffering from syphilis.</p>
+                  </event>
+                  <event when="1890-10-09" xml:id="e1890.022">
+                     <label>9 October</label>
+                     <p>Theo suffers a mental and physical collapse and is hospitalized three days
+                        later.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1891" xml:id="y1891">
+               <head xml:id="head.en.32">1891</head>
+               <listEvent xml:id="list.33">
+                  <event when="1891-01-25" xml:id="e1891.001">
+                     <label>25 January</label>
+                     <p>Theo dies in the Willem Arntszkliniek in Utrecht.</p>
+                  </event>
+                  <event when="1891-01-29" xml:id="e1891.002">
+                     <label>29 January</label>
+                     <p>Theo is buried in Utrecht.</p>
+                  </event>
+               </listEvent>
+            </div>
+            <div n="1914" xml:id="y1914">
+               <head xml:id="head.en.33">1914</head>
+               <listEvent xml:id="list.34">
+                  <event when="1914-04" xml:id="e1914.001">
+                     <label>April</label>
+                     <p>Theo’s remains are transferred to Auvers, where he is buried next to
+                        Vincent.</p>
+                  </event>
+               </listEvent>
+            </div>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="notes"> </listAnnotation>
+   </standOff>
+</TEI>

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Hendrik Christiaan Bonger, Hermine Louise Bonger-Weissman and Anna van Gogh-Carbentus to Vincent van Gogh, Amsterdam/Breda/Paris, Thursday, 18 April 1889. Printed announcement of marriage.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let759"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b1492V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>759</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>759</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>-</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>-</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/3" commodity="size-hor" unit="cm" quantity="17.6"/>
+                            <measure n="1/3" commodity="size-ver" unit="cm" quantity="22"/>
+                            <measure n="2/3" commodity="size-hor" unit="cm" quantity="17.5"/>
+                            <measure n="2/3" commodity="size-ver" unit="cm" quantity="22"/>
+                            <measure n="3/3" commodity="size-hor" unit="cm" quantity="19.4"/>
+                            <measure n="3/3" commodity="size-ver" unit="cm" quantity="12.3"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_22" type="person">Hendrik Bonger</rs>
+               <rs ref="bio.xml#vg_23" type="person">Hermine Bonger-Weismann</rs>
+               <rs ref="bio.xml#vg_524" type="person">Anna van Gogh-Carbentus</rs>
+               <date when="1889-04-18">Thursday, 18 April 1889</date>
+               <placeName>Amsterdam/Breda/Paris</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b1492V1962 (1r)" xml:id="surf-pb-1r">
+         <graphic url="VGM001002251_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+      <surface n="b1492V1962 (1v)" xml:id="surf-pb-1v">
+         <graphic url="VGM001002251_02_n.jpg"/>
+         <zone xml:id="zone-extra-2" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+      <surface n="b1492V1962 (2r)" xml:id="surf-pb-2r">
+         <graphic url="VGM001002252_01_n.jpg"/>
+         <zone xml:id="zone-pb-2r-1" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+      <surface n="b1492V1962 (2v)" xml:id="surf-pb-2v">
+         <graphic url="VGM001002252_02_n.jpg"/>
+         <zone xml:id="zone-extra-3" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+      <surface n="b1492V1962 (3r)" xml:id="surf-pb-3r">
+         <graphic url="VGM001002253_01_n.jpg"/>
+         <zone xml:id="zone-pb-3r-5" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+      <surface n="b1492V1962 (3v)" xml:id="surf-pb-3v">
+         <graphic url="VGM001002253_01_n.jpg"/>
+         <zone xml:id="zone-pb-3v-6" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="fr" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Monsieur &amp; Madame <lb type="transcriptional" n="2" xml:id="l-2"/>
+               <hi rend="italics">H.C. Bonger-Weissman</hi> ont l’honneur de <lb type="transcriptional" n="3" xml:id="l-3"/>vous faire part du mariage de Mademoiselle <lb type="transcriptional" n="4" xml:id="l-4"/>
+               <hi rend="italics">Jeanne Bonger</hi>, leur fille, avec Monsieur <lb type="transcriptional" n="5" xml:id="l-5"/>
+               <hi rend="italics">Theodore van Gogh</hi>.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="6" xml:id="l-6"/>
+            <p xml:id="p.orig.2" n="2">Le 18 Avril 1889.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="7" xml:id="l-7"/>
+            <p xml:id="p.orig.3" n="3">Amsterdam, 121, Weteringschans.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <pb f="2r" n="1" xml:id="pb-orig-2r-1" facs="#zone-pb-2r-1"/>
+            <lb type="transcriptional" n="8" xml:id="l-8"/>
+            <p xml:id="p.orig.4" n="4">Madame V<hi rend="super">ve</hi>
+               <hi rend="italics">Th. van Gogh-Carbentus</hi>
+               <lb type="transcriptional" n="9" xml:id="l-9"/>a l’honneur de vous faire part du mariage <lb type="transcriptional" n="10" xml:id="l-10"/>de Monsieur <hi rend="italics">Theodore van Gogh</hi>, son fils, <lb type="transcriptional" n="11" xml:id="l-11"/>avec Mademoiselle <hi rend="italics">Jeanne Bonger</hi>.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="12" xml:id="l-12"/>
+            <p xml:id="p.orig.5" n="5">Le 18 Avril 1889.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="13" xml:id="l-13"/>
+            <p xml:id="p.orig.6" n="6">Breda (Hollande).</p>
+            <lb type="transcriptional" n="14" xml:id="l-14"/>
+            <p xml:id="p.orig.7" n="7">Paris, 8, cité Pigalle.</p>
+            <pb f="3r" n="5" xml:id="pb-orig-3r-5" facs="#zone-pb-3r-5"/>
+            <pb f="3v" n="6" xml:id="pb-orig-3v-6" facs="#zone-pb-3v-6"/>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">
+               <rs type="person" ref="bio.xml#vg_22 bio.xml#vg_23">Mr and Mrs <hi rend="italics">H.C. Bonger-Weissman</hi>
+               </rs> have the honour to announce the marriage of their daughter, Miss <hi rend="italics"><rs type="person" ref="bio.xml#vg_416">Johanna Bonger</rs></hi>, to Mr <hi rend="italics">Theodore van Gogh</hi>. </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">18 April 1889.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.3" corresp="p.orig.3" n="3">Amsterdam, Weteringschans 121</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <pb f="2r" n="1" xml:id="pb-trans-2r-1" facs="#zone-pb-2r-1"/>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4"/>
+            <p xml:id="p.trans.5" corresp="p.orig.5" n="5">
+               <rs type="person" ref="bio.xml#vg_524">Mrs <hi rend="italics">T. van Gogh-Carbentus</hi>
+               </rs> has the honour to announce the marriage of her son, Mr <hi rend="italics">Theodore van Gogh</hi>, to Miss <rs type="person" ref="bio.xml#vg_416">Johanna Bonger</rs>.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.6" corresp="p.orig.6" n="6">18 April 1889.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.7" corresp="p.orig.7" n="7">Breda (Netherlands)</p>
+            <p xml:id="p.trans.8" corresp="p.orig.8" n="8">Paris, 8, cité Pigalle</p>
+            <pb f="3r" n="5" xml:id="pb-trans-3r-5" facs="#zone-pb-3r-5"/>
+            <pb f="3v" n="6" xml:id="pb-trans-3v-6" facs="#zone-pb-3v-6"/>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original announcement</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Printed ‘18 April 1889’.</p>
+         </note>
+         <note xml:id="n_remarks" type="remarks">
+            <p>The envelope containing this printed announcement has been preserved. On the front is the postmark ‘AMSTERDAM / 18 / APRIL / 89’ over a 2½ cent stamp, and on the back ‘ARLES / BOUCHES DU RHONE / 1E | 20 / AVRIL / 89’. Printed under the flap sealing the envelope: ‘J. Collot, Colomier, Succr 38-40. Passage Jouffroy – Paris’. It is addressed to ‘Monsieur Vincent van Gogh/ à l’hospice/ d’<hi rend="italics">Arles</hi> (Bouches du Rhône)/ (France)’.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+                    
+                </listAnnotation>
+   </standOff>
+</TEI>

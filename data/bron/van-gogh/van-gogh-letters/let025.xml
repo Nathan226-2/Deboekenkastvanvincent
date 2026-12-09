@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. Helvoirt, Friday, 10 July 1874.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let025"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0018V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>025</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>025</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>18</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>025</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="13.7"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="20.8"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1874-07-10">Friday, 10 July 1874</date>
+               <placeName>Helvoirt</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0018V1962 (r)" xml:id="surf-pb-1r">
+         <graphic url="VGM001000018_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+      <surface n="b0018V1962 (v)" xml:id="surf-extra-1v">
+         <graphic url="VGM001000018_02_n.jpg"/>
+         <zone xml:id="zone-extra-1" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Helvoirt 10 Juli 1874</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">Waarde Theo,</p>
+            <lb type="transcriptional" n="3" xml:id="l-3"/>
+            <p xml:id="p.orig.3" n="3">Dank voor de informaties die je genomen <lb type="transcriptional" n="4" xml:id="l-4"/>hebt, nu blijven wij een dag langer &amp; <lb type="transcriptional" n="5" xml:id="l-5"/>zullen dus Woensdag morgen te <lb type="transcriptional" n="6" xml:id="l-6"/>Londen aankomen.─</p>
+            <lb type="transcriptional" n="7" xml:id="l-7"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">De photogr. die in den catalogus van <lb type="transcriptional" n="8" xml:id="l-8"/>Forbes<ptr target="#note-t-1"/> lag had ik hier reeds aan jou <lb type="transcriptional" n="9" xml:id="l-9"/>gegeven, daar ik dacht dat het, de <lb type="transcriptional" n="10" xml:id="l-10"/>Schelde &amp; dus Belgiën zijnde, je <lb type="transcriptional" n="11" xml:id="l-11"/>interresseeren zou. t’Is naar een <lb type="transcriptional" n="12" xml:id="l-12"/>Sch<hi rend="super">ij</hi> van Cap.<ptr target="#note-t-2"/> ’t Is zoo heel mooi <lb type="transcriptional" n="13" xml:id="l-13"/>niet maar ten minste origineel. <lb type="transcriptional" n="14" xml:id="l-14"/>Ik schrijf je spoedig uit Londen. <lb type="transcriptional" n="15" xml:id="l-15"/>Heb het goed.─</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="16" xml:id="l-16"/>
+            <p xml:id="p.orig.5" n="5">Vincent.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">Helvoirt, 10 July 1874</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">My dear Theo,</p>
+            <p xml:id="p.trans.3" corresp="p.orig.3" n="3">Thanks for the information you got. We’re now staying a day longer and will arrive in London on Wednesday morning.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">I gave you the photo in the <rs type="person" ref="bio.xml#vg_363">Forbes</rs> catalogue<ptr target="#note-t-1"/> here already, because I thought it would interest you, being the Scheldt and therefore Belgium. It’s of a painting by <rs type="person" ref="bio.xml#vg_926">Cap</rs>.<ptr target="#note-t-2"/> It’s not so very beautiful, but at least it’s original. I’ll write to you soon from London. I wish you well.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.5" corresp="p.orig.5" n="5">Vincent.</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Letter headed: ‘Helvoirt 10 Juli 1874’.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>The Englishman <rs type="person" ref="bio.xml#vg_363">James Staats Forbes</rs>, a long-time resident of The Hague, collected paintings made by artists of the Barbizon School and the Hague School. Van Gogh was undoubtedly referring to the catalogue <hi rend="italics">James S. Forbes, London (Christie’s)</hi>, 23 May 1874, compiled when Forbes had c. 150 works from his country estate – including ten paintings by Israëls – put up for auction. See <ref target="bibliolist.xml#Exhib.cat.Paris1983">exhib. cat. Paris 1983</ref>, pp. 125-126; <ref target="bibliolist.xml#Sillevis1988">Sillevis 1988</ref>, p. 144; and <ref target="bibliolist.xml#Dekkers1994">Dekkers 1994</ref>, esp. pp. 139-140, 357.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>Reproduction of a painting by <rs type="person" ref="bio.xml#vg_926">Constant Aimé Marie Cap</rs> which depicts the River Scheldt. It is not known which photograph Vincent gave to Theo.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

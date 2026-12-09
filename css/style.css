@@ -1,0 +1,264 @@
+/* style.css — De boekenkast van Vincent
+   Alle kleuren en lettertypes staan als variabelen in :root.
+   Contrast (WCAG) op --achtergrond: --tekst 13:1, --accent 9.8:1, --hout 5.1:1, --oker 2.7:1.
+   Gebruik --oker en --licht dus NIET voor tekst op de achtergrond, alleen als vlak of lijn. */
+
+:root {
+  --achtergrond: #F6EEDF;
+  --tekst: #2A2620;
+  --oker: #B8892A;
+  --licht: #D4BD7E;
+  --donker: #2A2620;
+  --accent: #1F3A68;
+  --hout: #8A5A2E;
+
+  --font-kop: 'Literata', Georgia, serif;
+  --font-tekst: 'Public Sans', system-ui, sans-serif;
+
+  --ruimte: 1rem;
+  --plank-hoogte: 9rem;
+  --max-breedte: 72rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--achtergrond);
+  color: var(--tekst);
+  font-family: var(--font-tekst);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-kop);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* Zichtbare focus voor toetsenbordgebruikers */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.kop,
+main,
+.voet {
+  max-width: var(--max-breedte);
+  margin: 0 auto;
+  padding: 0 var(--ruimte);
+}
+
+.kop {
+  padding-top: calc(var(--ruimte) * 2);
+}
+
+.kop h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 0 0 0.5rem;
+}
+
+.intro {
+  max-width: 40rem;
+  margin: 0 0 calc(var(--ruimte) * 1.5);
+}
+
+/* --- Zoeken en filters --- */
+.zoekvlak {
+  display: grid;
+  gap: 0.75rem;
+  padding: var(--ruimte) 0;
+  border-top: 2px solid var(--oker);
+  border-bottom: 2px solid var(--oker);
+  margin-bottom: calc(var(--ruimte) * 2);
+}
+
+.zoekveld {
+  display: grid;
+  gap: 0.25rem;
+  max-width: 28rem;
+}
+
+.zoekveld label {
+  font-weight: 600;
+}
+
+.zoekveld input {
+  font: inherit;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--tekst);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--tekst);
+}
+
+.filters:empty {
+  display: none;
+}
+
+.status {
+  margin: 0;
+  color: var(--hout);
+  font-size: 0.9rem;
+}
+
+/* --- De kast --- */
+.kast {
+  background: var(--hout);
+  padding: 0.75rem;
+  border-radius: 4px;
+}
+
+.plank {
+  background: var(--achtergrond);
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 0.75rem 0;
+  border-bottom: 10px solid var(--hout);
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.15);
+}
+
+.plank:last-child {
+  margin-bottom: 0;
+}
+
+.plank-kop {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+}
+
+.plank-jaren {
+  font-family: var(--font-tekst);
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--hout);
+}
+
+.ruggen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 2px;
+  row-gap: 0.75rem; /* volle planken lopen door op een volgende rij */
+}
+
+.rug {
+  /* --dikte, --hoogte en --kleur worden per boek gezet in kast.js */
+  width: var(--dikte, 8px);
+  height: calc(var(--plank-hoogte) * var(--hoogte, 0.85));
+  flex: none;
+  padding: 0;
+  border: 1px solid rgba(42, 38, 32, 0.6);
+  border-bottom: none;
+  border-radius: 2px 2px 0 0;
+  background: var(--kleur, var(--oker));
+  background-image: linear-gradient(to bottom,
+      transparent 12%, rgba(255, 255, 255, 0.25) 12%, rgba(255, 255, 255, 0.25) 15%, transparent 15%,
+      transparent 85%, rgba(255, 255, 255, 0.25) 85%, rgba(255, 255, 255, 0.25) 88%, transparent 88%);
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+
+.rug:hover,
+.rug:focus-visible {
+  transform: translateY(-6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rug {
+    transition: none;
+  }
+}
+
+.leeg {
+  background: var(--achtergrond);
+  margin: 0;
+  padding: var(--ruimte);
+}
+
+/* --- Tooltip --- */
+.tooltip {
+  position: absolute;
+  z-index: 10;
+  max-width: 18rem;
+  display: grid;
+  gap: 0.1rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--donker);
+  color: var(--achtergrond);
+  border-radius: 4px;
+  font-size: 0.9rem;
+  pointer-events: none;
+}
+
+.tooltip strong {
+  font-family: var(--font-kop);
+}
+
+.tooltip-aantal {
+  color: var(--licht);
+}
+
+/* --- Boekpaneel --- */
+.boek-paneel {
+  width: min(40rem, 100% - 2rem);
+  max-height: 85vh;
+  border: none;
+  border-top: 6px solid var(--oker);
+  border-radius: 4px;
+  background: var(--achtergrond);
+  color: var(--tekst);
+  padding: calc(var(--ruimte) * 1.5);
+}
+
+.boek-paneel::backdrop {
+  background: rgba(42, 38, 32, 0.6);
+}
+
+.boek-paneel h2 {
+  margin: 0 0 0.25rem;
+  padding-right: 6rem;
+}
+
+.boek-paneel .schrijver {
+  margin-top: 0;
+  font-style: italic;
+}
+
+.boek-paneel .sluit {
+  float: right;
+  font: inherit;
+  padding: 0.35rem 0.75rem;
+  border: 2px solid var(--tekst);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--tekst);
+  cursor: pointer;
+}
+
+.boek-paneel .sluit:hover {
+  background: var(--tekst);
+  color: var(--achtergrond);
+}
+
+.boek-paneel .brieven {
+  padding-left: 1.25rem;
+}
+
+/* --- Voet --- */
+.voet {
+  padding-top: calc(var(--ruimte) * 2);
+  padding-bottom: calc(var(--ruimte) * 2);
+  font-size: 0.85rem;
+}

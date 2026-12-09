@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Anthon van Rappard. The Hague, on or about Sunday, 22 October 1882.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let273"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b8349V2006</idno>
+                  <altIdentifier type="jlb">
+                     <idno>273</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>273</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>R15</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>277</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="27.3"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="21"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1882-10-22">on or about Sunday, 22 October 1882</date>
+               <placeName>The Hague</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_1306" type="person">Anthon van Rappard</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b8349V2006r" xml:id="surf-pb-1r">
+         <graphic url="VGM001001595_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b8349V2006v" xml:id="surf-pb-1v">
+         <graphic url="VGM001001595_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Amice Rappard,</p>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">Toen ik houtsneden begon te verzamelen was het mij dikwijls <lb type="transcriptional" n="3" xml:id="l-3"/>een verdriet niet te weten door wie ze waren<c type="kk">,</c> als ik <lb type="transcriptional" n="4" xml:id="l-4"/>niet wijs kon worden uit de monogrammen die <lb type="transcriptional" n="5" xml:id="l-5"/>veel Engelsche teekenaars bezigen.</p>
+            <lb type="transcriptional" n="6" xml:id="l-6"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Ook nu ben ik daarvan nog niet op de hoogte doch <lb type="transcriptional" n="7" xml:id="l-7"/>weet er toch eenigen en een lijstje daarvan <lb type="transcriptional" n="8" xml:id="l-8"/>kan mogelijk U van eenig nut zijn ofschoon <lb type="transcriptional" n="9" xml:id="l-9"/>ge ze misschien allen wel kent.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="10" xml:id="l-10"/>
+            <list type="gloss" xml:id="list.orig.1" n="1">
+               <label>WS –</label> <item>Small.</item>   
+            <lb type="transcriptional" n="11" xml:id="l-11"/>
+            <label>cG –</label> <item>Charles Green  
+            <lb type="transcriptional" n="11a" xml:id="l-11a"/>
+           (er is ook een T<c type="kp">.</c> Green)<ptr target="#note-t-1"/></item>
+            <lb type="transcriptional" n="12" xml:id="l-12"/>
+           <label>MEE</label> <item>Miss Edwin Edwards.<ptr target="#note-t-2"/></item> 
+            <lb type="transcriptional" n="13" xml:id="l-13"/>
+           <label>F.B<c type="kp">.</c></label> <item>Buckman   
+            <lb type="transcriptional" n="13a" xml:id="l-13a"/>
+            (ge hebt van hem de  
+            <lb type="transcriptional" n="13b" xml:id="l-13b"/>
+           London dustyard)<ptr target="#note-t-5"/></item>
+            <lb type="transcriptional" n="14" xml:id="l-14"/>
+          <label>F.W.L<c type="kp">.</c></label> <item>Lawson.<ptr target="#note-t-6"/></item>  
+            <lb type="transcriptional" n="15" xml:id="l-15"/>
+            <label>FH</label> <item>Frank Hol</item>   
+            <lb type="transcriptional" n="16" xml:id="l-16"/>
+               <label>HF</label><item>Henry French.<ptr target="#note-t-9"/></item>
+            <lb type="transcriptional" n="17" xml:id="l-17"/>
+           <label>L<c type="kp">.</c>F.</label> <item>Fildes<ptr target="#note-t-10"/></item>  
+            <lb type="transcriptional" n="18" xml:id="l-18"/>
+            <label>RC.</label> <item>Caldecot<ptr target="#note-t-12"/> </item>  
+            <lb type="transcriptional" n="19" xml:id="l-19"/>
+            <label>EJG</label> <item>Gregory</item>   
+            <lb type="transcriptional" n="20" xml:id="l-20"/>
+           <label>S<c type="kp">.</c>E<c type="kp">.</c>W.</label> <item>Waller.<ptr target="#note-t-15"/></item>  
+            <lb type="transcriptional" n="20*" xml:id="l-20s"/>
+           <label>AL</label> <item>Lançon</item>   
+            <lb type="transcriptional" n="22" xml:id="l-22"/>
+           <label>EM</label> <item>Morin</item>   
+            <lb type="transcriptional" n="23" xml:id="l-23"/>
+            <label>JF</label> <item>Jules Ferat<ptr target="#note-t-17"/></item>
+              <label>A<c type="kp">.</c>H.</label> <item>Hopkins
+               <label>H.H.</label> Herkomer.</item>
+               <label>GP</label> <item>Pin<supplied>well</supplied>.</item>
+               <label>W.B.M.</label> <item>Murray<ptr target="#note-t-3"/></item>
+               <label>F<c type="kp">.</c>W.</label> <item>Walker.<ptr target="#note-t-4"/></item>
+               <label>M<c type="kp">.</c>W<c type="kp">.</c>R.</label> <item>Ridley<ptr target="#note-t-7"/></item>
+               <label>J<c type="kp">.</c>G.</label> <item>Gilbert<ptr target="#note-t-8"/></item>
+               <label>IM (IM)</label> <item>Mahoney
+               <lb type="transcriptional" n="17a" xml:id="l-17a"/>
+               (Household edition Dickens.
+               <lb type="transcriptional" n="17b" xml:id="l-17b"/>
+               zeer mooi)<ptr target="#note-t-11"/></item>
+               <label>HF</label> <item>Henry Furniss<ptr target="#note-t-13"/></item>
+               <label>SPH</label> <item>Sidney Hall.<ptr target="#note-t-14"/></item>
+               <label>J<c type="kp">.</c>D<c type="kp">.</c>W.</label> <item>Watson.<ptr target="#note-t-16"/></item>
+               <label>JB</label> <item>Barnard.</item>
+               <label>JT</label> <item>Teniel</item>
+               <label>CK</label> <item>Charles Keene.</item>
+               <label>D<c type="kp">.</c>M.</label> <item>Du Maurier.</item>
+            </list>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="21*" xml:id="l-21s"/>
+            <p xml:id="p.orig.25" n="25">Dikwijls vindt men <lb type="transcriptional" n="22*" xml:id="l-22s"/>echter de namen voluit<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="24" xml:id="l-24"/>
+            <p xml:id="p.orig.26" n="26">Zeker sla ik er over, doch dit is wat me <lb type="transcriptional" n="25" xml:id="l-25"/>op ’t oogenblik in de gedachten is.</p>
+            <lb type="transcriptional" n="26" xml:id="l-26"/>
+            <p rend="indent" xml:id="p.orig.27" n="27">In Harpers Weekly zijn mooie dingen van <lb type="transcriptional" n="27" xml:id="l-27"/>Howard Pyle<c type="kk">,</c> Harper<c type="kk">,</c>
+               <ptr target="#note-t-18"/> Rogers<c type="kk">,</c>
+               <ptr target="#note-t-19"/> Abbey<c type="kk">,</c>
+               <ptr target="#note-t-20"/> Alexander<ptr target="#note-t-21"/> o.a.; <lb type="transcriptional" n="28" xml:id="l-28"/>
+Caton Woodville<c type="kk">,</c> Overend<c type="kk">,</c>
+               <ptr target="#note-t-22"/> Nash<c type="kk">,</c>
+               <ptr target="#note-t-23"/> Dadd<c type="kk">,</c> Gregory<c type="kk">,</c>
+               <lb type="transcriptional" n="29" xml:id="l-29"/>Watson<c type="kk">,</c> Staniland<c type="kk">,</c> Smythe<c type="kk">,</c>
+               <ptr target="#note-t-24"/> Henessy<c type="kk">,</c>
+               <ptr target="#note-t-25"/> Emslie<ptr target="#note-t-26"/>
+               <lb type="transcriptional" n="30" xml:id="l-30"/>kent ge zeker ook uit de groote teekeningen <lb type="transcriptional" n="31" xml:id="l-31"/>van Graphic en London News.</p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="32" xml:id="l-32"/>
+            <p rend="indent" xml:id="p.orig.28" n="28">Ik heb van Small nog een aardig ding voor U.<lb type="transcriptional" n="33" xml:id="l-33"/> hij is iemand die verbazend knap is.</p>
+            <lb type="transcriptional" n="34" xml:id="l-34"/>
+            <p rend="indent" xml:id="p.orig.29" n="29">Ik weet niet of gij kent Scribners magazine <lb type="transcriptional" n="35" xml:id="l-35"/>en Harpers <hi rend="italics">Monthly</hi> review<c type="kk">,</c>
+               <ptr target="#note-t-27"/> daar zijn altijd <lb type="transcriptional" n="36" xml:id="l-36"/>zeer gedistingueerde dingen in<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="37" xml:id="l-37"/>
+            <p rend="indent" xml:id="p.orig.30" n="30">Ik heb daar voorloopig slechts weinig van daar ze <lb type="transcriptional" n="38" xml:id="l-38"/>nog al duur zijn, en men ze oud haast nooit vindt<c type="kp">.</c>
+               <lb type="transcriptional" n="39" xml:id="l-39"/>In The Brittish workman en The Cottager &amp; artisan<c type="kk">,</c>
+               <lb type="transcriptional" n="40" xml:id="l-40"/>beide pennypapers van het Londensch tractaatgenootschap<c type="kk">,</c>
+               <lb type="transcriptional" n="41" xml:id="l-41"/>zijn soms zeer tamme maar soms toch flinke<c type="kk">,</c>
+               <lb type="transcriptional" n="42" xml:id="l-42"/>mooie dingen.<ptr target="#note-t-28"/>
+            </p>
+            <lb type="transcriptional" n="43" xml:id="l-43"/>
+            <p rend="indent" xml:id="p.orig.31" n="31">Ik verneem bij gelegenheid zeer graag eens <lb type="transcriptional" n="44" xml:id="l-44"/>nog meer bijzonderheden van wat gij hebt <lb type="transcriptional" n="45" xml:id="l-45"/>want gij zult er zeker hebben die ik niet bezit <lb type="transcriptional" n="46" xml:id="l-46"/>en alles dienaangaande interesseert me. Het portret <lb type="transcriptional" n="46a" xml:id="l-46a"/>van Shakespeare door Menzel<ptr target="#note-t-29"/> zou ik graag vroeger of later eens zien.</p>
+            <lb type="transcriptional" n="47" xml:id="l-47"/>
+            <p rend="indent" xml:id="p.orig.32" n="32">Zeg eens<c type="kk">,</c> hoe gaat het met Uwe <hi rend="italics">aquarellen</hi><c type="kp">.</c>
+               <lb type="transcriptional" n="48" xml:id="l-48"/>de laatste paar weken ben ik daar weer druk <lb type="transcriptional" n="49" xml:id="l-49"/>aan doende. verder ook aan typen uit het volk.</p>
+            <lb type="transcriptional" n="50" xml:id="l-50"/>
+            <p rend="indent" xml:id="p.orig.33" n="33">Wat is het mooi buiten – ik kan soms wel eens verlangen <lb type="transcriptional" n="51" xml:id="l-51"/>naar een land waar ’t altijd herfst zou wezen <lb type="transcriptional" n="52" xml:id="l-52"/>doch dan hadden we geen sneeuw en geen appelbloessem <lb type="transcriptional" n="53" xml:id="l-53"/>en geen koren- &amp; stoppelvelden.</p>
+            <lb type="transcriptional" n="54" xml:id="l-54"/>
+            <p rend="indent" xml:id="p.orig.34" n="34">Wil eens nazien of gij in der tijd van mij gehad hebt <lb type="transcriptional" n="55" xml:id="l-55"/>eene groote houtgravure waar geen naam van teekenaar <lb type="transcriptional" n="56" xml:id="l-56"/>onder staat<c type="kk">,</c> voorstellende heeren &amp; dames te paard in <lb type="transcriptional" n="57" xml:id="l-57"/>een park<c type="kk">,</c> ik geloof dat het de keizerin van Oostenrijk <lb type="transcriptional" n="58" xml:id="l-58"/>is ter wier eere een jagtpartij of zoo gegeven wordt.<ptr target="#note-t-30"/>
+            </p>
+            <lb type="transcriptional" n="59" xml:id="l-59"/>
+            <p rend="indent" xml:id="p.orig.35" n="35">Als ge die niet hebt – doch ik geloof dat ge ze reeds dezen <lb type="transcriptional" n="60" xml:id="l-60"/>zomer gehad hebt – dan is die nog dubbel bij mij, want <lb type="transcriptional" n="61" xml:id="l-61"/>ik vond er nog een dezer dagen.</p>
+            <lb type="transcriptional" n="62" xml:id="l-62"/>
+            <p rend="indent" xml:id="p.orig.36" n="36">Zoo ook een <hi rend="italics">door Knaus</hi><c type="kk">,</c> een jager, die zijn hond <lb type="transcriptional" n="63" xml:id="l-63"/>een stuk brood geeft.<ptr target="#note-t-31"/>
+            </p>
+            <pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+            <lb type="transcriptional" n="64" xml:id="l-64"/>
+            <p rend="indent" xml:id="p.orig.37" n="37">Van landschappen gesproken<c type="kk">,</c> ik houd altijd <lb type="transcriptional" n="65" xml:id="l-65"/>veel van Birket Foster &amp; van Read al <lb type="transcriptional" n="66" xml:id="l-66"/>worden ze als ouderwetsch beschouwd.</p>
+            <lb type="transcriptional" n="67" xml:id="l-67"/>
+            <p rend="indent" xml:id="p.orig.38" n="38">Van Read heb ik onder anderen een herfsteffekt <lb type="transcriptional" n="68" xml:id="l-68"/>en een maanlicht en een sneeuw die zeer <lb type="transcriptional" n="69" xml:id="l-69"/>mooi zijn.<ptr target="#note-t-32"/>
+            </p>
+            <lb type="transcriptional" n="70" xml:id="l-70"/>
+            <p rend="indent" xml:id="p.orig.39" n="39">Het Engelsche landschap is zeer uiteenloopend <lb type="transcriptional" n="71" xml:id="l-71"/>van opvatting<c type="kp">.</c> Foster lijkt weinig op <lb type="transcriptional" n="72" xml:id="l-72"/>Edwin Edwards<ptr target="#note-t-33"/> maar ’t heeft beide zijn raison <lb type="transcriptional" n="73" xml:id="l-73"/>d’être. Wyllie en meer anderen met hem zijn <lb type="transcriptional" n="74" xml:id="l-74"/>meer coloristen<c type="kk">,</c> of liever zoeken meer den toon<c type="kp">.</c>
+               <lb type="transcriptional" n="75" xml:id="l-75"/>Vooral in Scribners magazine &amp; Harpers monthly <lb type="transcriptional" n="76" xml:id="l-76"/>zijn zeer mooie dingen meer in Wyllies manier – <lb type="transcriptional" n="77" xml:id="l-77"/>kleine marines<c type="kk">,</c> sneeuweffekten &amp;c.<c type="kk">,</c> hoekjes <lb type="transcriptional" n="78" xml:id="l-78"/>tuin of straat.<ptr target="#note-t-34"/>
+            </p>
+            <lb type="transcriptional" n="79" xml:id="l-79"/>
+            <p rend="indent" xml:id="p.orig.40" n="40">In <hi rend="italics">Routledges Sixpenny series</hi> is o.a. <lb type="transcriptional" n="80" xml:id="l-80"/>
+               <hi rend="italics">Oliver Twist geillustreerd door J<c type="kp">.</c> Mahoney</hi><c type="kk">,</c> dat <lb type="transcriptional" n="81" xml:id="l-81"/>ik U zeer recommandeer<c type="kk">,</c> en Story of a feather <lb type="transcriptional" n="82" xml:id="l-82"/>geillustreerd door Du Maurier en Curtain lectures <lb type="transcriptional" n="83" xml:id="l-83"/>door Ch<hi rend="super">s</hi> Keene. doch in de Punch zijn mooiere van hen.<ptr target="#note-t-35"/>
+               <lb type="transcriptional" n="84" xml:id="l-84"/>Du Maurier heeft wel veel van Menzel<c type="kk">,</c> vooral <lb type="transcriptional" n="85" xml:id="l-85"/>in eenige groote composities van hem.</p>
+            <lb type="transcriptional" n="86" xml:id="l-86"/>
+            <p rend="indent" xml:id="p.orig.41" n="41">In Belgie hebben in der tijd Felicien Rops en de Groux <lb type="transcriptional" n="87" xml:id="l-87"/>onder anderen mooie types geteekend in een blad <lb type="transcriptional" n="88" xml:id="l-88"/>dat Uilenspiegel heette en dat ik in der tijd gehad heb<ptr target="#note-t-36"/>
+               <lb type="transcriptional" n="89" xml:id="l-89"/>en ontzettend graag terug zou hebben doch helaas <lb type="transcriptional" n="90" xml:id="l-90"/>niet meer vinden kan. Van de Groux vooral waren <lb type="transcriptional" n="91" xml:id="l-91"/>er dingen in zoo mooi als Israels.<ptr target="#note-t-37"/>
+            </p>
+            <lb type="transcriptional" n="92" xml:id="l-92"/>
+            <p rend="indent" xml:id="p.orig.42" n="42">Nu kerel<c type="kk">,</c> ik moet aan mijn werk<c type="kk">,</c> ik wilde het <lb type="transcriptional" n="93" xml:id="l-93"/>lijstje van de monogram’s U sturen voor ik <lb type="transcriptional" n="94" xml:id="l-94"/>het weer verlies. à dieu<c type="kk">,</c> schrijf eens spoedig<c type="kp">.</c>
+               <lb type="transcriptional" n="95" xml:id="l-95"/>geloof me</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="96" xml:id="l-96"/>
+            <p xml:id="p.orig.43" n="43">t. à t.</p>
+            <lb type="transcriptional" n="97" xml:id="l-97"/>
+            <p xml:id="p.orig.44" n="44">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear friend <rs type="person" ref="bio.xml#vg_1306">Rappard</rs>,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">When I began collecting woodcuts I often regretted that I didn’t know who they were by if I couldn’t make head or tail of the monograms many English draughtsmen use. </p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">Even now I don’t know everything, but do know a few, and a list of these may be of some use to you, although you may know them all. </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <list type="gloss" xml:id="list.en.1" n="1">
+          <label>WS —</label> <item><rs type="person" ref="bio.xml#vg_1359">Small</rs></item>    
+          <label>cG —</label> <item><rs type="person" ref="bio.xml#vg_1058">Charles Green</rs> 
+          (there’s also a <rs type="person" ref="bio.xml#vg_1059">T. Green</rs>)<ptr target="#note-t-1"/></item>
+            <label>MEE</label> <item><rs type="person" ref="bio.xml#vg_1000">Miss Edwin Edwards</rs>
+               <ptr target="#note-t-2"/></item>
+               <label>F.B.</label> <item><rs type="person" ref="bio.xml#vg_907">Buckman(you have the London dustyard by him)</rs><ptr target="#note-t-5"/></item>
+               <label>F.W.L.</label> <item><rs type="person" ref="bio.xml#vg_1154">Lawson</rs>
+               <ptr target="#note-t-6"/></item>
+               
+               <label>FH</label> <item><rs type="person" ref="bio.xml#vg_1089">Frank Holl</rs></item>
+            <label>HF</label> <item><rs type="person" ref="bio.xml#vg_1024">Henry French</rs>
+               <ptr target="#note-t-9"/></item>
+            <label>L.F.</label> <item><rs type="person" ref="bio.xml#vg_1026">Fildes</rs>
+               <ptr target="#note-t-10"/> </item>    
+          <label>RC.</label> <item><rs type="person" ref="bio.xml#vg_924">Caldecott</rs>
+               <ptr target="#note-t-12"/></item>    
+           <label>EJG</label> <item><rs type="person" ref="bio.xml#vg_1060">Gregory</rs></item>    
+           <label>S.E.W.</label> <item><rs type="person" ref="bio.xml#vg_1427">Waller</rs>
+               <ptr target="#note-t-15"/></item>     
+          <label>AL</label> <item><rs type="person" ref="bio.xml#vg_1146">Lançon</rs></item>     
+            <label>EM</label> <item><rs type="person" ref="bio.xml#vg_1236">Morin</rs></item>     
+            <label>JF</label> <item><rs type="person" ref="bio.xml#vg_1013">Jules Ferat</rs></item>
+               <ptr target="#note-t-17"/>
+               <label>A.H.</label><item><rs type="person" ref="bio.xml#vg_1092">Hopkins</rs></item>
+              <label> H.H.</label><item><rs type="person" ref="bio.xml#vg_1080">Herkomer</rs></item>
+               <label>GP</label><item><rs type="person" ref="bio.xml#vg_1269">Pinwell</rs></item>
+               <label>W.B.M.</label> <item><rs type="person" ref="bio.xml#vg_1254">Murray</rs></item>
+               <ptr target="#note-t-3"/>
+               <label>F.W.</label>  <item><rs type="person" ref="bio.xml#vg_1428">Walker </rs><ptr target="#note-t-4"/></item>
+               <label>M.W.R.</label><item><rs type="person" ref="bio.xml#vg_1314">Ridley</rs><ptr target="#note-t-7"/></item>
+               <label>J.G.</label> <item><rs type="person" ref="bio.xml#vg_1047">Gilbert</rs>
+               <ptr target="#note-t-8"/></item>
+               <label>IM (IM)</label> <item><rs type="person" ref="bio.xml#vg_1184">Mahoney</rs>
+               (Household edition <rs type="person" ref="bio.xml#vg_580">Dickens</rs>.
+               Very beautiful)<ptr target="#note-t-11"/></item>
+               <label>HF</label> <item><rs type="person" ref="bio.xml#vg_1018">Henry Furniss</rs>
+               <ptr target="#note-t-13"/></item>
+               <label>SPH</label> <item><rs type="person" ref="bio.xml#vg_1076">Sidney Hall</rs>
+               <ptr target="#note-t-14"/></item>
+               <label>J.D.W.</label> <item><rs type="person" ref="bio.xml#vg_1432">Watson</rs>
+               <ptr target="#note-t-16"/></item>
+               <label>JB</label> <item><rs type="person" ref="bio.xml#vg_210">Barnard</rs></item>
+               <label>JT</label> <item><rs type="person" ref="bio.xml#vg_1378">Tenniel</rs></item>
+               <label>CK</label> <item><rs type="person" ref="bio.xml#vg_1137">Charles Keene</rs></item>
+               <label>D.M.</label> <item><rs type="person" ref="bio.xml#vg_1197">Du Maurier</rs></item>
+            </list>
+            
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.25" corresp="p.orig.25" n="25">But often you find the names in full. </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.26" corresp="p.orig.26" n="26">I’m sure I’ve left some out, but these are the ones that come to mind at the moment.</p>
+            <p rend="indent" xml:id="p.trans.27" corresp="p.orig.27" n="27">In Harper’s Weekly there are beautiful things by <rs type="person" ref="bio.xml#vg_1285">Howard Pyle</rs>, <rs type="person" ref="bio.xml#vg_1066">Harper</rs>,<ptr target="#note-t-18"/>
+               <rs type="person" ref="bio.xml#vg_1330">Rogers</rs>,<ptr target="#note-t-19"/>
+               <rs type="person" ref="bio.xml#vg_838">Abbey</rs>,<ptr target="#note-t-20"/>
+               <rs type="person" ref="bio.xml#vg_367">Alexander</rs>
+               <ptr target="#note-t-21"/> among others; <rs type="person" ref="bio.xml#vg_1454">Caton Woodville</rs>, <rs type="person" ref="bio.xml#vg_1259">Overend</rs>,<ptr target="#note-t-22"/>
+               <rs type="person" ref="bio.xml#vg_1249">Nash</rs>,<ptr target="#note-t-23"/>
+               <rs type="person" ref="bio.xml#vg_963">Dadd</rs>, <rs type="person" ref="bio.xml#vg_1060">Gregory</rs>, <rs type="person" ref="bio.xml#vg_1432">Watson</rs>, <rs type="person" ref="bio.xml#vg_1364">Staniland</rs>, <rs type="person" ref="bio.xml#vg_1369">Smythe</rs>,<ptr target="#note-t-24"/>
+               <rs type="person" ref="bio.xml#vg_1081">Hennessy</rs>,<ptr target="#note-t-25"/>
+               <rs type="person" ref="bio.xml#vg_999">Emslie</rs>
+               <ptr target="#note-t-26"/> you no doubt know from the large drawings in The Graphic and London News. 
+</p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.28" corresp="p.orig.28" n="28">I have a nice thing by <rs type="person" ref="bio.xml#vg_1359">Small</rs> for you. He’s someone who’s astonishingly clever. </p>
+            <p rend="indent" xml:id="p.trans.29" corresp="p.orig.29" n="29">I don’t know whether you know Scribner’s Magazine and Harper’s <hi rend="italics">Monthly</hi> Review,<ptr target="#note-t-27"/> there are always highly distinguished things in them.</p>
+            <p rend="indent" xml:id="p.trans.30" corresp="p.orig.30" n="30">I have only a few of them at present since they’re quite expensive, and one hardly ever finds them second-hand. The British Workman and The Cottager and Artisan, both penny papers from the London Tract Society, sometimes have very tame things but sometimes strong, beautiful things.<ptr target="#note-t-28"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.31" corresp="p.orig.31" n="31">I’d be very glad to hear more details about what you have, when the opportunity arises, for you’re bound to have some that I don’t have, and this whole subject interests me. I would like to see the portrait of <rs type="person" ref="bio.xml#vg_735">Shakespeare</rs> by <rs type="person" ref="bio.xml#vg_1214">Menzel</rs> sooner or later.<ptr target="#note-t-29"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.32" corresp="p.orig.32" n="32">Tell me, how are you getting on with your <hi rend="italics">watercolours</hi>? I’ve again been very busy with that in the last few weeks, and also with types from the common people. </p>
+            <p rend="indent" xml:id="p.trans.33" corresp="p.orig.33" n="33">How beautiful it is outside – I sometimes yearn for a country where it would always be autumn, but then we’d have no snow and no apple blossom and no corn and stubble fields. </p>
+            <p rend="indent" xml:id="p.trans.34" corresp="p.orig.34" n="34">Please look and see whether you got a large wood engraving from me in the past, with no draughtsman’s name below it, depicting gentlemen and ladies riding in a park, I believe it’s the Empress of Austria in whose honour a hunting party or something is being given.<ptr target="#note-t-30"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.35" corresp="p.orig.35" n="35">If you don’t have it — though I believe you already got it this summer — then I have it twice, for I found another one just a few days ago. </p>
+            <p rend="indent" xml:id="p.trans.36" corresp="p.orig.36" n="36">There’s also one <hi rend="italics">by <rs type="person" ref="bio.xml#vg_1131">Knaus</rs>
+               </hi>, a hunter giving his dog a piece of bread.<ptr target="#note-t-31"/>
+               </p><pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/>
+            <p rend="indent" xml:id="p.trans.37" corresp="p.orig.37" n="37">Talking of landscapes, I’ve always liked <rs type="person" ref="bio.xml#vg_1030">Birket Foster</rs> and <rs type="person" ref="bio.xml#vg_1305">Read</rs> a lot, even if they’re regarded as old-fashioned.</p>
+            <p rend="indent" xml:id="p.trans.38" corresp="p.orig.38" n="38">Among other things by <rs type="person" ref="bio.xml#vg_1305">Read</rs> I have an autumnal effect and a moonlight and a snow which are very beautiful.<ptr target="#note-t-32"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.39" corresp="p.orig.39" n="39">There’s a wide range of approaches to the English landscape. <rs type="person" ref="bio.xml#vg_1030">Foster</rs> bears little resemblance to <rs type="person" ref="bio.xml#vg_1001">Edwin Edwards</rs>,<ptr target="#note-t-33"/> but both have their <hi rend="italics">raison d’être</hi>. <rs type="person" ref="bio.xml#vg_1451">Wyllie</rs> and others with him are more colourists, or rather seek the tone more. Especially in Scribner’s Magazine and Harper’s Monthly there are very fine things more in Wyllie’s manner — small seascapes, snow effects &amp;c., corners of a garden or street.<ptr target="#note-t-34"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.40" corresp="p.orig.40" n="40">
+               <hi rend="italics">Routledges Sixpenny series</hi> includes, among others, <hi rend="italics">Oliver Twist illustrated by <rs type="person" ref="bio.xml#vg_1184">J. Mahoney</rs>
+               </hi>, which I highly recommend to you, and Story of a feather illustrated by <rs type="person" ref="bio.xml#vg_1197">Du Maurier</rs> and Curtain lectures by <rs type="person" ref="bio.xml#vg_1137">C. Keene</rs>. But in Punch there are better ones by them.<ptr target="#note-t-35"/> Du Maurier is very reminiscent of <rs type="person" ref="bio.xml#vg_1214">Menzel</rs>, especially in some of his large compositions.</p>
+            <p rend="indent" xml:id="p.trans.41" corresp="p.orig.41" n="41">In Belgium at one time, <rs type="person" ref="bio.xml#vg_1326">Félicien Rops</rs> and <rs type="person" ref="bio.xml#vg_1063">Degroux</rs>, among others, drew beautiful types in a magazine called Uylenspiegel which I once had and would dearly like to have again,<ptr target="#note-t-36"/> but alas can no longer find. There were things in it, by Degroux especially, that were as beautiful as <rs type="person" ref="bio.xml#vg_1107">Israëls</rs>.<ptr target="#note-t-37"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.42" corresp="p.orig.42" n="42">Well, old chap, I must get to work. I wanted to send you the list of monograms before I misplaced it again. Adieu, do write soon. Believe me</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.43" corresp="p.orig.43" n="43">Ever yours,</p>
+            <p xml:id="p.trans.44" corresp="p.orig.44" n="44">Vincent</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>In <hi rend="italics">De brieven</hi> 1990 this letter is dated on or about 29 October 1882, which results in a very high density of letters to Van Rappard in the last days of October. Moreover, it leads to the strange situation that, at a time when Van Gogh and Van Rappard are corresponding with great frequency about illustrations, for four weeks (roughly from the end of September to the end of October) no letters pass between them. This is why we have placed the letter a little earlier in October.</p>
+            <p rend="indent">Van Gogh wrote on or about 23 September that within 14 days (‘perhaps even sooner’) he expected to have a collection of prints in his possession (letter 268, <ref target="let268.xml#p.orig.5">here</ref>). The postscript in <ref target="let274.xml">letter 274</ref> of 22 October shows that by then he had received the new woodcuts, whereas in <ref target="let272.xml">letter 272</ref> of 15 October he doesn’t yet mention them, so we assume that the acquisition came into his hands in the intervening week. The obvious conclusion is that the list of monograms in the present letter was drawn up wholly or partly because of this acquisition. Whether this was done after Sunday, 22 October (and thus whether it was done before or after <ref target="let274.xml">letter 274</ref>) is impossible to determine, but it must have been around then, so we date the letter to on or about Sunday, 22 October.</p>
+            <p rend="indent">This earlier date helps to explain the sequence of several passages in the following letters. Van Rappard must have reacted (in a letter that has not survived) to this list and to a remark about the artist Wyllie (<ref target="#p.orig.39">here</ref>), which Van Gogh in turn comes back to in <ref target="let275.xml">letter 275</ref> with his question about Wyllie (<ref target="let275.xml#p.orig.56">here</ref>) and with the statement ‘I would have to see the monogram FD or whatever it is to see whether I could decipher it from the way it was done.’ Van Rappard had evidently written about that monogram after seeing the list in the present letter.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1059">Henry Towneley Green</rs>.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1000">Mary Ellen Edwards</rs>. On occasion Van Gogh mixed her up with the etcher mentioned later in the letter, <rs type="person" ref="bio.xml#vg_1001">Edwin Edwards</rs> (<ref target="#note-t-33">see n. 33</ref> below); and indeed he does so here. He may have thought that her surname was ‘Edwin Edwards’ (cf. <ref target="let317.xml">letter 317</ref>).</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>The estate has 24 prints by <rs type="person" ref="bio.xml#vg_1254">William Bazett Murray</rs>: 17 are from <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> 1873-1876, six from <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 1873-1881, and one from <ref target="bibliolist.xml#journal_UniversIllustre"><hi rend="italics">L’Univers Illustré</hi></ref> 1881.</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1428">Frederick Walker</rs>.</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>
+               <rs type="person" ref="bio.xml#vg_907">Edwin Buckman</rs>, <hi rend="italics">A London dustyard</hi>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref>, 62 (1 March 1873), p. 193. <rs type="artwork" ref="artwork.xml#ill_658">Ill. 658</rs>.</p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>The estate has four prints after the work of <rs type="person" ref="bio.xml#vg_1154">Francis Wilfred Lawson</rs>, all from <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> (1870-1877).</p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>The estate has 11 prints after the work of <rs type="person" ref="bio.xml#vg_1314">Matthew White Ridley</rs>, ten from <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> 1871-1876, and one from <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 1872.</p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>The estate has one wood engraving after a painting by Sir <rs type="person" ref="bio.xml#vg_1047">John Gilbert</rs>. It is an illustration to ‘<ref target="bibliolist.xml#_lit_8">Evangeline</ref>’ by <rs type="person" ref="bio.xml#vg_696">H.W. Longfellow</rs>, with below it the text: ‘Father of twenty children was he, and more than a hundred / Children’s children rode on his knee, and heard his great watch tick’, in <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> 11 (6 March 1875), p. 217.</p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1024">Henry French</rs> provided 20 illustrations for <rs type="person" ref="bio.xml#vg_580">Dickens</rs>’s <ref target="bibliolist.xml#_lit_196">
+                  <hi rend="italics">Hard times</hi>
+               </ref> in the <ref target="bibliolist.xml#_lit_242">Household Edition</ref>.</p>
+         </note>
+         <note n="10" xml:id="note-t-10">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1026">Luke Fildes</rs> illustrated <rs type="person" ref="bio.xml#vg_580">Dickens</rs>’s <ref target="bibliolist.xml#_lit_243">
+                  <hi rend="italics">The mystery of Edwin Drood</hi>
+               </ref> in the <ref target="bibliolist.xml#_lit_242">Household Edition</ref>: <ref target="let235.xml#note-t-7">see letter 235, n. 7.</ref>
+            </p>
+         </note>
+         <note n="11" xml:id="note-t-11">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1184">James Mahoney</rs> illustrated <rs type="person" ref="bio.xml#vg_580">Dickens</rs>’s <hi rend="italics">
+                  <ref target="bibliolist.xml#_lit_107">Oliver Twist</ref>, <ref target="bibliolist.xml#_lit_199">Little Dorrit</ref>
+               </hi> and <ref target="bibliolist.xml#_lit_257">
+                  <hi rend="italics">Our mutual friend</hi>
+               </ref> in the <ref target="bibliolist.xml#_lit_242">Household Edition</ref>: <ref target="let261.xml#note-t-9">letter 261, n. 9.</ref> The estate has a sheet with four <hi rend="italics">Sketches in the West of Ireland</hi>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> (20 February 1847), p. 116 (t*591).</p>
+         </note>
+         <note n="12" xml:id="note-t-12">
+            <p>The estate has three prints after the work of <rs type="person" ref="bio.xml#vg_924">Randolph Caldecott</rs>: <rs type="artwork" ref="artwork.xml#noill_393">
+                  <hi rend="italics">What’s in a name?</hi>
+               </rs> and <rs type="artwork" ref="artwork.xml#noill_394">
+                  <hi rend="italics">If you don’t happen</hi>
+               </rs> are from <ref target="bibliolist.xml#journal_Punch"><hi rend="italics">Punch</hi></ref> (12 December 1879); the source of <rs type="artwork" ref="artwork.xml#noill_395">
+                  <hi rend="italics">An innocent offender</hi>
+               </rs> has not been established. <rs type="person" ref="bio.xml#vg_1382">Joseph Swain</rs> is named as the engraver on the last two. </p>
+         </note>
+         <note n="13" xml:id="note-t-13">
+            <p>The estate has 26 prints by <rs type="person" ref="bio.xml#vg_1018">Harry Furniss</rs>, all from <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 1880-1882 and from <ref target="bibliolist.xml#journal_Punch"><hi rend="italics">Punch</hi></ref> 1881.</p>
+         </note>
+         <note n="14" xml:id="note-t-14">
+            <p>The estate has four prints after the work of <rs type="person" ref="bio.xml#vg_1076">Sydney Prior Hall</rs>; two were engraved by <rs type="person" ref="bio.xml#vg_1546">Horace Harral</rs>. They are all from <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> 1871-1879.</p>
+         </note>
+         <note n="15" xml:id="note-t-15">
+            <p>The estate has one print after the work of <rs type="person" ref="bio.xml#vg_1427">Samuel Edmund Waller</rs> engraved by <rs type="person" ref="bio.xml#vg_1546">Horace Harral</rs>, <rs type="artwork" ref="artwork.xml#noill_396">
+                  <hi rend="italics">The last guest, the morning after the party</hi>
+               </rs>, in <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> 12 (25 December 1875), p. 19 (t*378).</p>
+         </note>
+         <note n="16" xml:id="note-t-16">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1432">John Dawson Watson</rs> worked for both <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> and <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> in the 1870s. The estate has no prints after or by him. </p>
+         </note>
+         <note n="17" xml:id="note-t-17">
+            <p>The estate has five prints after the work of <rs type="person" ref="bio.xml#vg_1013">Jules Descartes Ferat</rs>: two from <ref target="bibliolist.xml#journal_Illustration"><hi rend="italics">L’Illustration</hi></ref> (1875 and 1881), one from <ref target="bibliolist.xml#journal_UniversIllustre"><hi rend="italics">L’Univers Illustré</hi></ref> (1882) and two from a French magazine (source not traced).</p>
+         </note>
+         <note n="18" xml:id="note-t-18">
+            <p>The fact that <rs type="person" ref="bio.xml#vg_1066">William St John Harper</rs> did illustrations for <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> is evident from among other things the prints <rs type="artwork" ref="artwork.xml#noill_397">
+                  <hi rend="italics">Tenement-house life in New York – Mayor Grace’s tour of inspection</hi>
+               </rs>, in <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> 25 (15 October 1881), p. 696 and <rs type="artwork" ref="artwork.xml#noill_398">
+                  <hi rend="italics">Shutting off the Croton at the Central Park reservoir</hi>
+               </rs>, in <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> 25 (12 November 1881) p. 761; the latter is the only print by Harper in the estate (t*412).</p>
+         </note>
+         <note n="19" xml:id="note-t-19">
+            <p>Numerous illustrations by <rs type="person" ref="bio.xml#vg_1330">William Allen Rogers</rs> may be found in the magazine, including <rs type="artwork" ref="artwork.xml#noill_399">
+                  <hi rend="italics">The president’s room</hi>
+               </rs>, in <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> 25 (23 July 1881), no. 1283, pp. 504-505. The estate has two prints after Rogers: <hi rend="italics">Milk and its adulteration – An early morning inspection</hi>, in <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> 26 (25 March 1882), p. 185. <rs type="artwork" ref="artwork.xml#ill_1984">Ill. 1984</rs> (t*362), and several illustrations for ‘“Lawing” in the North woods’, in <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> 26 (18 November 1882), p. 725, but these are from a later date than the letter (t*249).</p>
+         </note>
+         <note n="20" xml:id="note-t-20">
+            <p>
+               <rs type="person" ref="bio.xml#vg_838">Edwin Austin Abbey</rs> contributed from the 1870s; cf. for example <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> 26 (7 January 1882) and <ref target="let295.xml">see letter 295</ref>. The estate has no prints after Abbey.</p>
+         </note>
+         <note n="21" xml:id="note-t-21">
+            <p>The estate has six prints after <rs type="person" ref="bio.xml#vg_367">John White Alexander</rs> from <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> 25 and 26 (1881-1882): <rs type="artwork" ref="artwork.xml#noill_400">
+                  <hi rend="italics">Excursions of five points children and their mothers</hi>
+               </rs>, <rs type="artwork" ref="artwork.xml#noill_401">
+                  <hi rend="italics">Henry W. Longfellow</hi>
+               </rs>, <rs type="artwork" ref="artwork.xml#noill_402">
+                  <hi rend="italics">In the old French market</hi>
+               </rs>, <rs type="artwork" ref="artwork.xml#noill_403">
+                  <hi rend="italics">New Orleans</hi>
+               </rs>, <rs type="artwork" ref="artwork.xml#noill_404">
+                  <hi rend="italics">Peter Cooper</hi>
+               </rs>, <rs type="artwork" ref="artwork.xml#noill_405">
+                  <hi rend="italics">Ralph Waldo Emerson</hi>
+               </rs> and <rs type="artwork" ref="artwork.xml#noill_406">
+                  <hi rend="italics">Thurlow weed</hi>
+               </rs> (t*320; t*695; t*319; t*700; t*699 and t*704).</p>
+         </note>
+         <note n="22" xml:id="note-t-22">
+            <p>The estate has eight prints after <rs type="person" ref="bio.xml#vg_1259">William H. Overend</rs>, six from <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 1880, and one from 1883; one print, <rs type="artwork" ref="artwork.xml#noill_407">
+                  <hi rend="italics">On the right course</hi>
+               </rs>, is from <ref target="bibliolist.xml#journal_CottagerAndArtisan"><hi rend="italics">The Cottager and Artisan</hi></ref> (t*366); cf. <ref target="#note-t-28">n. 28</ref> below.</p>
+         </note>
+         <note n="23" xml:id="note-t-23">
+            <p>The estate has 13 engravings after the work of <rs type="person" ref="bio.xml#vg_1249">Joseph Nash Jr</rs>, the son of <rs type="person" ref="bio.xml#vg_1250">Joseph Nash</rs>; they are all from <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> (1874-1878).</p>
+         </note>
+         <note n="24" xml:id="note-t-24">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1369">Lionel Percy Smythe</rs> contributed drawings which were wood engraved in <hi rend="italics">The</hi>
+               <hi rend="italics">Illustrated London News</hi> and in <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> in the 1870s. The estate has no prints after Smythe.</p>
+         </note>
+         <note n="25" xml:id="note-t-25">
+            <p>The estate has 12 prints after the work of <rs type="person" ref="bio.xml#vg_1081">William John Hennessy</rs>: 11 from <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> (1872-1878) and one from <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> (1873).</p>
+         </note>
+         <note n="26" xml:id="note-t-26">
+            <p>The estate has five prints after the work of <rs type="person" ref="bio.xml#vg_999">Alfred Edward Emslie</rs>: two from <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> of 1881, and two from 1883; and an engraving from <ref target="bibliolist.xml#journal_UniversIllustre"><hi rend="italics">L’Univers Illustré</hi></ref> (1881).</p>
+         </note>
+         <note n="27" xml:id="note-t-27">
+            <p>
+               <ref target="bibliolist.xml#journal_ScribnersMonthlyMagazine"><hi rend="italics">Scribner’s Monthly Magazine. An Illustrated Magazine for the People</hi></ref> (1870-1881, subsequently <hi rend="italics">The</hi>
+               <hi rend="italics">Century Illustrated Monthly Magazine</hi>) and <ref target="bibliolist.xml#journal_HarpersNewMonthlyMagazine"><hi rend="italics">Harper’s New Monthly Magazine</hi></ref> (1850-current) were leading American magazines, especially in the field of illustration. See <hi rend="italics">American literary magazines. The eighteenth and nineteenth centuries</hi>. Ed. E.E. Chielens. New York etc. 1984, pp. 364-369, 166-171.</p>
+         </note>
+         <note n="28" xml:id="note-t-28">
+            <p>The Religious Tract Society (1799) was responsible for the distribution and publication of religious literature, including the monthly <hi rend="italics">The British Workman and the Friends of Toil</hi> (1855-1921), which was published by S.W. Partridge and Co<hi rend="italics">.</hi> The magazine, with social, moral and religious teachings, was aimed at the proletariat. <hi rend="italics">The</hi>
+               <hi rend="italics">Cottager and Artisan</hi>, a related magazine containing instructive and useful reading for the working classes, was published by The Religious Tract Society. Both cost 1 penny in 1880-1882. See Peter Roger Mountjoy, ‘Thomas Bywater Smithies; editor of the British Workman’, <hi rend="italics">Victorian Periodicals Review</hi> 18-2 (1985), pp. 46-56; and Gleeson White, <hi rend="italics">English illustration. ‘The sixties’: 1855-70</hi>. London 1906, p. 81.</p>
+            <p rend="indent">The estate has one print from each magazine (the date has not been established): <rs type="artwork" ref="artwork.xml#noill_408">
+                  <hi rend="italics">The man in the well</hi>
+               </rs>, possibly by William Ralston (British Workman; t*331) and <rs type="artwork" ref="artwork.xml#noill_409">
+                  <hi rend="italics">On the right course</hi>
+               </rs> by <rs type="person" ref="bio.xml#vg_1259">William H. Overend</rs> (The Cottager; t*366).</p>
+         </note>
+         <note n="29" xml:id="note-t-29">
+            <p>For <rs type="person" ref="bio.xml#vg_1214">Menzel</rs>’s <rs type="artwork" ref="artwork.xml#ill_255">
+                  <hi rend="italics">Shakespeare</hi>
+               </rs>, <ref target="let267.xml#note-t-13">see letter 267, n. 13.</ref>
+            </p>
+         </note>
+         <note n="30" xml:id="note-t-30">
+            <p>Van Gogh means a hunting scene with <rs type="person" ref="bio.xml#vg_67">Elizabeth Amalie Eugenie Wittelsbach</rs>, Empress of Austria, who married Franz Joseph <hi rend="sc">i</hi> of Austria in 1854. The print in question has not been traced. </p>
+         </note>
+         <note n="31" xml:id="note-t-31">
+            <p>A print after <rs type="person" ref="bio.xml#vg_1131">Ludwig Knaus</rs>, <hi rend="italics">Jagdfrühstück</hi> (Hunter’s breakfast) 1867 (present whereabouts unknown). <rs type="person" ref="bio.xml#vg_1521">Gustav Adolf Closs</rs> did an engraving after this work under the title <hi rend="italics">Un déjeuner d’amis</hi> (Friends at lunch) it was offered by the French newspaper <hi rend="italics">Le Citoyen</hi> (Paris, BNF, Cabinet des Estampes). <rs type="artwork" ref="artwork.xml#ill_1013">Ill. 1013</rs>.</p>
+         </note>
+         <note n="32" xml:id="note-t-32">
+            <p>Van Gogh knew several engravings from <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> of 21 December 1872 (<ref target="let359.xml">see letter 359</ref>), so by ‘A moonlight’ he probably means <hi rend="italics">Deserted</hi> by <rs type="person" ref="bio.xml#vg_1305">Samuel Read</rs>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 61 (21 December 1872), p. 604 (<rs type="artwork" ref="artwork.xml#ill_1243">Ill. 1243</rs>). Other examples include <hi rend="italics">Woodleigh Grange</hi>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref>, Christmas number 1880, p. 29 (<rs type="artwork" ref="artwork.xml#ill_1985">Ill. 1985</rs>) and <hi rend="italics">Christmas reflections</hi> in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> (London, Witt Library; the source has not been traced). 
+               <rs type="artwork" ref="artwork.xml#ill_1986">Ill. 1986</rs>.</p>
+            <p rend="indent">‘A snow’ could be Cold without – The passer-by, in The Illustrated London News 27 (22 December 1855), p. 744. (<rs type="artwork" ref="artwork.xml#ill_1244">Ill. 1244</rs>). Numerous landscapes by <rs type="person" ref="bio.xml#vg_1304">David Charles Read</rs> are also known.</p>
+         </note>
+         <note n="33" xml:id="note-t-33">
+            <p>The works by <rs type="person" ref="bio.xml#vg_1001">Edwin Edwards</rs> in the estate are an engraving of a road in the woods and a view of a town on a river, both with the legend <hi rend="italics">Fac-simile d’une eau-forte d’Edwin Edwards</hi> (Facsimile of an etching by Edwin Edwards), (t*63 and t*634). <rs type="artwork" ref="artwork.xml#ill_1987">Ill. 1987</rs> and <rs type="artwork" ref="artwork.xml#ill_1988">Ill. 1988</rs>.</p>
+         </note>
+         <note n="34" xml:id="note-t-34">
+            <p>The magazines mentioned contain other examples of the genres cited by Van Gogh which are sometimes also à la <rs type="person" ref="bio.xml#vg_1451">William Lionel Wyllie</rs>. In <ref target="bibliolist.xml#journal_ScribnersMonthlyMagazine"><hi rend="italics">Scribner’s Monthly</hi></ref> 20 (1880): a seascape (p. 568), a garden (p. 645) and street scenes (pp. 646-649).</p>
+         </note>
+         <note n="35" xml:id="note-t-35">
+            <p>The <hi rend="italics">Sixpenny Series</hi>, a series of literary works published by George Routledge of London, began in February 1882 with <rs type="person" ref="bio.xml#vg_581">Daniel Defoe</rs>’s <ref target="bibliolist.xml#_lit_186">
+                  <hi rend="italics">Robinson Crusoe</hi>
+               </ref>. In 1882 28 volumes were added to the series; after that it was ended. The books have some 64 to 80 pages on average, which are closely printed, and each volume has between 40 and 300 illustrations. <rs type="person" ref="bio.xml#vg_580">Dickens</rs>’s <ref target="bibliolist.xml#_lit_107">
+                  <hi rend="italics">Oliver Twist</hi>
+               </ref> appeared between 1 and 15 June 1882 as number 11, with illustrations by <rs type="person" ref="bio.xml#vg_1184">James Mahoney</rs>.</p>
+            <p rend="indent">Van Gogh’s list makes it seem as if the two works by <rs type="person" ref="bio.xml#vg_676">Jerrold</rs> (<hi rend="italics">Curtain lectures</hi> and <hi rend="italics">Story of a feather</hi>) were also included in the ‘Sixpenny Series’, but this was not the case. They were put on the market by Bradbury &amp; Evans in 1882 priced at sixpence. Mrs. Caudle’s curtain lectures appeared between 16 and 28 February and contained 60 illustrations by <rs type="person" ref="bio.xml#vg_1137">Charles Keene</rs> and a portrait by <rs type="person" ref="bio.xml#vg_675">Douglas Jerrold</rs>. <hi rend="italics">Story of a feather</hi> was published between 1 and 15 March and had 70 illustrations by <rs type="person" ref="bio.xml#vg_1197">George du Maurier</rs>. See T<hi rend="italics">he Publishers’ Circular and General Record of British and Foreign Literature</hi>. London 1882 (vol. 44), no. 1074, p. 537, with the addition: ‘Author’s copyright edition’; and nos. 1067-1068, pp. 199, 248; cf. Ch.W. Topp, <hi rend="italics">Victorian yellowbacks &amp; paperbacks 1849-1905</hi>. Denver 1993, vol. 1 ‘George Routledge’, pp. 321, 329.</p>
+         </note>
+         <note n="36" xml:id="note-t-36">
+            <p>For <rs type="person" ref="bio.xml#vg_1063">Charles Degroux</rs>, <rs type="person" ref="bio.xml#vg_1326">Rops</rs> and <ref target="bibliolist.xml#journal_Uylenspiegel"><hi rend="italics">Uylenspiegel</hi></ref>, <ref target="let277.xml">see letter 277</ref>.</p>
+         </note>
+         <note n="37" xml:id="note-t-37">
+            <p>Cf. in this connection the lithographs <hi rend="italics">Sur le pavé</hi> (On the street) (<rs type="artwork" ref="artwork.xml#ill_1989">Ill. 1989</rs>) and <hi rend="italics">Les métiers désagréables</hi> (Unpleasant professions), (<rs type="artwork" ref="artwork.xml#ill_1990">Ill. 1990</rs>) in <ref target="bibliolist.xml#journal_Uylenspiegel"><hi rend="italics">Uylenspiegel</hi></ref> 2 (8 February 1857), no. 2, p. 6 and <ref target="bibliolist.xml#journal_Uylenspiegel"><hi rend="italics">Uylenspiegel</hi></ref> 2 (31 May 1857), no. 18, p. 5 (Brussels, Royal Library).</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

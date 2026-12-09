@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Hendrik Jan Furnée, crossed-out fragment of an order for paint. Hoogeveen, September 1883.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/RM13"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0349bV1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>RM13</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>RM13</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno/>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>-</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="27"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="20.7"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1883-09">September 1883</date>
+               <placeName>Hoogeveen</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_370" type="person">Hendrik Jan Furnée</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0349bV1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000448r_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Mijnheer<c type="kk">,</c>
+            </p>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">Het zou mij aangenaam wezen als post<c type="shy">-</c>
+               <lb type="transcriptional" n="3" xml:id="l-3"/>pakket van U te ontvangen </p>
+            <list type="gloss" xml:id="list.orig.1" n="1"><label>6 tubes<ptr target="#note-t-1"/> laque de <lb type="transcriptional" n="4" xml:id="l-4"/>
+               <hi rend="italics">garance</hi> (rose/3<c type="kk">,</c> brûlée/3)</label><item>f<c type="kp">.</c> 1.95</item>
+            <lb type="transcriptional" n="5" xml:id="l-5"/>
+            <label>En 6 tubes Outremer <hi rend="italics">gewoon</hi></label><item>-.60</item>
+            <lb type="transcriptional" n="6" xml:id="l-6"/>
+               <label><space dim="horizontal" unit="chars" quantity="3"/>8<space dim="horizontal" unit="chars" quantity="2"/>,,<space dim="horizontal" unit="chars" quantity="2"/> Indigo</label> <item> 1.80</item></list>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">Dear Sir,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">I should be obliged to receive from you in a parcel</p>
+          <list type="gloss" xml:id="list.en.1" n="1"><label>6 tubes<ptr target="#note-t-1"/> of <hi rend="italics">madder</hi> (3 rose, 3 burnt)</label><item>1.95 guilders</item>
+           <label> And 6 tubes Ultramarine <hi rend="italics">ordinary</hi></label>     <item>-.60</item>
+             <label><space dim="horizontal" unit="chars" quantity="4"/>8 <space dim="horizontal" unit="chars" quantity="2"/>,,<space dim="horizontal" unit="chars" quantity="2"/> Indigo</label>        <item>1.80</item></list>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>The fragment appears on a sheet belonging to <ref target="let388.xml">letter 388</ref>, which was written on or about Friday, 21 September 1883. We have therefore dated the fragment to September 1883.</p>
+         </note>         
+         <note xml:id="n_remarks" type="remarks">
+            <p>This deleted passage proves to have been the beginning of a letter; Van Gogh crossed it out, turned the sheet around, and used it for the second part of <ref target="let388.xml">letter 388</ref> to Theo. The final lines of that letter (‘The sermon ... handshake’) are written between this crossed-out fragment.</p>
+            <p rend="indent">The order was probably intended for the Hague colourman Hendrik Jan Furnée (cf. <ref target="let369.xml">letters 369</ref> and <ref target="let391.xml">391</ref>). In <ref target="let392.xml">letter 392</ref> Van Gogh remarks: ‘For I’d had paint sent from Furnée’s’.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>It has not yet been determined whether the following list refers to watercolours or oil paints. Van Gogh used both types of paint in Drenthe; but judging by the number of tubes, this order was most likely for oil paints. It is interesting that the list includes indigo, since the presence of this colour in his palette had previously been established only from June 1884 onwards – about nine months later. See letter 450, and cf. Carlo Derkert, ‘Theory and practice in van Gogh’s Dutch painting’, <hi rend="italics"> Konsthistorisk Tidskrift</hi> 15 (1946) 3-4, p. 99.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

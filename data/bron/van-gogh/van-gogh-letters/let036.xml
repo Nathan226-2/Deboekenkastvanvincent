@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. Paris, Tuesday, 29 June 1875.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let036"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0038V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>036</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>036</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>29</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>036</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="27.2"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="21.3"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1875-06-29">Tuesday, 29 June 1875</date>
+               <placeName>Paris</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0038V1962 (r)" xml:id="surf-pb-1r">
+         <graphic url="VGM001000040_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1r-2" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0038V1962 (v)" xml:id="surf-extra-1v">
+         <graphic url="VGM001000040_02_n.jpg"/>
+         <zone xml:id="zone-extra-1" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Goupil &amp; C<hi rend="super">ie</hi>
+            </p>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">Editeurs Imprimeurs</p>
+            <lb type="transcriptional" n="3" xml:id="l-3"/>
+            <p xml:id="p.orig.3" n="3">Estampes Françaises &amp; Étrangères</p>
+            <lb type="transcriptional" n="4" xml:id="l-4"/>
+            <p xml:id="p.orig.4" n="4">Tableaux Modernes</p>
+            <lb type="transcriptional" n="5" xml:id="l-5"/>
+            <p xml:id="p.orig.5" n="5">Rue Chaptal, 9, PARIS.</p>
+            <lb type="transcriptional" n="6" xml:id="l-6"/>
+            <p xml:id="p.orig.6" n="6">Succursales à la Haye, Londres, Berlin, New-York.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="7" xml:id="l-7"/>
+            <p xml:id="p.orig.7" n="7">Paris, le 29 Juin <supplied>187</supplied>5</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="8" xml:id="l-8"/>
+            <p xml:id="p.orig.8" n="8">Waarde Theo,</p>
+            <lb type="transcriptional" n="9" xml:id="l-9"/>
+            <p xml:id="p.orig.9" n="9">Ik zou wel willen dat gij uit den <lb type="transcriptional" n="10" xml:id="l-10"/>Haag van daan waart.<ptr target="#note-t-1"/> Zoudt <lb type="transcriptional" n="11" xml:id="l-11"/>gij daar soms ook naar verlangen? <lb type="transcriptional" n="12" xml:id="l-12"/>Schrijf mij eens, ja of neen?</p>
+            <lb type="transcriptional" n="13" xml:id="l-13"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">Ik blijf voorloopig hier, &amp; zal waar<c type="shy">-</c>
+               <lb type="transcriptional" n="14" xml:id="l-14"/>schijnlijk niet vóór den herfst naar <lb type="transcriptional" n="15" xml:id="l-15"/>Holland gaan.</p>
+            <lb type="transcriptional" n="16" xml:id="l-16"/>
+            <p rend="indent" xml:id="p.orig.11" n="11">Gij zult in de eerste kist die naar <lb type="transcriptional" n="17" xml:id="l-17"/>den Haag gaat een pakje voor Hel<c type="shy">-</c>
+               <lb type="transcriptional" n="18" xml:id="l-18"/>voirt vinden<c type="kp">.</c> Zend dat s.v.p. op <lb type="transcriptional" n="19" xml:id="l-19"/>na gezien te hebben wat er in is. <lb type="transcriptional" n="20" xml:id="l-20"/>Het zijn enkele lith<c type="kp">.</c> &amp;c. die ik graag <lb type="transcriptional" n="21" xml:id="l-21"/>in Pa’s studeerkamer bij “de begrafenis <lb type="transcriptional" n="22" xml:id="l-22"/>in het koren” van van der Maaten <lb type="transcriptional" n="23" xml:id="l-23"/>zou zien.<ptr target="#note-t-2"/> Het sch<hi rend="super">ij</hi> van Anker “Un <lb type="transcriptional" n="24" xml:id="l-24"/>vieux Huguenot”, waarvan de phot. <lb type="transcriptional" n="25" xml:id="l-25"/>in het bewuste pakje is, heb ik aan <lb type="transcriptional" n="26" xml:id="l-26"/>Oom V<hi rend="super">t</hi>, die een paar dagen ge<c type="shy">-</c>
+               <lb type="transcriptional" n="27" xml:id="l-27"/>leden hier was, verkocht.<ptr target="#note-t-3"/> Hij kocht 
+<pb f="1r" n="2" xml:id="pb-orig-1r-2" facs="#zone-pb-1r-2"/>
+               <lb type="transcriptional" n="28" xml:id="l-28"/>ook een mooi Sch<hi rend="super">ij</hi> van Jacque, paarden <lb type="transcriptional" n="29" xml:id="l-29"/>voor den ploeg, in den regen.<ptr target="#note-t-4"/>
+            </p>
+            <lb type="transcriptional" n="30" xml:id="l-30"/>
+            <p rend="indent" xml:id="p.orig.12" n="12">Er is hier eene verkooping geweest van <lb type="transcriptional" n="31" xml:id="l-31"/>teekeningen van Millet, ik weet <lb type="transcriptional" n="32" xml:id="l-32"/>niet of ik U er reeds over schreef. <lb type="transcriptional" n="33" xml:id="l-33"/>Toen ik in de zaal van ’t hôtel Drouot <lb type="transcriptional" n="34" xml:id="l-34"/>kwam waar zij geëxposeerd waren<ptr target="#note-t-5"/>
+               <lb type="transcriptional" n="35" xml:id="l-35"/>voelde ik zoo iets van: Neem Uw <lb type="transcriptional" n="36" xml:id="l-36"/>schoenen van uwe voeten, want <lb type="transcriptional" n="37" xml:id="l-37"/>de plek waar gij staat is heilig land.<ptr target="#note-t-6"/>
+               <lb type="transcriptional" n="38" xml:id="l-38"/>Gij weet Millet te Greville gewoond <lb type="transcriptional" n="39" xml:id="l-39"/>heeft. Welnu, ik weet niet of het te <lb type="transcriptional" n="40" xml:id="l-40"/>Greville of te Granville was dat de <lb type="transcriptional" n="41" xml:id="l-41"/>man waarover ik U reeds sprak, stierf.<ptr target="#note-t-7"/>
+               <lb type="transcriptional" n="42" xml:id="l-42"/>Hoe dit ook zij<c type="kk">,</c> ik heb met dubbele <lb type="transcriptional" n="43" xml:id="l-43"/>aandacht Millet’s teekeningen van <lb type="transcriptional" n="44" xml:id="l-44"/>Les falaises de Greville bekeken.<ptr target="#note-t-8"/>
+               <lb type="transcriptional" n="45" xml:id="l-45"/>Er is een Sch<hi rend="super">ij</hi> van hem op ’t Luxembourg <lb type="transcriptional" n="46" xml:id="l-46"/>gekomen<c type="kk">,</c> “L’église de Greville”.<ptr target="#note-t-9"/>
+            </p>
+            <lb type="transcriptional" n="47" xml:id="l-47"/>
+            <p rend="indent" xml:id="p.orig.13" n="13">à Dieu<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="48" xml:id="l-48"/>
+            <p xml:id="p.orig.14" n="14">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">[Letterhead: Goupil Paris]</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Paris, 29 June 1875</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.3" corresp="p.orig.3" n="3">My dear Theo,</p>
+            <p xml:id="p.trans.4" corresp="p.orig.4" n="4">I’d rather that you were out of The Hague.<ptr target="#note-t-1"/> Don’t you sometimes long for that as well? Write and tell me, yes or no?</p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">I’m staying here for the time being, and will probably not go to Holland before the autumn.</p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">In the first crate going to The Hague you’ll find a package for Helvoirt. Please send it on after looking at what’s inside. There are a few lithographs &amp;c. which I’d like to see in <rs type="person" ref="bio.xml#vg_526">Pa</rs>’s study with the ‘Funeral in the cornfield’ by <rs type="person" ref="bio.xml#vg_1191">Van der Maaten</rs>.<ptr target="#note-t-2"/>
+               <rs type="person" ref="bio.xml#vg_40">Anker</rs>’s painting of ‘An old Huguenot’, a photo of which is in the package in question, I sold to <rs type="person" ref="bio.xml#vg_423">Uncle Vincent</rs>, who was here a couple of days ago.<ptr target="#note-t-3"/> He also bought 
+<pb f="1r" n="2" xml:id="pb-trans-1r-2" facs="#zone-pb-1r-2"/> a beautiful painting by <rs type="person" ref="bio.xml#vg_1117">Jacque</rs>, horses pulling a plough in the rain.<ptr target="#note-t-4"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">There was a sale here of drawings by <rs type="person" ref="bio.xml#vg_1226">Millet</rs>, I don’t know whether I’ve already written to you about it. When I entered the room in Hôtel Drouot where they were exhibited,<ptr target="#note-t-5"/> I felt something akin to: Put off thy shoes from off thy feet, for the place whereon thou standest is holy ground.<ptr target="#note-t-6"/> You know that Millet lived in Gréville. Well, I don’t know whether it was Gréville or Granville where the man I once told you about died.<ptr target="#note-t-7"/> At any rate, I looked at Millet’s drawings of ‘The cliffs at Gréville’ with redoubled attention.<ptr target="#note-t-8"/> A painting of his, ‘The church of Gréville’, is now in the Luxembourg.<ptr target="#note-t-9"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">Adieu</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.9" corresp="p.orig.9" n="9">Vincent </p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Letter headed: ‘<hi rend="italics">[</hi>Paris, le<hi rend="italics">]</hi> 29 Juin <hi rend="italics">[</hi>187<hi rend="italics">]</hi>5’.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>This remark is connected with Theo’s dejection after the death of <rs type="person" ref="bio.xml#vg_445">Annet Haanebeek</rs>, with whom he was in love. <rs type="person" ref="bio.xml#vg_526">Mr van Gogh</rs> was worried about Theo’s sombre mood and asked himself whether it wasn’t made worse by the sorrowful atmosphere in <rs type="person" ref="bio.xml#vg_442 bio.xml#vg_443">the Haanebeek</rs> household, where Theo spent a lot of time; he therefore advised him to seek the company of others as well (FR b2346). See also <ref target="bibliolist.xml#Cassee1997">Cassee 1997</ref>, esp. pp. 111-112.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>
+               <rs type="artwork" ref="artwork.xml#noill_50">
+                  <hi rend="italics">The funeral in the cornfield</hi>
+               </rs>, which was made into a lithograph titled <hi rend="italics">De laatste kerkgang</hi> (Going to church for the last time) by <rs type="person" ref="bio.xml#vg_1191">Jacobus Jan van der Maaten</rs> himself, was published in <ref target="bibliolist.xml#journal_Kunstkronijk"><hi rend="italics">Kunstkronijk</hi></ref> 3 (1862), NS, no. 20. <rs type="artwork" ref="artwork.xml#ill_1719">Ill. 1719</rs>. The picture is also called <hi rend="italics">The harvest</hi>. Cf. also <ref target="let128.xml#note-t-38">letter 128, n. 38.</ref>
+            </p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>
+               <rs type="person" ref="bio.xml#vg_40">Albert Anker</rs>’s painting <rs type="artwork" ref="artwork.xml#noill_102">
+                  <hi rend="italics">An old Huguenot</hi>
+               </rs>, 1875 (private collection) was exhibited at the 1875 Salon and sold on 1 June 1875 for 2,000 francs to <rs type="person" ref="bio.xml#vg_423">Uncle Vincent van Gogh</rs> at Princenhage. Reproductions of it were published in various Goupil series, including the ‘Galerie photographique’ and ‘Carte-album’; <hi rend="italics">Un vieux Huguenot</hi> (Bordeaux, Musée Goupil). <rs type="artwork" ref="artwork.xml#ill_1720">Ill. 1720</rs>. See <ref target="bibliolist.xml#KuthyandBhattacharya-Stettler1995">Kuthy and Bhattacharya-Stettler 1995</ref>, p. 129, cat. no. 205.</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>It is not known which painting by <rs type="person" ref="bio.xml#vg_1117">Charles Emile Jacque</rs> this refers to. It does not occur in the auction catalogue of the paintings in the estate of <rs type="person" ref="bio.xml#vg_423">Uncle Vincent</rs>. See <ref target="bibliolist.xml#Auct.cat.TheHague1889">auct. cat. The Hague 1889</ref> (Lugt, <hi rend="italics">Répertoire</hi> 1938-1987, no. 48116).</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>On 11 and 12 June 1875, a sale exhibition was held in the Paris saleroom Hôtel Drouot of 95 pastels and drawings by <rs type="person" ref="bio.xml#vg_1226">Millet</rs> from the <rs type="person" ref="bio.xml#vg_1790">Emile Gavet</rs> Collection (Lugt 1938-1987, no. 35754). See Alexandre Piedagnel, <hi rend="italics">J.-F. Millet.</hi> Paris 1888 (<hi rend="italics">Souvenirs de Barbizon</hi>), pp. 73-83 and <ref target="bibliolist.xml#Exhib.cat.Amsterdam1988">exhib. cat. Amsterdam 1988</ref>, pp. 10, 23 (n. 3).</p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>
+               <ref cRef="bible-Exod/3/5/">Exod. 3:5</ref>.</p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>The town of Gréville-Hague (the commune of Millet’s birth) is near Cherbourg in the department of Manche (Lower Normandy); Granville is a seaside town in Normandy, near Mont-St Michel. Van Gogh’s mention of ‘the man... died’ most likely alludes to the main character in a short story that begins with the words ‘Il y 25 ans environ, qu’un homme de Granville partit pour Angleterre’ (It was about 25 years ago that a man of Granville left for England), which he had sent to Theo <ref target="RM05.xml">(see RM5)</ref>.</p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>This refers to the two works sold at auction on 11 June: <hi rend="italics">Cliffs at Gréville</hi> and <hi rend="italics">The sea seen from the top of the cliff at Gréville</hi>. See Piedagnel 1888 (<ref target="#note-t-5">n. 5</ref> above), p. 75, cat. nos. 22 and 23 (<hi rend="italics">Falaise à Gréville</hi> and <hi rend="italics">La mer vue du haut de la falaise de Gréville</hi>). The first pastel is <hi rend="italics">Cliffs at Gréville</hi>, 1870-1871 (Kurashiki, Japan, Ohara Museum of Art). <rs type="artwork" ref="artwork.xml#ill_1721">Ill. 1721</rs>. The second is most likely <hi rend="italics">The view from the hills of Landemer</hi>, c. 1867-1871 (Reims, Musée des Beaux-Arts). <rs type="artwork" ref="artwork.xml#ill_1722">Ill. 1722</rs>. Landemer is near Gréville on the coast of Normandy. See <ref target="bibliolist.xml#Exhib.cat.Paris1975">exhib. cat. Paris 1975</ref>, pp. 240-241, cat. no. 195.</p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1226">Jean-François Millet</rs>, <hi rend="italics">The church at Gréville</hi>, 1871-1874 (Paris, Musée d’Orsay). <rs type="artwork" ref="artwork.xml#ill_1723">Ill. 1723</rs>. This painting and the <hi rend="italics">Bathers</hi> were acquired at the <rs type="person" ref="bio.xml#vg_359">Durand-Ruel</rs> sale of 10 and 11 May 1875 by the French state for the Musée du Luxembourg (Lugt 1938-1987, no. 35652). See <ref target="bibliolist.xml#Exhib.cat.Amsterdam1988">exhib. cat. Amsterdam 1988</ref>, pp. 56-57, cat. no. 15.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

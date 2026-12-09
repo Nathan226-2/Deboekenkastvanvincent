@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. The Hague, Saturday, 15 and Sunday, 16 July 1882.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let246"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0237V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>246</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>246</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>215</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>247</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/2" commodity="size-hor" unit="cm" quantity="26.5"/>
+                            <measure n="1/2" commodity="size-ver" unit="cm" quantity="20.9"/>
+                            <measure n="2/2" commodity="size-hor" unit="cm" quantity="26.5"/>
+                            <measure n="2/2" commodity="size-ver" unit="cm" quantity="20.9"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1882-07-15">Saturday, 15 and Sunday, 16 July 1882</date>
+               <placeName>The Hague</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0237aV1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000281_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-1r-4" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="b0237aV1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000281_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0237bV1962r" xml:id="surf-pb-2r">
+         <graphic url="VGM001000282_01_n.jpg"/>
+         <zone xml:id="zone-pb-2r-5" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-2r-8" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="b0237bV1962v" xml:id="surf-pb-2v">
+         <graphic url="VGM001000282_02_n.jpg"/>
+         <zone xml:id="zone-pb-2v-6" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-2v-7" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Waarde Theo,</p>
+            <lb type="transcriptional" n="1*" xml:id="l-1s"/>
+            <p xml:id="p.orig.2" n="2">Vrijdag ontving ik berigt uit het <lb type="transcriptional" n="2" xml:id="l-2"/>gasthuis te Leiden dat Sien Zaturdag mogt <lb type="transcriptional" n="3" xml:id="l-3"/>naar huis gaan. Zoodat ik heden daar geweest <lb type="transcriptional" n="4" xml:id="l-4"/>ben &amp; wij te zamen terugkwamen en nu zij <lb type="transcriptional" n="5" xml:id="l-5"/>hier op den Schenkweg is – tot dusverre alles wel<c type="kk">,</c>
+               <lb type="transcriptional" n="6" xml:id="l-6"/>zij en het kindje. Gelukkig heeft zij goed zog<c type="kk">,</c>
+               <lb type="transcriptional" n="7" xml:id="l-7"/>het kindje is rustig.</p>
+            <lb type="transcriptional" n="8" xml:id="l-8"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Het zou me wat waard geweest zijn als gij haar <lb type="transcriptional" n="9" xml:id="l-9"/>gezien had vandaag. Haar voorkomen is<c type="kk">,</c> dit <lb type="transcriptional" n="10" xml:id="l-10"/>verzeker ik U<c type="kk">,</c> sedert dezen winter enorm veranderd. <lb type="transcriptional" n="11" xml:id="l-11"/>het is eene volkomen gedaanteverwisseling.</p>
+            <lb type="transcriptional" n="12" xml:id="l-12"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Is het dat ik van den winter daar iets aan <lb type="transcriptional" n="13" xml:id="l-13"/>gedaan heb en dat door Uw hulp natuurlijk<c type="kk">,</c> komt nog veel<c type="kk">,</c> veel meer <lb type="transcriptional" n="14" xml:id="l-14"/>op rekening van den professor die haar behandeld <lb type="transcriptional" n="15" xml:id="l-15"/>heeft. Maar waar de professor weer minder mee <lb type="transcriptional" n="16" xml:id="l-16"/>te maken heeft dat is met hetgeen de sterke genegenheid <lb type="transcriptional" n="17" xml:id="l-17"/>tusschen haar en mij op haar uitwerkt. Eene vrouw <lb type="transcriptional" n="18" xml:id="l-18"/>verandert als zij liefheeft en bemind wordt<c type="kk">,</c>
+               <lb type="transcriptional" n="18a" xml:id="l-18a"/>is er niemand die om hun geeft dan gaat de fut er uit en de charme er af.<ptr target="#note-t-1"/>
+               <lb type="transcriptional" n="18"/>Daar komt <lb type="transcriptional" n="19" xml:id="l-19"/>door uit wat in haar is en hiervan is gedecideerd <lb type="transcriptional" n="20" xml:id="l-20"/>haar ontwikkeling afhankelijk. De natuur moet <lb type="transcriptional" n="21" xml:id="l-21"/>haar vrijen loop hebben, den normalen <lb type="transcriptional" n="22" xml:id="l-22"/>weg gaan<c type="kk">,</c> wat een vrouw wil is met één man zijn <lb type="transcriptional" n="23" xml:id="l-23"/>en met dien vast voor goed. Dat <hi rend="italics">kan</hi> niet altijd <lb type="transcriptional" n="24" xml:id="l-24"/>maar er is strijd tegen de natuur als het anders is. <lb type="transcriptional" n="25" xml:id="l-25"/>Zij heeft dus nu een andere expressie dan dezen <lb type="transcriptional" n="26" xml:id="l-26"/>winter, zij kijkt anders uit haar oogen, haar <lb type="transcriptional" n="27" xml:id="l-27"/>blik is nu vast en kalm en er is een uitdrukking <lb type="transcriptional" n="28" xml:id="l-28"/>van geluk in haar<c type="kk">,</c> van vrede en rust<c type="kk">,</c> te <lb type="transcriptional" n="29" xml:id="l-29"/>treffender omdat zij nu nog natuurlijk lijdend <lb type="transcriptional" n="30" xml:id="l-30"/>is. Ik heb U wel eens geschreven dat den <lb type="transcriptional" n="31" xml:id="l-31"/>vorm van haar hoofd<c type="kk">,</c> de lijn van haar profiel <lb type="transcriptional" n="32" xml:id="l-32"/>net precies is die van dat figuur van Landelle<c type="kk">,</c>
+               <lb type="transcriptional" n="33" xml:id="l-33"/>l’ange de la passion.<ptr target="#note-t-2"/> Dat is dus verre van gemeen<c type="kk">,</c>
+               <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+               <lb type="transcriptional" n="34" xml:id="l-34"/>het is bepaald nobel, maar het valt niet <lb type="transcriptional" n="35" xml:id="l-35"/>altijd direkt in ’t oog. Van daag echter was het <lb type="transcriptional" n="36" xml:id="l-36"/>precies<c type="kk">,</c> precies. Vóór zij weg ging heeft de <lb type="transcriptional" n="37" xml:id="l-37"/>professor (die bepaald sympathie voor haar heeft<ptr target="#note-t-3"/> – <lb type="transcriptional" n="38" xml:id="l-38"/>haar ook van vroeger kent – en nu dezen keer <lb type="transcriptional" n="39" xml:id="l-39"/>met bijzondere attentie haar behandeld heeft – en <lb type="transcriptional" n="40" xml:id="l-40"/>op haar verzoek (dat zijn oorzaak had in ’t geen ik <lb type="transcriptional" n="41" xml:id="l-41"/>met haar afsprak voor zij er heen ging) haar geheel <lb type="transcriptional" n="42" xml:id="l-42"/>en in alle opzigten onderzocht heeft) zich <lb type="transcriptional" n="43" xml:id="l-43"/>nog de moeite gegeven om lang met <lb type="transcriptional" n="44" xml:id="l-44"/>haar te spreken en uitvoerig omtrent wat zij <lb type="transcriptional" n="45" xml:id="l-45"/>doen en laten moet om er boven op te blijven<c type="kk">,</c>
+               <lb type="transcriptional" n="45a" xml:id="l-45a"/>inlichtingen te geven.</p>
+            <lb type="transcriptional" n="46" xml:id="l-46"/>
+            <p xml:id="p.orig.5" n="5">1° <space dim="horizontal" unit="chars" quantity="1"/>Zijn met één man – daar alles in haar gestel <lb type="transcriptional" n="47" xml:id="l-47"/>en temperament haar geschikt maakt voor huisselijk leven <lb type="transcriptional" n="48" xml:id="l-48"/>en gedecideerd ongeschikt tot een zoodanig leven als <lb type="transcriptional" n="49" xml:id="l-49"/>de misere van vroeger haar toe bragt.</p>
+            <lb type="transcriptional" n="50" xml:id="l-50"/>
+            <p xml:id="p.orig.6" n="6">2 <space dim="horizontal" unit="chars" quantity="1"/>dat zij veel buiten moet zijn en zoodra ze genoegzaam <lb type="transcriptional" n="51" xml:id="l-51"/>aangesterkt is veel loopen – massa’s lucht en frischheid inademen<c type="kp">.</c></p>
+            <lb type="transcriptional" n="52" xml:id="l-52"/>
+            <p xml:id="p.orig.7" n="7">3 <space dim="horizontal" unit="chars" quantity="1"/>Voor voeding heeft hij gezegd wat zij gebruiken moet en <lb type="transcriptional" n="53" xml:id="l-53"/>wat haar kwaad kan<c type="kp">.</c></p>
+            <lb type="transcriptional" n="54" xml:id="l-54"/>
+            <p xml:id="p.orig.8" n="8">4 <space dim="horizontal" unit="chars" quantity="1"/>zij moet zich veel wasschen met koud water en brandewijn<ptr target="#note-t-4"/>
+               <lb type="transcriptional" n="55" xml:id="l-55"/>en ook geregeld iedere week een heet bad hebben.</p>
+            <lb type="transcriptional" n="56" xml:id="l-56"/>
+            <p xml:id="p.orig.9" n="9">5 <space dim="horizontal" unit="chars" quantity="1"/>Moet zij geen emoties hebben die haar zenuwachtig maken: <lb type="transcriptional" n="57" xml:id="l-57"/>angst<c type="kk">,</c> spanning<c type="kk">,</c> onrust<c type="kp">.</c></p>
+            <lb type="transcriptional" n="58" xml:id="l-58"/>
+            <p xml:id="p.orig.10" n="10">6 <space dim="horizontal" unit="chars" quantity="1"/>geen vloeren schrobben of dergelijk bepaald hard werk<c type="kk">,</c> vooral <lb type="transcriptional" n="59" xml:id="l-59"/>niet waar het hoofd naar de laagte wordt gehouden zooals <lb type="transcriptional" n="60" xml:id="l-60"/>bv. met een gang dweilen<c type="kk">,</c> ook vooral niet zware dingen <lb type="transcriptional" n="61" xml:id="l-61"/>optillen.</p>
+            <lb type="transcriptional" n="62" xml:id="l-62"/>
+            <p rend="indent" xml:id="p.orig.11" n="11">Dus hetgeen hij reeds vroeger gezegd had in hoofdzaak – <lb type="transcriptional" n="63" xml:id="l-63"/>alleen heeft hij nu ’t meer in bijzonderheden haar uitgelegd<c type="kp">.</c>
+               <lb type="transcriptional" n="64" xml:id="l-64"/>Ik merk aan alles dat hij bepaald belang in haar stelt, hij <lb type="transcriptional" n="65" xml:id="l-65"/>heeft haar natuurlijk ook tamelijk uitvoerig over mij gesproken<c type="kk">,</c>
+               <lb type="transcriptional" n="66" xml:id="l-66"/>weet van mijn ongesteldheid &amp; zegt ik groot gelijk had naar ’t gasthuis <lb type="transcriptional" n="67" xml:id="l-67"/>te gaan, heeft haar zelfs precies gezegd hoe hij dacht ik het gekregen had; <lb type="transcriptional" n="68" xml:id="l-68"/>niet eens maar <hi rend="italics">zeer dikwijls</hi> is hij er op terug gekomen of zij werkelijk <lb type="transcriptional" n="69" xml:id="l-69"/>vast met mij was – of ik haar niet in den steek zou laten – en toen 
+<pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+               <lb type="transcriptional" n="70" xml:id="l-70"/>zij hem dat bleef verzekeren<c type="kk">,</c> ook toen hij zeide dat <lb type="transcriptional" n="71" xml:id="l-71"/>zij het hem maar wijsmaakte<c type="kk">,</c> eindigde hij met, nu <lb type="transcriptional" n="72" xml:id="l-72"/>als je dan je man werkelijk vast hebt dan is er <lb type="transcriptional" n="73" xml:id="l-73"/>veel voor je gewonnen. Waar hij op tamboureerde bleef <lb type="transcriptional" n="74" xml:id="l-74"/>dat zij een huisselijk<c type="kk">,</c> geregeld en rustig leven <hi rend="italics">moest</hi> hebben<c type="kp">.</c>
+               <lb type="transcriptional" n="75" xml:id="l-75"/>Toen zij wegging kwam niet alleen de oppasseres van <lb type="transcriptional" n="76" xml:id="l-76"/>de zaal waar zij lag maar de hoofdoppasseres zelf ook haar <lb type="transcriptional" n="77" xml:id="l-77"/>nog goedendag zeggen. Ik was daarbij en daar ik <lb type="transcriptional" n="78" xml:id="l-78"/>tot driemaal toe van die persoon een brief had gehad <lb type="transcriptional" n="79" xml:id="l-79"/>toen Sien niet schrijven mogt hoe het ging<c type="kk">,</c> bedankte <lb type="transcriptional" n="80" xml:id="l-80"/>ik haar daar voor. En bleef zij nog een heel <lb type="transcriptional" n="81" xml:id="l-81"/>tijdje met ons praten. Het was gelukkig heel warm <lb type="transcriptional" n="82" xml:id="l-82"/>mooi weer en de reis ging best. De moeder van Sien <lb type="transcriptional" n="83" xml:id="l-83"/>en het meisje van Sien waren naar den Schenkweg gegaan <lb type="transcriptional" n="84" xml:id="l-84"/>en wachtten ons op. Het was werkelijk een heerlijk <lb type="transcriptional" n="85" xml:id="l-85"/>t’huiskomen en Sien was over alles in high spirits<c type="kk">,</c> over <lb type="transcriptional" n="86" xml:id="l-86"/>het wiegje vooral<c type="kk">,</c> over haar rieten stoel<c type="kk">,</c> over alles. <lb type="transcriptional" n="87" xml:id="l-87"/>Maar vooral was zij blij haar kleine meisje ook weer te zien<c type="kk">,</c>
+               <lb type="transcriptional" n="88" xml:id="l-88"/>die van mij een paar nieuwe laarzen gekregen had voor de gelegenheid <lb type="transcriptional" n="89" xml:id="l-89"/>en er heel aardig uitzag.</p>
+            <lb type="transcriptional" n="90" xml:id="l-90"/>
+            <p rend="indent" xml:id="p.orig.12" n="12">Er was in Mei een combinatie van moeielijkheden<c type="kk">,</c> haar <lb type="transcriptional" n="91" xml:id="l-91"/>bevalling<c type="kk">,</c> mijn onwel worden<c type="kk">,</c> terwijl de kwestie hoe het gaan <lb type="transcriptional" n="92" xml:id="l-92"/>moest<c type="kk">,</c> waar zij naar toe moest<c type="kk">,</c> het nog compliceerden. In veel <lb type="transcriptional" n="93" xml:id="l-93"/>opzigten is er licht en uitkomst gekomen.</p>
+            <lb type="transcriptional" n="94" xml:id="l-94"/>
+            <p rend="indent" xml:id="p.orig.13" n="13">Nu heeft zij nog veel pijn bij tijden als reste vooral van <lb type="transcriptional" n="95" xml:id="l-95"/>de operatie met den forceps<c type="kk">,</c> er zijn verder nog andere noodzakelijke <lb type="transcriptional" n="96" xml:id="l-96"/>suites van haar kraam<c type="kk">,</c> er is de groote zwakte – maar <lb type="transcriptional" n="97" xml:id="l-97"/>het is haar aan te zien dat een hernieuwing en een opluiken <lb type="transcriptional" n="98" xml:id="l-98"/>bij haar plaats heeft, een herstelling van haar ligchaam en <lb type="transcriptional" n="99" xml:id="l-99"/>een herstelling van haar ziel meteen. En er is nu hier <lb type="transcriptional" n="100" xml:id="l-100"/>een atmospheer van “t’huis” of “<hi rend="italics">Home</hi>” of “eigen haard”<c type="kp">.</c>
+               <lb type="transcriptional" n="101" xml:id="l-101"/>Ik kan mij begrijpen dat Michelet zegt<c type="kk">,</c> la femme c’est une <lb type="transcriptional" n="102" xml:id="l-102"/>religion.<ptr target="#note-t-5"/>
+            </p>
+            <lb type="transcriptional" n="103" xml:id="l-103"/>
+            <p rend="indent" xml:id="p.orig.14" n="14">Gedurende 6 weken minstens na de bevalling zal zij <lb type="transcriptional" n="104" xml:id="l-104"/>waarschijnlijk pijn houden en zich zeer ontzien moeten<c type="kp">.</c>
+               <lb type="transcriptional" n="105" xml:id="l-105"/>Ik geloof dat gij b.v. uit die attentie van den professor en van <lb type="transcriptional" n="106" xml:id="l-106"/>de hoofdoppasseres voor haar wel zien zult dat zij toch iemand is <lb type="transcriptional" n="107" xml:id="l-107"/>voor wie serieuse personen sympathie hebben want <lb type="transcriptional" n="108" xml:id="l-108"/>werkelijk is het iets bijzonders dat zij haar zóó gesoigneerd hebben<c type="kp">.</c>
+               <lb type="transcriptional" n="109" xml:id="l-109"/>Toen ik in de kraamzaal kwam waar ik verscheiden andere patienten <lb type="transcriptional" n="110" xml:id="l-110"/>zag trof het mij zij toch een heel ander soort persoon was dan <lb type="transcriptional" n="111" xml:id="l-111"/>de anderen ofschoon zij toch eenvoudig genoeg is. Alleen er is meer <lb type="transcriptional" n="112" xml:id="l-112"/>geest en zenuwleven in haar<c type="kk">,</c> men kan zien dat lijden en het doormaken van 
+<pb f="1r" n="4" xml:id="pb-orig-1r-4" facs="#zone-pb-1r-4"/>
+               <lb type="transcriptional" n="113" xml:id="l-113"/>moeielijke tijden haar verfijnd hebben<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="114" xml:id="l-114"/>
+            <p rend="indent" xml:id="p.orig.15" n="15">Ik hoop dat gij geen scrupules zult hebben om met <lb type="transcriptional" n="115" xml:id="l-115"/>haar kennis te maken.</p>
+            <lb type="transcriptional" n="116" xml:id="l-116"/>
+            <p rend="indent" xml:id="p.orig.16" n="16">Ik heb mij bijzonder geamuseerd met hetgeen <lb type="transcriptional" n="117" xml:id="l-117"/>Sien me verteld heeft van haar gesprekken met <lb type="transcriptional" n="118" xml:id="l-118"/>den professor<c type="kp">.</c>– Dat was almagtig aardig en <lb type="transcriptional" n="119" xml:id="l-119"/>die man schijnt met bijzonder veel bonhomie te werk <lb type="transcriptional" n="120" xml:id="l-120"/>te gaan. b.v. zei hij: zeg eens<c type="kk">,</c> drinkt gij <lb type="transcriptional" n="121" xml:id="l-121"/>graag een bittertje en kunt gij sigaren rooken. <lb type="transcriptional" n="122" xml:id="l-122"/>Jawel<c type="kk">,</c> antwoorde zij. Ik vraag het daarom<c type="kk">,</c> zei <lb type="transcriptional" n="123" xml:id="l-123"/>hij<c type="kk">,</c> om je te zeggen dat ge dat niet hoeft te laten<c type="kp">.</c>
+               <lb type="transcriptional" n="124" xml:id="l-124"/>Daarentegen kreeg zij een fameuse schrobbeering <lb type="transcriptional" n="125" xml:id="l-125"/>over azijn<c type="kk">,</c> mosterd en peper gebruiken<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="126" xml:id="l-126"/>
+            <p rend="indent" xml:id="p.orig.17" n="17">Op dagen dat zij, wat ze dikwijls heeft, meer dorst gevoelt <lb type="transcriptional" n="127" xml:id="l-127"/>dan honger moet zij als geneesmiddel een bittertje <lb type="transcriptional" n="128" xml:id="l-128"/>gebruiken om eetlust op te wekken.</p>
+            <lb type="transcriptional" n="129" xml:id="l-129"/>
+            <p rend="indent" xml:id="p.orig.18" n="18">De lijst van versterkende middelen heeft hij gegeven<c type="kk">,</c> haar <lb type="transcriptional" n="130" xml:id="l-130"/>raadpleegende omtrent haar beurs. Ik zelf zal <lb type="transcriptional" n="131" xml:id="l-131"/>mij aan wat hij daaromtrent opgeeft ook houden. Vleesch is <lb type="transcriptional" n="132" xml:id="l-132"/>goed voor haar doch eens of tweemaal s’weeks is toch voldoende<c type="kk">,</c>
+               <lb type="transcriptional" n="133" xml:id="l-133"/>iederen dag is volstrekt geen vereischte.</p>
+            <lb type="transcriptional" n="134" xml:id="l-134"/>
+            <p rend="indent" xml:id="p.orig.19" n="19">Haar eerste remedie, haar belangrijkste versterkende middel<c type="kk">,</c>
+               <lb type="transcriptional" n="135" xml:id="l-135"/>dat was een eigen ’thuis hebben<c type="kk">,</c> daarop kwam hij <lb type="transcriptional" n="136" xml:id="l-136"/>telkens terug. Ik had er nog al tegen op gezien dat Sien misschien <lb type="transcriptional" n="137" xml:id="l-137"/>dingen zou moeten hebben die duur zouden uitkomen doch <lb type="transcriptional" n="138" xml:id="l-138"/>de levensmanier die hij heeft opgegeven is wel de zuinigste die <lb type="transcriptional" n="139" xml:id="l-139"/>men bedenken kan tegelijk. Zoodat ik dan ook wel degelijk <lb type="transcriptional" n="140" xml:id="l-140"/>geloof dat wij met frs 150 per maand rondkomen kunnen<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="141" xml:id="l-141"/>
+            <p rend="indent" xml:id="p.orig.20" n="20">Sien heeft nog bovendien nog de boodschap meegekregen dat gedurende <lb type="transcriptional" n="142" xml:id="l-142"/>2 jaar bij eventueele ziekte van haar kind zij gratis te Leiden <lb type="transcriptional" n="143" xml:id="l-143"/>den professor kan consulteeren en er ook gratis geneesmiddelen <lb type="transcriptional" n="144" xml:id="l-144"/>voor krijgen kan. Het is me niet alleen te doen kind<c type="kk">,</c> om je <lb type="transcriptional" n="145" xml:id="l-145"/>nu door je kraam heen te brengen<c type="kk">,</c> zei de professor<c type="kk">,</c> doch ik zou <lb type="transcriptional" n="146" xml:id="l-146"/>graag zien dat je over een jaar of wat een flinke krachtige <lb type="transcriptional" n="147" xml:id="l-147"/>vrouw waart<c type="kk">,</c> je hebt nog een heel leven voor je als je <lb type="transcriptional" n="148" xml:id="l-148"/>’t geen ik je zeg niet in den wind slaat. Enfin hij heeft met haar gepraat <lb type="transcriptional" n="149" xml:id="l-149"/>en haar ingelicht als of hij haar eigen vader was in groote dingen <lb type="transcriptional" n="150" xml:id="l-150"/>en in kleine, en dus is zij t’huis gekomen heel wat opgewekter <lb type="transcriptional" n="151" xml:id="l-151"/>en helderder dan zij heenging.</p>
+            <pb f="2r" n="5" xml:id="pb-orig-2r-5" facs="#zone-pb-2r-5"/>
+            <lb type="transcriptional" n="152" xml:id="l-152"/>
+            <p rend="indent" xml:id="p.orig.21" n="21">Mij gaat het goed, maar ik heb gemerkt ik knapjes <lb type="transcriptional" n="153" xml:id="l-153"/>zwak geworden ben<c type="kk">,</c> wat wel bij zal trekken echter. Maar <lb type="transcriptional" n="154" xml:id="l-154"/>als ge rekent ik b.v. nu ruim twee maanden slechte spijsverteering<c type="kk">,</c>
+               <lb type="transcriptional" n="155" xml:id="l-155"/>weinig eetlust<c type="kk">,</c> binnenkoorts<ptr target="#note-t-b"/> &amp;c. gehad heb en gedeeltelijk nog heb<c type="kk">,</c>
+               <lb type="transcriptional" n="156" xml:id="l-156"/>is dit niet te verwonderen. Het wateren is een boel vooruitgegaan <lb type="transcriptional" n="157" xml:id="l-157"/>tot dat een paar bijzonder gure<c type="kk">,</c> natte dagen mij weer <lb type="transcriptional" n="158" xml:id="l-158"/>min of meer nadeelig geinfluenceerd hebben. Een paar dagen <lb type="transcriptional" n="159" xml:id="l-159"/>lang was de straal bij het wateren weer krachtig en om zoo <lb type="transcriptional" n="160" xml:id="l-160"/>te zeggen geheel normaal. Ofschoon dat niet geheel gebleven <lb type="transcriptional" n="161" xml:id="l-161"/>is nu op ’t moment, is het toch een teeken, dunkt me, van <lb type="transcriptional" n="162" xml:id="l-162"/>vooruitgang en mogt het weer maar droog en warm <lb type="transcriptional" n="163" xml:id="l-163"/>blijven zooals heden<c type="kk">,</c> zou het sneller vooruitgaan. <lb type="transcriptional" n="164" xml:id="l-164"/>Ik ben ook weer aan ’t teekenen geweest en ofschoon <lb type="transcriptional" n="165" xml:id="l-165"/>het mij hoofdpijn veroorzaakt en spoedig vermoeit <lb type="transcriptional" n="166" xml:id="l-166"/>zal dat wel weer vlotten langzamerhand. Vooral <lb type="transcriptional" n="167" xml:id="l-167"/>daar ik zachtjes aan t’huis met de vrouw en het <lb type="transcriptional" n="168" xml:id="l-168"/>kind weer met poseeren zal kunnen beginnen. <lb type="transcriptional" n="169" xml:id="l-169"/>Mijn zwakte valt me echter tegen<c type="kk">,</c> alleen dergelijke <lb type="transcriptional" n="170" xml:id="l-170"/>dingen als ik gehad heb brengen ’t altijd mee.</p>
+            <lb type="transcriptional" n="171" xml:id="l-171"/>
+            <p rend="indent" xml:id="p.orig.22" n="22">De twee teekeningen die ik dezer dagen maakte zijn beiden <lb type="transcriptional" n="172" xml:id="l-172"/>aquarellen<c type="kp">.</c> Omdat ik eens een proef wilde nemen.<ptr target="#note-t-6"/>
+            </p>
+            <lb type="transcriptional" n="173" xml:id="l-173"/>
+            <p rend="indent" xml:id="p.orig.23" n="23">Het komt mij echter voor dat ik ook nu nog <lb type="transcriptional" n="174" xml:id="l-174"/>vooral er op moet blijven werken<c type="kk">,</c> op het eigentlijke <lb type="transcriptional" n="175" xml:id="l-175"/>teekenen<c type="kk">,</c> wat den grondslag van al het andere is. <lb type="transcriptional" n="176" xml:id="l-176"/>Maar zooals gij ’t in de laatste<ptr target="#note-t-7"/> zaagt zal ik er <lb type="transcriptional" n="177" xml:id="l-177"/>langzamerhand in beginnen te wasschen<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="178" xml:id="l-178"/>
+            <p rend="indent" xml:id="p.orig.24" n="24">Zoodra ik geheel beter ben wou ik wel eens nog meer <lb type="transcriptional" n="179" xml:id="l-179"/>serieus een bepaalde aquarel maken op <hi rend="italics">harding</hi>
+               <lb type="transcriptional" n="180" xml:id="l-180"/>omdat dit papier toelaat (meer dan het Whatman) dat <lb type="transcriptional" n="181" xml:id="l-181"/>men een solide fonds<ptr target="#note-t-c"/> of grond legt van zwart en <lb type="transcriptional" n="182" xml:id="l-182"/>wit voor men begint te wasschen zonder dat dit het <lb type="transcriptional" n="183" xml:id="l-183"/>aspect van aquarel wegneemt. Alleen nu kan <lb type="transcriptional" n="184" xml:id="l-184"/>ik nog niet lang genoeg aan een stuk werken<c type="kk">,</c>
+               <lb type="transcriptional" n="185" xml:id="l-185"/>wat me erg contrarieert daar ik zoo <lb type="transcriptional" n="186" xml:id="l-186"/>sterk naar het werk verlang en om naar buiten te <lb type="transcriptional" n="187" xml:id="l-187"/>gaan. Intusschen ben ik al vast blij dat ik weer <lb type="transcriptional" n="188" xml:id="l-188"/>ten minste iets doen kan.</p>
+            <lb type="transcriptional" n="189" xml:id="l-189"/>
+            <p rend="indent" xml:id="p.orig.25" n="25">Ik begon dezen brief gisteren avond en ik kan <lb type="transcriptional" n="190" xml:id="l-190"/>U nu nog vertellen dat wij<c type="kk">,</c> n.l<c type="kp">.</c> de vrouw en de <lb type="transcriptional" n="191" xml:id="l-191"/>twee kinderen en ik<c type="kk">,</c> den nacht op den grooten zolder hebben <lb type="transcriptional" n="192" xml:id="l-192"/>doorgebragt.</p>
+            <pb f="2v" n="6" xml:id="pb-orig-2v-6" facs="#zone-pb-2v-6"/>
+            <lb type="transcriptional" n="193" xml:id="l-193"/>
+            <p rend="indent" xml:id="p.orig.26" n="26">Die slaapkamer heeft veel weg van het ruim <lb type="transcriptional" n="194" xml:id="l-194"/>van een schip omdat het geheel betimmerd is en ik houd <lb type="transcriptional" n="195" xml:id="l-195"/>die voor zeer gezond. Het wiegje moet overdag naar <lb type="transcriptional" n="196" xml:id="l-196"/>beneden. Het is best gegaan en als er van buiten geen <lb type="transcriptional" n="197" xml:id="l-197"/>onaangenaamheden komen<c type="kk">,</c> wat ik wel hoop heb niet het <lb type="transcriptional" n="198" xml:id="l-198"/>geval zal zijn<c type="kk">,</c> zullen wij binnen het wel zamen schipperen. <lb type="transcriptional" n="199" xml:id="l-199"/>Met mij is het zoo dat ik het gezelschap van de vrouw en van <lb type="transcriptional" n="200" xml:id="l-200"/>de kinderen niet vreemd vind maar mij precies gevoel als <lb type="transcriptional" n="201" xml:id="l-201"/>of ik meer in mijn element ben en het al veel langer <lb type="transcriptional" n="202" xml:id="l-202"/>zoo geweest was. Mijn handen uit te steken om dingen <lb type="transcriptional" n="203" xml:id="l-203"/>te doen waar de vrouw te zwak voor is<c type="kk">,</c> b.v. het bed opmaken <lb type="transcriptional" n="204" xml:id="l-204"/>of duizend andere zaken<c type="kk">,</c> is mij niet ongewoon. ’t zij <lb type="transcriptional" n="205" xml:id="l-205"/>voor me zelf ’t zij dikwijls genoeg voor zieken &amp;c<c type="kp">.</c>
+               <ptr target="#note-t-8"/> is me van allerlei <lb type="transcriptional" n="206" xml:id="l-206"/>van dien aard voorgekomen. En dat die dingen <lb type="transcriptional" n="207" xml:id="l-207"/>het schilder- &amp; teekenwerk niet hinderen bewijzen de <lb type="transcriptional" n="208" xml:id="l-208"/>oude hollandsche schilderijen &amp; teekeningen genoeg. <lb type="transcriptional" n="209" xml:id="l-209"/>Dat het atelier en het huisgezin in elkaar vloeit kan <lb type="transcriptional" n="210" xml:id="l-210"/>geen kwaad<c type="kk">,</c> vooral waar ’t figuur geldt. Ik herinner <lb type="transcriptional" n="211" xml:id="l-211"/>mij wel interieurs van ateliers van Ostade<c type="kk">,</c> kleine teekeningetjes <lb type="transcriptional" n="212" xml:id="l-212"/>met de pen<c type="kk">,</c> waarschijnlijk brokjes uit zijn eigen huis die genoeg <lb type="transcriptional" n="213" xml:id="l-213"/>doen zien dat het atelier van Ostade waarschijnlijk weinig had <lb type="transcriptional" n="214" xml:id="l-214"/>van die ateliers waar men Oostersche wapens en vazen en Perzische <lb type="transcriptional" n="215" xml:id="l-215"/>tapijten &amp;c. vindt.<ptr target="#note-t-9"/>
+            </p>
+            <lb type="transcriptional" n="216" xml:id="l-216"/>
+            <p rend="indent" xml:id="p.orig.27" n="27">Om nog eens wat bepaald over kunst te spreken<c type="kk">,</c> ik voel soms grooten <lb type="transcriptional" n="217" xml:id="l-217"/>lust om weer eens te gaan <hi rend="italics">schilderen</hi><c type="kp">.</c> Het atelier is nu <lb type="transcriptional" n="218" xml:id="l-218"/>ruimer<c type="kk">,</c> het licht beter<c type="kk">,</c> ik heb een goede kast om verf &amp;c<c type="kp">.</c>
+               <lb type="transcriptional" n="219" xml:id="l-219"/>te bewaren zonder dat het al te veel rommel en vuil geeft. <lb type="transcriptional" n="220" xml:id="l-220"/>Ik ben ook reeds dadelijk reeds weer met waterverf begonnen. <lb type="transcriptional" n="221" xml:id="l-221"/>Het hangt af van mijn beter worden maar zoodra <lb type="transcriptional" n="222" xml:id="l-222"/>ik geen gevaar meer loop om in te storten en flink <lb type="transcriptional" n="223" xml:id="l-223"/>naar buiten kan gaan en buiten stil zitten is ’t mijn <lb type="transcriptional" n="224" xml:id="l-224"/>plan dat alles weer op te vatten en er alle kracht achter <lb type="transcriptional" n="225" xml:id="l-225"/>te zetten. Ik geloof dat nu Sien &amp; ik zamenwonen en het niet <lb type="transcriptional" n="226" xml:id="l-226"/>als ’t ware twee afzonderlijke huishoudentjes zijn<c type="kk">,</c> ik van frs 150 <lb type="transcriptional" n="227" xml:id="l-227"/>per maand meer zal kunnen afzonderen voor schilder<c type="shy">-</c>
+               <lb type="transcriptional" n="228" xml:id="l-228"/>benoodigdheden dan tot dusver. Noch Sien noch ik <lb type="transcriptional" n="229" xml:id="l-229"/>zien er tegen op ons te behelpen en zouden zoo lang ik <lb type="transcriptional" n="230" xml:id="l-230"/>niet meer zelf verdien met teekeningen te verkoopen b.v. weinig <lb type="transcriptional" n="231" xml:id="l-231"/>meer meubels of huisgerij willen nemen. Want veel liever <lb type="transcriptional" n="232" xml:id="l-232"/>wachten zij en ik met al zulk soort van dingen dan <lb type="transcriptional" n="233" xml:id="l-233"/>nu meer geld op te nemen<c type="kk">,</c> zelfs gesteld wij konden het <lb type="transcriptional" n="234" xml:id="l-234"/>krijgen.</p>
+            <pb f="2v" n="7" xml:id="pb-orig-2v-7" facs="#zone-pb-2v-7"/>
+            <lb type="transcriptional" n="235" xml:id="l-235"/>
+            <p rend="indent" xml:id="p.orig.28" n="28">Sien<c type="kk">,</c> zoodra ze hersteld is<c type="kk">,</c> zal van haar kant met het poseeren <lb type="transcriptional" n="236" xml:id="l-236"/>ook weer serieus beginnen, en ik verzeker U haar figuur <lb type="transcriptional" n="237" xml:id="l-237"/>aardig genoeg is. Dat zij het poseeren wel weet te vatten en <lb type="transcriptional" n="238" xml:id="l-238"/>er geschikt voor is ziet gij trouwens vast zelf wel eenigzins in <lb type="transcriptional" n="239" xml:id="l-239"/>Sorrow b.v. en een paar anderen die gij hebt.<ptr target="#note-t-10"/>
+            </p>
+            <lb type="transcriptional" n="240" xml:id="l-240"/>
+            <p rend="indent" xml:id="p.orig.29" n="29">Ik heb nog verscheiden naaktstudies<ptr target="#note-t-11"/> die ge nog niet gezien hebt<c type="kk">,</c>
+               <lb type="transcriptional" n="241" xml:id="l-241"/>daar wou ik ook bepaald nog verder mee doorgaan zoodra <lb type="transcriptional" n="242" xml:id="l-242"/>zij maar klaar is want daar leert men veel van<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="243" xml:id="l-243"/>
+            <p rend="indent" xml:id="p.orig.30" n="30">Al was het dat ik nog geruimen tijd het eigentlijke buiten <lb type="transcriptional" n="244" xml:id="l-244"/>werken laten moest als het (t’geen ik niet hoop) eens <lb type="transcriptional" n="245" xml:id="l-245"/>mogt tegen loopen met mijn ongesteldheid<c type="kk">,</c> dan zal ik nu <lb type="transcriptional" n="246" xml:id="l-246"/>in elk geval binnenshuis stof hebben en niet leeg hoeven <lb type="transcriptional" n="247" xml:id="l-247"/>te zitten<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="248" xml:id="l-248"/>
+            <p rend="indent" xml:id="p.orig.31" n="31">Van Pa en Moe heb ik een vriendelijken brief<c type="kp">.</c>
+               <lb type="transcriptional" n="249" xml:id="l-249"/>Verbeeld U<c type="kk">,</c> zelfs weer met twee couponnetjes er <lb type="transcriptional" n="250" xml:id="l-250"/>in. Dat echter moeten zij nu niet meer doen<c type="kk">,</c>
+               <lb type="transcriptional" n="251" xml:id="l-251"/>ik weet dat zij het zelf noodig hebben en met het geld <lb type="transcriptional" n="252" xml:id="l-252"/>van U, nu dat de dingen zoo’n goeden keer genomen <lb type="transcriptional" n="253" xml:id="l-253"/>hebben wat betreft den toestand van Sien en ik ook beter wordt, <lb type="transcriptional" n="254" xml:id="l-254"/>zeg ik nog eens<c type="kk">,</c> zullen wij rondkomen.</p>
+            <lb type="transcriptional" n="255" xml:id="l-255"/>
+            <p rend="indent" xml:id="p.orig.32" n="32">Ik heb dus werkelijk liever het geld van Pa en Moe niet<c type="kp">.</c>
+               <lb type="transcriptional" n="256" xml:id="l-256"/>Zooals ik U schreef wou ik zelfs zoodra ik het uitsparen <lb type="transcriptional" n="257" xml:id="l-257"/>kan en de vrouw beter is aan Pa wat sturen voor een <lb type="transcriptional" n="258" xml:id="l-258"/>reisje naar hier om dan over een en ander te spreken<c type="kp">.</c>
+               <lb type="transcriptional" n="259" xml:id="l-259"/>Wat mij meer pleizier doet dan de couponnetjes is dat zij <lb type="transcriptional" n="260" xml:id="l-260"/>in zoo’n stemming zijn als denk ik het beste is in de <lb type="transcriptional" n="261" xml:id="l-261"/>gegevenen zoodat dan als ik hun over Sien spreek <lb type="transcriptional" n="262" xml:id="l-262"/>zij hoop ik niet al dadelijk er tegen zullen zijn <lb type="transcriptional" n="263" xml:id="l-263"/>maar met goedwilligheid het zullen opnemen.</p>
+            <lb type="transcriptional" n="264" xml:id="l-264"/>
+            <p rend="indent" xml:id="p.orig.33" n="33">Dezer dagen heb ik nog de tentoonstelling fransche <lb type="transcriptional" n="265" xml:id="l-265"/>kunst gezien (aan de Boschkant) uit de collecties <lb type="transcriptional" n="266" xml:id="l-266"/>Mesdag<c type="kk">,</c> Post &amp;c.<ptr target="#note-t-12"/>
+            </p>
+            <lb type="transcriptional" n="267" xml:id="l-267"/>
+            <p rend="indent" xml:id="p.orig.34" n="34">Er is veel moois daar van Dupré<c type="kk">,</c> Corot<c type="kk">,</c> Daubigny<c type="kk">,</c>
+               <lb type="transcriptional" n="268" xml:id="l-268"/>Diaz<c type="kk">,</c> Courbet<c type="kk">,</c> Breton<c type="kk">,</c> Jacque &amp;c. Ik vond bijzonder <lb type="transcriptional" n="269" xml:id="l-269"/>mooi ook die groote schets van Th. Rousseau uit <lb type="transcriptional" n="270" xml:id="l-270"/>de coll. Mesdag<c type="kk">,</c> een drift koeijen in de Alpen<c type="kp">.</c>
+               <ptr target="#note-t-13"/>
+               <pb f="2r" n="8" xml:id="pb-orig-2r-8" facs="#zone-pb-2r-8"/>
+               <lb type="transcriptional" n="271" xml:id="l-271"/>En een landschap van Courbet<c type="kk">,</c>
+               <ptr target="#note-t-14"/> geele heuvelachtige zandgronden<c type="kk">,</c>
+               <lb type="transcriptional" n="272" xml:id="l-272"/>hier en daar begroeid met frisch jong gras<c type="kk">,</c> met zwarte <lb type="transcriptional" n="273" xml:id="l-273"/>houtkanten waartegen een paar witte berkenstammen uitkomen<c type="kk">,</c>
+               <lb type="transcriptional" n="274" xml:id="l-274"/>wijd weg grijze gebouwtjes met roode &amp; blaauw leijen daken<c type="kp">.</c>
+               <lb type="transcriptional" n="275" xml:id="l-275"/>En een smalle<c type="kk">,</c> lichte<c type="kk">,</c> fijn grijze strook lucht er boven<c type="kp">.</c> De horizont <lb type="transcriptional" n="276" xml:id="l-276"/>zeer hoog echter zoo dat de <hi rend="italics">grond</hi> hoofdzaak is en <lb type="transcriptional" n="277" xml:id="l-277"/>dat fijne strookje lucht eigentlijk meer als contrast dient om de ruwe stof <lb type="transcriptional" n="278" xml:id="l-278"/>van de massas donkere aarde beter te doen voelen.</p>
+            <lb type="transcriptional" n="279" xml:id="l-279"/>
+            <p rend="indent" xml:id="p.orig.35" n="35">Ik vind dit wel het mooist wat ik tot nog toe van Courbet <lb type="transcriptional" n="280" xml:id="l-280"/>gezien heb.</p>
+            <lb type="transcriptional" n="281" xml:id="l-281"/>
+            <p rend="indent" xml:id="p.orig.36" n="36">De Duprés zijn superbe<ptr target="#note-t-15"/> en er is een <hi rend="italics">Daubigny</hi><c type="kk">,</c>
+               <lb type="transcriptional" n="282" xml:id="l-282"/>groote stroodaken tegen de helling van een heuvel<c type="kk">,</c>
+               <lb type="transcriptional" n="283" xml:id="l-283"/>waar ik niet genoeg op kijken kon<c type="kp">.</c>
+               <ptr target="#note-t-16"/>
+            </p>
+            <lb type="transcriptional" n="284" xml:id="l-284"/>
+            <p rend="indent" xml:id="p.orig.37" n="37">Zoo ook een kleine Corot<c type="kk">,</c> een water en lisiere de bois <lb type="transcriptional" n="285" xml:id="l-285"/>op een zomermorgen om 4 uur of daaromtrent<c type="kp">.</c>
+               <ptr target="#note-t-17"/> Één enkel <lb type="transcriptional" n="286" xml:id="l-286"/>klein rose wolkje wijst aan dat de zon over een <lb type="transcriptional" n="287" xml:id="l-287"/>tijdje zal opkomen<c type="kp">.</c> Een stilte en een kalmte en een <lb type="transcriptional" n="288" xml:id="l-288"/>vrede waar men door betooverd wordt.</p>
+            <lb type="transcriptional" n="289" xml:id="l-289"/>
+            <p rend="indent" xml:id="p.orig.38" n="38">Ik ben blij ik dat alles nog heb gezien.</p>
+            <lb type="transcriptional" n="290" xml:id="l-290"/>
+            <p rend="indent" xml:id="p.orig.39" n="39">Nu<c type="kk">,</c> ik ga dezen eindigen, ik hoop dat gij spoedig <lb type="transcriptional" n="291" xml:id="l-291"/>eens schrijven zult en vooral dat gij werkelijk tegen <lb type="transcriptional" n="292" xml:id="l-292"/>Augustus eens naar Holland komt. Ik schrijf U wel <lb type="transcriptional" n="293" xml:id="l-293"/>“tusschen de bedrijven in” want dat er nu van allerlei komt <lb type="transcriptional" n="294" xml:id="l-294"/>kijken kunt gij denken. Ik laat Sien wel scharrelen maar ik <lb type="transcriptional" n="295" xml:id="l-295"/>moet er altijd op letten wat zij doet om toevalligerwijs <lb type="transcriptional" n="296" xml:id="l-296"/>altijd present te zijn als zij een handje hulp noodig heeft. <lb type="transcriptional" n="297" xml:id="l-297"/>Want zij is werkelijk nog heel zwak (zoo dat de professor<c type="kk">,</c> verteld ze<c type="kk">,</c>
+               <lb type="transcriptional" n="298" xml:id="l-298"/>gezegd heeft “verdomd” zwak) en toch is het goed dat zij door ’t een <lb type="transcriptional" n="299" xml:id="l-299"/>of ander te doen afleiding heeft. Al wat haar wat opvroolijkt <lb type="transcriptional" n="300" xml:id="l-300"/>en blijmoedig maakt is medicijn voor haar. Het kindje <lb type="transcriptional" n="301" xml:id="l-301"/>is ook volstrekt niet buiten gevaar – gij weet op welke manier haar <lb type="transcriptional" n="302" xml:id="l-302"/>verlossing heeft plaats gehad – dat heeft ook altijd op het kind invloed en <lb type="transcriptional" n="303" xml:id="l-303"/>voor we een week of 6 verder zijn is er weinig van te zeggen hoe <lb type="transcriptional" n="304" xml:id="l-304"/>het er mee zal gaan<c type="kp">.</c> Veel hangt van het zog af natuurlijk. Ik hoop <lb type="transcriptional" n="305" xml:id="l-305"/>het U niet te erg verveelt dit alles te lezen, ik wilde maar een <lb type="transcriptional" n="306" xml:id="l-306"/>woordje schrijven en het is een langen brief geworden. Ik ben <lb type="transcriptional" n="307" xml:id="l-307"/>nog niet à court maar is het dat gij tegen den twintigsten wat <lb type="transcriptional" n="308" xml:id="l-308"/>zenden kunt<c type="kk">,</c> zou voor de latere dagen der maand wel goed uitkomen<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="309" xml:id="l-309"/>
+            <p rend="indent" xml:id="p.orig.40" n="40">à Dieu<c type="kk">,</c> met een hartelijken handdruk in gedachten<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="310" xml:id="l-310"/>
+            <p xml:id="p.orig.41" n="41">t. à t.</p>
+            <lb type="transcriptional" n="311" xml:id="l-311"/>
+            <p xml:id="p.orig.42" n="42">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear Theo,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">On Friday I received a message from the hospital in Leiden to say that <rs type="person" ref="bio.xml#vg_463">Sien</rs> could go home on Saturday. So I went there today and we came back together and she’s now here at Schenkweg — so far everything is fine, both with her and the <rs type="person" ref="bio.xml#vg_466">baby</rs>. Fortunately, she has good milk, the baby is quiet. </p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">I would have given a lot to have you see her today. Her appearance has changed enormously, I assure you, since this winter. It’s a complete transformation. </p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">I may have had something to do with that this winter, through your help of course, but much, much more of the credit must go to the professor who treated her. But in turn the professor had less to do with the effect on her of the strong attachment between her and me. A woman changes when she loves and is loved; if there’s no one who cares for them the drive and charm goes.<ptr target="#note-t-1"/> It brings out what is in her, and her development most decidedly depends on this. Nature must run its course, follow its normal way. What a woman wants is to be with one man and to stay with him for good. That’s not always <hi rend="italics">possible</hi>, but if it is otherwise it goes against nature. So she now has a different look compared to last winter, her eyes are different, her gaze is now steady and calm, and there’s an expression of happiness in her, of peace and rest, which is all the more striking because of course she’s still in pain. I’ve written to you before that the shape of her head, the line of her profile, is precisely that of that figure by <rs type="person" ref="bio.xml#vg_1153">Landelle</rs>, the Angel of the passion.<ptr target="#note-t-2"/> So that’s far from ordinary, 
+    <pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/> it’s decidedly noble, but it isn’t always immediately apparent. But today it was precisely, precisely that. Before she left, the <rs type="person" ref="bio.xml#vg_217">professor</rs> (who has taken a liking to her<ptr target="#note-t-3"/> — also knows her from the past — and gave her special attention this time — and examined her completely and thoroughly at her request, prompted by what I had agreed with her before she went there) took the trouble to have a long talk with her and give her detailed information about what she must do to stay on top of things.</p>
+            <p xml:id="p.trans.5" corresp="p.orig.5" n="5">1° <space dim="horizontal" unit="chars" quantity="1"/>Be with one man, since her whole constitution and temperament make her suitable for domestic life and decidedly unsuited to the kind of life she was brought to by her past misery.</p>
+            <p xml:id="p.trans.6" corresp="p.orig.6" n="6">2 <space dim="horizontal" unit="chars" quantity="1"/>That she must be out of doors often, and do plenty of walking as soon as she’s strong enough — breathe in lots of air and freshness.</p>
+            <p xml:id="p.trans.7" corresp="p.orig.7" n="7">3 <space dim="horizontal" unit="chars" quantity="1"/>As to food, he told her what she must eat and what isn’t good for her.</p>
+            <p xml:id="p.trans.8" corresp="p.orig.8" n="8">4 <space dim="horizontal" unit="chars" quantity="1"/>She must wash often with cold water and brandy,<ptr target="#note-t-4"/> and regularly take a hot bath every week.</p>
+            <p xml:id="p.trans.9" corresp="p.orig.9" n="9">5 <space dim="horizontal" unit="chars" quantity="1"/>She must avoid emotions that make her nervous: anxiety, tension, agitation.</p>
+            <p xml:id="p.trans.10" corresp="p.orig.10" n="10">6 <space dim="horizontal" unit="chars" quantity="1"/>No scrubbing floors or similar really hard work, especially not with the head lowered as when mopping a corridor, also especially no lifting of heavy objects.</p>
+            <p rend="indent" xml:id="p.trans.11" corresp="p.orig.11" n="11">Thus broadly what he’d already said before, only now he explained it to her in more detail. It’s clear to me from everything that he takes a special interest in her. Naturally, he also talked to her about me at some length; knows about my illness, and says I was quite right to go to the hospital, even told her exactly how he thinks I got it; not once but <hi rend="italics">repeatedly</hi> he came back to whether she was really with me permanently – whether I wouldn’t leave her in the lurch – and when 
+<pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/> she continued to reassure him, even when he said that she was just fooling him, he ended by saying, well, if you’ve really got your man for good, you’ve gained a great deal. He kept hammering on the point that she <hi rend="italics">must</hi> have a domestic, regular and quiet life. When she left, not only the nurse on the ward where she was but also the head nurse herself came to say goodbye. I was there, and since I had had three letters from this person telling me how things were going when <rs type="person" ref="bio.xml#vg_463">Sien</rs> wasn’t allowed to write, I thanked her for that. And she stayed talking to us for quite a long time. Fortunately, it was very warm, fine weather and the journey went well. Sien’s <rs type="person" ref="bio.xml#vg_464">mother</rs> and Sien’s <rs type="person" ref="bio.xml#vg_467">little girl</rs> had gone to Schenkweg and were waiting for us. It really was a lovely homecoming, and Sien was in high spirits over everything, especially over the cradle, over her wicker chair, over everything. But above all she was delighted to see her little girl again, who had received a new pair of boots from me for the occasion and looked very nice. </p>
+            <p rend="indent" xml:id="p.trans.12" corresp="p.orig.12" n="12">In May there was a combination of difficulties, her confinement, my illness, and this was complicated by the question of what to do, where she was to go. In many respects, light and a resolution have come. </p>
+            <p rend="indent" xml:id="p.trans.13" corresp="p.orig.13" n="13">She’s now still in considerable pain at times, mainly as a consequence of the operation with forceps, and there are other necessary effects of her confinement. There’s the great weakness, but one can see from her appearance that she’s undergoing a renewal and a blossoming, a recovery of her body and a recovery of her soul at the same time. And here there is now an atmosphere of ‘home’, or ‘Home’<ptr target="#note-t-a"/> or ‘hearth and home’. I can understand that <rs type="person" ref="bio.xml#vg_707">Michelet</rs> says ‘Woman is a religion’.<ptr target="#note-t-5"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.14" corresp="p.orig.14" n="14">She’ll probably continue to be in pain for at least 6 weeks after the birth, and mustn’t overdo things at all. I believe that you can see, for example, from the interest taken in her by the <rs type="person" ref="bio.xml#vg_217">professor</rs> and the head nurse that she’s someone for whom serious people feel a sympathy, because it really is something special for them to have cosseted her so much. When I was in the maternity ward and saw various other patients, it struck me that she was a very different type of person from the others, though she’s simple enough. Only there’s more spirit and sensitivity in her; one can see that suffering and going through hard times 
+<pb f="1r" n="4" xml:id="pb-trans-1r-4" facs="#zone-pb-1r-4"/> have refined her. </p>
+            <p rend="indent" xml:id="p.trans.15" corresp="p.orig.15" n="15">I hope you won’t feel any scruples about meeting her. </p>
+            <p rend="indent" xml:id="p.trans.16" corresp="p.orig.16" n="16">I’ve been greatly entertained by what <rs type="person" ref="bio.xml#vg_463">Sien</rs> has told me of her conversations with the <rs type="person" ref="bio.xml#vg_217">professor</rs>. It really was amusing, and the man seems to go about his work with a good deal of bonhomie. For example, he said: tell me, do you enjoy a glass of bitters and can you smoke cigars? Yes, she replied. I ask, he said, in order to tell you that you don’t need to give that up. On the other hand, she got a terrible dressing down about using vinegar, mustard and pepper. </p>
+            <p rend="indent" xml:id="p.trans.17" corresp="p.orig.17" n="17">On days when she feels more thirst than hunger, as often happens, she is to take a glass of bitters as a medicine to stimulate the appetite. </p>
+            <p rend="indent" xml:id="p.trans.18" corresp="p.orig.18" n="18">He has given her the list of restoratives, having consulted her as to her means. I’ll also keep to what he recommends in this respect. Meat is good for her, but once or twice a week is actually enough; it certainly isn’t required every day. </p>
+            <p rend="indent" xml:id="p.trans.19" corresp="p.orig.19" n="19">Her principal remedy, her most important restorative, was having a home; he kept coming back to that. I had been rather concerned that <rs type="person" ref="bio.xml#vg_463">Sien</rs> might need things that would prove expensive, but the kind of life that he has prescribed is also the thriftiest one could imagine. So I really do believe we’ll be able to manage on 150 francs a month. </p>
+            <p rend="indent" xml:id="p.trans.20" corresp="p.orig.20" n="20">
+               <rs type="person" ref="bio.xml#vg_463">Sien</rs> was also told that for a period of 2 years she can consult the <rs type="person" ref="bio.xml#vg_217">professor</rs> in Leiden free of charge if her child is ill, and also get free medicines there for him. My concern, child, is not just to get you through your confinement, said the professor, but also in a year or so I hope to see you a strong, vigorous woman. You have a whole life ahead of you if you don’t ignore what I say. In short, he talked to her and gave her information as if he were her own father, in large things and in small. And so she came home much more cheerful and clear-headed than when she left. 
+</p><pb f="2r" n="5" xml:id="pb-trans-2r-5" facs="#zone-pb-2r-5"/>
+            <p rend="indent" xml:id="p.trans.21" corresp="p.orig.21" n="21">I am well, but I’ve noticed that I’ve become quite weak; this will pass, though. But it isn’t surprising if you reckon that for over two months I have had and still have, to some extent, for instance, poor digestion, little appetite, chronic fever, &amp;c. Passing water was much better until a few particularly raw, wet days had a rather adverse effect on me. For several days the stream on passing water was again strong and, so to speak, entirely normal. While that hasn’t completely continued since, it’s nevertheless a sign of progress, it seems to me, and if the weather stays dry and warm like today it will progress more rapidly. I’ve been drawing again, and although it gave me a headache and soon tired me out, it will gradually improve. Especially since little by little I’ll be able to resume posing the <rs type="person" ref="bio.xml#vg_463">woman</rs> and <rs type="person" ref="bio.xml#vg_466">child</rs> at home. My weakness is a disappointment, but the sort of things I had always have that effect. </p>
+            <p rend="indent" xml:id="p.trans.22" corresp="p.orig.22" n="22">The two drawings I’ve done in the past few days are both watercolours. Because I wanted to make an experiment.<ptr target="#note-t-6"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.23" corresp="p.orig.23" n="23">It seems to me, though, that I must still keep working mainly at pure drawing, which is the foundation of all the rest. But as you saw in the latest,<ptr target="#note-t-7"/> I’m gradually beginning to use wash. </p>
+            <p rend="indent" xml:id="p.trans.24" corresp="p.orig.24" n="24">As soon as I’m fully recovered I would like to make a more serious attempt at a particular watercolour on <hi rend="italics">Harding</hi>, because that paper (more than Whatman) allows you to apply a solid basis or ground in black and white before starting to wash, without it taking away the look of watercolour. But at present I can’t work for long enough at a time on a piece, which is very frustrating because I long so much to work and to go outdoors. Meanwhile I’m glad that at least I can now do a little again. </p>
+            <p rend="indent" xml:id="p.trans.25" corresp="p.orig.25" n="25">I began this letter yesterday evening and I can now tell you that we, namely the <rs type="person" ref="bio.xml#vg_463">woman</rs> and the two <rs type="person" ref="bio.xml#vg_466 bio.xml#vg_467">children</rs> and I, spent the night in the big attic. 
+</p><pb f="2v" n="6" xml:id="pb-trans-2v-6" facs="#zone-pb-2v-6"/>
+            <p rend="indent" xml:id="p.trans.26" corresp="p.orig.26" n="26">That bedroom looks a lot like a ship’s hold because it’s all panelled, and I believe that to be very healthy. The cradle has to go downstairs during the day. It all went fine, and as long as there’s no unpleasantness from outside, which I have hopes there won’t be, we’ll get along quite well inside. As for me, I don’t find the company of the <rs type="person" ref="bio.xml#vg_463">woman</rs> and the <rs type="person" ref="bio.xml#vg_466 bio.xml#vg_467">children</rs> odd, but feel precisely as if I’m more in my element and as if things had been like this for much longer. I’m quite used to rolling up my sleeves to do things that the woman is too weak for, such as making the bed or a thousand other chores. I’ve faced all manner of tasks like that, either for myself or often enough for the sick &amp;c.<ptr target="#note-t-8"/> And that those things aren’t an impediment to the work of painting and drawing is amply proved by the old Dutch paintings and drawings. It can do no harm to have the studio and family blending together, especially as regards figure drawing. I remember studio interiors by <rs type="person" ref="bio.xml#vg_1261">Ostade</rs>, small pen drawings, probably bits of his own house, which make it clear enough that Ostade’s studio probably bore little resemblance to those studios where there are oriental arms and vases and Persian carpets &amp;c.<ptr target="#note-t-9"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.27" corresp="p.orig.27" n="27">To continue on the subject of art, I sometimes feel a great desire to get back to <hi rend="italics">painting</hi>. The studio is now more spacious, the light better, I have a good cupboard for keeping paint &amp;c. without creating too much mess and dirt. Also, I’ve already straightaway started working with watercolour again. It depends on my recovery, but as soon as I no longer run the risk of collapsing and can go outdoors for long periods and sit quietly in the open, I plan to take all that up again and put all my energy into it. I believe that now that <rs type="person" ref="bio.xml#vg_463">Sien</rs> and I are living together and are no longer two separate households, as it were, I’ll be able to save more for painting materials from 150 francs a month than before. Neither Sien nor I mind making do, and as long as I don’t earn more myself by selling drawings we won’t buy much more in the way of furniture or household items, for example. For she and I would both much rather wait for those sorts of things than take more money now, even if we could get it. 
+</p><pb f="2v" n="7" xml:id="pb-trans-2v-7" facs="#zone-pb-2v-7"/>
+            <p rend="indent" xml:id="p.trans.28" corresp="p.orig.28" n="28">For her part, <rs type="person" ref="bio.xml#vg_463">Sien</rs> will start posing again seriously as soon as she has recovered, and I assure you her figure is interesting enough. In fact, you can see for yourself in Sorrow, for example, and a few of the others you have, that she knows how to approach posing and is suited to it.<ptr target="#note-t-10"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.29" corresp="p.orig.29" n="29">I have several nude studies<ptr target="#note-t-11"/> that you haven’t seen yet. I also definitely want to continue with them as soon as she’s ready, because one learns a great deal from that.</p>
+            <p rend="indent" xml:id="p.trans.30" corresp="p.orig.30" n="30">Even if I have to give up working out of doors for a considerable time if my health deteriorates (which I hope won’t happen), at any rate now I’ll have enough material indoors to occupy myself. </p>
+            <p rend="indent" xml:id="p.trans.31" corresp="p.orig.31" n="31">I’ve had a friendly letter from <rs type="person" ref="bio.xml#vg_524 bio.xml#vg_526">Pa and Ma</rs>. Just imagine, again with two money orders enclosed, even. They mustn’t do that any more, though. I know they need it themselves, and I say again that we can manage with the money from you now that things are turning out so well as regards the improvement in <rs type="person" ref="bio.xml#vg_463">Sien</rs>’s condition, and mine too. </p>
+            <p rend="indent" xml:id="p.trans.32" corresp="p.orig.32" n="32">So I really would rather not have the money from <rs type="person" ref="bio.xml#vg_524 bio.xml#vg_526">Pa and Ma</rs>. As I wrote to you, as soon as I can save the money and the <rs type="person" ref="bio.xml#vg_463">woman</rs> is better I even wanted to send some to Pa to pay for a journey here so that we can discuss this and that. What pleases me more than the money orders is that they’re in what seems to me the best mood in the circumstances, so that when I speak to them about Sien they won’t, I hope, immediately be against it but respond with good will. </p>
+            <p rend="indent" xml:id="p.trans.33" corresp="p.orig.33" n="33">I recently saw the exhibition of French art (on the Boschkant) from the collections of <rs type="person" ref="bio.xml#vg_1218">Mesdag</rs>, <rs type="person" ref="bio.xml#vg_598">Post</rs> &amp;c.<ptr target="#note-t-12"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.34" corresp="p.orig.34" n="34">There are many beautiful things there by <rs type="person" ref="bio.xml#vg_986">Dupré</rs>, <rs type="person" ref="bio.xml#vg_971">Corot</rs>, <rs type="person" ref="bio.xml#vg_976">Daubigny</rs>, <rs type="person" ref="bio.xml#vg_992">Diaz</rs>, <rs type="person" ref="bio.xml#vg_962">Courbet</rs>, <rs type="person" ref="bio.xml#vg_899">Breton</rs>, <rs type="person" ref="bio.xml#vg_1117">Jacque</rs> &amp;c. I especially liked the large sketch by <rs type="person" ref="bio.xml#vg_1332">T. Rousseau</rs> from the Mesdag collection, a drove of cattle in the Alps.<ptr target="#note-t-13"/>
+               <pb f="2r" n="8" xml:id="pb-trans-2r-8" facs="#zone-pb-2r-8"/> And a landscape by <rs type="person" ref="bio.xml#vg_962">Courbet</rs>:<ptr target="#note-t-14"/> yellow hilly, sandy ground, with fresh young grass growing here and there, with black brushwood fences against which a few white birch trunks stand out, grey buildings in the distance with red and blue slate roofs. And a narrow, small, light delicate grey band of sky above. The horizon very high, however, so that the <hi rend="italics">ground</hi> is the main thing, and the delicate little band of sky really serves more as contrast to bring out the rough texture of the masses of dark earth. </p>
+            <p rend="indent" xml:id="p.trans.35" corresp="p.orig.35" n="35">I think this is the most beautiful work by <rs type="person" ref="bio.xml#vg_962">Courbet</rs> that I’ve seen so far. </p>
+            <p rend="indent" xml:id="p.trans.36" corresp="p.orig.36" n="36">The <rs type="person" ref="bio.xml#vg_986">Dupré</rs>s are superb,<ptr target="#note-t-15"/> and there’s a <hi rend="italics"><rs type="person" ref="bio.xml#vg_976">Daubigny</rs></hi>, big thatched roofs against the slope of a hill, that I couldn’t get enough of.<ptr target="#note-t-16"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.37" corresp="p.orig.37" n="37">The same goes for a small <rs type="person" ref="bio.xml#vg_971">Corot</rs>, a stretch of water and the edge of a wood on a summer morning about 4 o’clock.<ptr target="#note-t-17"/> A single small pink cloud indicates that the sun will come up in a while. A stillness and calm and peace that enchants one. </p>
+            <p rend="indent" xml:id="p.trans.38" corresp="p.orig.38" n="38">I’m glad to have seen all this.</p>
+            <p rend="indent" xml:id="p.trans.39" corresp="p.orig.39" n="39">Well, I’m going to close. I hope that you’ll write soon and above all that you really will come to Holland towards August. I’m writing to you ‘in between jobs’ because, as you can imagine, there’s a lot to be done now. I let <rs type="person" ref="bio.xml#vg_463">Sien</rs> potter about but I always have to keep an eye on what she’s doing so that I can chance to be at hand if she needs help. For she really is very weak still (so much so that the <rs type="person" ref="bio.xml#vg_217">professor</rs>, she told me, said ‘damned’ weak), and yet it’s good that in doing this and that she has a distraction. Anything that cheers her up and makes her light-hearted is medicine for her. The <rs type="person" ref="bio.xml#vg_466">baby</rs>, too, is far from out of danger — you know how the child was delivered — that always has an effect on the child, and little can be said as to how it will turn out for another 6 weeks. Much depends on the milk, of course. I hope you’re not too bored reading all this, I wanted to write a brief word and it has turned into a long letter. I’m not yet running short, but if you could send something around the twentieth that would be helpful for the last days of the month.</p>
+            <p xml:id="p.trans.40" corresp="p.orig.40" n="40">Adieu, with a hearty handshake in thought.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.41" corresp="p.orig.41" n="41">Ever yours,</p>
+            <p xml:id="p.trans.42" corresp="p.orig.42" n="42">Vincent</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>The letter was written on the day that Sien was discharged from the hospital in Leiden (see <ref target="#p.orig.2">here</ref>). Assuming that she was discharged 14 days after giving birth, as Van Gogh expected in <ref target="let243.xml">letter 243</ref>, the first part of the letter can be dated to Saturday, 15 July 1882. The second part was written a day later: ‘I began this letter yesterday evening’ (se <ref target="#p.orig.25">here</ref>), thus on Sunday, 16 July 1882.</p>
+            <p> </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Sien has given birth in Leiden <ref target="let242.xml">(242)</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="ogt_2">
+            <p>Van Gogh is recovering from his illness <ref target="let241.xml">(241)</ref>
+            </p>
+         </note>
+         <note n="3" xml:id="ogt_3">
+            <p>Planned visit by Theo <ref target="let237.xml">(237)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>These ideas, which recur in the continuation of the letter, are derived from the views put forward in <rs type="person" ref="bio.xml#vg_707">Michelet</rs>’s <ref target="bibliolist.xml#_lit_12">
+                  <hi rend="italics">La femme</hi>
+               </ref> and <ref target="bibliolist.xml#_lit_11">
+                  <hi rend="italics">L’amour</hi>
+               </ref>.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>For this comparison with <rs type="person" ref="bio.xml#vg_1153">Landelle</rs>, <ref target="let234.xml">see letter 234</ref>.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>The doctor who treated <rs type="person" ref="bio.xml#vg_463">Sien</rs> was <rs type="person" ref="bio.xml#vg_217">Prof. A.E. Simon Thomas</rs>: <ref target="let224.xml#note-t-4">see letter 224, n. 4.</ref>
+            </p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>External use of brandy was recommended for ulcers and infections. See M.A. van Andel, <hi rend="italics">Volksgeneeskunst in Nederland</hi>. Utrecht 1909, p. 387.</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>‘La femme est une réligion’ (Woman is a religion) is the title of a chapter in <rs type="person" ref="bio.xml#vg_707">Jules Michelet</rs>, <ref target="bibliolist.xml#_lit_12">
+                  <hi rend="italics">La femme</hi>
+               </ref> (part 1, chapter 6). See <ref target="bibliolist.xml#Michelet1863">Michelet 1863</ref>, pp. 112-126; also cited on pp. 117 and 355. Moreover, in <ref target="bibliolist.xml#_lit_11">
+                  <hi rend="italics">L’amour</hi>
+               </ref> he wrote: ‘Objet sacré, ne craignez rien. Vous êtes une réligion’ (Sacred object, fear nothing. You are a religion) (p. 151). </p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>
+               <hi rend="italics">The windmill De Laakmolen near The Hague</hi> (<rs type="artwork" ref="artwork.xml#ill_3108">F 844 / JH 59</rs>) and <hi rend="italics">View of The Hague from the northeast</hi> (<rs type="artwork" ref="artwork.xml#ill_3109">F 916 / JH 162</rs>). By ‘experiment’ Van Gogh very probably meant the works on Harding paper, which he discusses further on in the letter (l. 178-179). <hi rend="italics">The windmill De Laakmolen near The Hague</hi> is on Harding paper. </p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>Either <hi rend="italics">Carpenter’s yard and laundry</hi> (<rs type="artwork" ref="artwork.xml#ill_2376">F 944 / JH 153</rs>), or another, unknown drawing of the same subject (<ref target="let245.xml#note-t-2">see letter 245, n. 2</ref>).</p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>Van Gogh had cared for the sick during his time in the Borinage.</p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>One example of a pen drawing of a studio by <rs type="person" ref="bio.xml#vg_1261">Adriaen van Ostade</rs> is <hi rend="italics">The studio</hi> (Staatliche Museen zu Berlin, Kupferstichkabinett). <rs type="artwork" ref="artwork.xml#ill_1932">Ill. 1932</rs>. See also <ref target="let114.xml#note-t-11">letter 114, n. 11</ref> for the lithograph <rs type="artwork" ref="artwork.xml#ill_1821">
+                  <hi rend="italics">The studio of Adriaen van Ostade</hi>
+               </rs>. Van Gogh made a similar gibe at academic studios in <ref target="let253.xml">letter 253</ref>.</p>
+         </note>
+         <note n="10" xml:id="note-t-10">
+            <p>
+               <rs type="person" ref="bio.xml#vg_463">Sien</rs>’s figure could have been known to Theo from the two unknown versions of <hi rend="italics">Sorrow</hi> which he had at this time (<ref target="let216.xml">see letters 216</ref> and <ref target="let222.xml">222</ref>), as well as from the figure studies mentioned in <ref target="let224.xml">letter 224</ref>: <hi rend="italics">Seated woman</hi> (<rs type="artwork" ref="artwork.xml#noill_250">F 935 /JH 143</rs>) or <hi rend="italics">Seated woman</hi> (<rs type="artwork" ref="artwork.xml#noill_250">F 937 / JH 144</rs>) and <hi rend="italics">Woman sewing</hi> (<rs type="artwork" ref="artwork.xml#ill_2372">F 932 / JH 145</rs>).</p>
+         </note>
+         <note n="11" xml:id="note-t-11">
+            <p>It is not known which ‘nude studies’ are referred to here. </p>
+         </note>
+         <note n="12" xml:id="note-t-12">
+            <p>The reference is to the ‘Tentoonstelling van schilderijen (uit particuliere verzamelingen) ten voordeele van het fonds der Academie’ (Exhibition of paintings ((from private collections)) for the benefit of the Academy’s fund), Academy of Fine Arts, The Hague, which was originally to be held from 15 June to 9 July 1882 but was extended to 16 July (according to a report in <hi rend="italics">Het Vaderland</hi> of 10 July 1882). Prinsessegracht was known as ‘Boschkant’ because it was opposite the Haagse Bos.</p>
+            <p rend="indent">The 51 works exhibited came from the collections of <rs type="person" ref="bio.xml#vg_1218">H.W. Mesdag</rs> (15 works), T. Mesdag Kz. (10 works) and <rs type="person" ref="bio.xml#vg_598">F.H.M. Post</rs> (12 works) as mentioned, and also those of J. Verstolk-Völcker and H.J. van Wisselingh. The following artists were represented (number of works between brackets): Bergeret (1), Rosa Bonheur (1), Emile Adélard Breton (2), Jules Breton (1), Corot (10), Courbet (4), Daubigny (5), Diaz de la Peña (8), Dupré (4), Jacque (2), Mancini (1), Mettling (1), Munkacsy (1), Ricard (1), Th. Rousseau (3), Trayer (1), Troyon (4), Vollon (1). See <ref target="bibliolist.xml#Exhib.cat.TheHague1882-2">exhib. cat. The Hague 1882-2</ref>.</p>
+         </note>
+         <note n="13" xml:id="note-t-13">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1332">Théodore Rousseau</rs>, <hi rend="italics">The descent of the cattle in the High Jura mountains</hi>, c. 1835-1836 (The Hague, The Mesdag Collection). The work measures 259 x 162 cm. <rs type="artwork" ref="artwork.xml#ill_402">Ill. 402</rs>. See <ref target="bibliolist.xml#Exhib.cat.TheHague1882-2">exhib. cat. The Hague 1882-2</ref>, p. 14, no. 43; and <ref target="bibliolist.xml#Cat.TheHague1996">cat. The Hague 1996</ref>, pp. 381-384, cat. nos. 286-287.</p>
+         </note>
+         <note n="14" xml:id="note-t-14">
+            <p>
+               <rs type="person" ref="bio.xml#vg_962">Gustave Courbet</rs>, <hi rend="italics">Hilly landscape</hi>, c. 1858-1859 (The Hague, The Mesdag Collection). <rs type="artwork" ref="artwork.xml#ill_731">Ill. 731</rs>. See <ref target="bibliolist.xml#Exhib.cat.TheHague1882-2">exhib. cat. The Hague 1882-2</ref>, p. 7, no. 17 and <ref target="bibliolist.xml#Cat.TheHague1996">cat. The Hague 1996</ref>, pp. 140-141, cat. no. 72. The attribution to Courbet is not undisputed.</p>
+         </note>
+         <note n="15" xml:id="note-t-15">
+            <p>The works by <rs type="person" ref="bio.xml#vg_986">Jules Dupré</rs> in the exhibition were: <rs type="artwork" ref="artwork.xml#noill_271">
+                  <hi rend="italics">November</hi>
+               </rs> (November) (cat. no. 33; cf. <ref target="bibliolist.xml#Cat.TheHague1996">cat. The Hague 1996</ref>, pp. 187-188, cat. no. 122), <rs type="artwork" ref="artwork.xml#noill_272">
+                  <hi rend="italics">Heide bij ondergaande zon</hi>
+               </rs> (Heath at sunset) (cat. no. 34), <rs type="artwork" ref="artwork.xml#noill_273">
+                  <hi rend="italics">Berglandschap</hi>
+               </rs> (Mountain landscape) (cat. no. 35) and <rs type="artwork" ref="artwork.xml#noill_274">
+                  <hi rend="italics">Avondstond</hi>
+               </rs> (Evening) (cat. no. 36; cf. <ref target="bibliolist.xml#Cat.TheHague1996">cat. The Hague 1996</ref>, p. 190, cat. no. 126).</p>
+         </note>
+         <note n="16" xml:id="note-t-16">
+            <p>Van Gogh’s description doubtless refers to <rs type="person" ref="bio.xml#vg_976">Charles-François Daubigny</rs>’s <hi rend="italics">Dorp in Frankrijk</hi> (<hi rend="italics">Un chemin à Auvers</hi>) (Village in France (A road in Auvers)) (present whereabouts unknown). See <ref target="bibliolist.xml#Exhib.cat.TheHague1882-2">exhib. cat. The Hague 1882-2</ref>, p. 8, no. 22, and <ref target="bibliolist.xml#Hellebranth1976">Hellebranth 1976</ref>, p. 55, cat. no. 145. <rs type="artwork" ref="artwork.xml#ill_42">Ill. 42</rs>
+            </p>
+         </note>
+         <note n="17" xml:id="note-t-17">
+            <p>Here Van Gogh is probably referring to <rs type="artwork" ref="artwork.xml#noill_275">
+                  <hi rend="italics">Vijver bij Ville d’Avray</hi>
+               </rs> (Pond at Ville-d’Avray) (p. 5, no. 8) from the J. Verstolk-Völcker collection (present whereabouts unknown). There had been a description of it in <hi rend="italics">Het Vaderland</hi> of Monday, 26 June 1882.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>	‘Home’ was written in English.</p>
+         </note>
+         <note n="b" xml:id="note-t-b">
+            <p>Means: ‘a persistent fever that slowly undermines the constitution’.</p>
+         </note>
+         <note n="c" xml:id="note-t-c">
+            <p>Read: ‘fond’ (basis). </p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

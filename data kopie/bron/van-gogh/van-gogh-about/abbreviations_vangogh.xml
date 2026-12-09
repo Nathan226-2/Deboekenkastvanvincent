@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh XML to another format.
+            The processed document came from file:/Users/feniam/Library/CloudStorage/OneDrive-KNAW/Documents/Van%20Gogh/tei/about/abbreviations_vangogh.xml 
+            It is work in progress. 
+            The conversion was done at 2026-02-05T14:48:14.188651+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="about"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+            <teiHeader>
+                <fileDesc>
+                    <titleStmt>
+                <title>Vincent van Gogh: The Letters. Abbreviations used by Van Gogh </title>
+            </titleStmt>
+                    
+
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+            <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+            <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p></licence></availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+                    <sourceDesc>
+                        <p>Original document</p>
+                    </sourceDesc>
+                </fileDesc> 
+            </teiHeader>
+            
+            <text>
+    <body divRole="doc-translations">
+        <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            
+            <head xml:id="head.en.0">Abbreviations used by Van Gogh</head>
+
+            
+              
+                
+                
+
+<p xml:id="p.3" n="3">All the abbreviations were written both with and without closing full stops, in
+                    small capitals, as superscript text, and so on. There are also combinations,
+                    such as ‘Gal. photogr.’. Not included are the abbreviations of names which are obvious from the context of the letter, such as M. for Mauve.
+               </p>
+                <list type="gloss" xml:id="list.1" n="1">
+                    <label>aanget.</label>
+                    <item>aangetekend(e)</item>
+                    <label>aanl.</label>
+                    <item>aanleiding</item>
+                    <label>aanst.</label>
+                    <item>aanstaande</item>
+                    <label>afl.</label>
+                    <item>aflevering(en)</item>
+                    <label>Amst.</label>
+                    <item>Amsterdam</item>
+                    <label>(artistes) anc.</label>
+                    <item> (artistes) anciens</item>
+                    <label>Aug.</label>
+                    <item>augustus</item>
+                    <label>b.à.t.</label>
+                    <item>bien à toi</item>
+                    <label>binnenl.</label>
+                    <item>binnenlands(e)</item>
+                    <label>bl.</label>
+                    <item>bleu</item>
+                    <label>b.v.</label>
+                    <item>bij voorbeeld</item>
+                    <label>c.à.d.</label>
+                    <item>c’est-à-dire</item>
+                    <label>coll.</label>
+                    <item>collectie</item>
+                    <label>cts</label>
+                    <item>cents</item>
+                    <label>Ch<hi rend="super">s</hi></label>
+                    <item>Charles</item>
+                    <label>C<hi rend="super">ie</hi></label>
+                    <item>Compagnie</item>
+                    <label>C.M.</label>
+                    <item>Cornelis Marinus van Gogh (uncle Cor)</item>
+                    <label>Co.</label>
+                    <item>Compagnie</item>
+                    <label>c|o</label>
+                    <item>c.o (care of)</item>
+                    <label>d.</label>
+                    <item>de(n), de(r), also in combination with ‘v.’</item>
+                    <label>Dec.</label>
+                    <item>december / décembre</item>
+                    <label>d.l.</label>
+                    <item>‘dans la’ or ‘de la’</item>
+                    <label>d<hi rend="super">o</hi></label>
+                    <item>dito</item>
+                    <label>dr.</label>
+                    <item>dienaar</item>
+                    <label>Ds</label>
+                    <item>dominee</item>
+                    <label>dw.</label>
+                    <item>dienstwillige</item>
+                    <label>d.w.z.</label>
+                    <item>dat wil zeggen</item>
+                    <label>enz.</label>
+                    <item>enzovoort(s)</item>
+                    <label>epr.</label>
+                    <item>épreuves</item>
+                    <label>Esq, Esq(<hi rend="super">re</hi>)</label>
+                    <item>Esquire</item>
+                    <label>ex.</label>
+                    <item>exemplaar / exemplaire / exemple</item>
+                    <label>&amp;</label>
+                    <item>en / et</item>
+                    <label>&amp;c</label>
+                    <item>et cetera</item>
+                    <label>f</label>
+                    <item>(in combination with a sum of money) guilder</item>
+                    <label>Feb.</label>
+                    <item>februari</item>
+                    <label>fr., frs</label>
+                    <item>(in combination with a sum of money) franc</item>
+                    <label>Gal.</label>
+                    <item>galerie</item>
+                    <label>gijl.</label>
+                    <item>gijlieden</item>
+                    <label>G&amp;C., G&amp;C<hi rend="super">ie</hi>, G&amp;C<hi rend="super">o</hi></label>
+                    <item>Goupil &amp; Compagnie</item>
+                    <label>H.</label>
+                    <item>Hogere</item>
+                    <label>Handelsbl.</label>
+                    <item>Handelsblad</item>
+                    <label>Hed.</label>
+                    <item>Haar Edele</item>
+                    <label>henl.</label>
+                    <item>henlieden</item>
+                    <label>H.G.T.</label>
+                    <item>Hermanus Gijsbertus Tersteeg</item>
+                    <label>Holl.</label>
+                    <item>Hollandsch(e)</item>
+                    <label>Holl. spoor</label>
+                    <item>Hollandsche spoor</item>
+                    <label>Hr, H<hi rend="super">r</hi></label>
+                    <item>Heer</item>
+                    <label>id.</label>
+                    <item>idem</item>
+                    <label>i.e.</label>
+                    <item>id est</item>
+                    <label>Illustr.</label>
+                    <item><ref target="bibliolist.xml#journal_Illustration"><hi rend="italics">L’Illustration</hi></ref></item>
+                    <label>Illustr.</label>
+                    <item>illustratie</item>
+                    <label>ingesl.</label>
+                    <item>ingesloten</item>
+                    <label>Israel.</label>
+                    <item>Israëlische</item>
+                    <label>Jan.</label>
+                    <item>januari</item>
+                    <label>J.P.S.</label>
+                    <item>Johannes Paulus Stricker (uncle Stricker)</item>
+                    <label>kunstbesch.</label>
+                    <item>kunstbeschouwing</item>
+                    <label>K.V.</label>
+                    <item>Kee Vos</item>
+                    <label>liefh.</label>
+                    <item>liefhebbende</item>
+                    <label>lith., lithogr.</label>
+                    <item>lithographie(s) / lithographieën / lithographisch</item>
+                    <label>ll.</label>
+                    <item>laatstleden</item>
+                    <label>M.</label>
+                    <item>Monsieur</item>
+                    <label>maandel.</label>
+                    <item>maandelijksche</item>
+                    <label>Mej.</label>
+                    <item>mejuffrouw</item>
+                    <label>Messrs</label>
+                    <item>Messieurs</item>
+                    <label>Mevr.</label>
+                    <item>mevrouw</item>
+                    <label>M<hi rend="super">lle</hi></label>
+                    <item>Mademoiselle</item>
+                    <label>M(r)</label>
+                    <item>Mijnheer / Monsieur / Mister (perhaps ‘Meester’)</item>
+                    <label>Mrt.</label>
+                    <item>maart</item>
+                    <label>n.</label>
+                    <item>naar</item>
+                    <label>n. maison</label>
+                    <item>notre maison</item>
+                    <label>n. mère</label>
+                    <item>notre mère</item>
+                    <label>NB</label>
+                    <item>Nota bene</item>
+                    <label>Nederl.</label>
+                    <item>Nederlandse</item>
+                    <label>nl.</label>
+                    <item>namelijk</item>
+                    <label>Nov.</label>
+                    <item>november / novembre</item>
+                    <label>p.c.</label>
+                    <item>par couvert</item>
+                    <label>portefl<hi rend="super">e</hi></label>
+                    <item>portefeuille</item>
+                    <label>o.a.</label>
+                    <item>onder andere</item>
+                    <label>Oct.</label>
+                    <item>october / octobre</item>
+                    <label>O.I. inkt</label>
+                    <item>Oost-indische inkt</item>
+                    <label>onderl.</label>
+                    <item>onderling(e)</item>
+                    <label>par ex.</label>
+                    <item>par exemple</item>
+                    <label>pendt</label>
+                    <item>pendant</item>
+                    <label>phot., photogr.</label>
+                    <item>photographie(s) / photographieën / photographique</item>
+                    <label>Rijsw.</label>
+                    <item>Rijswijksche</item>
+                    <label>Schev.</label>
+                    <item>Scheveningen</item>
+                    <label>sch<hi rend="super">ij</hi></label>
+                    <item>schilderij(en). The superscript is often underlined twice.</item>
+                    <label>Sept</label>
+                    <item>september / septembre</item>
+                    <label>s.</label>
+                    <item>sur</item>
+                    <label>s’Hage</label>
+                    <item>’s-Gravenhage</item>
+                    <label>St</label>
+                    <item>Sint / Saint</item>
+                    <label>s.v.p.</label>
+                    <item>s’il vous plaît</item>
+                   <label>tab</label>
+                    <item>tableau(x)</item>
+                    <label>tabl</label>
+                    <item>tableau(x)</item>
+                    <label>t.à.t.</label>
+                    <item>tout à toi</item>
+                    <label>t.à.v.</label>
+                    <item>tout à vous</item>
+                    <label>teek.</label>
+                    <item>teekening</item>
+                    <label>toek.</label>
+                    <item>toekomend(e) / toekomstig(e)</item>
+                    <label>t.s.v.p.</label>
+                    <item>tourner s’il vous plaît</item>
+                    <label>t.t.</label>
+                    <item>totus tuus</item>
+                    <label>UEd.</label>
+                    <item>U Edele</item>
+                    <label>UEd. Achtb.</label>
+                    <item>U(w) Edelachtbare</item>
+                    <label>Ul.</label>
+                    <item>ulieden</item>
+                    <label>v.(d.)</label>
+                    <item>‘van (de)’ or ‘van (der)’</item>
+                    <label>verl.</label>
+                    <item>verleden</item>
+                    <label>Vt</label>
+                    <item>Vincent</item>
+                    <label>weefst.</label>
+                    <item>weefstoel</item>
+                    <label>Weiss.</label>
+                    <item>Weissenbruch</item>
+                    <label>y<hi rend="super">r</hi></label>
+                    <item>your</item>
+                    <label>X<hi rend="super">mas</hi></label>
+                    <item>Christmas</item>
+                    <label>X<hi rend="super">tien</hi>, X<hi rend="super">tn</hi></label>
+                    <item>Christien</item>
+                    <label>ZEd.</label>
+                    <item>Zijne Edele</item>
+                    <label>ZeerGel., ZGel.</label>
+                    <item>zeergeleerde</item>
+                </list>
+                
+        </div>
+    </body>
+</text>
+            
+            <standOff>
+                <listAnnotation xml:lang="en" type="notes">
+                    
+                </listAnnotation>
+            </standOff>
+
+        </TEI>

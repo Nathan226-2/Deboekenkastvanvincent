@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Anna van Gogh-Carbentus and Willemien van Gogh. Auvers-sur-Oise, between about Thursday, 10 and Monday, 14 July 1890.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let899"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0698V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>899</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>899</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>650</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>904</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="26.8"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="21.1"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1890-07-10">between about Thursday, 10 and Monday, 14 July 1890</date>
+               <placeName>Auvers-sur-Oise</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_524" type="person">Anna van Gogh</rs>
+               <rs ref="bio.xml#vg_407" type="person">Willemien van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0698V1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000947_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0698V1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000947_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Beste moeder en zuster,</p>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">Hartelijk dank voor uwe goede <lb type="transcriptional" n="3" xml:id="l-3"/>brieven die mij regt veel <lb type="transcriptional" n="4" xml:id="l-4"/>genoegen deden. Tegenwoordig <lb type="transcriptional" n="5" xml:id="l-5"/>voel ik me kalmer dan verl. jaar, <lb type="transcriptional" n="6" xml:id="l-6"/>en werkelijk de onrust in <lb type="transcriptional" n="7" xml:id="l-7"/>mijn hoofd is zoo veel bedaard<c type="kp">.</c>
+               <lb type="transcriptional" n="8" xml:id="l-8"/>Ik heb trouwens wel altijd dat <lb type="transcriptional" n="9" xml:id="l-9"/>geloofd<c type="kk">,</c> dat het terugzien van <lb type="transcriptional" n="10" xml:id="l-10"/>de omgeving van vroeger dat <lb type="transcriptional" n="11" xml:id="l-11"/>zou uitwerken.</p>
+            <lb type="transcriptional" n="12" xml:id="l-12"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Dikwijls denk ik aan U beiden <lb type="transcriptional" n="13" xml:id="l-13"/>en zou wel erg graag U <lb type="transcriptional" n="14" xml:id="l-14"/>nog eens terugzien.</p>
+            <lb type="transcriptional" n="15" xml:id="l-15"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Erg goed dat Wil in het hospitaal <lb type="transcriptional" n="16" xml:id="l-16"/>is gaan werken.<ptr target="#note-t-1"/> en dat zij zegt – <lb type="transcriptional" n="17" xml:id="l-17"/>de operaties vielen me mee<c type="kk">,</c>
+               <lb type="transcriptional" n="18" xml:id="l-18"/>juist omdat zij apprecieert de middelen <lb type="transcriptional" n="19" xml:id="l-19"/>om de smart te verminderen en <lb type="transcriptional" n="20" xml:id="l-20"/>het er op uit zijn van veel dokters <lb type="transcriptional" n="21" xml:id="l-21"/>om hetgeen gedaan moet worden <lb type="transcriptional" n="22" xml:id="l-22"/>eenvoudig en verstandig en met <lb type="transcriptional" n="23" xml:id="l-23"/>goedheid te doen – wel <hi rend="italics">dat</hi> noem <lb type="transcriptional" n="24" xml:id="l-24"/>ik de dingen goed aankijken <lb type="transcriptional" n="25" xml:id="l-25"/>en – vertrouwen<c type="kp">.</c>
+            </p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="26" xml:id="l-26"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Maar juist voor de gezondheid <lb type="transcriptional" n="27" xml:id="l-27"/>zooals ge zegt – is het erg noodig <lb type="transcriptional" n="28" xml:id="l-28"/>in den tuin te werken en de bloemen <lb type="transcriptional" n="29" xml:id="l-29"/>te zien groeijen.</p>
+            <lb type="transcriptional" n="30" xml:id="l-30"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Ik voor mij ben geheel geabsorbeerd <lb type="transcriptional" n="31" xml:id="l-31"/>in de onafzienbare vlakte met korenvelden <lb type="transcriptional" n="32" xml:id="l-32"/>tegen de heuvels<c type="kk">,</c> groot als een zee<c type="kk">,</c>
+               <lb type="transcriptional" n="33" xml:id="l-33"/>fijn geel<c type="kk">,</c> fijn zacht groen<c type="kk">,</c>
+               <lb type="transcriptional" n="34" xml:id="l-34"/>fijn paarsch van een omgewerkt <lb type="transcriptional" n="35" xml:id="l-35"/>en gewied stuk grond<c type="kk">,</c> regelmatig <lb type="transcriptional" n="36" xml:id="l-36"/>met het groen van bloeiende aardappel <lb type="transcriptional" n="37" xml:id="l-37"/>planten gespikkeld<c type="kk">,</c> alles onder <lb type="transcriptional" n="38" xml:id="l-38"/>een lucht met fijn blaauwe<c type="kk">,</c> witte<c type="kk">,</c>
+               <lb type="transcriptional" n="39" xml:id="l-39"/>rose<c type="kk">,</c> violette toonen.</p>
+            <lb type="transcriptional" n="40" xml:id="l-40"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">Ik ben geheel in een stemming <lb type="transcriptional" n="41" xml:id="l-41"/>van haast al te groote kalmte<c type="kk">,</c>
+               <lb type="transcriptional" n="42" xml:id="l-42"/>in een stemming om dat te schilderen<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="43" xml:id="l-43"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">Hartelijk hoop ik dat U met <lb type="transcriptional" n="44" xml:id="l-44"/>Theo en Jo regt gezellige dagen <lb type="transcriptional" n="45" xml:id="l-45"/>zult hebben en even als ik <lb type="transcriptional" n="46" xml:id="l-46"/>zult u wel zien hoe goed zij <lb type="transcriptional" n="47" xml:id="l-47"/>voor het kindje zorgen dat 
+<pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+               <lb type="transcriptional" n="48" xml:id="l-48"/>er toch goed uitziet<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="49" xml:id="l-49"/>
+            <p rend="indent" xml:id="p.orig.9" n="9">Wat zullen Anna’s kinderen <lb type="transcriptional" n="50" xml:id="l-50"/>al groot worden.<ptr target="#note-t-2"/>
+            </p>
+            <lb type="transcriptional" n="51" xml:id="l-51"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">Gegroet voor heden<c type="kk">,</c> ik moet op mijn <lb type="transcriptional" n="52" xml:id="l-52"/>werk uit<c type="kk">,</c> in gedachten allen omhelsd<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="53" xml:id="l-53"/>
+            <p xml:id="p.orig.11" n="11">Uw liefh<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="54" xml:id="l-54"/>
+            <p xml:id="p.orig.12" n="12">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">Dear <rs type="person" ref="bio.xml#vg_524">mother</rs> and <rs type="person" ref="bio.xml#vg_407">sister</rs>,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Sincere thanks for your kind letters, which gave me a great deal of pleasure. For the present I feel calmer than last year, and the turmoil in my head has really abated so much. I’ve always believed that, incidentally; that seeing the old surroundings again would have this effect.</p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">I often think of you both, and would very much like to see you again.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">Very good that <rs type="person" ref="bio.xml#vg_407">Wil</rs>’s started working in the hospital.<ptr target="#note-t-1"/> And that she says — the operations weren’t as bad as she expected, precisely because she appreciates the means of lessening the pain, and the way many doctors endeavour to do what has to be done simply and sensibly and with kindness — well I call <hi rend="italics">that</hi> looking at things the right way and — having faith. 
+</p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">But precisely for one’s health, as you say — it’s very necessary to work in the garden and to see the flowers growing.</p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">For my part, I’m wholly absorbed in the vast expanse of wheatfields against the hills, large as a sea, delicate yellow, delicate pale green, delicate purple of a ploughed and weeded piece of land, regularly speckled with the green of flowering potato plants, all under a sky with delicate blue, white, pink, violet tones.</p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">I’m wholly in a mood of almost too much calm, in a mood to paint that.</p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">I sincerely hope that you’ll have really happy days with Theo and <rs type="person" ref="bio.xml#vg_416">Jo</rs> and, like me, you’ll see how well they look after the <rs type="person" ref="bio.xml#vg_418">baby</rs>, who looks well. 
+</p><pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">How big <rs type="person" ref="bio.xml#vg_412">Anna</rs>’s <rs type="person" ref="bio.xml#vg_414 bio.xml#vg_415">children</rs> must be by now.<ptr target="#note-t-2"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.10" corresp="p.orig.10" n="10">Regards for today, I must get out and work, all embraced in thought.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.11" corresp="p.orig.11" n="11">Your loving</p>
+            <p xml:id="p.trans.12" corresp="p.orig.12" n="12">Vincent</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>The letter must have been written shortly before Theo and Jo’s departure for the Netherlands on 15 July; Vincent hopes, after all, that they will have ‘really happy days’ together (see <ref target="#p.orig.8">here</ref>). He writes that he is ‘wholly absorbed’ in painting ‘the vast expanse of wheatfields’. He writes the same to Theo and Jo in <ref target="let898.xml">letter 898</ref> of about Thursday, 10 July; in that letter he also says that he intends to reply ‘shortly’ (see <ref target="let898.xml#p.orig.10">here</ref>) to the letters he received that day from his mother and Willemien. For these reasons we have dated the present letter to some time between about Thursday, 10 and Monday, 14 July 1890.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Theo and Jo’s visit to the Netherlands <ref target="let898.xml">(898)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>For <rs type="person" ref="bio.xml#vg_407">Willemien</rs>’s work at the hospital, <ref target="let878.xml#note-t-2">see letter 878, n. 2.</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>Vincent’s sister <rs type="person" ref="bio.xml#vg_412">Anna</rs> had two children: <rs type="person" ref="bio.xml#vg_415">Sara</rs>, who was 10 years old at this time, and <rs type="person" ref="bio.xml#vg_414">Annie</rs>, who was 7.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

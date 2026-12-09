@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh XML to another format.
+            The processed document came from file:/Users/feniam/Library/CloudStorage/OneDrive-KNAW/Documents/Van%20Gogh/tei/about/disclaimer.xml 
+            It is work in progress. 
+            The conversion was done at 2026-02-05T14:39:55.466601+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="about"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+            <teiHeader>
+                <fileDesc>
+                    <titleStmt>
+                <title xml:lang="en">Vincent van Gogh: The Letters. Disclaimer</title>
+            </titleStmt>
+                    
+
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+            <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+            <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p></licence></availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+                    <sourceDesc>
+                        <p>Original document</p>
+                    </sourceDesc>
+                </fileDesc> 
+            </teiHeader>
+            
+            <text>
+    <body divRole="doc-translations">
+        <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            
+            <head xml:id="head.en.0">Disclaimer</head>
+
+            
+                    
+                
+                
+<p xml:id="p.3" n="3">Neither the Van Gogh Museum Foundation and its associated
+                    companies nor Huygens Institute can be held liable for information in any form placed
+                    on the website www.vangoghletters.org by third parties or for information in
+                    print media founded on data of the website www.vangoghletters.org. Huygens Institute
+                    and Van Gogh Museum Foundation are not liable, nor responsible for the content
+                    of any off-site pages or pages linked to or derived from the website
+                    www.vangoghletters.org.</p>
+                
+<p rend="indent" xml:id="p.4" n="4">The information on the website www.vangoghletters.org has
+                    been inserted with the utmost care and is provided ‘as is’, without any
+                    guarantee, in any form whatsoever, explicitly or implicitly, including but not
+                    limited to guarantees concerning merchantability, uses, non-infringement,
+                    accuracy and the information being up-to-date.</p>
+                
+            <p rend="indent" xml:id="p.5" n="5">Huygens Institute and the Van Gogh Museum Foundation reserve the
+                    right to make changes to the content of the website www.vangoghletters.org and
+                    to (temporarily) discontinue the website at all times without prior notice.</p>
+                
+            <p rend="indent" xml:id="p.6" n="6">Neither the Van Gogh Museum Foundation and its associated
+                companies nor Huygens Institute are liable for any (direct, indirect, and/or
+                    consequential) damage (by reason of) (and/or) computer viruses resulting from
+                    the access to, the use of and the trust in (the information on) the website
+                    www.vangoghletters.org or any website linked to these, except in the case of
+                    gross negligence.</p>
+                
+            <p rend="indent" xml:id="p.7" n="7">All intellectual property rights relating to the
+                    information on the website www.vangoghletters.org are vested in Van Gogh Museum
+                    Foundation and its associated companies, Huygens Institute, or have been incorporated
+                    with the permission of the holder of the intellectual property rights
+                    concerned.</p>
+                
+            <p rend="indent" xml:id="p.8" n="8">All terms and conditions of Van Gogh Museum Foundation and
+                Huygens Institute apply.</p>
+                
+        </div>
+    </body>
+</text>
+            
+            <standOff>
+                <listAnnotation xml:lang="en" type="notes">
+                    
+                </listAnnotation>
+            </standOff>
+
+        </TEI>

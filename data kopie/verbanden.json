@@ -1,0 +1,30 @@
+{
+  "_uitleg": {
+    "wat": "Ons eigen onderzoek: verbanden tussen een boek, wat Van Gogh erover schreef en wat hij maakte. Dit bestand wordt met de hand bijgehouden (NIET door scripts/xml-naar-json.py). Elke sleutel is een boek-id uit boeken.json (bv. _lit_408). js/data.js voegt dit samen met boeken.json; velden die met '_' beginnen worden overgeslagen.",
+    "soort": "Wat voor verband er is tussen boek en werk: \"in beeld\" (het boek staat zelf op het werk), \"onderwerp of titel\" (het werk ontleent onderwerp of titel aan het boek), \"techniek\" (het boek leerde hem iets over hoe hij werkte), of null als er (nog) geen verband met een werk is.",
+    "werken": "Lijst van werk-id's uit werken.json (bv. [\"ill_2535\"]). Lege lijst als er geen werk bij hoort.",
+    "wieLegtVerband": "Wie het verband legt: \"vincent\" (hij legt het zelf in een brief) of \"editeurs\" (de editeurs leggen het in een noot).",
+    "stickers": "Wat hij over het boek schreef, maximaal 2 uit: \"citeert\", \"raadt aan\", \"vergelijkt\", \"oordeelt\", \"noemt alleen\".",
+    "bronnen": "Waar het verband op steunt: lijst van { \"brief\": brief-id, \"noot\": notenummer (getal of null als het in de brieftekst staat), \"citaat\": korte letterlijke tekst of \"\" }.",
+    "opmerking": "Vrije tekst voor onze eigen toelichting, twijfels of vragen.",
+    "_lege_template": {
+      "soort": null,
+      "werken": [],
+      "wieLegtVerband": "vincent",
+      "stickers": [],
+      "bronnen": [{ "brief": "", "noot": null, "citaat": "" }],
+      "opmerking": ""
+    }
+  },
+
+  "_lit_408": {
+    "soort": "in beeld",
+    "werken": ["ill_2535"],
+    "wieLegtVerband": "editeurs",
+    "stickers": ["raadt aan"],
+    "bronnen": [
+      { "brief": "let574", "noot": 7, "citaat": "" }
+    ],
+    "opmerking": "Voorbeeld. La joie de vivre (Zola) ligt naast de bijbel op Stilleven met bijbel (F 117 / JH 946). In let574 raadt Vincent Willemien het boek aan; de editeurs leggen in noot 7 het verband met het schilderij."
+  }
+}

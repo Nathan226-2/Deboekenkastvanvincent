@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh XML to another format.
+            The processed document came from file:/Users/feniam/Library/CloudStorage/OneDrive-KNAW/Documents/Van%20Gogh/tei/about/maps.xml 
+            It is work in progress. 
+            The conversion was done at 2026-02-05T14:16:14.07442+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="about"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+            <teiHeader>
+                <fileDesc>
+                    <titleStmt>
+          <title>Vincent van Gogh: The Letters. Maps and plans</title>
+      </titleStmt>
+                    
+
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+            <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+            <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p></licence></availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+                    <sourceDesc>
+                        <p>Original document</p>
+                    </sourceDesc>
+                </fileDesc> 
+            </teiHeader>
+            
+            <text>
+    <body divRole="doc-translations">
+        <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            
+            <head xml:id="head.en.0">Maps and plans</head>
+
+            
+                    <div xml:id="Overview">
+
+    
+
+<p xml:id="p.3" n="3">Overview</p>
+<figure xml:id="fig.3" n="3">
+    <graphic url="0.Overzicht.png"/>
+</figure>
+    
+    <div xml:id="maps.1">
+    <head xml:id="head.1">Netherlands</head>
+
+        
+
+<p xml:id="p.4" n="4">Overview</p>
+<figure xml:id="fig.4" n="4">
+    <graphic url="1.NL.png"/>
+</figure>
+        
+
+<p xml:id="p.5" n="5">The Hague Suburbs</p>
+<figure xml:id="fig.5" n="5">
+    <graphic url="1A.1.TheHague.png"/>
+</figure>
+        
+
+<p xml:id="p.6" n="6">The Hague City Centre</p>
+<figure xml:id="fig.6" n="6">
+    <graphic url="1A2.png"/>
+</figure>
+        
+
+<p xml:id="p.7" n="7">Dordrecht</p>
+<figure xml:id="fig.7" n="7">
+    <graphic url="1B.Dordrecht.png"/>
+</figure>
+        
+
+<p xml:id="p.8" n="8">Amsterdam</p>
+<figure xml:id="fig.8" n="8">
+    <graphic url="1C.A'dam.png"/>
+</figure>
+        
+
+<p xml:id="p.9" n="9">Etten</p>
+<figure xml:id="fig.9" n="9">
+    <graphic url="1D.Etten.ENG.png"/>
+</figure>
+        
+
+<p xml:id="p.10" n="10">Drenthe</p>
+<figure xml:id="fig.10" n="10">
+    <graphic url="1E.Drenthe.png"/>
+</figure>
+        
+
+<p xml:id="p.11" n="11">Nuenen</p>
+<figure xml:id="fig.11" n="11">
+    <graphic url="1F.nuenen.ENG.png"/>
+</figure>
+        
+
+<p xml:id="p.12" n="12">Nuenen detail</p>
+<figure xml:id="fig.12" n="12">
+    <graphic url="1F-inzet.nuenen.ENG.png"/>
+</figure>
+    </div>
+    
+    <div xml:id="maps.2">
+        <head xml:id="head.2">South-East England</head>
+        
+        
+
+<p xml:id="p.13" n="13">Overview</p>
+<figure xml:id="fig.13" n="13">
+    <graphic url="2.GB.png"/>
+</figure>
+        
+
+<p xml:id="p.14" n="14">London</p>
+<figure xml:id="fig.14" n="14">
+    <graphic url="2A.Lond.ENG.png"/>
+</figure>
+        
+
+<p xml:id="p.15" n="15">Isleworth</p>
+<figure xml:id="fig.15" n="15">
+    <graphic url="2B.Isleworth.png"/>
+</figure>
+        
+
+<p xml:id="p.16" n="16">Ramsgate</p>
+<figure xml:id="fig.16" n="16">
+    <graphic url="2C.Ramasgate.png"/>
+</figure>
+    </div>
+    
+    <div xml:id="maps.3">
+        <head xml:id="head.3">Belgium</head>
+        
+        
+
+<p xml:id="p.17" n="17">Overview</p>
+<figure xml:id="fig.17" n="17">
+    <graphic url="3.BE.png"/>
+</figure>
+        
+
+<p xml:id="p.18" n="18">Antwerp</p>
+<figure xml:id="fig.18" n="18">
+    <graphic url="3A.Apen.ENG.png"/>
+</figure>
+        
+
+<p xml:id="p.19" n="19">Brussels Suburbs</p>
+<figure xml:id="fig.19" n="19">
+    <graphic url="3B1Brussel.png"/>
+</figure>
+        
+
+<p xml:id="p.20" n="20">Brussels City Centre</p>
+<figure xml:id="fig.20" n="20">
+    <graphic url="3B2.Brussels.City.centre.png"/>
+</figure>
+        
+
+<p xml:id="p.21" n="21">Borinage</p>
+<figure xml:id="fig.21" n="21">
+    <graphic url="3C.png"/>
+</figure>
+    </div>
+    
+    <div xml:id="maps.4">
+        <head xml:id="head.4">Surroundings of Paris</head>
+        
+        
+
+<p xml:id="p.22" n="22">Overview</p>
+<figure xml:id="fig.22" n="22">
+    <graphic url="4.PAris.png"/>
+</figure>
+        
+
+<p xml:id="p.23" n="23">Paris City</p>
+<figure xml:id="fig.23" n="23">
+    <graphic url="4A1.Parijs.ENG.png"/>
+</figure>
+        
+
+<p xml:id="p.24" n="24">Paris Around Montmartre</p>
+<figure xml:id="fig.24" n="24">
+    <graphic url="4C.Paris.Around.Montmartre.png"/>
+</figure>
+        
+
+<p xml:id="p.25" n="25">Auvers-sur-Oise</p>
+<figure xml:id="fig.25" n="25">
+    <graphic url="4B.Auvers-s-O.png"/>
+</figure>
+    </div>
+    
+    <div xml:id="maps.5">
+        <head xml:id="head.5">Brittany</head>
+        
+        
+
+<p xml:id="p.26" n="26">Brittany</p>
+<figure xml:id="fig.26" n="26">
+    <graphic url="5.BRITTANY.png"/>
+</figure>
+    </div>
+    
+    <div xml:id="maps.6">
+        <head xml:id="head.6">Provence</head>
+        
+        
+
+<p xml:id="p.27" n="27">Overview</p>
+<figure xml:id="fig.27" n="27">
+    <graphic url="6.Provence.png"/>
+</figure>
+        
+
+<p xml:id="p.28" n="28">Arles</p>
+<figure xml:id="fig.28" n="28">
+    <graphic url="6A.Arles.png"/>
+</figure>
+        
+
+<p xml:id="p.29" n="29">Saint-Rémy</p>
+<figure xml:id="fig.29" n="29">
+    <graphic url="6B.S.remy.ENG.png"/>
+</figure>
+    </div>
+    
+</div>
+                
+        </div>
+    </body>
+</text>
+            
+            <standOff>
+                <listAnnotation xml:lang="en" type="notes">
+                    
+                </listAnnotation>
+            </standOff>
+
+        </TEI>

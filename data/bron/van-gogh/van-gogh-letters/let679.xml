@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. Arles, on or about Monday, 10 September 1888.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let679"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0579V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>679</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>679</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>536</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>683</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/2" commodity="size-hor" unit="cm" quantity="26.7"/>
+                            <measure n="1/2" commodity="size-ver" unit="cm" quantity="21"/>
+                            <measure n="2/2" commodity="size-hor" unit="cm" quantity="13.4"/>
+                            <measure n="2/2" commodity="size-ver" unit="cm" quantity="21"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1888-09-10">on or about Monday, 10 September 1888</date>
+               <placeName>Arles</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0579aV1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000780_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-1r-4" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="b0579aV1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000780_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0579bV1962r" xml:id="surf-pb-2r">
+         <graphic url="VGM001000781_01_n.jpg"/>
+         <zone xml:id="zone-pb-2r-5" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+      <surface n="b0579bV1962v" xml:id="surf-pb-2v">
+         <graphic url="VGM001000781_02_n.jpg"/>
+         <zone xml:id="zone-pb-2v-6" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="fr" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Mon cher Theo,</p>
+            <lb type="transcriptional" n="1*" xml:id="l-1s"/>
+            <p xml:id="p.orig.2" n="2">Ci inclus lettre de Gauguin qui <lb type="transcriptional" n="2" xml:id="l-2"/>est arrivée simultanément avec une lettre de Bernard<c type="kp">.</c>
+               <ptr target="#note-t-1"/>
+               <lb type="transcriptional" n="3" xml:id="l-3"/>Enfin c’est le cri de détresse.... ma dette <lb type="transcriptional" n="4" xml:id="l-4"/>augmente de jour en jour.</p>
+            <lb type="transcriptional" n="5" xml:id="l-5"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Je n’insiste pas sur ce qu’il a à faire<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="6" xml:id="l-6"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Toi tu lui offres l’hospitalité ici et tu <lb type="transcriptional" n="7" xml:id="l-7"/>acceptes le seul moyen de payement qu’il <lb type="transcriptional" n="8" xml:id="l-8"/>a<c type="kk">,</c> ses tableaux<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="9" xml:id="l-9"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Mais s’il exigerait qu’en outre et en dehors <lb type="transcriptional" n="10" xml:id="l-10"/>de cela tu lui payes son voyage il va <lb type="transcriptional" n="11" xml:id="l-11"/>un peu loin et au moins devrait il <lb type="transcriptional" n="12" xml:id="l-12"/>bien franchement t’offrir de ses tableaux <lb type="transcriptional" n="13" xml:id="l-13"/>et s’adresser à toi comme aussi à <lb type="transcriptional" n="14" xml:id="l-14"/>moi dans des termes moins vagues <lb type="transcriptional" n="15" xml:id="l-15"/>que “ma dette augmentant de jour <lb type="transcriptional" n="16" xml:id="l-16"/>en jour mon voyage devient de plus <lb type="transcriptional" n="17" xml:id="l-17"/>en plus improbable”.–</p>
+            <lb type="transcriptional" n="18" xml:id="l-18"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Il sentirait mieux la chôse s’il disait<c type="kk">,</c>
+               <lb type="transcriptional" n="19" xml:id="l-19"/>j’aime mieux laisser tous mes tableaux <lb type="transcriptional" n="20" xml:id="l-20"/>entre vos mains puisque vous êtes bon pour <lb type="transcriptional" n="21" xml:id="l-21"/>moi et de faire des dettes chez vous qui m’aimez <lb type="transcriptional" n="22" xml:id="l-22"/>que de vivre avec mon logeur<c type="kp">.</c>
+               <ptr target="#note-t-2"/>
+            </p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="23" xml:id="l-23"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">Mais il a mal à l’estomac et lorsqu’on <lb type="transcriptional" n="24" xml:id="l-24"/>a mal à l’estomac on n’a pas la volonté <lb type="transcriptional" n="25" xml:id="l-25"/>libre.</p>
+            <lb type="transcriptional" n="26" xml:id="l-26"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">Or moi je n’ai pas mal à l’estomac <lb type="transcriptional" n="27" xml:id="l-27"/>actuellement<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="28" xml:id="l-28"/>
+            <p rend="indent" xml:id="p.orig.9" n="9">Et conséquemment je me sens la tête plus <lb type="transcriptional" n="29" xml:id="l-29"/>libre et j’espérerais plus lucide<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="30" xml:id="l-30"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">Je trouve absolument injuste que toi <lb type="transcriptional" n="31" xml:id="l-31"/>qui viens d’envoyer de l’argent que toi-<c type="shy">-</c>
+               <lb type="transcriptional" n="32" xml:id="l-32"/>même as dû emprunter pour l’ameublement <lb type="transcriptional" n="33" xml:id="l-33"/>de la maison<c type="kk">,</c>
+               <ptr target="#note-t-3"/> ayes encore à ta charge le <lb type="transcriptional" n="34" xml:id="l-34"/>voyage<c type="kk">,</c> alors surtout que ce voyage <lb type="transcriptional" n="35" xml:id="l-35"/>soit compliqué du payement de la <lb type="transcriptional" n="36" xml:id="l-36"/>dette<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="37" xml:id="l-37"/>
+            <p rend="indent" xml:id="p.orig.11" n="11">A moins que Gauguin faisant bourse <lb type="transcriptional" n="38" xml:id="l-38"/>absolument commune te donne <lb type="transcriptional" n="39" xml:id="l-39"/>en plein son oeuvre<c type="kp">.</c> De telle <lb type="transcriptional" n="40" xml:id="l-40"/>façon que cessant de compter <lb type="transcriptional" n="41" xml:id="l-41"/>on fasse absolument cause commune. <lb type="transcriptional" n="42" xml:id="l-42"/>Si on faisait et bourse et cause commune <lb type="transcriptional" n="43" xml:id="l-43"/>je crois moi que tous y profiteraient <lb type="transcriptional" n="44" xml:id="l-44"/>au bout de quelques annees de <lb type="transcriptional" n="45" xml:id="l-45"/>travail en commun.</p>
+            <pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+            <lb type="transcriptional" n="46" xml:id="l-46"/>
+            <p rend="indent" xml:id="p.orig.12" n="12">Car si l’association se fait dans ces conditions-<c type="shy">-</c>
+               <lb type="transcriptional" n="47" xml:id="l-47"/>là toi tu te sentiras je ne dis pas plus <lb type="transcriptional" n="48" xml:id="l-48"/>heureux mais plus artiste et plus productif <lb type="transcriptional" n="49" xml:id="l-49"/>qu’avec moi seul<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="50" xml:id="l-50"/>
+            <p rend="indent" xml:id="p.orig.13" n="13">Pour lui comme pour moi nous sentirons <lb type="transcriptional" n="51" xml:id="l-51"/>bien clairement que nous devons réussir <lb type="transcriptional" n="52" xml:id="l-52"/>parceque notre honneur à tous les trois y est <lb type="transcriptional" n="53" xml:id="l-53"/>compromis et qu’on ne travaille pas pour soi seul<c type="kp">.</c>
+               <lb type="transcriptional" n="54" xml:id="l-54"/>Le cas me parait être ainsi<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="55" xml:id="l-55"/>
+            <p rend="indent" xml:id="p.orig.14" n="14">Et je me dis que même s’il faut <lb type="transcriptional" n="56" xml:id="l-56"/>dégringoler dans la fatalité des chôses <lb type="transcriptional" n="57" xml:id="l-57"/>il faudrait encore faire comme cela<c type="kp">.</c>
+               <lb type="transcriptional" n="58" xml:id="l-58"/>Seulement j’écarte de plus en plus <lb type="transcriptional" n="59" xml:id="l-59"/>l’idée de cette degringolade lorsque <lb type="transcriptional" n="60" xml:id="l-60"/>je pense à la serenité que nous voyons <lb type="transcriptional" n="61" xml:id="l-61"/>sur les visages dans les Frans Hals <lb type="transcriptional" n="62" xml:id="l-62"/>et dans les Rembrandt tel que le <lb type="transcriptional" n="63" xml:id="l-63"/>portrait de Six vieux<c type="kk">,</c>
+               <ptr target="#note-t-4"/> tel que dans <lb type="transcriptional" n="64" xml:id="l-64"/>le sien<c type="kk">,</c>
+               <ptr target="#note-t-5"/> tel que dans ces Frans Hals <lb type="transcriptional" n="65" xml:id="l-65"/>que nous autres connaissons bien <lb type="transcriptional" n="66" xml:id="l-66"/>à Harlem des vieillards et des vieilles <lb type="transcriptional" n="67" xml:id="l-67"/>femmes.<ptr target="#note-t-6"/>
+            </p>
+            <pb f="1r" n="4" xml:id="pb-orig-1r-4" facs="#zone-pb-1r-4"/>
+            <lb type="transcriptional" n="68" xml:id="l-68"/>
+            <p rend="indent" xml:id="p.orig.15" n="15">il vaut mieux avoir de la serenité que <lb type="transcriptional" n="69" xml:id="l-69"/>d’etre trop craintif<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="70" xml:id="l-70"/>
+            <p rend="indent" xml:id="p.orig.16" n="16">Pourquoi donc jeter de hauts <lb type="transcriptional" n="71" xml:id="l-71"/>cris à l’occasion de cette affaire avec <lb type="transcriptional" n="72" xml:id="l-72"/>Gauguin. S’il vient avec nous <lb type="transcriptional" n="73" xml:id="l-73"/>autres il fera bien et nous voulons <lb type="transcriptional" n="74" xml:id="l-74"/>bien qu’il vienne<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="75" xml:id="l-75"/>
+            <p rend="indent" xml:id="p.orig.17" n="17">Mais ni lui ni nous devons être <lb type="transcriptional" n="76" xml:id="l-76"/>écrasés<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="77" xml:id="l-77"/>
+            <p rend="indent" xml:id="p.orig.18" n="18">Enfin dans sa lettre à lui il y a un <lb type="transcriptional" n="78" xml:id="l-78"/>beau calme tout de même<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="79" xml:id="l-79"/>
+            <p rend="indent" xml:id="p.orig.19" n="19">quoiqu’il laisse inexpliquées ses <lb type="transcriptional" n="80" xml:id="l-80"/>intentions à notre égard<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="81" xml:id="l-81"/>
+            <p rend="indent" xml:id="p.orig.20" n="20">Seulement si l’on veut bien faire cette chose <lb type="transcriptional" n="82" xml:id="l-82"/>il faut de la fidélité de sa part.</p>
+            <lb type="transcriptional" n="83" xml:id="l-83"/>
+            <p rend="indent" xml:id="p.orig.21" n="21">Je suis assez curieux de savoir ce que <lb type="transcriptional" n="84" xml:id="l-84"/>lui meme t’écrira<c type="kk">,</c> je lui réponds absolument <lb type="transcriptional" n="85" xml:id="l-85"/>comme je sens mais je ne veux pas dire des <lb type="transcriptional" n="86" xml:id="l-86"/>chôses melancoliques ou tristes ou mechantes à <lb type="transcriptional" n="87" xml:id="l-87"/>un si grand artiste<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="88" xml:id="l-88"/>
+            <p rend="indent" xml:id="p.orig.22" n="22">Mais l’affaire au point de vue de l’argent <lb type="transcriptional" n="89" xml:id="l-89"/>prend des proportions graves<c type="kk">,</c>
+               <lb type="transcriptional" n="90" xml:id="l-90"/>il y a le voyage<c type="kk">,</c> il y a la dette<c type="kk">,</c> il y <lb type="transcriptional" n="91" xml:id="l-91"/>a encore que l’ameublement n’est pas <lb type="transcriptional" n="92" xml:id="l-92"/>complet<c type="kp">.</c>
+            </p>
+            <pb f="2r" n="5" xml:id="pb-orig-2r-5" facs="#zone-pb-2r-5"/>
+            <lb type="transcriptional" n="93" xml:id="l-93"/>
+            <p rend="indent" xml:id="p.orig.23" n="23">Seulement il est déjà complet assez pour que si <lb type="transcriptional" n="94" xml:id="l-94"/>Gauguin tombe ici inopinément il y aurait <lb type="transcriptional" n="95" xml:id="l-95"/>moyen de s’arranger en attendant qu’on reprenne <lb type="transcriptional" n="96" xml:id="l-96"/>haleine<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="97" xml:id="l-97"/>
+            <p rend="indent" xml:id="p.orig.24" n="24">Gauguin est marié et ceci il faut bien le sentir <lb type="transcriptional" n="98" xml:id="l-98"/>d’avance qu’à la longue il n’est pas sûr que <lb type="transcriptional" n="99" xml:id="l-99"/>les interets divers seront compatibles.</p>
+            <lb type="transcriptional" n="100" xml:id="l-100"/>
+            <p rend="indent" xml:id="p.orig.25" n="25">Or c’est pourquoi il faudrait justement pour <lb type="transcriptional" n="101" xml:id="l-101"/>ne pas se quereller plus tard en cas d’association <lb type="transcriptional" n="102" xml:id="l-102"/>quelconque avoir les conditions bien <lb type="transcriptional" n="103" xml:id="l-103"/>nettement arrêtées<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="104" xml:id="l-104"/>
+            <p rend="indent" xml:id="p.orig.26" n="26">Si tout va bien pour Gauguin tu vois <lb type="transcriptional" n="105" xml:id="l-105"/>d’ici qu’il se remettra avec sa femme <lb type="transcriptional" n="106" xml:id="l-106"/>et ses enfants<c type="kp">.</c>
+               <ptr target="#note-t-7"/> Certes je le désirerais <lb type="transcriptional" n="107" xml:id="l-107"/>pour lui<c type="kp">.</c> Eh bien il faut donc <lb type="transcriptional" n="108" xml:id="l-108"/>avoir sur la valeur de ses tableaux <lb type="transcriptional" n="109" xml:id="l-109"/>plus de confiance que son logeur <lb type="transcriptional" n="110" xml:id="l-110"/>mais il ne faut pas qu’il te les <lb type="transcriptional" n="111" xml:id="l-111"/>compte tellement cher à toi qu’au <lb type="transcriptional" n="112" xml:id="l-112"/>lieu de pouvoir avoir toi quelque <lb type="transcriptional" n="113" xml:id="l-113"/>avantage à l’association<c type="kk">,</c> tu n’en aurais <lb type="transcriptional" n="114" xml:id="l-114"/>que les charges et les frais<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="115" xml:id="l-115"/>
+            <p rend="indent" xml:id="p.orig.27" n="27">Cela ne doit pas être et d’ailleurs <lb type="transcriptional" n="116" xml:id="l-116"/>ne sera pas. Mais tu dois avoir <lb type="transcriptional" n="117" xml:id="l-117"/>de lui ce qu’il a de mieux<c type="kp">.</c>
+            </p>
+            <pb f="2v" n="6" xml:id="pb-orig-2v-6" facs="#zone-pb-2v-6"/>
+            <lb type="transcriptional" n="118" xml:id="l-118"/>
+            <p rend="indent" xml:id="p.orig.28" n="28">Je dois te prévenir que je compte garder <lb type="transcriptional" n="119" xml:id="l-119"/>ici à l’atelier plusieurs études au lieu de <lb type="transcriptional" n="120" xml:id="l-120"/>te les envoyer. Je crois que si je continue <lb type="transcriptional" n="121" xml:id="l-121"/>bien fermement ce projet de faire de la maison <lb type="transcriptional" n="122" xml:id="l-122"/>ici une chôse un peu réellement artistique <lb type="transcriptional" n="123" xml:id="l-123"/>tu auras plus tard une serie <lb type="transcriptional" n="124" xml:id="l-124"/>d’etudes qui se <hi rend="italics">tiendra</hi><c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="125" xml:id="l-125"/>
+            <p rend="indent" xml:id="p.orig.29" n="29">à propos Russell a répondu – negativement <lb type="transcriptional" n="126" xml:id="l-126"/>pour ce qui regarde d’acheter un Gauguin<ptr target="#note-t-8"/>
+               <lb type="transcriptional" n="127" xml:id="l-127"/>mais il m’invite à venir passer un temps <lb type="transcriptional" n="128" xml:id="l-128"/>chez lui<c type="kk">,</c> ce qui commencerait et finirait par <lb type="transcriptional" n="129" xml:id="l-129"/>couter de l’argent pour le voyage. Je ne dis <lb type="transcriptional" n="130" xml:id="l-130"/>pas pourtant qu’il n’achetera pas un Gauguin <lb type="transcriptional" n="131" xml:id="l-131"/>car il sentira bien lui-même qu’il est <lb type="transcriptional" n="132" xml:id="l-132"/>peu bienfaisant actuellement. Mais enfin <lb type="transcriptional" n="133" xml:id="l-133"/>en se construisant une maison<c type="kk">,</c>
+               <ptr target="#note-t-9"/>
+               <lb type="transcriptional" n="134" xml:id="l-134"/>pourvu qu’il y loge les gens<c type="kk">,</c> il <lb type="transcriptional" n="135" xml:id="l-135"/>fait bien la chôse qui <lb type="transcriptional" n="136" xml:id="l-136"/>est necessaire à partir du moment où les <lb type="transcriptional" n="137" xml:id="l-137"/>logeurs nous fouteraient à la porte.</p>
+            <lb type="transcriptional" n="138" xml:id="l-138"/>
+            <p rend="indent" xml:id="p.orig.30" n="30">à bientôt et bonne poignée de main<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear Theo,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Enclosed herewith letter from <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>, which arrived at the same time as a letter from <rs type="person" ref="bio.xml#vg_831">Bernard</rs>.<ptr target="#note-t-1"/> At last, it’s the cry of distress.... my debt is increasing from day to day.</p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">I won’t dwell on what he has to do.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">You offer him hospitality here, and you accept the only means of payment he has, his paintings.</p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">But if in addition to and apart from that, he demanded that you pay for his journey, he’s going a bit far, and at least he should very openly offer you some of his paintings, and appeal to you as well as to me in terms less vague than ‘my debt increasing from day to day, my journey is becoming more and more unlikely’.</p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">He would have a better sense of things if he said, I prefer to leave all my paintings in your hands, because you’re kind to me, and to run up debts with you, who are fond of me, rather than living with my landlord.<ptr target="#note-t-2"/>
+               </p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">But he has a stomach-ache, and when you have a stomach-ache, you don’t have free will.</p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">Now I don’t have a stomach-ache, at present.</p>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">And as a result I feel my head freer, and I should hope more lucid.</p>
+            <p rend="indent" xml:id="p.trans.10" corresp="p.orig.10" n="10">I find it absolutely unfair that you, who’ve just sent the money that you yourself have had to borrow for furnishing the house,<ptr target="#note-t-3"/> should also have to bear the expense of the journey, and especially when this journey is complicated by the payment of the debt.</p>
+            <p rend="indent" xml:id="p.trans.11" corresp="p.orig.11" n="11">Unless <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>, sharing absolutely everything, were to give you the whole of his work. In such a way that, ceasing to keep count, we’d share absolutely everything. If we shared expenses and made common cause, I myself believe that everyone would profit from it after some years’ working in common. 
+</p><pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/>
+            <p rend="indent" xml:id="p.trans.12" corresp="p.orig.12" n="12">Because, if the association is created under these conditions, you will feel, I don’t say happier, but more of an artist and more productive than with me alone.</p>
+            <p rend="indent" xml:id="p.trans.13" corresp="p.orig.13" n="13">For him, as for me, we’ll feel very clearly that we must succeed, because the honour of all three of us is involved there, and because we’re not working just for ourselves. That seems to me to be the case.</p>
+            <p rend="indent" xml:id="p.trans.14" corresp="p.orig.14" n="14">And I say to myself that even if we must tumble into the inevitability of things, we should still do it that way. But increasingly I’m dismissing the idea of that tumble when I think of the serenity that we see on faces in <rs type="person" ref="bio.xml#vg_1073">Frans Hals</rs>es and <rs type="person" ref="bio.xml#vg_1295">Rembrandt</rs>s, as in the portrait of old <rs type="person" ref="bio.xml#vg_1481">Six</rs>,<ptr target="#note-t-4"/> as in his own,<ptr target="#note-t-5"/> as in those Frans Halses that we know so well in Haarlem, of old men and old women.<ptr target="#note-t-6"/>
+               </p><pb f="1r" n="4" xml:id="pb-trans-1r-4" facs="#zone-pb-1r-4"/>
+            <p rend="indent" xml:id="p.trans.15" corresp="p.orig.15" n="15">It’s better to have serenity than to be too fearful.</p>
+            <p rend="indent" xml:id="p.trans.16" corresp="p.orig.16" n="16">Why, then, make such a noise on the subject of this affair with <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>? If he comes with the two of us he’ll do well, and we really want him to come.</p>
+            <p rend="indent" xml:id="p.trans.17" corresp="p.orig.17" n="17">But neither he nor we should be crushed.</p>
+            <p rend="indent" xml:id="p.trans.18" corresp="p.orig.18" n="18">Anyway, there’s a beautiful calm in his letter all the same.</p>
+            <p rend="indent" xml:id="p.trans.19" corresp="p.orig.19" n="19">Although he leaves his intentions towards us unexplained.</p>
+            <p rend="indent" xml:id="p.trans.20" corresp="p.orig.20" n="20">But if we wish to do this thing well, it will require loyalty on his part.</p>
+            <p rend="indent" xml:id="p.trans.21" corresp="p.orig.21" n="21">I’m quite curious to know what he’ll write to you himself; I’ll reply to him exactly as I feel, but I don’t want to say melancholy or sad or mean things to so great an artist.</p>
+            <p rend="indent" xml:id="p.trans.22" corresp="p.orig.22" n="22">But from the point of view of money, the affair is taking on serious proportions; there’s the journey, there’s the debt, and there’s the fact that the furnishing isn’t complete.
+</p><pb f="2r" n="5" xml:id="pb-trans-2r-5" facs="#zone-pb-2r-5"/>
+            <p rend="indent" xml:id="p.trans.23" corresp="p.orig.23" n="23">Only it’s already complete enough that if <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> were to drop in here unexpectedly there would be a way to manage while waiting to get our breath back.</p>
+            <p rend="indent" xml:id="p.trans.24" corresp="p.orig.24" n="24">
+               <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> is married, and it’s very important to be aware beforehand that in the long run it’s not certain that different interests will be compatible.</p>
+            <p rend="indent" xml:id="p.trans.25" corresp="p.orig.25" n="25">Now that’s why, in the case of some sort of association, we have to have the conditions settled well and clearly, precisely so that we don’t fall out later.</p>
+            <p rend="indent" xml:id="p.trans.26" corresp="p.orig.26" n="26">If all goes well for <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>, you’ll see at this point that he’ll go back to his <rs type="person" ref="bio.xml#vg_1040">wife</rs> and <rs type="person" ref="bio.xml#vg_79">children</rs>.<ptr target="#note-t-7"/> Certainly I’d wish that for him. Ah well, we must therefore have more confidence in the value of his paintings than his landlord does, but he mustn’t calculate them to be so expensive to you that instead of your having some benefit from the association, you’d have nothing but responsibilities and costs.</p>
+            <p rend="indent" xml:id="p.trans.27" corresp="p.orig.27" n="27">That must not be, and anyway, will not be. But you must have from him the best of what he has.
+</p><pb f="2v" n="6" xml:id="pb-trans-2v-6" facs="#zone-pb-2v-6"/>
+            <p rend="indent" xml:id="p.trans.28" corresp="p.orig.28" n="28">I must warn you that I plan to keep several studies here at the studio, instead of sending them to you. I believe that if I very firmly continue this project of turning the house here into something that’s a little bit truly artistic, later on you’ll have a series of studies that will <hi rend="italics">hold together</hi>.</p>
+            <p rend="indent" xml:id="p.trans.29" corresp="p.orig.29" n="29">
+               <rs type="person" ref="bio.xml#vg_1334">Russell</rs> replied, by the way — negatively as far as buying a <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> is concerned,<ptr target="#note-t-8"/> but he invites me to spend some time with him, which would start and finish with costing the money for the journey. I’m not saying, though, that he won’t buy a Gauguin, because he himself will feel that he’s not being very helpful at present. But after all, by building himself a house,<ptr target="#note-t-9"/> as long as he puts people up there, he’s doing the very thing that’s needed from the moment our landlords kick us out.</p>
+            <p rend="indent" xml:id="p.trans.30" corresp="p.orig.30" n="30">More soon, and good handshake.</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>The remark ‘[you] have just sent the money ... for furnishing the house’ (see <ref target="#p.orig.10">here</ref>) would indicate that this letter was written soon after 8 September, the day Vincent had received 300 francs (see <ref target="let676.xml">letter 676</ref>). At this point he has not yet replied to Gauguin’s letter; he did so on or about 11 September (letter 680, <ref target="let680.xml#p.orig.8">here</ref>). We, like Merlhès and Dorn, have consequently dated the present letter on or about Monday, 10 September 1888.</p>
+            <p rend="indent">In <hi rend="italics">Brieven</hi> 1914 Jo van Gogh-Bonger reversed the order of the present letter and the next (<ref target="let680.xml">680</ref>), and dated them 11 and 10 September respectively. It is not clear why she did this. If she based her dating on postmarks, it might be that she misinterpreted the posting and receipt marks or that the letters were put back in the wrong envelopes; it is also conceivable that Van Gogh did not send the two letters in the order he wrote them.</p>
+         </note>
+         <note xml:id="n_remarks" type="remarks">
+            <p>The letter is not signed, but in view of the closing words it does appear to be complete. Van Gogh enclosed <ref target="let675.xml">letter 675</ref> from Gauguin.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Gauguin coming to Arles <ref target="let602.xml">(602)</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="ogt_2">
+            <p>Gauguin’s illness <ref target="let581.xml">(581)</ref>
+            </p>
+         </note>
+         <note n="3" xml:id="ogt_3">
+            <p>Decoration of the Yellow House <ref target="let665.xml">(665)</ref>
+            </p>
+         </note>
+         <note n="4" xml:id="ogt_4">
+            <p>Request to Russell to buy a painting from Gauguin <ref target="let582.xml">(582)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>The letter from <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> is <ref target="let675.xml">letter 675</ref>; the letter from <rs type="person" ref="bio.xml#vg_831">Bernard</rs> has not survived (it was not sent on to Theo).</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> was staying in the boarding house run by <rs type="person" ref="bio.xml#vg_392">Mrs Gloanec</rs> in Pont-Aven; <ref target="let581.xml#note-t-5">see letter 581, n. 5.</ref>
+            </p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>Theo had sent Vincent 300 francs to furnish the Yellow House; <ref target="let676.xml">see letter 676</ref>. Whether Theo had actually had to borrow money is questionable; he may have suggested something of the kind in order to curb Vincent’s spending.</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>
+               <ref target="let047.xml#note-t-8">See letter 47, n. 8,</ref> for <rs type="person" ref="bio.xml#vg_1295">Rembrandt</rs>’s <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_1737">Jan Six</rs></hi>.</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>It is very likely that Van Gogh was thinking here of <rs type="person" ref="bio.xml#vg_1295">Rembrandt</rs>’s <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_1608">Self-portrait at the easel</rs></hi>, which the brothers had seen in the Louvre. <ref target="let649.xml#note-t-15">See letter 649, n. 15.</ref>
+            </p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>
+               <ref target="let651.xml#note-t-9">See letter 651, nn. 9</ref>
+               <ref target="let651.xml#note-t-10">and 10</ref>, for <rs type="person" ref="bio.xml#vg_1073">Hals</rs>’s <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_155">Regents of the Old Men’s Alms House</rs></hi> and <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_2205">Regentesses of the Old Men’s Alms House</rs></hi>. Vincent and Theo saw the paintings in the museum in Haarlem, <ref target="let130.xml#note-t-2">see letter 130, n. 2.</ref>
+            </p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>For <rs type="person" ref="bio.xml#vg_1039 bio.xml#vg_1040 bio.xml#vg_79">Gauguin’s family</rs>
+               <ref target="let625.xml#note-t-22">see letter 625, n. 22.</ref>
+            </p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>Van Gogh had sent twelve drawings to <rs type="person" ref="bio.xml#vg_1334">Russell</rs> at the beginning of August 1888 in the hope of making him favourably disposed towards buying a work from <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>. <ref target="let652.xml#note-t-3">See letter 652, n. 3.</ref>
+            </p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>
+               <ref target="let623.xml#note-t-16">See letter 623, n. 16,</ref> for <rs type="person" ref="bio.xml#vg_1334">Russell</rs>’s house.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

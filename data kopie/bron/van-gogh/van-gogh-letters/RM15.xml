@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Fragment of a letter on the back of the sketch <hi rend="italics">Head of a girl</hi> (F 1507a / JH 1466). To John Peter Russell. Arles, on or about Sunday,  17 June 1888.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/RM15"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>New York</settlement>
+                  <institution>Guggenheim Museum</institution>
+                  <collection>Thannhauser Collection</collection><idno>78.2514T20.</idno>
+                  <altIdentifier type="jlb">
+                     <idno>RM15</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>RM15</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno/>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>629</idno>
+                  </altIdentifier>
+               </msIdentifier>
+               <physDesc>
+                  <objectDesc>
+                     <supportDesc>
+                        <extent>
+                           <measure n="1/1" commodity="size-hor" unit="cm" quantity="18"/>
+                           <measure n="1/1" commodity="size-ver" unit="cm" quantity="19.5"/></extent></supportDesc></objectDesc></physDesc>            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1888-06">on or about Sunday,  17June 1888</date>
+               <placeName>Arles</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_1334" type="person">John Peter Russell</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="Sheet number 1 not found." xml:id="surf-pb-1r">
+         <graphic url="RM15_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="en" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">of all and <lb type="transcriptional" n="2" xml:id="l-2"/>all.–</p>
+            <lb type="transcriptional" n="3" xml:id="l-3"/>
+            <p rend="indent" xml:id="p.orig.2" n="2">Have you been working in the country <lb type="transcriptional" n="4" xml:id="l-4"/>lately and is the house you are <lb type="transcriptional" n="5" xml:id="l-5"/>building getting on.</p>
+            <lb type="transcriptional" n="6" xml:id="l-6"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">It appears that Claude Monet has <lb type="transcriptional" n="7" xml:id="l-7"/>done fine things<c type="kk">,</c> my brothers writes to <lb type="transcriptional" n="8" xml:id="l-8"/>say that he has at present an exhibition <lb type="transcriptional" n="9" xml:id="l-9"/>of 10 new pictures. One representing <lb type="transcriptional" n="10" xml:id="l-10"/>pinetrees by the seaside with a <lb type="transcriptional" n="11" xml:id="l-11"/>red sunset casting a red glow over <lb type="transcriptional" n="12" xml:id="l-12"/>stems<c type="kk">,</c> branches<c type="kk">,</c> foliage and the ground <lb type="transcriptional" n="13" xml:id="l-13"/>itself  – a marvel I hear.<ptr target="#note-t-1"/>
+            </p>
+            <lb type="transcriptional" n="14" xml:id="l-14"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Bernard is doing good things I believe <lb type="transcriptional" n="15" xml:id="l-15"/>and taking a lot of trouble.</p>
+            <lb type="transcriptional" n="16" xml:id="l-16"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Gauguin is still at Pont Aven <lb type="transcriptional" n="17" xml:id="l-17"/>
+               <supplied>a</supplied>nd suffering of his liver complaint <lb type="transcriptional" n="18" xml:id="l-18"/>
+               <supplied>bu</supplied>t working nevertheless</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">of all and all.</p>
+            <p rend="indent" xml:id="p.trans.2" corresp="p.orig.2" n="2">Have you been working in the country lately and is the house you are building getting on?</p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">It appears that <rs type="person" ref="bio.xml#vg_1222">Claude Monet</rs> has done fine things, my brothers writes to say that he has at present an exhibition of 10 new pictures. One representing pinetrees by the seaside with a red sunset casting a red glow over stems, branches, foliage and the ground itself — a marvel I hear.<ptr target="#note-t-1"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">
+               <rs type="person" ref="bio.xml#vg_831">Bernard</rs> is doing good things I believe and taking a lot of trouble.</p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">
+               <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> is still at Pont-Aven and suffering of his liver complaint but working nevertheless</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>The fragment, which is part of an earlier version of <ref target="let627.xml">letter 627</ref>, was probably written on the same day as that letter, which dates from about Sunday, 17 June 1888.</p>
+         </note>
+         <note xml:id="n_remarks" type="remarks">
+            <p>This sketch with a fragment of a letter was sent to John Russell, together with <ref target="let627.xml">letter 627</ref>. Appearing on the back of <hi rend="italics">Head of a girl</hi> (<rs type="artwork" ref="artwork.xml#sketch_175">F 1507a / JH 1466</rs>) is a fragment of text that was part of an earlier version of that letter (which explains why both the letter and this fragment mention the same things), in which Van Gogh writes: ‘I was writing to you and ... instead of continuing the letter I began to draw on the very paper the head of a dirty little girl ... I enclose the slip of scribbling.’ See also <ref target="bibliolist.xml#Exhib.cat.NewYork1984">exhib. cat. New York 1984</ref>, pp. 105, 255,cat. no. 51; <ref target="bibliolist.xml#Cat.NewYork1992">cat. New York 1992</ref>, p. 178.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>This painting by <rs type="person" ref="bio.xml#vg_1222">Monet</rs> is <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_1593">Under the pine trees at the end of the day</rs></hi>: <ref target="let615.xml#note-t-11">see letter 615, n. 11.</ref> Theo sold the work to Paul Aubry for 2800 francs on 29 June 1888. See <ref target="bibliolist.xml#Wildenstein1996">Wildenstein 1996</ref>, cat. no. 1191 and <ref target="bibliolist.xml#Cat.Amsterdam1999">exhib. cat. Amsterdam 1999</ref>, p. 215.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Paul Gauguin to Vincent van Gogh. Paris, between Tuesday, 8 and Wednesday, 16 January 1889.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let734"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0857V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>734</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>734</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>GAC 34</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>739</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="22.3"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="17.3"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_1039" type="person">Paul Gauguin</rs>
+               <date when="1889-01-08">between Tuesday, 8 and Wednesday, 16 January 1889</date>
+               <placeName>Paris</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0857V1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001001146_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1r-2" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0857V1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001001146_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-3" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="fr" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.orig.1" n="1">
+               <supplied>
+                  <hi rend="italics">The letter has no salutation</hi>
+               </supplied>
+            </p>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.2" n="2">vos tournesols sur fond <lb type="transcriptional" n="2" xml:id="l-2"/>jaune<ptr target="#note-t-1"/> que je considère <lb type="transcriptional" n="3" xml:id="l-3"/>comme une page parfaite <lb type="transcriptional" n="4" xml:id="l-4"/>d’un style essentiellement <lb type="transcriptional" n="5" xml:id="l-5"/>Vincent. j’ai vu chez votre <lb type="transcriptional" n="6" xml:id="l-6"/>frère votre Semeur<ptr target="#note-t-2"/> qui <lb type="transcriptional" n="7" xml:id="l-7"/>est très-bien ainsi qu’une <lb type="transcriptional" n="8" xml:id="l-8"/>nature morte jaune<c type="kk">,</c> pommes <lb type="transcriptional" n="9" xml:id="l-9"/>et citrons.<ptr target="#note-t-3"/> votre frère m’a <lb type="transcriptional" n="10" xml:id="l-10"/>donné une reproduction lithographiée <lb type="transcriptional" n="11" xml:id="l-11"/>d’un ancien tableau de vous<c type="kk">,</c>
+               <lb type="transcriptional" n="12" xml:id="l-12"/>hollandais – tres intéressant <lb type="transcriptional" n="13" xml:id="l-13"/>comme couleur dans le dessin.<ptr target="#note-t-4"/>
+               <lb type="transcriptional" n="14" xml:id="l-14"/>Dans mon atelier<ptr target="#note-t-5"/> à côté de <lb type="transcriptional" n="15" xml:id="l-15"/>votre portrait.<ptr target="#note-t-6"/>
+            </p>
+            <lb type="transcriptional" n="16" xml:id="l-16"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Les vendanges<ptr target="#note-t-7"/> sont en totalité <lb type="transcriptional" n="17" xml:id="l-17"/>écaillées par suite du <hi rend="italics">blanc</hi>
+               <lb type="transcriptional" n="18" xml:id="l-18"/>qui s’est separé<c type="kp">.</c>– Je l’ai <lb type="transcriptional" n="19" xml:id="l-19"/>recollée totalement par un 
+<pb f="1r" n="2" xml:id="pb-orig-1r-2" facs="#zone-pb-1r-2"/>
+               <lb type="transcriptional" n="20" xml:id="l-20"/>procedé indiqué par le reentoileur.<ptr target="#note-t-8"/>
+               <lb type="transcriptional" n="21" xml:id="l-21"/>Si je vous en parle c’est <lb type="transcriptional" n="22" xml:id="l-22"/>que la chose est facile à faire <lb type="transcriptional" n="23" xml:id="l-23"/>et peut être très bonne pour <lb type="transcriptional" n="24" xml:id="l-24"/>vos toiles à retoucher – <lb type="transcriptional" n="25" xml:id="l-25"/>vous collez des journeaux sur <lb type="transcriptional" n="26" xml:id="l-26"/>votre toile avec de la <lb type="transcriptional" n="27" xml:id="l-27"/>
+               <hi rend="italics">colle de pâte</hi>. Une fois <lb type="transcriptional" n="28" xml:id="l-28"/>secs vous mettez votre toile <lb type="transcriptional" n="29" xml:id="l-29"/>sur une planche lisse et <lb type="transcriptional" n="30" xml:id="l-30"/>avec des fers à repasser très <lb type="transcriptional" n="31" xml:id="l-31"/>chauds vous appuyez <hi rend="italics">dur</hi>
+               <lb type="transcriptional" n="32" xml:id="l-32"/>dessus<c type="kp">.</c>– Tous vos accrocs <lb type="transcriptional" n="33" xml:id="l-33"/>de couleur resteront mais <lb type="transcriptional" n="34" xml:id="l-34"/>seront applatis et vous aurez <lb type="transcriptional" n="35" xml:id="l-35"/>une surface <hi rend="italics">très belle</hi><c type="kp">.</c>– <lb type="transcriptional" n="36" xml:id="l-36"/>Après vous trempez bien votre <lb type="transcriptional" n="37" xml:id="l-37"/>dessus de papier et enlevez <lb type="transcriptional" n="38" xml:id="l-38"/>tout le papier.</p>
+            <lb type="transcriptional" n="39" xml:id="l-39"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Voilà en grande partie tout <lb type="transcriptional" n="40" xml:id="l-40"/>le secret du reentoilage<c type="kp">.</c>–</p>
+            <pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+            <lb type="transcriptional" n="41" xml:id="l-41"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Merci à Roulin d’avoir <lb type="transcriptional" n="42" xml:id="l-42"/>pensé à moi. J’ai bien <lb type="transcriptional" n="43" xml:id="l-43"/>reçu mes clefs<ptr target="#note-t-9"/> – à la <lb type="transcriptional" n="44" xml:id="l-44"/>prochaine occasion si vous <lb type="transcriptional" n="45" xml:id="l-45"/>pouvez m’envoyer par colis <lb type="transcriptional" n="46" xml:id="l-46"/>postal mes 2 masques <lb type="transcriptional" n="47" xml:id="l-47"/>et gants d’armes<ptr target="#note-t-10"/> que j’ai <lb type="transcriptional" n="48" xml:id="l-48"/>laissés dans le petit cabinet <lb type="transcriptional" n="49" xml:id="l-49"/>d’en haut sur la planche<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="50" xml:id="l-50"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">mes amitiés à tout le <lb type="transcriptional" n="51" xml:id="l-51"/>monde<c type="kp">.</c>–</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="52" xml:id="l-52"/>
+            <p xml:id="p.orig.7" n="7">Cordialement à vous</p>
+            <lb type="transcriptional" n="53" xml:id="l-53"/>
+            <p xml:id="p.orig.8" n="8">Paul Gauguin</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="54" xml:id="l-54"/>
+            <p xml:id="p.orig.9" n="9">chez M<hi rend="super">r</hi> Schuffenecker</p>
+            <lb type="transcriptional" n="55" xml:id="l-55"/>
+            <p xml:id="p.orig.10" n="10">29 Rue Boulard –</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">
+               <supplied>
+                  <hi rend="italics">The letter has no salutation</hi>
+               </supplied>
+            </p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">your sunflowers on a yellow background<ptr target="#note-t-1"/> which I regard as a perfect page of an essential ‘Vincent’ style. At your brother’s home I saw your Sower,<ptr target="#note-t-2"/> which is very good, as well as a yellow still life, apples and lemons.<ptr target="#note-t-3"/> Your brother gave me a lithographed reproduction of an old painting of yours, Dutch – very interesting as regards colour in the drawing.<ptr target="#note-t-4"/> In my studio<ptr target="#note-t-5"/> next to your portrait.<ptr target="#note-t-6"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">The grape harvests<ptr target="#note-t-7"/> are totally covered in scales as a result of the <hi rend="italics">white</hi> which has separated. I’ve stuck all of it back down using 
+<pb f="1r" n="2" xml:id="pb-trans-1r-2" facs="#zone-pb-1r-2"/> a process shown to me by the reliner.<ptr target="#note-t-8"/> If I tell you about it it’s because the thing is easy to do and can be very good for those of your canvases that need retouching – you stick newspapers on your canvas with <hi rend="italics">flour paste.</hi> Once dry, you put your canvas on a smooth board and with very hot irons you press down <hi rend="italics">hard</hi> on it. All the breaks in your colour will remain but will be flattened down and you’ll have a <hi rend="italics">very fine</hi> surface. Afterwards you soak your paper covering well and take off all the paper.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">That’s largely the whole secret of relining. 
+</p><pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">Thank <rs type="person" ref="bio.xml#vg_647">Roulin</rs> for thinking of me. I have indeed received my stretcher keys<ptr target="#note-t-9"/> – at the next opportunity if you can send me by parcel post my 2 fencing masks and gloves,<ptr target="#note-t-10"/> which I left on the shelf in the little upstairs room.</p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">Friendly wishes from me to everyone.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.7" corresp="p.orig.7" n="7">Cordially yours,</p>
+            <p xml:id="p.trans.8" corresp="p.orig.8" n="8">
+               <rs type="person" ref="bio.xml#vg_1039">Paul Gauguin</rs>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.9" corresp="p.orig.9" n="9">At Mr <rs type="person" ref="bio.xml#vg_1357">Schuffenecker</rs>’s</p>
+            <p xml:id="p.trans.10" corresp="p.orig.10" n="10">29 rue Boulard –</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>In <ref target="let736.xml">letter 736</ref> of 17 January, Van Gogh refers to the present letter, which means that it was written at the latest on Wednesday, 16 January 1889. At the earliest it could date from Tuesday, 8 January, because on the 9th Van Gogh did not mention having received a reply from Gauguin (<ref target="let735.xml">see letter 735</ref>). We have therefore dated the letter to some time between Tuesday, 8 and Wednesday, 16 January 1889.</p>
+         </note>
+         <note xml:id="n_remarks" type="remarks">
+            <p>The letter has no salutation and is thus incomplete.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>
+               <hi rend="italics">Sunflowers in a vase</hi> (<rs type="artwork" ref="artwork.xml#ill_2704">F 454 / JH 1562</rs>). See <ref target="bibliolist.xml#VanTilborghandHendriks2001">Van Tilborgh and Hendriks 2001</ref>, p. 21. It emerges from <ref target="let736.xml">letter 736</ref> that <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> wanted this canvas; he must have asked for it in the missing part of the present letter. Van Gogh’s answer to the present letter has not survived, but that he did indeed reply is apparent from Gauguin’s <ref target="let737.xml">letter 737</ref>).</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>
+               <hi rend="italics">Sower with setting sun</hi> (<rs type="artwork" ref="artwork.xml#ill_2646">F 422 / JH 1470</rs>); the other canvases with sowers were still in Arles.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>
+               <hi rend="italics">Quinces, lemons, pears and grapes</hi> (<rs type="artwork" ref="artwork.xml#ill_2557">F 383 / JH 1339</rs>).</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>The lithograph <hi rend="italics">The potato eaters</hi> (<rs type="artwork" ref="artwork.xml#ill_2135">F 1661 / JH 737</rs>) after the painting <hi rend="italics">The potato eaters</hi> (<rs type="artwork" ref="artwork.xml#ill_2510">F 82 / JH 764</rs>).</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>On 5 January <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> had rented a studio at 16 rue Saint-Gothard. See <ref target="bibliolist.xml#Exhib.cat.Washington1988">exhib. cat. Washington 1988</ref>, p. 46.</p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>
+               <hi rend="italics">Self-portrait</hi> (<rs type="artwork" ref="artwork.xml#ill_2715">F 476 / JH 1581</rs>).</p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>Regarding <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>’s <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_2242">Human miseries</rs></hi>, <ref target="let717.xml#note-t-2">see letter 717, n. 2.</ref>
+            </p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>The identity of this reliner is not known. This could refer to Contet, who in 1886 had taken over the business of Mrs Latouche; in any case, <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> had had canvases relined there in 1883. <ref target="let776.xml#note-t-30">See letter 776, n. 30.</ref>
+            </p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>It is possible that with ‘clefs’ <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> meant the wedges used to tension a stretcher, but he could also have meant the stretchers themselves (‘chassis à clefs’).</p>
+         </note>
+         <note n="10" xml:id="note-t-10">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> practised fencing and had given fencing lessons in Pont-Aven. In <hi rend="italics">Avant et après</hi> he writes in detail on the art of fencing, boasting about his talent for it. See <ref target="bibliolist.xml#Gauguin1923">Gauguin 1923</ref>, pp. 188-196.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

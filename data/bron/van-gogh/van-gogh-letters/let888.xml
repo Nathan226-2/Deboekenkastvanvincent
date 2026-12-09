@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Theo van Gogh to Vincent van Gogh. Paris, Sunday, 15 June 1890.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let888"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0764V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>888</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>888</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>T37</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>892</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="26.4"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="20.2"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+               <date when="1890-06-15">Sunday, 15 June 1890</date>
+               <placeName>Paris</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0764V1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001001032_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0764V1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001001032_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="fr" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Paris le 15 Juillet 1890<ptr target="#note-t-1"/>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">Mon cher Vincent,</p>
+            <lb type="transcriptional" n="3" xml:id="l-3"/>
+            <p xml:id="p.orig.3" n="3">Je suis bien content <lb type="transcriptional" n="4" xml:id="l-4"/>que les nouvelles que tu nous donnes <lb type="transcriptional" n="5" xml:id="l-5"/>restent bonnes &amp; que le courage pour le <lb type="transcriptional" n="6" xml:id="l-6"/>travail est loin de t’abandonner.</p>
+            <lb type="transcriptional" n="7" xml:id="l-7"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Tasset doit t’envoyer aujourd’hui les <lb type="transcriptional" n="8" xml:id="l-8"/>couleurs que tu demandes.<ptr target="#note-t-2"/> Tanguy me <lb type="transcriptional" n="9" xml:id="l-9"/>disait l’autre jour que les tubes de <lb type="transcriptional" n="10" xml:id="l-10"/>Tasset étaient bien plus courts &amp; contenaient <lb type="transcriptional" n="11" xml:id="l-11"/>donc moins de couleurs que les siens. Si <lb type="transcriptional" n="12" xml:id="l-12"/>cela était le cas dis le moi, car je pourrai <lb type="transcriptional" n="13" xml:id="l-13"/>faire usage de ceçi pour avoir une reduction 
+<pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+               <lb type="transcriptional" n="14" xml:id="l-14"/>sur le prix. Il sera bien plus tranquille <lb type="transcriptional" n="15" xml:id="l-15"/>pour toi quand tes meubles seront arrivés <lb type="transcriptional" n="16" xml:id="l-16"/>aussi pour que tu puisses peut-être trouver <lb type="transcriptional" n="17" xml:id="l-17"/>un camarade à rester<ptr target="#note-t-a"/> avec toi. Il y a <lb type="transcriptional" n="18" xml:id="l-18"/>un Hollandais qui viendra te voir,<ptr target="#note-t-3"/> il était <lb type="transcriptional" n="19" xml:id="l-19"/>recommandé par de Bock<ptr target="#note-t-4"/> qui lui avait recommandé <lb type="transcriptional" n="20" xml:id="l-20"/>Fontainebleau,<ptr target="#note-t-5"/> mais il le trouve pas à son <lb type="transcriptional" n="21" xml:id="l-21"/>gout. Je ne sais pas s’il a du talent, il <lb type="transcriptional" n="22" xml:id="l-22"/>n’avait rien à montrer. Lauzet est <lb type="transcriptional" n="23" xml:id="l-23"/>venu hier matin voir tes tableaux<c type="kk">,</c> il est <lb type="transcriptional" n="24" xml:id="l-24"/>très occupé avec ses Monticelli <lb type="transcriptional" n="25" xml:id="l-25"/>qui vont paraître dans une dizaine de <lb type="transcriptional" n="26" xml:id="l-26"/>jours.<ptr target="#note-t-6"/> Il<ptr target="#note-t-7"/> aime beaucoup le portrait de <lb type="transcriptional" n="27" xml:id="l-27"/>femme que tu as fait à Arles.<ptr target="#note-t-8"/> Pour <lb type="transcriptional" n="28" xml:id="l-28"/>son projet de la Martinique<ptr target="#note-t-9"/> c’est <lb type="transcriptional" n="29" xml:id="l-29"/>peut être bien ce qu’il lui faut, mais <lb type="transcriptional" n="30" xml:id="l-30"/>si cela doit dépendre d’un payement <lb type="transcriptional" n="31" xml:id="l-31"/>à un inventeur<ptr target="#note-t-10"/> cela n’est pas encore 
+<pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+               <lb type="transcriptional" n="32" xml:id="l-32"/>bien sûr. Sous ce pli tu trouveras une <lb type="transcriptional" n="33" xml:id="l-33"/>lettre de lui qu’il me prie de t’envoyer<c type="kp">.</c>
+               <ptr target="#note-t-11"/>
+               <lb type="transcriptional" n="34" xml:id="l-34"/>Son séjour chez Schoefenecker<ptr target="#note-t-12"/> ne lui <lb type="transcriptional" n="35" xml:id="l-35"/>fait pas de bien, il n’y travaille presque <lb type="transcriptional" n="36" xml:id="l-36"/>pas tandis que la Bretagne l’inspire<c type="kp">.</c>
+               <lb type="transcriptional" n="37" xml:id="l-37"/>Il est donc bon qu’il parte.</p>
+            <lb type="transcriptional" n="38" xml:id="l-38"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Je te dis bonjour de Jo, il faut que <lb type="transcriptional" n="39" xml:id="l-39"/>je finisse à la hate sans quoi la lettre <lb type="transcriptional" n="40" xml:id="l-40"/>ne partira pas aujourd’hui. Elle est un <lb type="transcriptional" n="41" xml:id="l-41"/>peu indisposée mais j’espère que cela <lb type="transcriptional" n="42" xml:id="l-42"/>ne sera pas grave<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="43" xml:id="l-43"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Bonne poignée de mains<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="44" xml:id="l-44"/>
+            <p xml:id="p.orig.7" n="7">Theo</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">Paris 15 July 1890<ptr target="#note-t-1"/>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">My dear Vincent,</p>
+            <p xml:id="p.trans.3" corresp="p.orig.3" n="3">I’m really pleased that the news you give us remains good, and that the courage for work is far from abandoning you.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">
+               <rs type="person" ref="bio.xml#vg_785">Tasset</rs> is to send you the colours you ask for today.<ptr target="#note-t-2"/>
+               <rs type="person" ref="bio.xml#vg_772">Tanguy</rs> was telling me the other day that the tubes from Tasset were much shorter and therefore contained less paint than his. If that was the case tell me, for I can make use of that to have a reduction 
+<pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/> in the price. It will be much calmer for you when your furniture has arrived too, so that you may perhaps be able to find a colleague to stay with you. There’s a <rs type="person" ref="bio.xml#vg_1095">Dutchman</rs> who’ll come and see you,<ptr target="#note-t-3"/> he was recommended by <rs type="person" ref="bio.xml#vg_868">De Bock</rs>
+               <ptr target="#note-t-4"/> who had recommended Fontainebleau<ptr target="#note-t-5"/> to him, but he doesn’t find it to his taste. I don’t know if he has any talent, he had nothing to show. <rs type="person" ref="bio.xml#vg_1149">Lauzet</rs> came yesterday morning to see your paintings, he’s very busy with his <rs type="person" ref="bio.xml#vg_1240">Monticelli</rs>s, which are going to be published in ten days’ time.<ptr target="#note-t-6"/> He<ptr target="#note-t-7"/> very much likes the portrait of a <rs type="person" ref="bio.xml#vg_383">woman</rs> you did in Arles.<ptr target="#note-t-8"/> It’s perhaps just what he needs for his Martinique project,<ptr target="#note-t-9"/> but if it’s to depend on a payment to an inventor<ptr target="#note-t-10"/> it isn’t yet 
+<pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/> really certain. Enclosed with this letter you’ll find a letter from him which he asked me to send you.<ptr target="#note-t-11"/> His stay with <rs type="person" ref="bio.xml#vg_1357">Schuffenecker</rs>
+               <ptr target="#note-t-12"/> isn’t doing him any good, he’s hardly working at all there, whereas Brittany inspires him. So it’s good that he’s leaving.</p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">I give you <rs type="person" ref="bio.xml#vg_416">Jo</rs>’s regards, I must finish in haste, otherwise the letter won’t go off today. She’s a little indisposed, but I hope that it won’t be anything serious.</p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">Good handshake.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.7" corresp="p.orig.7" n="7">Theo</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Letter headed: ‘Paris le 15 Juillet 1890’. Theo must have been mistaken about the month, since he responds here to Vincent’s news about the furniture and the order for paint in <ref target="let887.xml">letter 887</ref> of 14 June. The letter could not have been written on 15 July, because the furniture had arrived by then (Van Gogh confirms receipt of the furniture in <ref target="let898.xml">letter 898</ref> of about 10 July), besides which, other topics were occupying them at that time.</p>
+         </note>
+         <note xml:id="n_remarks" type="remarks">
+            <p>Theo enclosed <ref target="let884.xml">letter 884</ref> from Gauguin.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>Theo is mistaken; it must be 15 June 1890 (see <hi rend="italics">Date</hi>).</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>Van Gogh had placed this order for paint in <ref target="let887.xml">letter 887</ref>.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>This Dutchman was <rs type="person" ref="bio.xml#vg_1095">Anton Hirschig</rs>; cf. letter 902, <ref target="let902.xml#p.orig.12">here</ref>.</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>This refers to <rs type="person" ref="bio.xml#vg_868">Théophile de Bock</rs>.</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>The painters of the Barbizon School, among others, had worked in the artists’ village of Fontainebleau.</p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>For <rs type="person" ref="bio.xml#vg_1149">Lauzet</rs>’s publication <hi rend="italics"><ref target="bibliolist.xml#_lit_517">Adolphe Monticelli</ref></hi>, <ref target="let825.xml#note-t-7">see letter 825, n. 7.</ref>
+            </p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>Strictly speaking, Theo could be referring here to either <rs type="person" ref="bio.xml#vg_1149">Lauzet</rs> or <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>, to whom the rest of the paragraph refers. Vincent assumed that Theo was talking about Lauzet (cf. RM23, <ref target="RM23.xml#p.orig.7">here</ref>). We think it most likely that ‘Il’ refers to Gauguin.</p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>If ‘did in Arles’ (see <ref target="#p.orig.4">here</ref>) is to be taken literally, Theo is referring to <hi rend="italics">Marie Ginoux (‘The Arlésienne’)</hi> (<rs type="artwork" ref="artwork.xml#ill_2744">F 489 / JH 1625</rs>). However, during this period the correspondence constantly refers to the second series of <rs type="person" ref="bio.xml#vg_383">Arlésienne</rs>s that Van Gogh painted in Saint-Rémy. Assuming that Theo meant <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> when he wrote ‘Il’ (see <ref target="#note-t-7">n. 7</ref>), this must refer to the portrait Gauguin received: <hi rend="italics">Marie Ginoux (‘The Arlésienne’)</hi> (<rs type="artwork" ref="artwork.xml#ill_2893">F 542 / JH 1894</rs>). Cf. also <ref target="let884.xml#note-t-2">letter 884, n. 2.</ref>
+            </p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>Theo means Madagascar; <ref target="#note-t-11">see n. 11</ref> below.</p>
+         </note>
+         <note n="10" xml:id="note-t-10">
+            <p>This ‘inventor’ was a certain <rs type="person" ref="bio.xml#vg_1856">Charlopin</rs>. The ‘payment’ mentioned by Theo, on which <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>’s project supposedly depended, was the money that Charlopin was meant to receive for an invention he had sold. Gauguin wanted to sell him 38 paintings and 5 ceramic pieces for 5,000 francs, hoping in this way to fund his voyage to the tropics. This emerges from a lost letter from Gauguin to Theo of 30 or 31 May 1890 (quoted in part in <hi rend="italics">Gauguin lettres</hi> 1983, p. 183, n. 3). Gauguin’s plan came to nothing.</p>
+         </note>
+         <note n="11" xml:id="note-t-11">
+            <p>This was <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>’s <ref target="let884.xml">letter 884</ref>, in which he wrote about his impending departure for Brittany and his plans to go to Madagascar.</p>
+         </note>
+         <note n="12" xml:id="note-t-12">
+            <p>When he returned to Paris at the beginning of February 1890, <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> moved in with <rs type="person" ref="bio.xml#vg_1357">Emile Schuffenecker</rs>, 12 rue Durand-Claye. See <ref target="bibliolist.xml#Exhib.cat.Washington1988">exhib. cat. Washington 1988</ref>, p. 48.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>Read: ‘séjourner’.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

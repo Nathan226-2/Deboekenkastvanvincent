@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De boekenkast van Vincent</title>
+  <meta name="description" content="Alle boeken die Vincent van Gogh in zijn brieven noemt, als boekenkast.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Public+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="kop">
+    <h1>De boekenkast van Vincent</h1>
+    <p class="intro">Alle boeken die Vincent van Gogh in zijn brieven noemt, geordend naar de periode waarin hij ze het vaakst noemde. Hoe dikker de rug, hoe meer brieven.</p>
+  </header>
+
+  <main>
+    <section class="zoekvlak" aria-label="Zoeken en filteren">
+      <div class="zoekveld">
+        <label for="zoek">Zoek op titel of schrijver</label>
+        <input id="zoek" type="search" autocomplete="off" placeholder="bijv. Zola of La joie de vivre">
+      </div>
+      <!-- Filtervlak: hier komen de filters (taak zoeken.js). -->
+      <div id="filters" class="filters"></div>
+      <p id="status" class="status" role="status" aria-live="polite">Boeken laden…</p>
+    </section>
+
+    <!-- De kast: wordt gevuld door js/kast.js -->
+    <section id="kast" class="kast" aria-label="Boekenkast"></section>
+  </main>
+
+  <!-- Detailpaneel van één boek: wordt gevuld door js/boek.js -->
+  <dialog id="boek-paneel" class="boek-paneel" aria-labelledby="boek-titel"></dialog>
+
+  <footer class="voet">
+    <p>Data: <a href="https://vangoghletters.org">Vincent van Gogh: The Letters</a> (Van Gogh Museum en Huygens Instituut), licentie <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.nl">CC BY-NC-SA 4.0</a>.</p>
+  </footer>
+
+  <script type="module">
+    // De lijm tussen de onderdelen: data laden, kast tekenen, zoeken en boekpaneel koppelen.
+    import { laadData } from './js/data.js';
+    import { tekenKast } from './js/kast.js';
+    import { koppelZoeken } from './js/zoeken.js';
+    import { toonBoek } from './js/boek.js';
+
+    const kast = document.getElementById('kast');
+    const status = document.getElementById('status');
+
+    try {
+      const data = await laadData();
+      const kies = (boek) => toonBoek(boek, data);
+
+      const teken = (boeken) => {
+        tekenKast(kast, boeken, { opKies: kies });
+        status.textContent = `${boeken.length} van de ${data.boeken.length} boeken`;
+      };
+
+      teken(data.boeken);
+      koppelZoeken(document.getElementById('zoek'), data.boeken, teken);
+    } catch (fout) {
+      console.error(fout);
+      status.textContent = 'De boeken konden niet worden geladen. Open de site via een lokale server (zie README).';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. Arles, Saturday, 1 September 1888.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let672"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0572V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>672</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>672</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>530</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>676</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="26.9"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="21"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1888-09-01">Saturday, 1 September 1888</date>
+               <placeName>Arles</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0572V1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000769_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-1r-4" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="b0572V1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000769_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="fr" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Mon cher Theo, </p>
+            <lb type="transcriptional" n="1*" xml:id="l-1s"/>
+            <p xml:id="p.orig.2" n="2">un mot à la hâte pour <lb type="transcriptional" n="2" xml:id="l-2"/>te remercier énormement du prompt <lb type="transcriptional" n="3" xml:id="l-3"/>envoi de ta lettre.<ptr target="#note-t-1"/> Justement mon bonhomme <lb type="transcriptional" n="4" xml:id="l-4"/>était déjà venu ce matin à la première heure <lb type="transcriptional" n="5" xml:id="l-5"/>pour son loyer<c type="kp">.</c>
+               <ptr target="#note-t-2"/> il a naturellement fallu <lb type="transcriptional" n="6" xml:id="l-6"/>me prononcer aujourd’hui si oui ou non <lb type="transcriptional" n="7" xml:id="l-7"/>je garderais la maison (car je l’ai louée <lb type="transcriptional" n="8" xml:id="l-8"/>jusqu’à la S<hi rend="super">t</hi> Michel et il faut d’avance <lb type="transcriptional" n="9" xml:id="l-9"/>renouveler ou se dédire)<c type="kp">.</c>
+               <ptr target="#note-t-3"/> J’ai dit à <lb type="transcriptional" n="10" xml:id="l-10"/>mon bonhomme que je reprenais pour <lb type="transcriptional" n="11" xml:id="l-11"/>3 mois seulement ou au mois <lb type="transcriptional" n="12" xml:id="l-12"/>encore plutôt encore.<ptr target="#note-t-a"/> Ainsi<c type="kk">,</c> supposant <lb type="transcriptional" n="13" xml:id="l-13"/>que l’ami Gauguin arriverait<c type="kk">,</c> nous n’aurions <lb type="transcriptional" n="14" xml:id="l-14"/>pas dans le cas que cela ne lui plairait pas<c type="kk">,</c>
+               <lb type="transcriptional" n="15" xml:id="l-15"/>un bien long bail devant nous.</p>
+            <lb type="transcriptional" n="16" xml:id="l-16"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Bien trop souvent je me décourage à <lb type="transcriptional" n="17" xml:id="l-17"/>fond en songeant à ce que dira Gauguin <lb type="transcriptional" n="18" xml:id="l-18"/>du pays à la longue. L’isolement est <lb type="transcriptional" n="19" xml:id="l-19"/>bien serieux ici et toujours en payant il <lb type="transcriptional" n="20" xml:id="l-20"/>faut se tailler des degrés dans la glace <lb type="transcriptional" n="21" xml:id="l-21"/>pour aller de la journée de travail au <lb type="transcriptional" n="22" xml:id="l-22"/>meme lendemain.<ptr target="#note-t-4"/> La difficulté pour les <lb type="transcriptional" n="23" xml:id="l-23"/>modèles existe<c type="kk">,</c> seulement la patience <lb type="transcriptional" n="24" xml:id="l-24"/>et surtout d’avoir continuellement quelques <lb type="transcriptional" n="25" xml:id="l-25"/>sous naturellement y peut quelque chôse<c type="kp">.</c>
+               <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+               <lb type="transcriptional" n="26" xml:id="l-26"/>Mais cette difficulté est réelle<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="27" xml:id="l-27"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Je sens que même encore à l’heure qu’il <lb type="transcriptional" n="28" xml:id="l-28"/>est je pourrais être un tout autre peintre <lb type="transcriptional" n="29" xml:id="l-29"/>si j’etais capable de forcer la <lb type="transcriptional" n="30" xml:id="l-30"/>question des modèles<c type="kp">.</c> Mais je sens aussi <lb type="transcriptional" n="31" xml:id="l-31"/>la possibilité de m’abrutir et de voir <lb type="transcriptional" n="32" xml:id="l-32"/>passer l’heure de la puissance de <lb type="transcriptional" n="33" xml:id="l-33"/>production artistique comme dans <lb type="transcriptional" n="34" xml:id="l-34"/>le cours de la vie on perd ses couilles. <lb type="transcriptional" n="35" xml:id="l-35"/>Cela c’est la fatalité et naturellement <lb type="transcriptional" n="36" xml:id="l-36"/>ici comme là c’est l’aplomb et le <lb type="transcriptional" n="37" xml:id="l-37"/>battre le fer pendant qu’il est chaud qui <lb type="transcriptional" n="38" xml:id="l-38"/>est d’urgence.</p>
+            <lb type="transcriptional" n="39" xml:id="l-39"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Aussi je me morfonds tres souvent. Mais <lb type="transcriptional" n="40" xml:id="l-40"/>Gauguin et tant d’autres se trouvent exactement <lb type="transcriptional" n="41" xml:id="l-41"/>dans la même position et nous devons <lb type="transcriptional" n="42" xml:id="l-42"/>surtout chercher le remède en dedans de <lb type="transcriptional" n="43" xml:id="l-43"/>nous<c type="kk">,</c> dans la bonne volonté et la patience<c type="kp">.</c>
+               <lb type="transcriptional" n="44" xml:id="l-44"/>En nous contentant de n’être que des <lb type="transcriptional" n="45" xml:id="l-45"/>médiocretés. Peut être ainsi faisant <lb type="transcriptional" n="46" xml:id="l-46"/>préparons nous une nouvelle voie.</p>
+            <pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+            <lb type="transcriptional" n="47" xml:id="l-47"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Je suis bien curieux de recevoir ta prochaine lettre <lb type="transcriptional" n="48" xml:id="l-48"/>rendant compte plus amplement de ta visite <lb type="transcriptional" n="49" xml:id="l-49"/>chez Bing<c type="kp">.</c>
+               <ptr target="#note-t-5"/> Cela ne m’étonne pas que tu dises <lb type="transcriptional" n="50" xml:id="l-50"/>qu’après le départ de la soeur tu sentiras <lb type="transcriptional" n="51" xml:id="l-51"/>un vide. Il faut surtout chercher à le <lb type="transcriptional" n="52" xml:id="l-52"/>combler. Et qu’est ce qui s’y opposerait <lb type="transcriptional" n="53" xml:id="l-53"/>que Gauguin viendrait rester avec<ptr target="#note-t-b"/> toi<c type="kp">.</c>
+               <lb type="transcriptional" n="54" xml:id="l-54"/>Il pourrait ainsi se satisfaire au sujet <lb type="transcriptional" n="55" xml:id="l-55"/>de Paris tout en travaillant<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="56" xml:id="l-56"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">Seulement dans ce cas ce ne serait que <lb type="transcriptional" n="57" xml:id="l-57"/>comme de juste qu’également il te <lb type="transcriptional" n="58" xml:id="l-58"/>rembourse en tableaux ce que tu ferais pour <lb type="transcriptional" n="59" xml:id="l-59"/>lui. Moi cela m’est une douleur <lb type="transcriptional" n="60" xml:id="l-60"/>continuelle de faire relativement si peu <lb type="transcriptional" n="61" xml:id="l-61"/>avec l’argent que je dépense<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="62" xml:id="l-62"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">Ma vie est agitée et inquiète mais enfin <lb type="transcriptional" n="63" xml:id="l-63"/>en changeant<c type="kk">,</c> en bougeant de place beaucoup<c type="kk">,</c>
+               <lb type="transcriptional" n="64" xml:id="l-64"/>peutêtre ne ferais je qu’empirer les chôses<c type="kp">.</c>
+               <lb type="transcriptional" n="65" xml:id="l-65"/>Cela me fait énormement du tort que je ne <lb type="transcriptional" n="66" xml:id="l-66"/>parle pas le patois provençal.</p>
+            <lb type="transcriptional" n="67" xml:id="l-67"/>
+            <p rend="indent" xml:id="p.orig.9" n="9">Je pense toujours très sérieusement à me <lb type="transcriptional" n="68" xml:id="l-68"/>servir de couleurs plus grossieres qui n’en <lb type="transcriptional" n="69" xml:id="l-69"/>seraient pas moins solides pour être moins <lb type="transcriptional" n="70" xml:id="l-70"/>broyées<c type="kp">.</c>
+               <ptr target="#note-t-6"/>
+            </p>
+            <pb f="1r" n="4" xml:id="pb-orig-1r-4" facs="#zone-pb-1r-4"/>
+            <lb type="transcriptional" n="71" xml:id="l-71"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">Maintenant je m’arrête souvent devant un <lb type="transcriptional" n="72" xml:id="l-72"/>projet de tableau à cause de la couleur que <lb type="transcriptional" n="73" xml:id="l-73"/>cela nous coûte. Or cela est tout de même <lb type="transcriptional" n="74" xml:id="l-74"/>un peu dommage pour cette bonne raison <lb type="transcriptional" n="75" xml:id="l-75"/>que nous avons peutetre la puissance de <lb type="transcriptional" n="76" xml:id="l-76"/>travailler aujourd’hui<c type="kk">,</c> seulement ignorons <lb type="transcriptional" n="77" xml:id="l-77"/>si elle se maintiendra demain.</p>
+            <lb type="transcriptional" n="78" xml:id="l-78"/>
+            <p rend="indent" xml:id="p.orig.11" n="11">Tout de même plutôt que de perdre des forces <lb type="transcriptional" n="79" xml:id="l-79"/>physiques j’en reprends et surtout l’estomac est plus <lb type="transcriptional" n="80" xml:id="l-80"/>fort. Je t’envoie aujourd’hui 3 volumes de Balzac<c type="kk">,</c>
+               <ptr target="#note-t-7"/>
+               <lb type="transcriptional" n="81" xml:id="l-81"/>cela est bien un peu vieux etc<c type="kp">.</c> mais du Daumier et <lb type="transcriptional" n="82" xml:id="l-82"/>du de Lemud n’est pas plus laid pour apartenir à une <lb type="transcriptional" n="83" xml:id="l-83"/>epoque qui n’existe plus. Je lis dans ce moment <lb type="transcriptional" n="84" xml:id="l-84"/>enfin l’immortel de Daudet que je trouve <lb type="transcriptional" n="85" xml:id="l-85"/>
+               <hi rend="italics">très beau</hi> mais bien peu consolant<c type="kp">.</c>
+               <ptr target="#note-t-8"/>
+            </p>
+            <lb type="transcriptional" n="86" xml:id="l-86"/>
+            <p rend="indent" xml:id="p.orig.12" n="12">Je crois que je serai obligé de lire un livre sur <lb type="transcriptional" n="87" xml:id="l-87"/>la chasse à l’éléphant ou un livre absolument menteur <lb type="transcriptional" n="88" xml:id="l-88"/>d’aventures catégoriquement impossibles de par exemple <lb type="transcriptional" n="89" xml:id="l-89"/>Gustave Aimard<ptr target="#note-t-9"/> pour faire passer le navrement <lb type="transcriptional" n="90" xml:id="l-90"/>que l’immortel va me laisser. Justement parce que <lb type="transcriptional" n="91" xml:id="l-91"/>c’est si beau et si vrai en tant que faisant sentir <lb type="transcriptional" n="92" xml:id="l-92"/>le neant du monde civilisé. Je dois dire que je préfère <lb type="transcriptional" n="93" xml:id="l-93"/>comme force vraie son Tartarin<ptr target="#note-t-10"/> pourtant. Bien des chôses <lb type="transcriptional" n="94" xml:id="l-94"/>à la soeur et encore une fois merci de ta lettre.–</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="95" xml:id="l-95"/>
+            <p xml:id="p.orig.13" n="13">t<c type="kp">.</c> à toi</p>
+            <lb type="transcriptional" n="95*" xml:id="l-95s"/>
+            <p xml:id="p.orig.14" n="14">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear Theo,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">A line in haste to thank you very, very much indeed for the prompt dispatch of your letter.<ptr target="#note-t-1"/> In fact, my <rs type="person" ref="bio.xml#vg_755">chap</rs> had already come first thing this morning for his rent.<ptr target="#note-t-2"/> Of course, I had to make my decision known today whether or not I’d keep the house on (because I rented it until Michaelmas, and you have to renew or withdraw beforehand).<ptr target="#note-t-3"/> I told my chap that I’d take it on again for 3 months only, or preferably by the month. That way, supposing that our friend <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> arrived, we wouldn’t have a very long lease ahead of us should he not like it.</p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">Far too often I become thoroughly discouraged, thinking about what <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> will say about this part of the country in the long run. Isolation here is quite considerable, and while paying, you have to hack each step out of the ice in order just to get from one day’s work to the same the next day.<ptr target="#note-t-4"/> The difficulty about models is there, but patience, and especially always having a few sous, can help there, of course. 
+<pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/> But this difficulty is real.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">I feel that even at the present time I could be an entirely different painter if I was able to settle the question of models. But I also feel the possibility of getting dull-witted and of seeing the time of potency in artistic production disappearing, just as in the course of life our balls start to let us down. That’s inevitable, and of course, here as there it’s self-confidence and striking while the iron’s hot that’s pressing.</p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">And so I very often feel despondent. But <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> and so many others are in exactly the same position, and we must above all look for the remedy within ourselves, in good will and patience. By being content to be no more than mediocrities. Acting like that, perhaps we’ll open up a new path. 
+</p><pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">I’m very curious to receive your next letter, reporting more fully on your visit to <rs type="person" ref="bio.xml#vg_290">Bing</rs>.<ptr target="#note-t-5"/> It doesn’t surprise me that you say that after our sister’s departure you’ll feel an empty gap. You must above all try to fill it. And what could there be against <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>’s coming to live with you? That way he could satisfy himself on the subject of Paris while working at the same time.</p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">But in that case it would only be fair that he should also reimburse you in paintings for what you would do for him. For me, it’s a constant sorrow to do so comparatively little with the money I spend.</p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">My life is restless and anxious, but then, moving house and moving around a lot, perhaps I would only make things worse. It makes enormous trouble for me that I don’t speak the Provençal patois. </p>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">I’m still thinking very seriously about using coarser colours, which would be no less solid for being less finely ground.<ptr target="#note-t-6"/>
+               </p><pb f="1r" n="4" xml:id="pb-trans-1r-4" facs="#zone-pb-1r-4"/>
+            <p rend="indent" xml:id="p.trans.10" corresp="p.orig.10" n="10">At present I often stop myself when planning a painting, because of the paint it costs us. Now, that’s rather a pity, all the same, for this good reason, that perhaps we have the power to work today, but we don’t know if it’ll still be there tomorrow.</p>
+            <p rend="indent" xml:id="p.trans.11" corresp="p.orig.11" n="11">All the same, rather than losing physical strength, I’m regaining it, and my stomach, especially, is stronger. I’m sending you 3 volumes of <rs type="person" ref="bio.xml#vg_519">Balzac</rs> today;<ptr target="#note-t-7"/> it’s really a bit old, etc., but the work of <rs type="person" ref="bio.xml#vg_977">Daumier</rs> and <rs type="person" ref="bio.xml#vg_1167">De Lemud</rs> is no uglier for belonging to a period that doesn’t exist any more. At the moment, I’m at last reading <rs type="person" ref="bio.xml#vg_583">Daudet</rs>’s L’immortel, which I find <hi rend="italics">very beautiful</hi> but hardly consoling.<ptr target="#note-t-8"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.12" corresp="p.orig.12" n="12">I believe that I’ll have to read a book about elephant hunting, or a totally mendacious book of categorically impossible adventures, by <rs type="person" ref="bio.xml#vg_510">Gustave Aimard</rs>
+               <ptr target="#note-t-9"/> for example, in order to get over the heartbreak that L’immortel will leave in me. Particularly because it’s so beautiful and so true, in making one feel the emptiness of the civilized world. I must say that for real power I prefer his Tartarin<ptr target="#note-t-10"/> though. Warm regards to our sister, and once again, thank you for your letter.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.13" corresp="p.orig.13" n="13">Ever yours,</p>
+            <p xml:id="p.trans.14" corresp="p.orig.14" n="14">Vincent</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>The letter must have been written on 1 September. We know this because the landlord came to collect the rent that day and Van Gogh had to let him know whether or not he wanted to go on renting the Yellow House (see <ref target="#p.orig.2">here</ref>). It emerges from <ref target="let654.xml">letter 654</ref> that the landlord usually came for his money on the first of the month. Jo van Gogh-Bonger also gave it this date in <hi rend="italics">Brieven</hi> 1914 and she may have had a postmark to go on. Accordingly, we date it Saturday, 1 September 1888.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Gauguin coming to Arles <ref target="let602.xml">(602)</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="ogt_2">
+            <p>Willemien’s visit to Paris <ref target="let660.xml">(660)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>Theo had complied with Vincent’s request in <ref target="let671.xml">letter 671</ref> to send his allowance early.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>The rent was undoubtedly collected by <rs type="person" ref="bio.xml#vg_755">Bernard Soulè</rs>, the owner’s agent. <ref target="let602.xml#note-t-19">See letter 602, n. 19.</ref>
+            </p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>
+               <ref target="let654.xml#note-t-2">See letter 654, n. 2,</ref> for the lease expiry date.</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>Van Gogh must have got the saying ‘you have to hack each step out of the ice’ from chapter 10 of <rs type="person" ref="bio.xml#vg_583">Daudet</rs>’s <hi rend="italics"><ref target="bibliolist.xml#_lit_460">Tartarin sur les Alpes</ref></hi>(see <ref target="bibliolist.xml#Daudet1986-1994">Daudet 1986-1994</ref>, vol. 3, p. 640).</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>Theo’s visit to <rs type="person" ref="bio.xml#vg_290">Siegfried Bing</rs>’s art gallery would have been to do with the ‘stock’ of prints Vincent had there. <ref target="let637.xml#note-t-5">See letter 637, n. 5.</ref>
+            </p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>Vincent had previously debated the use of more coarsely ground paint; <ref target="let668.xml">see letter 668</ref>.</p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>The three volumes of <rs type="person" ref="bio.xml#vg_519">Balzac</rs> that Van Gogh sent probably included the novel <hi rend="italics"><ref target="bibliolist.xml#_lit_488">César Birotteau</ref></hi> (1837), which he had promised to send Theo; <ref target="let636.xml#note-t-8">see letter 636, n. 8.</ref>
+            </p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>
+               <rs type="person" ref="bio.xml#vg_583">Alphonse Daudet</rs>
+               <hi rend="italics"><ref target="bibliolist.xml#_lit_504">L’immortel – Moeurs parisiennes</ref></hi>, which had appeared in book form two months earlier, satirizes the academic world with its untalented people. The book is indeed not very comforting: Astier-Réhu, the central character, commits suicide.</p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>
+               <rs type="person" ref="bio.xml#vg_510">Gustave Aimard</rs>, who travelled widely, wrote more than a hundred novels of adventure and travel that were very popular in their day, including <hi rend="italics"><ref target="bibliolist.xml#_lit_505">Les trappeurs de l’Arkansas</ref></hi> (1858) and <hi rend="italics"><ref target="bibliolist.xml#_lit_506">La loi de lynch</ref></hi> (1859). Van Gogh may have come up with the name by way of Tartarin, the self-styled lion hunter in <rs type="person" ref="bio.xml#vg_583">Daudet</rs>’s eponymous novels, who is a great fan of Aimard’s tales. </p>
+         </note>
+         <note n="10" xml:id="note-t-10">
+            <p>For <rs type="person" ref="bio.xml#vg_583">Daudet</rs>’s <hi rend="italics">
+                  <ref target="bibliolist.xml#_lit_459">Tartarin de Tarascon</ref>
+               </hi>and <hi rend="italics"><ref target="bibliolist.xml#_lit_460">Tartarin sur les Alpes</ref></hi>
+               <ref target="let583.xml#note-t-9">see letter 583, n. 9.</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>To be understood as: ‘much rather’.</p>
+         </note>
+         <note n="b" xml:id="note-t-b">
+            <p>Read: ‘habiter chez’.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

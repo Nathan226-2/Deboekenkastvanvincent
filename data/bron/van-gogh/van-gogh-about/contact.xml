@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh XML to another format.
+            The processed document came from file:/Users/feniam/Library/CloudStorage/OneDrive-KNAW/Documents/Van%20Gogh/tei/about/contact.xml 
+            It is work in progress. 
+            The conversion was done at 2026-02-05T14:44:13.393395+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="about"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+            <teiHeader>
+                <fileDesc>
+                    <titleStmt>
+                <title xml:lang="en">Vincent van Gogh, The Letters. Contact</title>
+            </titleStmt>
+                    
+
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+            <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+            <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p></licence></availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+                    <sourceDesc>
+                        <p>Original document</p>
+                    </sourceDesc>
+                </fileDesc> 
+            </teiHeader>
+            
+            <text>
+    <body divRole="doc-translations">
+        <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            
+            <head xml:id="head.en.0">Contact</head>
+
+            
+                   
+                
+                    
+<p xml:id="p.3" n="3">This site is a co-production of the 
+                    <ref target="https://www.vangoghmuseum.nl/en">Van Gogh Museum</ref> and 
+                    <ref target="https://huygens.knaw.nl/en">Huygens Institute</ref>.
+                </p>
+                    
+<p xml:id="p.4" n="4">For remarks about the content and use of this site, please mail 
+                    <ref target="mailto:research@vangoghmuseum.nl">research@vangoghmuseum.nl</ref>.
+                </p>
+                
+        </div>
+    </body>
+</text>
+            
+            <standOff>
+                <listAnnotation xml:lang="en" type="notes">
+                    
+                </listAnnotation>
+            </standOff>
+
+        </TEI>

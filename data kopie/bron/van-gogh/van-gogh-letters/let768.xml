@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. Arles, Friday, 3 May 1889.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let768"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0637V1962 (sheet 1, 3); location of sheet 2 unknown</idno>
+                  <altIdentifier type="jlb">
+                     <idno>768</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>768</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>590</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>771</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/3" commodity="size-hor" unit="cm" quantity="26.9"/>
+                            <measure n="1/3" commodity="size-ver" unit="cm" quantity="21"/>
+                            <measure n="3/3" commodity="size-hor" unit="cm" quantity="13.5"/>
+                            <measure n="3/3" commodity="size-ver" unit="cm" quantity="21"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1889-05-03">Friday, 3 May 1889</date>
+               <placeName>Arles</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0637aV1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000871_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-1r-4" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="b0637aV1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000871_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="present whereabouts unknown (2r)" xml:id="surf-pb-2r">
+         <graphic url="brief768-2r.jpg"/>
+         <zone xml:id="zone-pb-2r-5" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0637bV1962r" xml:id="surf-pb-3r">
+         <graphic url="VGM001000872_01_n.jpg"/>
+         <zone xml:id="zone-pb-3r-6" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+      <surface n="b0637bV1962v" xml:id="surf-pb-3v">
+         <graphic url="VGM001000872_02_n.jpg"/>
+         <zone xml:id="zone-pb-3v-7" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="fr" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Mon cher Theo,</p>
+            <lb type="transcriptional" n="1*" xml:id="l-1s"/>
+            <p xml:id="p.orig.2" n="2">ta bonne lettre<ptr target="#note-t-1"/> m’a fait du bien <lb type="transcriptional" n="2" xml:id="l-2"/>aujourd’hui, ma foi – va pour S<hi rend="super">t</hi> Remy alors, <lb type="transcriptional" n="3" xml:id="l-3"/>mais je te le dis encore une fois<c type="kk">,</c> si réflexion <lb type="transcriptional" n="4" xml:id="l-4"/>faite et le médecin consulté il serait <lb type="transcriptional" n="5" xml:id="l-5"/>peutêtre soit necessaire soit simplement utile <lb type="transcriptional" n="6" xml:id="l-6"/>et sage de s’engager<c type="kk">,</c> considerons cela <lb type="transcriptional" n="7" xml:id="l-7"/>avec le meme oeil que le reste et sans <lb type="transcriptional" n="8" xml:id="l-8"/>
+               <hi rend="italics">parti pris contre</hi>. Voilà tout. Car éloigne <lb type="transcriptional" n="9" xml:id="l-9"/>de toi l’idée de sacrifice là-dedans – je l’écrivais <lb type="transcriptional" n="10" xml:id="l-10"/>encore l’autre jour à la soeur<c type="kk">,</c> que toute <lb type="transcriptional" n="11" xml:id="l-11"/>ma vie durant ou presque au moins j’ai cherché autre chôse <lb type="transcriptional" n="12" xml:id="l-12"/>qu’une carriere de martyr pour laquelle <lb type="transcriptional" n="13" xml:id="l-13"/>je ne suis pas de taille<c type="kp">.</c>
+               <ptr target="#note-t-2"/>
+            </p>
+            <lb type="transcriptional" n="14" xml:id="l-14"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Si je trouve de la contrariété ou en cause<c type="kk">,</c>
+               <lb type="transcriptional" n="15" xml:id="l-15"/>ma foi j’en reste stupéfait. Certes <lb type="transcriptional" n="16" xml:id="l-16"/>je respecterais volontiers<c type="kk">,</c> j’admirerais des <lb type="transcriptional" n="17" xml:id="l-17"/>martyrs &amp;c<c type="kp">.</c> mais tu dois savoir que <lb type="transcriptional" n="18" xml:id="l-18"/>par exemple dans Bouvard &amp; Pécuchet<ptr target="#note-t-3"/> tout <lb type="transcriptional" n="19" xml:id="l-19"/>simplement il y a quelqu’autre chôse <lb type="transcriptional" n="20" xml:id="l-20"/>qui s’adapte davantage à nos petites <lb type="transcriptional" n="21" xml:id="l-21"/>existences.–</p>
+            <lb type="transcriptional" n="22" xml:id="l-22"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Enfin je fais ma malle et probablement <lb type="transcriptional" n="23" xml:id="l-23"/>aussitot qu’il le pourra M. Salles ira avec <lb type="transcriptional" n="24" xml:id="l-24"/>moi là-bas.</p>
+            <lb type="transcriptional" n="25" xml:id="l-25"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Ah ce que tu dis de Puvis et de Delacroix<ptr target="#note-t-4"/>
+               <lb type="transcriptional" n="26" xml:id="l-26"/>c’est bigrement vrai<c type="kk">,</c> ceux-là ont bien <lb type="transcriptional" n="27" xml:id="l-27"/>démontré ce que pouvait etre la peinture <lb type="transcriptional" n="28" xml:id="l-28"/>mais ne confondons pas les chôses <lb type="transcriptional" n="29" xml:id="l-29"/>alors qu’il y a des distances immenses<c type="kp">.</c>
+               <lb type="transcriptional" n="30" xml:id="l-30"/>Or moi comme peintre je ne signifierai <lb type="transcriptional" n="31" xml:id="l-31"/>jamais rien d’important<c type="kk">,</c> je le sens absolument<c type="kp">.</c>
+               <lb type="transcriptional" n="32" xml:id="l-32"/>Supposant tout changé<c type="kk">,</c> le caractere<c type="kk">,</c> l’education<c type="kk">,</c>
+               <lb type="transcriptional" n="33" xml:id="l-33"/>les circonstances<c type="kk">,</c> alors aurait pu exister ceci <lb type="transcriptional" n="34" xml:id="l-34"/>ou cela<c type="kp">.</c> Mais nous sommes trop positifs <lb type="transcriptional" n="35" xml:id="l-35"/>pour confondre. Je regrette quelquefois de <lb type="transcriptional" n="36" xml:id="l-36"/>ne pas simplement avoir gardé la palette <lb type="transcriptional" n="37" xml:id="l-37"/>hollandaise des tons gris et d’avoir brossé <lb type="transcriptional" n="38" xml:id="l-38"/>sans insister des paysages à Montmartre.</p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="39" xml:id="l-39"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Aussi j’y songe de recommencer à dessiner <lb type="transcriptional" n="40" xml:id="l-40"/>davantage à la plume de roseau ce qui<c type="kk">,</c> ainsi <lb type="transcriptional" n="41" xml:id="l-41"/>les vues de Mont Major de l’année passée<c type="kk">,</c>
+               <ptr target="#note-t-5"/>
+               <lb type="transcriptional" n="42" xml:id="l-42"/>est moins cher et me distrait tout autant<c type="kp">.</c>
+               <lb type="transcriptional" n="43" xml:id="l-43"/>Aujourd’hui j’ai fabriqué un de ces dessins <lb type="transcriptional" n="44" xml:id="l-44"/>qui est devenu tres noir et assez melancolique <lb type="transcriptional" n="45" xml:id="l-45"/>pour du printemps<ptr target="#note-t-6"/> mais enfin quoi qu’il <lb type="transcriptional" n="46" xml:id="l-46"/>m’arrive et dans quelles circonstances<ptr target="#note-t-a"/> je <lb type="transcriptional" n="47" xml:id="l-47"/>me trouverai<c type="kk">,</c> c’est là une chose qui peut <lb type="transcriptional" n="48" xml:id="l-48"/>me rester longtemps comme occupation <lb type="transcriptional" n="49" xml:id="l-49"/>et en quelque sorte pourrait devenir un <lb type="transcriptional" n="50" xml:id="l-50"/>gagnepain même.</p>
+            <lb type="transcriptional" n="51" xml:id="l-51"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">Enfin à toi comme à moi en somme qu’est <lb type="transcriptional" n="52" xml:id="l-52"/>ce que ca nous fait d’avoir un peu plus <lb type="transcriptional" n="53" xml:id="l-53"/>ou un peu moins de contrariété<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="54" xml:id="l-54"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">Certes toi tu t’es <hi rend="italics">engagé</hi> bien plus tot <lb type="transcriptional" n="55" xml:id="l-55"/>que moi<c type="kk">,</c> si nous en venons là<c type="kk">,</c> chez les <lb type="transcriptional" n="56" xml:id="l-56"/>Goupil où en somme tu as passé de <lb type="transcriptional" n="57" xml:id="l-57"/>bien mauvais quarts d’heures souvent <lb type="transcriptional" n="58" xml:id="l-58"/>assez<c type="kk">,</c> desquelles on ne t’a pas toujours <lb type="transcriptional" n="59" xml:id="l-59"/>remercié. Et justement tu l’as fait avec <lb type="transcriptional" n="60" xml:id="l-60"/>zele et devouement parceque alors <lb type="transcriptional" n="61" xml:id="l-61"/>notre père était avec la grande famille d’alors <lb type="transcriptional" n="62" xml:id="l-62"/>un peu aux abois et qu’il était nécessaire <lb type="transcriptional" n="63" xml:id="l-63"/>pour faire marcher le tout que tu <lb type="transcriptional" n="64" xml:id="l-64"/>t’y jetas tout à fait. j’ai avec beaucoup <lb type="transcriptional" n="65" xml:id="l-65"/>d’emotion encore pensé à toutes ces <lb type="transcriptional" n="66" xml:id="l-66"/>vieilles choses pendant ma maladie<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="67" xml:id="l-67"/>
+            <p rend="indent" xml:id="p.orig.9" n="9">Et enfin le principal c’est de se sentir <lb type="transcriptional" n="68" xml:id="l-68"/>bien unis et cela n’est pas encore <lb type="transcriptional" n="69" xml:id="l-69"/>dérangé.</p>
+            <pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+            <lb type="transcriptional" n="70" xml:id="l-70"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">J’ai une certaine espérance qu’avec ce qu’en <lb type="transcriptional" n="71" xml:id="l-71"/>somme je sais de mon art<c type="kk">,</c> il arrivera <lb type="transcriptional" n="72" xml:id="l-72"/>un temps où je produirai encore<c type="kk">,</c> quoique dans <lb type="transcriptional" n="73" xml:id="l-73"/>l’asile. A quoi me servirait une vie plus <lb type="transcriptional" n="74" xml:id="l-74"/>factice d’artiste à Paris – de laquelle <lb type="transcriptional" n="75" xml:id="l-75"/>en somme je ne serais dupe qu’à demi <lb type="transcriptional" n="76" xml:id="l-76"/>et pour laquelle je manque consequemment d’entrain <lb type="transcriptional" n="77" xml:id="l-77"/>primitif<c type="kk">,</c> indispensable pour me lancer<c type="kp">.</c>– <lb type="transcriptional" n="78" xml:id="l-78"/>Physiquement c’est épatant comme <lb type="transcriptional" n="79" xml:id="l-79"/>je me porte bien mais cela n’est pas <lb type="transcriptional" n="80" xml:id="l-80"/>tant que ça suffisant pour se baser là-<c type="shy">-</c>
+               <lb type="transcriptional" n="81" xml:id="l-81"/>dessus pour aller croire qu’il en soit de <lb type="transcriptional" n="82" xml:id="l-82"/>même mentalement.</p>
+            <lb type="transcriptional" n="83" xml:id="l-83"/>
+            <p rend="indent" xml:id="p.orig.11" n="11">Je voudrais volontiers<c type="kk">,</c> une fois un peu <lb type="transcriptional" n="84" xml:id="l-84"/>connu là-bas<c type="kk">,</c> essayer de me faire infirmier <lb type="transcriptional" n="85" xml:id="l-85"/>peu à peu<c type="kk">,</c> enfin travailler à n’importe <lb type="transcriptional" n="86" xml:id="l-86"/>quoi et reprendre de l’occupation – la <lb type="transcriptional" n="87" xml:id="l-87"/>première venue.</p>
+            <lb type="transcriptional" n="88" xml:id="l-88"/>
+            <p rend="indent" xml:id="p.orig.12" n="12">J’aurai terriblement besoin du père Pangloss<ptr target="#note-t-7"/>
+               <lb type="transcriptional" n="89" xml:id="l-89"/>lorsqu’il va naturellement m’arriver de <lb type="transcriptional" n="90" xml:id="l-90"/>redevenir amoureux. L’alcool et le <lb type="transcriptional" n="91" xml:id="l-91"/>tabac ont enfin cela de bon ou de mauvais <lb type="transcriptional" n="92" xml:id="l-92"/>– c’est un peu relatif cela – que ce sont <lb type="transcriptional" n="93" xml:id="l-93"/>des anti aphrodisiaques faudrait il nommer <lb type="transcriptional" n="94" xml:id="l-94"/>cela je crois<c type="kp">.</c>– Pas toujours méprisables <lb type="transcriptional" n="95" xml:id="l-95"/>dans l’exercice des beaux arts<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="96" xml:id="l-96"/>
+            <p rend="indent" xml:id="p.orig.13" n="13">Enfin là sera l’épreuve où il faudra <lb type="transcriptional" n="97" xml:id="l-97"/>ne pas oublier de blaguer tout à fait<c type="kp">.</c>
+               <ptr target="#note-t-b"/>
+               <lb type="transcriptional" n="98" xml:id="l-98"/>Car la vertu et la sobrieté<c type="kk">,</c> je ne le crains <lb type="transcriptional" n="99" xml:id="l-99"/>que trop<c type="kk">,</c> me menerait encore dans ces <lb type="transcriptional" n="100" xml:id="l-100"/>parages-là où d’habitude je perds très vite <lb type="transcriptional" n="101" xml:id="l-101"/>complètement la boussole et où cette fois <lb type="transcriptional" n="102" xml:id="l-102"/>ci je dois essayer d’avoir moins de passion <lb type="transcriptional" n="103" xml:id="l-103"/>et plus de bonhomie<c type="kp">.</c>
+            </p>
+            <pb f="1r" n="4" xml:id="pb-orig-1r-4" facs="#zone-pb-1r-4"/>
+            <lb type="transcriptional" n="104" xml:id="l-104"/>
+            <p rend="indent" xml:id="p.orig.14" n="14">Le possible passionnel pour moi est bien pas grand <lb type="transcriptional" n="105" xml:id="l-105"/>chôse alors que pourtant demeure j’ose croire <lb type="transcriptional" n="106" xml:id="l-106"/>la puissance de se sentir attaché aux êtres humains <lb type="transcriptional" n="107" xml:id="l-107"/>avec lesquels on vivra. Comment va le père <lb type="transcriptional" n="108" xml:id="l-108"/>Tanguy – il faut bien lui dire le bonjour pour moi<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="109" xml:id="l-109"/>
+            <p rend="indent" xml:id="p.orig.15" n="15">J’entends dire dans les journaux qu’il y a des choses <lb type="transcriptional" n="110" xml:id="l-110"/>bien au Salon. Ecoute – ne te fais pas impressioniste <lb type="transcriptional" n="111" xml:id="l-111"/>tout à fait exclusif enfin<c type="kk">,</c> s’il y a du bon <lb type="transcriptional" n="112" xml:id="l-112"/>dans quelque chose ne le perdons pas de vue<c type="kp">.</c>
+               <lb type="transcriptional" n="113" xml:id="l-113"/>Certes la couleur est <lb type="transcriptional" n="114" xml:id="l-114"/>en progres <hi rend="italics">justement par</hi> les impressionistes <lb type="transcriptional" n="115" xml:id="l-115"/>même lorsqu’ils s’egarent<c type="kp">.</c>– Mais Delacroix <lb type="transcriptional" n="116" xml:id="l-116"/>a été deja plus complet qu’eux.</p>
+            <lb type="transcriptional" n="117" xml:id="l-117"/>
+            <p rend="indent" xml:id="p.orig.16" n="16">Et bigre<c type="kk">,</c> Millet qui n’en a guere de couleur<c type="kk">,</c>
+               <lb type="transcriptional" n="118" xml:id="l-118"/>quelle oeuvre que la sienne!</p>
+            <lb type="transcriptional" n="119" xml:id="l-119"/>
+            <p rend="indent" xml:id="p.orig.17" n="17">La folie est salutaire pour cela qu’on <lb type="transcriptional" n="120" xml:id="l-120"/>devient peutetre moins exclusif.</p>
+            <lb type="transcriptional" n="121" xml:id="l-121"/>
+            <p rend="indent" xml:id="p.orig.18" n="18">Je ne regrette pas d’avoir voulu savoir cette <lb type="transcriptional" n="122" xml:id="l-122"/>question des theories de couleurs un peu techniquement<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="123" xml:id="l-123"/>
+            <p rend="indent" xml:id="p.orig.19" n="19">On n’est comme artiste qu’un anneau dans <lb type="transcriptional" n="124" xml:id="l-124"/>une chaine et qu’on trouve ou qu’on ne <lb type="transcriptional" n="125" xml:id="l-125"/>trouve pas<c type="kk">,</c> de cela on peut se consoler<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="126" xml:id="l-126"/>
+            <p rend="indent" xml:id="p.orig.20" n="20">– j’ai entendu parler d’un interieur tout vert avec une femme <lb type="transcriptional" n="127" xml:id="l-127"/>verte au Salon dont on disait du bien<ptr target="#note-t-8"/> ainsi que d’un <lb type="transcriptional" n="128" xml:id="l-128"/>portrait de Mathey<ptr target="#note-t-9"/> et d’un autre de Besnard<c type="kk">,</c> “la sirène”<c type="kp">.</c>
+               <ptr target="#note-t-10"/>
+               <lb type="transcriptional" n="129" xml:id="l-129"/>on disait aussi qu’il y a quelque chose d’extraordinaire <lb type="transcriptional" n="130" xml:id="l-130"/>d’un nommé Zorn mais on ne disait pas quoi<ptr target="#note-t-11"/>
+               <lb type="transcriptional" n="131" xml:id="l-131"/>et qu’il y avait un Carolus Duran<c type="kk">,</c> triomphe de Bacchus<c type="kk">,</c>
+               <lb type="transcriptional" n="132" xml:id="l-132"/>mauvais.<ptr target="#note-t-12"/> Pourtant sa dame au gant du Luxembourg<ptr target="#note-t-13"/>
+               <lb type="transcriptional" n="133" xml:id="l-133"/>je trouve ça toujours si bien; enfin il y a de ces choses <lb type="transcriptional" n="134" xml:id="l-134"/>peu serieuses que j’aime beaucoup<c type="kk">,</c> ainsi un livre <lb type="transcriptional" n="135" xml:id="l-135"/>comme bel ami.<ptr target="#note-t-14"/> Et l’oeuvre de Carolus est comme ça un <lb type="transcriptional" n="136" xml:id="l-136"/>peu. Notre époque a pourtant été comme ça et tout <lb type="transcriptional" n="137" xml:id="l-137"/>le temps de Badingue<ptr target="#note-t-15"/> aussi. Et si un peintre fait comme <lb type="transcriptional" n="138" xml:id="l-138"/>il voit<c type="kk">,</c> cela reste toujours quelqu’un.</p>
+            <lb type="transcriptional" n="139" xml:id="l-139"/>
+            <p rend="indent" xml:id="p.orig.21" n="21">Ah, peindre des figures comme Claude <lb type="transcriptional" n="140" xml:id="l-140"/>Monet peint les paysages<c type="kp">.</c> Voilà <lb type="transcriptional" n="141" xml:id="l-141"/>ce qui reste malgré tout à faire et avant <lb type="transcriptional" n="142" xml:id="l-142"/>qu’on ne<ptr target="#note-t-16"/> voie à la rigeur dans les impressionistes que <lb type="transcriptional" n="143" xml:id="l-143"/>Monet seul.</p>
+            <pb f="2r" n="5" xml:id="pb-orig-2r-5" facs="#zone-pb-2r-5"/>
+            <lb type="transcriptional" n="144" xml:id="l-144"/>
+            <p rend="indent" xml:id="p.orig.22" n="22">Car enfin en figures Delacroix<c type="kk">,</c> Millet<c type="kk">,</c>
+               <lb type="transcriptional" n="145" xml:id="l-145"/>plusieurs sculpteurs ont fait autrement <lb type="transcriptional" n="146" xml:id="l-146"/>mieux que les impressionistes et meme J<c type="kp">.</c> Breton<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="147" xml:id="l-147"/>
+            <p rend="indent" xml:id="p.orig.23" n="23">Enfin mon cher frère soyons juste et <lb type="transcriptional" n="148" xml:id="l-148"/>je te le dis <hi rend="italics">en me retirant</hi><c type="kk">,</c>
+               <lb type="transcriptional" n="149" xml:id="l-149"/>songeons<c type="kk">,</c> là où nous nous faisons trop vieux <lb type="transcriptional" n="150" xml:id="l-150"/>pour nous ranger dans les jeunes<c type="kk">,</c> à <lb type="transcriptional" n="151" xml:id="l-151"/>ce que nous avons aimé dans le temps<c type="kk">,</c>
+               <lb type="transcriptional" n="152" xml:id="l-152"/>Millet<c type="kk">,</c> Breton<c type="kk">,</c> Israels<c type="kk">,</c> Whistler<c type="kk">,</c> Delacroix<c type="kk">,</c>
+               <lb type="transcriptional" n="152a" xml:id="l-152a"/>Leys<c type="kp">.</c>
+               <lb type="transcriptional" n="153" xml:id="l-153"/>Et sois en bien sûr que moi je suis convaincu <lb type="transcriptional" n="154" xml:id="l-154"/>assez que je ne verrai pas un avenir au delà <lb type="transcriptional" n="155" xml:id="l-155"/>de ça ni d’ailleurs en désire<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="156" xml:id="l-156"/>
+            <p rend="indent" xml:id="p.orig.24" n="24">Maintenant la societé est comme <lb type="transcriptional" n="157" xml:id="l-157"/>elle est<c type="kk">,</c> nous ne pouvons naturellement <lb type="transcriptional" n="158" xml:id="l-158"/>pas desirer qu’elle s’adapte juste à <lb type="transcriptional" n="159" xml:id="l-159"/>nos besoins personels. Enfin<c type="kk">,</c> cependant <lb type="transcriptional" n="160" xml:id="l-160"/>tout en trouvant fort fort bien d’aller <lb type="transcriptional" n="161" xml:id="l-161"/>à S<hi rend="super">t</hi> Remy<c type="kk">,</c> cependant des gens comme <lb type="transcriptional" n="162" xml:id="l-162"/>moi cela serait réellement plus <lb type="transcriptional" n="163" xml:id="l-163"/>juste de les fourrer dans la légion<c type="kp">.</c>
+               <lb type="transcriptional" n="164" xml:id="l-164"/>Nous n’y pouvons rien mais plus que <lb type="transcriptional" n="165" xml:id="l-165"/>probable là on me refuserait<c type="kk">,</c> au <lb type="transcriptional" n="166" xml:id="l-166"/>moins ici où mon aventure est trop <lb type="transcriptional" n="167" xml:id="l-167"/>connue et surtout exagérée<c type="kp">.</c> Je dis ca <lb type="transcriptional" n="168" xml:id="l-168"/>tres tres serieusement<c type="kk">,</c> physiquement <lb type="transcriptional" n="169" xml:id="l-169"/>je me porte mieux que depuis des <lb type="transcriptional" n="170" xml:id="l-170"/>annees et des annees et je pourrais <lb type="transcriptional" n="171" xml:id="l-171"/>faire le service<c type="kp">.</c> Réflechissons donc encore <lb type="transcriptional" n="172" xml:id="l-172"/>à ça tout en allant à S<hi rend="super">t</hi> Remy. Je te <lb type="transcriptional" n="173" xml:id="l-173"/>serre bien la main ainsi qu’à ta femme<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="173"/>
+            <p xml:id="p.orig.25" n="25">t. à t.</p>
+            <lb type="transcriptional" n="174" xml:id="l-174"/>
+            <p xml:id="p.orig.26" n="26">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <pb f="3r" n="6" xml:id="pb-orig-3r-6" facs="#zone-pb-3r-6"/>
+            <lb type="transcriptional" n="175" xml:id="l-175"/>
+            <p xml:id="p.orig.27" n="27">Ah je ne voulais pas précisement dire<c type="kk">,</c> lorsque <lb type="transcriptional" n="176" xml:id="l-176"/>je t’écrivis qu’il ne faut pas oublier d’aprécier <lb type="transcriptional" n="177" xml:id="l-177"/>ce qui est bon dans ceux qui ne sont pas <lb type="transcriptional" n="178" xml:id="l-178"/>impressionistes<c type="kk">,</c>
+               <ptr target="#note-t-17"/> que je t’engageais à admirer <lb type="transcriptional" n="179" xml:id="l-179"/>outre mesure le Salon mais plutot un <lb type="transcriptional" n="180" xml:id="l-180"/>tas de gens tels que par exemple Jourdan qui vient <lb type="transcriptional" n="181" xml:id="l-181"/>de mourir à Avignon<c type="kk">,</c>
+               <ptr target="#note-t-18"/> Antigna<c type="kk">,</c> Feyen Perrin<c type="kk">,</c>
+               <lb type="transcriptional" n="182" xml:id="l-182"/>tous ceux qu’autrefois nous avons tant <lb type="transcriptional" n="183" xml:id="l-183"/>connus étant plus jeunes<c type="kk">,</c> pourquoi les <lb type="transcriptional" n="184" xml:id="l-184"/>oublier ou pourquoi n’attacher aucune <lb type="transcriptional" n="185" xml:id="l-185"/>importance à leurs équivalents d’aprésent<c type="kp">.</c>
+               <lb type="transcriptional" n="186" xml:id="l-186"/>Pourquoi Daubigny et Quost et Jeannin <lb type="transcriptional" n="187" xml:id="l-187"/>ne sont ils pas coloristes par exemple<c type="kp">.</c>
+               <lb type="transcriptional" n="188" xml:id="l-188"/>Tant de distinctions dans l’impressionisme n’ont <lb type="transcriptional" n="189" xml:id="l-189"/>
+               <hi rend="italics">pas</hi> l’importance qu’on a voulu y voir<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="190" xml:id="l-190"/>
+            <p rend="indent" xml:id="p.orig.28" n="28">Les crinolines aussi avaient du joli et <lb type="transcriptional" n="191" xml:id="l-191"/>conséquemment du bon mais enfin la <lb type="transcriptional" n="192" xml:id="l-192"/>mode a été néamoins heureusement passagère<c type="kp">.</c>
+               <lb type="transcriptional" n="193" xml:id="l-193"/>Non pas pour quelquesuns<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="194" xml:id="l-194"/>
+            <p rend="indent" xml:id="p.orig.29" n="29">Et ainsi nous garderons toujours une certaine <lb type="transcriptional" n="195" xml:id="l-195"/>passion pour l’impressionisme mais <lb type="transcriptional" n="196" xml:id="l-196"/>je sens que moi je reviens de plus en <lb type="transcriptional" n="197" xml:id="l-197"/>plus dans des idees que j’avais déjà avant de <lb type="transcriptional" n="198" xml:id="l-198"/>venir à Paris.</p>
+            <lb type="transcriptional" n="199" xml:id="l-199"/>
+            <p rend="indent" xml:id="p.orig.30" n="30">Maintenant que tu es marié nous <lb type="transcriptional" n="200" xml:id="l-200"/>n’avons plus à vivre pour de <lb type="transcriptional" n="201" xml:id="l-201"/>grandes idées mais crois le<c type="kk">,</c> pour <lb type="transcriptional" n="202" xml:id="l-202"/>des petites seulement<c type="kp">.</c> Et je trouve <lb type="transcriptional" n="203" xml:id="l-203"/>cela un fameux soulagement <lb type="transcriptional" n="204" xml:id="l-204"/>dont je ne me plains aucunément<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="205" xml:id="l-205"/>
+            <p rend="indent" xml:id="p.orig.31" n="31">(J’ai dans ma chambre le fameux portrait d’homme <lb type="transcriptional" n="206" xml:id="l-206"/>(la gravure sur bois) que tu connais. une mandarine de <lb type="transcriptional" n="207" xml:id="l-207"/>Monorou (la grande planche de l’album Bing)<c type="kk">,</c>
+               <ptr target="#note-t-19"/>
+               <lb type="transcriptional" n="208" xml:id="l-208"/>le brin d’herbe (du meme album)<c type="kk">,</c>
+               <ptr target="#note-t-20"/> la piéta<ptr target="#note-t-21"/> et le <lb type="transcriptional" n="209" xml:id="l-209"/>bon samaritain de Delacroix<c type="kk">,</c>
+               <ptr target="#note-t-22"/> et le liseur de Meissonier<ptr target="#note-t-23"/>
+               <lb type="transcriptional" n="210" xml:id="l-210"/>puis deux grands dessins à la plume de roseau.)<ptr target="#note-t-24"/>
+            </p>
+            <pb f="3v" n="7" xml:id="pb-orig-3v-7" facs="#zone-pb-3v-7"/>
+            <lb type="transcriptional" n="211" xml:id="l-211"/>
+            <p rend="indent" xml:id="p.orig.32" n="32">Je lis dans ce moment le médecin de campagne <lb type="transcriptional" n="212" xml:id="l-212"/>de Balzac qui est bien beau<c type="kk">,</c> il y a là-dedans <lb type="transcriptional" n="213" xml:id="l-213"/>une figure de femme pas folle mais trop <lb type="transcriptional" n="214" xml:id="l-214"/>sensible qui est bien charmante<c type="kk">,</c> je te <lb type="transcriptional" n="215" xml:id="l-215"/>l’enverrai quand je l’aurai fini<c type="kp">.</c>
+               <ptr target="#note-t-25"/> Wil m’a écrit <lb type="transcriptional" n="216" xml:id="l-216"/>une bonne lettre toujours très ferme et calme<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="217" xml:id="l-217"/>
+            <p rend="indent" xml:id="p.orig.33" n="33">Ils ont beaucoup de place ici à l’hospice<c type="kk">,</c> il y aurait <lb type="transcriptional" n="218" xml:id="l-218"/>de quoi faire des ateliers pour une trentaine de <lb type="transcriptional" n="219" xml:id="l-219"/>peintres.</p>
+            <lb type="transcriptional" n="220" xml:id="l-220"/>
+            <p rend="indent" xml:id="p.orig.34" n="34">Il faut bien que j’en prenne mon parti<c type="kk">,</c>
+               <lb type="transcriptional" n="221" xml:id="l-221"/>il n’est que trop vrai qu’un tas de peintres deviennent <lb type="transcriptional" n="222" xml:id="l-222"/>fous<c type="kk">,</c> c’est une vie qui rend<c type="kk">,</c> pour dire le moins<c type="kk">,</c>
+               <lb type="transcriptional" n="223" xml:id="l-223"/>très abstrait.<ptr target="#note-t-c"/> Si je me rejette dans le travail <lb type="transcriptional" n="224" xml:id="l-224"/>en plein<c type="kk">,</c> c’est bon<c type="kk">,</c> mais je reste toujours toqué<c type="kp">.</c>
+               <lb type="transcriptional" n="225" xml:id="l-225"/>Si je pouvais m’engager pour 5 ans je <lb type="transcriptional" n="226" xml:id="l-226"/>guérirais considérablement et serais plus <lb type="transcriptional" n="227" xml:id="l-227"/>raisonable et davantage maitre de moi<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="228" xml:id="l-228"/>
+            <p rend="indent" xml:id="p.orig.35" n="35">Mais l’un ou l’autre<c type="kk">,</c> cela m’est égal.</p>
+            <lb type="transcriptional" n="229" xml:id="l-229"/>
+            <p rend="indent" xml:id="p.orig.36" n="36">J’espere qu’il y ait dans le tas de toiles que <lb type="transcriptional" n="230" xml:id="l-230"/>je t’ai envoyés de certaines qui finiront par <lb type="transcriptional" n="231" xml:id="l-231"/>te faire quelque plaisir<c type="kp">.</c>– Si je reste peintre <lb type="transcriptional" n="232" xml:id="l-232"/>alors tot ou tard je reverrai probablement Paris <lb type="transcriptional" n="233" xml:id="l-233"/>et je me promets bien de donner à cette <lb type="transcriptional" n="234" xml:id="l-234"/>occasion une bonne retouche à plusieurs <lb type="transcriptional" n="235" xml:id="l-235"/>vieilles toiles. Que fait Gauguin, j’evite <lb type="transcriptional" n="236" xml:id="l-236"/>encore de lui écrire jusqu’à que je sois <lb type="transcriptional" n="237" xml:id="l-237"/>tout à fait normal mais je pense si souvent <lb type="transcriptional" n="238" xml:id="l-238"/>à lui et j’aimerais tant à savoir si tout <lb type="transcriptional" n="239" xml:id="l-239"/>va relativement bien pour lui.</p>
+            <lb type="transcriptional" n="240" xml:id="l-240"/>
+            <p rend="indent" xml:id="p.orig.37" n="37">Si je n’avais pas été si pressé<c type="kk">,</c> si j’avais <lb type="transcriptional" n="241" xml:id="l-241"/>gardé mon atelier j’aurais cet été encore <lb type="transcriptional" n="242" xml:id="l-242"/>travaillé toutes les toiles que je t’ai envoyées<c type="kp">.</c>
+               <lb type="transcriptional" n="243" xml:id="l-243"/>Tant que les pâtes ne sont pas sèches à fond<c type="kk">,</c>
+               <lb type="transcriptional" n="244" xml:id="l-244"/>naturellement on ne peut pas y gratter<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="245" xml:id="l-245"/>
+            <p rend="indent" xml:id="p.orig.38" n="38">Tu verras bien que les expressions des deux <lb type="transcriptional" n="246" xml:id="l-246"/>femmes<ptr target="#note-t-26"/> sont autres que les expressions <lb type="transcriptional" n="247" xml:id="l-247"/>qu’on voit à Paris.</p>
+            <lb type="transcriptional" n="248" xml:id="l-248"/>
+            <p rend="indent" xml:id="p.orig.39" n="39">Signac est il deja de retour à Paris?</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear Theo,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Your kind letter<ptr target="#note-t-1"/> did me good today, my word – let’s go for St-Rémy then, but I tell you one more time, if after due consideration and consultation with the doctor it would be perhaps either necessary or simply useful and wise to enlist, let’s consider that with the same eye as the rest, and without <hi rend="italics">prior prejudice against it</hi>. That’s all. For dismiss the idea of sacrifice in it – I was writing to our <rs type="person" ref="bio.xml#vg_407">sister</rs> the other day that throughout my life, or almost at least, I’ve sought something other than a martyr’s career, of which I’m not capable.<ptr target="#note-t-2"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">If I find annoyance or cause it, my word I remain stunned by it. Certainly I would gladly respect, I would admire martyrs &amp;c., but you must know that in Bouvard et Pécuchet,<ptr target="#note-t-3"/> for example, quite simply there is some other thing that adapts itself more to our little existences.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">Anyway, I’m packing my trunk, and probably <rs type="person" ref="bio.xml#vg_663">Mr Salles</rs> will go there with me as soon as he can.</p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">Ah, what you said about <rs type="person" ref="bio.xml#vg_1286">Puvis</rs> and <rs type="person" ref="bio.xml#vg_982">Delacroix</rs>
+               <ptr target="#note-t-4"/> is darned right, those fellows have well demonstrated what painting could be, but let’s not confuse things when there are immense distances. Now, myself as a painter, I’ll never signify anything important, I sense it absolutely. Supposing everything were changed, character, upbringing, circumstances, then this or that could have existed. But we’re too positive to confuse. I sometimes regret not having simply kept the Dutch palette of grey tones, and brushed landscapes in Montmartre without pressing the point.
+</p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">Also, I’m thinking of beginning to draw more with the reed pen again which, like last year’s views of Montmajour,<ptr target="#note-t-5"/> is less expensive and distracts me just as much. Today I’ve made one of those drawings which became very dark and quite melancholic for springtime,<ptr target="#note-t-6"/> but anyway, whatever happens to me and in whatever circumstances I find myself, that’s something that I could keep as an occupation for a long time, and in some way could even become a means of earning a livelihood.</p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">Anyway, all in all what does it matter to you or to me to have a little more or a little less annoyance.</p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">Certainly you <hi rend="italics">joined up</hi> much earlier than I did, if we come to that, at the Goupils’, where all in all you spent some pretty bad moments often enough, for which you weren’t always thanked. And indeed you did it with zeal and devotion, because then our <rs type="person" ref="bio.xml#vg_526">father</rs> rather had his back to the wall with the big family at the time, and it was necessary for you to throw yourself into it completely in order to make everything work. I’ve thought again with much emotion of all these old things during my illness.</p>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">And in the end the main thing is to feel ourselves closely united, and that hasn’t yet been disturbed. 
+</p><pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/>
+            <p rend="indent" xml:id="p.trans.10" corresp="p.orig.10" n="10">I have a certain hope that with what I know of my art in total, a time will come when I’ll produce again, although in the asylum. What use would the more artificial life of an artist in Paris be to me – one by which, all in all, I would only be half duped and for which I consequently lack primitive enthusiasm, indispensable for launching myself into it. Physically it’s amazing how well I am, but that isn’t enough of a basis for going on believing that it’s the same mentally.</p>
+            <p rend="indent" xml:id="p.trans.11" corresp="p.orig.11" n="11">I would happily, once I was known there a little, try and make myself a male nurse little by little, in short to work at anything and take up an occupation again – the first one that comes along.</p>
+            <p rend="indent" xml:id="p.trans.12" corresp="p.orig.12" n="12">I’ll have terrible need of <hi rend="italics">père</hi> Pangloss<ptr target="#note-t-7"/> when it naturally comes about that I become amorous again. Alcohol and tobacco have after all this good or bad point – it’s a bit relative, this – that they’re anti-aphrodisiacs, one should call it that I think. Not always to be despised in the exercise of the fine arts.</p>
+            <p rend="indent" xml:id="p.trans.13" corresp="p.orig.13" n="13">Anyway, that will be the ordeal in which one mustn’t forget completely how to jest. For virtue and sobriety, I’m only too afraid, would lead me again into those parts where usually I very quickly lose the compass completely, and where this time I must try to have less passion and more bonhomie. 
+</p><pb f="1r" n="4" xml:id="pb-trans-1r-4" facs="#zone-pb-1r-4"/>
+            <p rend="indent" xml:id="p.trans.14" corresp="p.orig.14" n="14">The possible passionate thing is no great thing for me, although the power remains, I dare believe, to feel oneself attached to the human beings with whom one lives. How is <hi rend="italics">père</hi>
+               <rs type="person" ref="bio.xml#vg_772">Tanguy</rs> – you must give him my warm regards.</p>
+            <p rend="indent" xml:id="p.trans.15" corresp="p.orig.15" n="15">I hear in the newspapers that there are good things at the Salon. Listen – don’t make yourself a completely exclusive Impressionist after all, if there’s good in something let’s not lose sight of it. Certainly colour is making progress, <hi rend="italics">precisely by</hi> the Impressionists, even when they go astray. But <rs type="person" ref="bio.xml#vg_982">Delacroix</rs> was already more complete than they are.</p>
+            <p rend="indent" xml:id="p.trans.16" corresp="p.orig.16" n="16">And my goodness, <rs type="person" ref="bio.xml#vg_1226">Millet</rs>, who has hardly any colour, what work his is!</p>
+            <p rend="indent" xml:id="p.trans.17" corresp="p.orig.17" n="17">Madness is salutary for this, that one becomes perhaps less exclusive.</p>
+            <p rend="indent" xml:id="p.trans.18" corresp="p.orig.18" n="18">I don’t regret having wanted to know a little technically about this question of the theories of colours.</p>
+            <p rend="indent" xml:id="p.trans.19" corresp="p.orig.19" n="19">As an artist one is merely a link in a chain, and whether you find or you don’t find, you can console yourself with that.</p>
+            <p rend="indent" xml:id="p.trans.20" corresp="p.orig.20" n="20">I’ve heard talk of a completely green interior with a green woman at the Salon which people were saying good things about,<ptr target="#note-t-8"/> as well as a portrait by <rs type="person" ref="bio.xml#vg_1196">Mathey</rs>,<ptr target="#note-t-9"/> and another by <rs type="person" ref="bio.xml#vg_858">Besnard</rs>, ‘The siren’.<ptr target="#note-t-10"/> People were also saying that there’s something extraordinary by a fellow called <rs type="person" ref="bio.xml#vg_1447">Zorn</rs>, but they didn’t say what,<ptr target="#note-t-11"/> and that there was a <rs type="person" ref="bio.xml#vg_925">Carolus-Duran</rs> there, Triumph of Bacchus, bad.<ptr target="#note-t-12"/> However, I still find his ‘Lady with a glove’ in the Luxembourg<ptr target="#note-t-13"/> so good; anyway, there are things that aren’t serious that I like a lot, such as a book like Bel-ami.<ptr target="#note-t-14"/> And Carolus’s work is a little like that. Our epoch has been like that, though, and all Badinguet’s time<ptr target="#note-t-15"/> too. And if a painter does as he sees, he always remains someone.</p>
+            <p rend="indent" xml:id="p.trans.21" corresp="p.orig.21" n="21">Ah, to paint figures like <rs type="person" ref="bio.xml#vg_1222">Claude Monet</rs> paints landscapes. That’s what remains to be done despite everything, and before, of necessity, one<ptr target="#note-t-16"/> sees only Monet among the Impressionists.
+</p><pb f="2r" n="5" xml:id="pb-trans-2r-5" facs="#zone-pb-2r-5"/>
+            <p rend="indent" xml:id="p.trans.22" corresp="p.orig.22" n="22">For after all in figures, <rs type="person" ref="bio.xml#vg_982">Delacroix</rs>, <rs type="person" ref="bio.xml#vg_1226">Millet</rs>, several sculptors have otherwise done better than the Impressionists, and even <rs type="person" ref="bio.xml#vg_899">J. Breton</rs>.</p>
+            <p rend="indent" xml:id="p.trans.23" corresp="p.orig.23" n="23">Anyway, my dear brother, let’s be just, and I say to you <hi rend="italics">as I retire</hi>, let’s think, just when we’re getting too old to class ourselves with the young ones, of what we have loved in our time, <rs type="person" ref="bio.xml#vg_1226">Millet</rs>, <rs type="person" ref="bio.xml#vg_899">Breton</rs>, <rs type="person" ref="bio.xml#vg_1107">Israëls</rs>, <rs type="person" ref="bio.xml#vg_1444">Whistler</rs>, <rs type="person" ref="bio.xml#vg_982">Delacroix</rs>, <rs type="person" ref="bio.xml#vg_1176">Leys</rs>. And be fully assured that I myself am sufficiently convinced that I shan’t see a future beyond that, nor moreover desire one.</p>
+            <p rend="indent" xml:id="p.trans.24" corresp="p.orig.24" n="24">Now society is as it is, naturally we can’t wish for it to adapt itself just to our personal needs. Anyway, however while finding it really really good to go to St-Rémy, however with people like me it would really be more just to stuff them into the legion. We can’t do anything about it, but more than probably they’d refuse me there, at least here where my adventure is too well known, and above all exaggerated. I say this very, very seriously, physically I’m better than I have been for years and years, and I could do military service. So let’s think again about that while going to St-Rémy. I shake your hand heartily, and your <rs type="person" ref="bio.xml#vg_416">wife</rs>’s too.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.25" corresp="p.orig.25" n="25">Ever yours,</p>
+            <p xml:id="p.trans.26" corresp="p.orig.26" n="26">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.27" corresp="p.orig.27" n="27">
+               </p><pb f="3r" n="6" xml:id="pb-trans-3r-6" facs="#zone-pb-3r-6"/>
+            <p xml:id="p.trans.28" corresp="p.orig.28" n="28">Ah, when I wrote to you that we mustn’t forget to appreciate what’s good in those who aren’t Impressionists,<ptr target="#note-t-17"/> I didn’t exactly mean to say that I was urging you to admire the Salon beyond measure, but rather a heap of people like, for example, <rs type="person" ref="bio.xml#vg_1126">Jourdan</rs>, who has just died in Avignon,<ptr target="#note-t-18"/>
+               <rs type="person" ref="bio.xml#vg_355">Antigna</rs>, <rs type="person" ref="bio.xml#vg_1022">Feyen-Perrin</rs>, all those whom we knew so well before, when we were younger, why forget them or why attach no importance to their present-day equivalents? Why are <rs type="person" ref="bio.xml#vg_976">Daubigny</rs> and <rs type="person" ref="bio.xml#vg_1282">Quost</rs> and <rs type="person" ref="bio.xml#vg_1112">Jeannin</rs> not colourists for example? So many distinctions in Impressionism do <hi rend="italics">not</hi> have the importance one wanted to see in them.</p>
+            <p rend="indent" xml:id="p.trans.29" corresp="p.orig.29" n="29">Crinolines also had something pretty and consequently good about them, but anyway the fashion was fortunately short-lived all the same. Not for some people.</p>
+            <p rend="indent" xml:id="p.trans.30" corresp="p.orig.30" n="30">And thus we’ll always retain a certain passion for Impressionism, but I sense that I’m returning more and more to the ideas I already had before coming to Paris.</p>
+            <p rend="indent" xml:id="p.trans.31" corresp="p.orig.31" n="31">Now that you’re married we no longer have to live for great ideas but, believe it, for little ones only. And I find that a real relief which I don’t complain about at all.</p>
+            <p rend="indent" xml:id="p.trans.32" corresp="p.orig.32" n="32">(In my room I have the famous portrait of a man (the wood engraving) that you know, a mandarin woman by Monorou (the large print from the <rs type="person" ref="bio.xml#vg_290">Bing</rs> album),<ptr target="#note-t-19"/> the blade of grass (from the same album),<ptr target="#note-t-20"/> the Pietà<ptr target="#note-t-21"/> and the good Samaritan by <rs type="person" ref="bio.xml#vg_982">Delacroix</rs>,<ptr target="#note-t-22"/> and <rs type="person" ref="bio.xml#vg_1208">Meissonier</rs>’s reader,<ptr target="#note-t-23"/> then two large reed pen drawings.)<ptr target="#note-t-24"/>
+               </p><pb f="3v" n="7" xml:id="pb-trans-3v-7" facs="#zone-pb-3v-7"/>
+            <p rend="indent" xml:id="p.trans.33" corresp="p.orig.33" n="33">At the moment I’m reading <rs type="person" ref="bio.xml#vg_519">Balzac</rs>’s Le médecin de campagne, which is really fine, in it there’s a character of a woman, not mad but too sensitive, who is really charming, I’ll send it to you when I’ve finished it.<ptr target="#note-t-25"/>
+               <rs type="person" ref="bio.xml#vg_407">Wil</rs> wrote me a kind letter, still very firm and calm.</p>
+            <p rend="indent" xml:id="p.trans.34" corresp="p.orig.34" n="34">They have a lot of room here at the hospital, there’d be enough to make studios for thirty or so painters.</p>
+            <p rend="indent" xml:id="p.trans.35" corresp="p.orig.35" n="35">I really must make up my mind, it’s only too true that an awful lot of painters go mad, it’s a life which makes you very distracted, to say the least. If I throw myself fully into work again, that’s good, but I still remain cracked. If I could enlist for 5 years I would recover considerably and would be more rational and more the master of myself.</p>
+            <p rend="indent" xml:id="p.trans.36" corresp="p.orig.36" n="36">But one or the other, it’s all the same to me.</p>
+            <p rend="indent" xml:id="p.trans.37" corresp="p.orig.37" n="37">I hope that in the heap of canvases I’ve sent you there may be some which will end up giving you pleasure. If I remain a painter, then sooner or later I’ll probably see Paris again, and I firmly promise myself that I’ll thoroughly touch up several old canvases on that occasion. What’s <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> doing, I’m still avoiding writing to him until I’m completely normal, but I think of him so often, and I’d so much like to know if everything is going relatively well for him.</p>
+            <p rend="indent" xml:id="p.trans.38" corresp="p.orig.38" n="38">If I hadn’t been in such a hurry, if I’d kept my studio, this summer I would have worked again on all the canvases I’ve sent you. As long as the impasto isn’t dry all the way through, naturally it can’t be scraped.</p>
+            <p rend="indent" xml:id="p.trans.39" corresp="p.orig.39" n="39">You’ll clearly see that the two women’s expressions<ptr target="#note-t-26"/> are different from the expressions one sees in Paris.</p>
+            <p rend="indent" xml:id="p.trans.40" corresp="p.orig.40" n="40">Is <rs type="person" ref="bio.xml#vg_1350">Signac</rs> back in Paris yet?</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript (sheet 1, 3); reproduction (sheet 2)</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Vincent writes that Theo’s letter did him good ‘today’. This was <ref target="let766.xml">letter 766</ref> of 2 May, which is why we have dated the present letter to Friday, 3 May 1889. This is in keeping with the date given it by Jo van Gogh-Bonger in <hi rend="italics">Brieven</hi> 1914; it is possible that she had a postmark to rely on.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Decision regarding Vincent’s admission to the asylum at Saint-Rémy <ref target="let760.xml">(760)</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="ogt_2">
+            <p>Vincent’s plan to join the Foreign Legion <ref target="let763.xml">(763)</ref>
+            </p>
+         </note>
+         <note n="3" xml:id="ogt_3">
+            <p>Theo’s engagement and marriage to Jo Bonger <ref target="let728.xml">(728)</ref>
+            </p>
+         </note>
+         <note n="4" xml:id="ogt_4">
+            <p>Third consignment of paintings from Arles <ref target="let767.xml">(767)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>This was Theo’s <ref target="let766.xml">letter 766</ref>.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>Vincent wrote this to <rs type="person" ref="bio.xml#vg_407">Willemien</rs> in <ref target="let764.xml">letter 764</ref>.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>For <rs type="person" ref="bio.xml#vg_596">Flaubert</rs>’s <hi rend="italics"><ref target="bibliolist.xml#_lit_498">Bouvard et Pécuchet</ref></hi>, <ref target="let669.xml#note-t-9">see letter 669, n. 9.</ref>
+            </p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>Theo had written about <rs type="person" ref="bio.xml#vg_1286">Puvis de Chavannes</rs> and <rs type="person" ref="bio.xml#vg_981">Degas</rs> (not about <rs type="person" ref="bio.xml#vg_982">Delacroix</rs>, as Vincent writes here). <ref target="let766.xml">See letter 766</ref>.</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>Van Gogh is referring to the second series of pen drawings that he made of Montmajour, in the first half of July 1888. <ref target="let639.xml">See letter 639</ref> and <ref target="bibliolist.xml#Cat.Amsterdam2007">cat. Amsterdam 2007</ref>, pp. 135-146.</p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>
+               <hi rend="italics">Weeping tree on a lawn</hi> (<rs type="artwork" ref="artwork.xml#ill_2661">F 1468 / JH 1498</rs>).</p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>The philosopher Pangloss is a character in <rs type="person" ref="bio.xml#vg_844">Voltaire</rs>’s <hi rend="italics"><ref target="bibliolist.xml#_lit_445">Candide</ref></hi>. Van Gogh is alluding here to Pangloss’s cheerfully naive idea that ‘all is for the best in the best of all possible worlds’ (tout est pour le mieux dans le meilleur des mondes). <ref target="let568.xml#note-t-3">See letter 568, n. 3.</ref>
+            </p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>The information subsequently given by Van Gogh about paintings that were exhibited at the 1889 Salon was taken from the article ‘Le Salon. Premier article’ (The Salon. First article) by <rs type="person" ref="bio.xml#vg_1837">Edmond Jacques</rs> in <ref target="bibliolist.xml#journal_Intransigeant"><hi rend="italics">L’Intransigeant</hi></ref> of 1 May 1889, pp. 1-2. Van Gogh refers to a passage that discusses two works by <rs type="person" ref="bio.xml#vg_1175">Maurice Lobre</rs>: ‘They are modest interiors, with a fragrance of intimacy, in a delightful key. The green sitting room, decorated with green pots, darkened by green curtains, into which a faint light slips through a half-open door, is an exquisitely delicate little jewel. The girl at luncheon is also very charming, but it does not have the same unity and does not please the eye to the same degree.’ (Ce sont des intérieurs modestes, tout parfumés d’intimité, dans une note charmante. Le salon vert, orné de poteries vertes, assombri de rideaux verts, où glisse une faible lumière par une porte entr’ouverte est un petit bijou d’une exquise délicatesse. Le déjeuner de la fille est fort charmant aussi; mais il n’a pas la même unité et ne flatte pas, au même point, le regard.) Van Gogh had apparently taken these to be a single painting of a woman in an interior. Both works bore the title <hi rend="italics">Intérieur</hi> in the catalogue of the Salon. See <ref target="bibliolist.xml#Exhib.cat.Paris1889-2">exhib. cat. Paris 1889-2</ref>, p. 131, cat. nos. 1719-1720.</p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>After mentioning a few mediocre portraits, <rs type="person" ref="bio.xml#vg_1837">Edmond Jacques</rs> goes on to say: ‘Mr <rs type="person" ref="bio.xml#vg_1196">Mathey</rs> is more incisive. His two young woman are interpreted with a most subtle art. And yet I prefer to them the etcher <rs type="person" ref="bio.xml#vg_1326">Rops</rs>, that masterpiece from last year.’ (M. Mathey est plus pénétrant. Ses deux jeunes femmes sont interprétées avec un art très subtil. Je leur préfère cependant l’aqua-fortiste Rops, cette oeuvre maîtresse de l’an dernier.) (p. 2) Apparently Van Gogh understood this as referring to a single work depicting two women, but Mathey exhibited two portraits: <hi rend="italics"><rs type="artwork" ref="artwork.xml#noill_527">Portrait de Mme P.S.</rs></hi> (Portrait of Madame P.S.) and <hi rend="italics"><rs type="artwork" ref="artwork.xml#noill_151">Portrait de Mme W.S.</rs></hi> (Portrait of Madame W.S.). See <ref target="bibliolist.xml#Exhib.cat.Paris1889-2">exhib. cat. Paris 1889-2</ref>, p. 139, cat. nos. 1826-1827.</p>
+         </note>
+         <note n="10" xml:id="note-t-10">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1837">Jacques</rs> writes: ‘So loud voices will be raised against Mr <rs type="person" ref="bio.xml#vg_858">Besnard</rs>. I have no need to wait. It’s certain. It’s a matter of fact that Mr Besnard has painted no ordinary thing. His <hi rend="italics">Sirène</hi> is a young woman with a strange expression, leaning against a tree, at the edge of a lake. It would be nothing, if that was all there was. But the artist has chosen that time of day when, through an effect of the sunset, the lake – it’s Lake Annecy – assumes a pink colour, absolutely pink. This phenomenon does not last long, but it is repeated regularly every evening. Every traveller has observed it. No matter! It’s the exception, and voices will be raised at it, I say so again. Ah well, I shall not raise mine, for two reasons: the first is that I am sure of the master’s sincerity; the second is that this piece, destined in advance to be the object of every exclamation, fashionable or otherwise, is admirably painted, and that there emanates from it a profound and disturbing poetry.’ (Aussi on criera fort contre M. Besnard. Je n’ai pas besoin d’attendre. C’est certain. Il est de fait que M. Bernard <hi rend="italics">[sic]</hi> n’a pas peint une chose ordinaire. Sa <hi rend="italics">Sirène</hi>, c’est une jeune fille à l’oeuil étrange, adossée à un arbre, sur le bord d’un lac. Ce ne serait rien, s’il n’y avait que cela. Mais l’artiste a choisi l’heure où, par un effet de coucher de soleil, le lac – c’est celui d’Annecy – prend une coloration rose, absolument rose. Ce phénomène dure peu, mais il se renouvelle régulièrement chaque soir. Tous les voyageurs l’ont observé. N’importe! c’est l’exception, et l’on criera, je le repète. Eh bien, moi, je ne crierai pas pour deux motifs: le premier, c’est que je suis sûr de la sincérité du maître; le second, c’est que ce morceau, voué d’avance à toutes les exclamations boulevardières et autres, est admirablement peint, et qu’il s’en dégage un poésie profonde et troublante.)</p>
+            <p rend="indent">The painting is <hi rend="italics">A siren</hi>, 1889 (Copenhagen, Ny Carlsberg Glypothek). <rs type="artwork" ref="artwork.xml#ill_579">Ill. 579</rs>. <ref target="bibliolist.xml#Exhib.cat.Paris1889-2">Exhib. cat. Paris 1889-2</ref>, p. 20, no. 237.</p>
+         </note>
+         <note n="11" xml:id="note-t-11">
+            <p>The works exhibited by <rs type="person" ref="bio.xml#vg_1447">Anders Zorn</rs> at the Salon were <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_1448">A l’air; – Suède</rs></hi> (Out of doors – Sweden) and <hi rend="italics"><rs type="artwork" ref="artwork.xml#noill_811">Portrait de Mme R</rs></hi>. (Portrait of Madame R.) See <ref target="bibliolist.xml#Exhib.cat.Paris1889-2">exhib. cat. Paris 1889-2</ref>, p. 210, nos. 2765-2766.</p>
+         </note>
+         <note n="12" xml:id="note-t-12">
+            <p>
+               <rs type="person" ref="bio.xml#vg_925">Charles Carolus-Duran</rs>, <hi rend="italics">Bacchus</hi> (present whereabouts unknown). See <ref target="bibliolist.xml#Exhib.cat.Paris1889-2">exhib. cat. Paris 1889-2</ref>, p. 39, no. 484. An engraving after this by <rs type="person" ref="bio.xml#vg_1513">Clément Edouard Bellenger</rs> appeared in <hi rend="italics">L’Illustration. Le Salon de 1889</hi> (27 April 1889), pp. 350-351. <rs type="artwork" ref="artwork.xml#ill_678">Ill. 678</rs>. In his review of the Salon, <rs type="person" ref="bio.xml#vg_1837">Jacques</rs> called the work ‘banal’.</p>
+         </note>
+         <note n="13" xml:id="note-t-13">
+            <p>
+               <rs type="person" ref="bio.xml#vg_925">Charles Carolus-Duran</rs>, <hi rend="italics">Lady with a glove (Mrs Carolus-Duran)</hi>, 1869 (Paris, Musée d’Orsay). <rs type="artwork" ref="artwork.xml#ill_677">Ill. 677</rs>. Van Gogh no doubt associated this work with <hi rend="italics">Bel-ami</hi> because of its sophistication.</p>
+         </note>
+         <note n="14" xml:id="note-t-14">
+            <p>For <rs type="person" ref="bio.xml#vg_708">Maupassant</rs>’s <hi rend="italics"><ref target="bibliolist.xml#_lit_446">Bel-ami</ref></hi>, <ref target="let568.xml#note-t-11">see letter 568, n. 11.</ref>
+            </p>
+         </note>
+         <note n="15" xml:id="note-t-15">
+            <p>The era of <rs type="person" ref="bio.xml#vg_496">Napoleon <hi rend="sc">iii</hi>
+               </rs>, whose nickname was ‘Badinguet’. Some think that this name can be traced to a caption on a lithograph by <rs type="person" ref="bio.xml#vg_1043">Gavarni</rs>, which mentions a certain Eugénie who is ‘the old woman of Badinguet’ (l’ancienne à Badinguet). The more likely explanation is that the name refers to Louis Napoleon’s escape from the Fort of Ham (1846) wearing the clothes of the mason Badinguet.</p>
+         </note>
+         <note n="16" xml:id="note-t-16">
+            <p>After ‘qu’on ne’ Van Gogh crossed out ‘me deïfie’.</p>
+         </note>
+         <note n="17" xml:id="note-t-17">
+            <p>He wrote this in <ref target="#p.orig.15">these lines</ref>.</p>
+         </note>
+         <note n="18" xml:id="note-t-18">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1126">Adolphe Jourdan</rs> had died on 22 February 1889 in Nîmes, a city not far from Avignon.</p>
+         </note>
+         <note n="19" xml:id="note-t-19">
+            <p>‘Monorou’ must refer to the double page <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_2289">Portrait of Ousoukoumo</rs></hi> (‘Bright Clouds’), described as ‘a celebrated beauty of Yédo at the beginning of the 17th century’ (‘beauté célèbre de Yédo au commencement du <hi rend="sc">xvii</hi>e siecle’, since he writes ‘from the same album’ (namely the one with the ‘Study of grasses’). The caption reads ‘Kakémono. School of Moronobou. End of 17th century. Engraved and printed by Gillot’ (Kakémono. – École de Moronobou. Fin du xviie siècle. Grav. Impr. par Gillot). The engraver is probably <rs type="person" ref="bio.xml#vg_1732">Eugène Louis Gillot</rs>
+               <rs type="artwork" ref="artwork.xml#ill_2289">Ill. 2289</rs>. See <ref target="bibliolist.xml#journal_JaponArtistique"><hi rend="italics">Le Japon Artistique</hi></ref>, no. 2 (June 1888), unnumbered (before DH and after AA – in the luxury edition printed on Japan paper, numbered FA, but appearing there without a caption). This Kakémono was done by Ando Kaïghetsudo, a pupil of Hishigava Moronobou. Van Gogh misspelled the name of the artist and speaks of ‘une mandarine’, a non-existant feminine form of ‘mandarin’ (a Chinese official). Cf. also <ref target="let686.xml#note-t-11">letter 686, n. 11</ref> and <ref target="bibliolist.xml#Roskill1970-1">Roskill 1970-1</ref>, pp. 82-83. With thanks to Tsukasa Kōdera.</p>
+         </note>
+         <note n="20" xml:id="note-t-20">
+            <p>For the print <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_2251">Study of grass</rs></hi>, <ref target="let686.xml#note-t-11">see letter 686, n. 11.</ref>
+            </p>
+         </note>
+         <note n="21" xml:id="note-t-21">
+            <p>For <rs type="person" ref="bio.xml#vg_982">Delacroix</rs>’s <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_75">Pietà</rs></hi>, <ref target="let686.xml#note-t-3">see letter 686, n. 3.</ref>
+            </p>
+         </note>
+         <note n="22" xml:id="note-t-22">
+            <p>
+               <rs type="person" ref="bio.xml#vg_982">Delacroix</rs> made two paintings of <hi rend="italics">The Good Samaritan</hi>: one dating from 1849-1851 (private collection) and one from 1852 (London, Victoria and Albert Museum). The lithograph by <rs type="person" ref="bio.xml#vg_1150">Jules Joseph Augustin Laurens</rs>, which Van Gogh owned, is based on the first version, in which the injured man is lifted off his horse. See <ref target="bibliolist.xml#Johnson1981-1989">Johnson 1981-1989</ref>, vol. 3, pp. 224-225, 229, cat. nos. 437, 446. Van Gogh’s copy, to which he applied a grid to aid him in copying it, has been preserved (Amsterdam, Van Gogh Museum). <rs type="artwork" ref="artwork.xml#ill_2290">Ill. 2290</rs>. (t*139) The painting he made after it is <hi rend="italics">The Good Samaritan (after Delacroix)</hi> (<rs type="artwork" ref="artwork.xml#ill_2901">F 633 / JH 1974</rs>) of May 1890.</p>
+         </note>
+         <note n="23" xml:id="note-t-23">
+            <p>For <rs type="person" ref="bio.xml#vg_1208">Meissonier</rs>’s <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_1884">The reader</rs></hi>, engraved by <rs type="person" ref="bio.xml#vg_1118">Jacquemart</rs>, <ref target="let686.xml#note-t-7">see letter 686, n. 7.</ref>
+            </p>
+         </note>
+         <note n="24" xml:id="note-t-24">
+            <p>These were most likely <hi rend="italics">The courtyard of the hospital</hi> (<rs type="artwork" ref="artwork.xml#ill_2784">F 1467 / JH 1688</rs>) and the drawing which Van Gogh had made that day, <hi rend="italics">Weeping tree on a lawn</hi> (<rs type="artwork" ref="artwork.xml#ill_2661">F 1468 / JH 1498</rs>). They measure 49 x 61.5 cm and 45.5 x 59 cm, respectively. </p>
+         </note>
+         <note n="25" xml:id="note-t-25">
+            <p>In the novel <hi rend="italics"><ref target="bibliolist.xml#_lit_516">Le médecin de campagne</ref></hi> (1833), <rs type="person" ref="bio.xml#vg_519">Honoré de Balzac</rs> expressed his own social, political and religious views. Dr Benassis, a paragon of human kindness, has turned a village into a model community, but he tells the army commander Genestas the underlying reason for his good works: his attempt to forget an unhappy love affair.</p>
+            <p rend="indent">Van Gogh’s remark about the woman refers to the 22-year-old La Fosseuse, an orphan whom Benassis has taken under his wing. Both of them have had much misfortune in their lives. La Fosseuse is plagued by mood swings and is extremely sensitive to natural beauty. She has a weak constitution and suffers from all kinds of complaints, mostly caused by her nervous condition.</p>
+            <p rend="indent">Theo’s estate contains a copy of this novel, published in 1884 by Calmann-Lévy in Paris. It cannot be ascertained whether this copy ever belonged to Vincent.</p>
+         </note>
+         <note n="26" xml:id="note-t-26">
+            <p>The two women Van Gogh refers to are the portraits of <rs type="person" ref="bio.xml#vg_648">Augustine Roulin</rs> and <rs type="person" ref="bio.xml#vg_383">Marie Ginoux</rs>. The consignment most likely contained four versions of <hi rend="italics">Augustine Roulin (‘La berceuse’)</hi>, <rs type="artwork" ref="artwork.xml#ill_2762">F 504 / JH 1655</rs>, <rs type="artwork" ref="artwork.xml#ill_2774">F 506 / JH 1670</rs>, <rs type="artwork" ref="artwork.xml#ill_2776">F 507 / JH 1672</rs> and <rs type="artwork" ref="artwork.xml#ill_2775">F 508 / JH 1671</rs> (<ref target="let774.xml#note-t-2">see letter 774, n. 2</ref>), as well as <hi rend="italics">Marie Ginoux (‘The Arlésienne’)</hi> (<rs type="artwork" ref="artwork.xml#ill_2744">F 489 / JH 1625</rs>). Provenance research undertaken by The Metropolitan Museum of Art in New York has revealed that the second version, <hi rend="italics">Marie Ginoux (‘The Arlésienne’)</hi> (<rs type="artwork" ref="artwork.xml#noill_812">F 488 / JH 1624</rs>), was in the possession of Madame Ginoux. See also <ref target="bibliolist.xml#Feilchenfeldt2005">Feilchenfeldt 2005</ref>, p. 297.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>Read: ‘quelques que soient les circonstances dans lesquelles’.</p>
+         </note>
+         <note n="b" xml:id="note-t-b">
+            <p>‘tout à fait’ (completely) is to be taken as modifying ‘oublier’ (forget), not ‘blaguer’ (jest).</p>
+         </note>
+         <note n="c" xml:id="note-t-c">
+            <p>Read: ‘distrait’.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

@@ -1,0 +1,795 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh XML to another format.
+            The processed document came from file:/Users/feniam/Library/CloudStorage/OneDrive-KNAW/Documents/Van%20Gogh/tei/about/introIV.xml 
+            It is work in progress. 
+            The conversion was done at 2026-02-05T14:20:07.096365+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="about"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+            <teiHeader>
+                <fileDesc>
+                    <titleStmt>
+                        <title>Vincent van Gogh: The Letters. The history of the publication of the letters</title>
+      </titleStmt>
+                    
+
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+            <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+            <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p></licence></availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+                    <sourceDesc>
+                        <p>Original document</p>
+                    </sourceDesc>
+                </fileDesc> 
+            </teiHeader>
+            
+            <text>
+    <body divRole="doc-translations">
+        <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            
+            <head xml:id="head.en.0">The history of the publication of the letters</head>
+
+            
+                    
+
+
+
+<div xml:id="intro.IV.1">
+<head n="1" xml:id="head.1">Introduction</head>
+
+
+
+
+<p xml:id="p.3" n="3">The present edition is the latest in a long line of publications of Van Gogh’s letters. Contrary to a widely-held belief, this history did not begin with the publication of the first major edition of the letters, the 1914 <hi rend="italics">Vincent van Gogh. Brieven aan zijn broeder</hi> edited by <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>, since brief quotations from them had appeared in the catalogue to the Van Gogh exhibition in the Kunstzaal Panorama as early as 1892. There had already been an initial – unintentional – move in this direction some years before Van Gogh’s untimely death, when it began to dawn on a small circle of people in Paris that the extraordinary artist also wrote remarkable letters.</p>
+
+
+<p rend="indent" xml:id="p.4" n="4">In this chapter we outline the history of the publication of Van Gogh’s letters.<ptr target="#note-t-1"/> The subject is inextricably bound up with the reception of Van Gogh’s work, with the gradual reemergence of letters from and to other correspondents and of other documents, and with the genesis of the Van Gogh myth. Within the scope of this chapter, however, such aspects can only be touched on in passing.<ptr target="#note-t-2"/> We have likewise not tried to compile a full bibliography of publications of Van Gogh’s letters in all languages, simply because it would have required a wide-ranging bibliographic study that was not feasible within the parameters of the Van Gogh Letters Project. We focus on the key moments in the publication history – the editions that marked a new step in the dissemination of his correspondence in print – and we also discuss the significance of some of the translations.</p>
+
+
+</div>
+<div xml:id="intro.IV.2">
+<head n="2" xml:id="head.2">The early publications of the letters</head>
+
+
+<div xml:id="intro.IV.2.1">
+<head n="2.1" xml:id="head.2.1"><hi rend="italics">Around 1890</hi></head>
+    
+    
+    
+
+<p xml:id="p.5" n="5">The myth which holds that Van Gogh encountered nothing but misunderstanding during his life is as stubborn as it is explicable. But things are not as black and white as they are thought to be. The steps taken immediately after his death to publicize his work and publish extracts from his correspondence could never have been as successful as they were had they not been preceded by a number of different events. In January 1890 the avant-garde critic <rs type="person" ref="bio.xml#vg_521">Albert Aurier</rs> published in his series of articles ‘Les isolés’, an article praising Van Gogh, in <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure de France</hi></ref>, a magazine read at the time by everyone with an interest in modern art.<ptr target="#note-t-3"/> <rs type="person" ref="bio.xml#vg_831">Emile Bernard</rs> said that he had shown Aurier the letters Van Gogh had written to him, and the sketches and the content had kindled the young critic’s enthusiasm.<ptr target="#note-t-4"/> There can be no doubt that Aurier read the letters – the description of Van Gogh’s temperament in his <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure</hi></ref> article is couched in terms taken straight from one of them.<ptr target="#note-t-5"/></p>
+    
+
+<p rend="indent" xml:id="p.6" n="6">When Vincent died, Theo wanted <rs type="person" ref="bio.xml#vg_521">Aurier</rs> to have the honour of being the first to devote a lengthier publication to his deeply-mourned brother, and he told the critic that other writers had shown an interest – yet another indication that Van Gogh was no longer a complete unknown. Some six weeks after Vincent’s death, Theo wrote to his mother: ‘Last week we had a painter or a friend of Vincent’s to dinner three times, one was Aurier. He thinks he will be able to write a history of Vincent and promised he will often come to root around in his letters. He is someone who makes an extremely good impression. I’m still finding such interesting things in Vincent’s letters, and it would really be a remarkable book if people could see how much he thought and remained true to himself.’<ptr target="#note-t-6"/></p>
+
+
+<p rend="indent" xml:id="p.8" n="8">The writers of exhibition reviews pointed to the unusual aspects of Vincent’s work, sometimes dismissively, but most of the critics were at least intrigued, if not entirely won over.<ptr target="#note-t-7"/> The letters of condolence Theo received after Vincent’s death also provide a considerable insight into his early reputation.<ptr target="#note-t-8"/> Admittedly, the many compliments they contain might have been prompted in part by consideration for his bereaved relatives, but this apart there was also clearly a sincere regard for the artist.</p>
+    
+
+<p rend="indent" xml:id="p.9" n="9">After his brother’s death Theo felt that he had a mission to find understanding and esteem for his work in collaboration with a small group of sympathetic artists and critics, but his deteriorating health caught up with him. In October 1890, in the advanced stages of syphilis, he suffered a bout of severe mental confusion. He had to be admitted to an asylum, was transferred to a clinic in Utrecht and died in January 1891, just six months after his older brother. <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> was left a widow at twenty-nine with a small son, <rs type="person" ref="bio.xml#vg_418">Vincent Willem</rs>, who had been named after his artist uncle barely a year earlier. Her life had been turned upside down in the space of two years. She left Paris, returned to the Netherlands and opened a guest house in Bussum to provide for herself and her child. She had the responsibility for a large collection of works of art and immediately resolved to continue Theo’s mission – to gain recognition for Vincent’s work. On 14 November 1891 she noted in her diary: ‘Besides the child he [Theo] has bequeathed me another task – Vincent ‘s work – to get it seen and appreciated as much as possible; keeping all the treasures that Theo and Vincent had collected intact for the child – that, too, is my work.’<ptr target="#note-t-9"/> Soon after this she wrote, ‘now I’m going to start on the letters in earnest and diligently, before the summer rush begins, they have to be ready,’<ptr target="#note-t-10"/> and set herself the goal of publishing Vincent’s letters to Theo. It was to take her until 1914 to achieve it.<ptr target="#note-t-11"/></p>
+    
+    
+</div><div xml:id="intro.IV.2.2">
+<head n="2.2" xml:id="head.2.2"><hi rend="italics">Publication of the first extracts: Netherlands 1892-1893</hi></head>
+    
+    
+    
+
+<p xml:id="p.10" n="10"><rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> had opened her guest house in Bussum, a village in the attractive surroundings of the region known as Het Gooi (not far from Amsterdam) where several Dutch artists and writers lived or spent part of the year. Among the people she got to know were the artists <rs type="person" ref="bio.xml#vg_1880">Jan Toorop</rs> and <rs type="person" ref="bio.xml#vg_1881">Richard Roland Holst</rs>, and the psychiatrist and writer <rs type="person" ref="bio.xml#vg_588">Frederik van Eeden</rs>. She also had regular contacts with the artist and critic <rs type="person" ref="bio.xml#vg_847">Jan Veth</rs>, who was married to her old school friend <rs type="person" ref="bio.xml#vg_1901">Anna Dirks</rs>. Although Jo found that Van Eeden and Veth were initially lukewarm at best about Van Gogh’s art, she insisted that they should also take notice of his letters. Here she met with a degree of success.<ptr target="#note-t-12"/></p>
+    
+
+<p rend="indent" xml:id="p.11" n="11"><rs type="person" ref="bio.xml#vg_1881">Richard Roland Holst</rs> was the first person to make real use of the direct access he had to Van Gogh’s letters. He was one of the organizers of the Van Gogh exhibition that ran in the Kunstzaal Panorama (Amsterdam) from 17 December 1892 to 5 February 1893.<ptr target="#note-t-13"/> He produced a Symbolist print inspired by Van Gogh’s <hi rend="italics">Sunflowers</hi> for the cover of the accompanying catalogue, and among the works listed he included four brief quotations from the letters, all taken from the later letters in French.<ptr target="#note-t-14"/></p>
+    
+
+<p rend="indent" xml:id="p.12" n="12">With the inclusion of quotations from the letters in his catalogue, <rs type="person" ref="bio.xml#vg_1881">Roland Holst</rs> was the first person to publicly establish a connection between Van Gogh’s work and his letters, but it would have reached a small and almost exclusively Dutch audience. This changed in August 1893 when longer extracts appeared in the Dutch-language Belgian avant-garde magazine <hi rend="italics">Van Nu en Straks</hi>.<ptr target="#note-t-15"/> The young artist <rs type="person" ref="bio.xml#vg_1882">Henry van de Velde</rs>, the editor responsible for the design of the journal, in consultation with the editor-in-chief <rs type="person" ref="bio.xml#vg_1883">August Vermeylen</rs>, chose passages from nine letters in Dutch and four in French. He preceded them with an introduction in which he explained the editors’ intention in simple and unmistakable terms: ‘to establish a memorial to praise Vincent van Gogh’. Van Gogh’s work had been exhibited at the Salon of Les Vingt in Brussels in January 1890 and in February 1891, and now, yet again, Belgium proved more receptive than any other country to the controversial Dutchman.<ptr target="#note-t-16"/></p>
+    
+
+<p rend="indent" xml:id="p.13" n="13">The passages for <hi rend="italics">Van Nu en Straks</hi> were selected to reflect and underline the magazine’s progressive artistic and social ideology: it was time for a new, modern art that derived from and served the people, but without sacrificing the artist’s individuality. There were considerable parallels with the Arts and Crafts movement, and the magazine’s aesthetic typography and design was a manifestation of this.<ptr target="#note-t-17"/> There were illustrations of three landscape drawings and a portrait of Van Gogh by <rs type="person" ref="bio.xml#vg_142">Horace Mann Livens</rs>, whom Van Gogh had got to know in the months he lived in Antwerp. Vignettes by the Dutch artists <rs type="person" ref="bio.xml#vg_1290">Johan Thorn Prikker</rs>, <rs type="person" ref="bio.xml#vg_1880">Toorop</rs> and <rs type="person" ref="bio.xml#vg_1881">Roland Holst</rs> accompanied the text. </p>
+    
+
+<p rend="indent" xml:id="p.14" n="14"><rs type="person" ref="bio.xml#vg_1882">Van de Velde</rs> was greatly impressed by Van Gogh’s work at the exhibition at Les Vingt in Brussels in 1890. He was to visit <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> at home in May 1894.<ptr target="#note-t-18"/> <rs type="person" ref="bio.xml#vg_1883">Vermeylen</rs> went to see her in December 1892 to discuss the publication of extracts of the letters in <hi rend="italics">Van Nu en Straks</hi>.<ptr target="#note-t-19"/> Jo, for her part, must have seen this as a great opportunity, for when the batch of letters and drawings she sent to the editors went missing she immediately sent others.<ptr target="#note-t-20"/></p>
+
+
+</div><div xml:id="intro.IV.2.3">
+<head n="2.3" xml:id="head.2.3">Mercure de France <hi rend="italics">1893-1897</hi></head>
+    
+    
+
+
+<p xml:id="p.15" n="15">The series of extracts from the letters that <rs type="person" ref="bio.xml#vg_831">Emile Bernard</rs> published in the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure de France</hi></ref> from April 1893 onwards, a project that continued with some interruptions until August 1897, was of inestimable importance in the generation of interest in Van Gogh as an artist and certainly in his letters as an eminently readable personal testimony.<ptr target="#note-t-21"/></p>
+    
+
+<p rend="indent" xml:id="p.16" n="16">After <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> went back to the Netherlands,<ptr target="#note-t-22"/> it was <rs type="person" ref="bio.xml#vg_831">Bernard</rs> who shouldered Theo van Gogh’s task in France and tried to bring Vincent’s work to the attention of the public. Jo’s brother <rs type="person" ref="bio.xml#vg_282">Andries</rs> was also involved in the early years, but his role was confined almost wholly to providing practical support for Jo, at least in so far as tensions between the pair permitted.<ptr target="#note-t-23"/> In September 1890 Bernard had helped Theo to stage an exhibition in Theo and Jo’s apartment in the cité Pigalle, and as early as the summer of 1889 he had tried to champion Van Gogh’s work while the artist was in the asylum in Saint-Rémy. He sent a brief review to <rs type="person" ref="bio.xml#vg_521">Albert Aurier</rs>, editor of the magazine <ref target="bibliolist.xml#journal_ModernisteIllustre"><hi rend="italics">Le Moderniste</hi></ref>. Bernard’s contribution was not published; a few months later Aurier’s own article appeared in <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure de France</hi></ref>.</p>
+    
+
+<p rend="indent" xml:id="p.17" n="17"><rs type="person" ref="bio.xml#vg_831">Bernard</rs> first published on Van Gogh in 1891, in the series <hi rend="italics">Les hommes d’aujourd’hui</hi> (‘Men of Today’).<ptr target="#note-t-24"/> In April 1892 he organized an exhibition at Galerie Le Barc de Boutteville in rue Le Pelletier in Paris, where sixteen paintings and a number of drawings were on show for a month.<ptr target="#note-t-25"/> The collection had been in Paris for some time after Theo’s death, and he urged <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> to leave it in France because he believed that this would best serve the interests of Van Gogh’s reputation.<ptr target="#note-t-26"/></p>
+    
+
+<p rend="indent" xml:id="p.18" n="18"><rs type="person" ref="bio.xml#vg_831">Bernard</rs> was one of those who appreciated early on that the letters could help make Van Gogh’s artistic aspirations understandable. But he also recognized their intrinsic value as <hi rend="italics">documents humains</hi>, and believed that a wider public might be interested in them. In the article in <hi rend="italics">Les hommes d’aujourd’hui</hi> he observed that an edition of the letters he had received from Van Gogh ‘would have novelty and appeal’. By publishing excerpts from the letters, as he later explained, Bernard wanted ‘to try to make Vincent appreciated by revealing his spirit, his struggle, his life. There was nothing more powerful than his letters. After reading them, you would doubt neither his sincerity, nor his character, nor his originality; you would find everything there.’<ptr target="#note-t-27"/> The first four instalments, which appeared monthly from April to July, were taken from Van Gogh's letters to Bernard himself, who wrote in the introduction to the April issue: ‘He was the noblest human character one could meet: frank, open, alert to the possible, with a certain trace of comical mischievousness; an excellent friend, an implacable judge, utterly without egoism or ambition, as his so simple letters show, in which he is as much himself as in his countless canvases.’<ptr target="#note-t-28"/></p>
+    
+
+<p rend="indent" xml:id="p.19" n="19"><rs type="person" ref="bio.xml#vg_831">Bernard</rs> devoted a great deal of time and thought to the modest editing he had to do for the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure</hi></ref> publication. A passage in a letter to <rs type="person" ref="bio.xml#vg_282">Andries Bonger</rs> of 31 December 1892 gives us an insight into his difficulties: ‘I copied out part of the letters, it’s very time-consuming and fiddly work. I am often forced to complete unfinished sentences and to follow ideas through impenetrable mazes. At other times it’s as clear as water from a spring. What do you think of this idea, for example: <rs type="person" ref="bio.xml#vg_494">Luther</rs> is the great light of the Middle Ages. Luther in the Middle Ages and an assertion of that kind, that could damage Vincent... Should such things be included? Tell me frankly what you think.’<ptr target="#note-t-29"/> Bernard, as this reveals, wanted to protect Van Gogh from his supposed mistakes or exaggerations, and in the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure</hi></ref> version he consequently replaced Van Gogh’s ‘Middle Ages’ with ‘the Renaissance’.<ptr target="#note-t-30"/></p>
+    
+
+<p rend="indent" xml:id="p.20" n="20"><rs type="person" ref="bio.xml#vg_831">Bernard</rs> selected five main themes from the correspondence: seventeenth-century Dutch painting, new painting, descriptions of Van Gogh’s work and progress, Van Gogh’s reactions to Bernard’s work, and his views on religion and society. The instalments were illustrated with works by Van Gogh, mainly letter sketches and drawings.</p>
+    
+
+<p rend="indent" xml:id="p.21" n="21">On a later occasion – the publication of the integrated version in 1911 – he wrote that in selecting the extracts he had refrained from including personal issues relating to himself or other people. ‘Rather than publishing all of them straightaway, it was necessary, so to speak, to extract only their essence, so that the desired goal might be attained through cautious contact between the public mind and Van Gogh’s mind. In publishing these fragments in the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure de France</hi></ref>, I therefore took the position of reproducing nothing that could wound through coarseness of language, crudity of expression, of publishing nothing relating to myself, of giving only the initials of friends involved in our lives in those days.’<ptr target="#note-t-31"/> And the extracts, presented in a fairly random order, do indeed reveal little if anything about private circumstances or intimacies; the scabrous tone in some of the letters is also avoided. <rs type="person" ref="bio.xml#vg_831">Bernard</rs> did dare to include the following line: ‘Painting and loving women are not compatible; and that’s what’s really damned annoying’. However, the original text was a good deal earthier: ‘Painting and fucking a lot are not compatible; it weakens the brain, and that’s what’s really damned annoying’ (letter <ref target="let628.xml">628</ref>). Another and perhaps more insidious form of this exercise of discretion is that he twice edited out <rs type="person" ref="bio.xml#vg_1350">Signac</rs>’s name because there was bad blood between them.</p>
+    
+
+<p rend="indent" xml:id="p.22" n="22">The letters to <rs type="person" ref="bio.xml#vg_831">Bernard</rs> were followed by excerpts from letters to Theo: nine instalments in the period August 1893 to February 1895, with a final flourish delayed to August 1897. Bernard was also responsible for this series. He had borrowed the letters from Theo’s widow, who also paid for the plates for the illustrations to the letters, as her account book reveals.<ptr target="#note-t-32"/> On 28 June 1896, when Bernard, who was in Cairo at the time, mailed back these letters, he wrote to her: ‘pray God that they may be published properly one day, in their entirety’.<ptr target="#note-t-33"/></p>
+    
+
+<p rend="indent" xml:id="p.23" n="23">The <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure</hi></ref> publications had the desired effect. In the first place they brought Van Gogh’s letters to the attention of the magazine’s international, modern-minded readership, among them artists and literary figures, art lovers and collectors. The prestige of the magazine meant that the letters were also mentioned in articles and magazine reviews in the European press reporting on special events in the art world.<ptr target="#note-t-34"/> This brought the letters to a still wider public in a very short time. The extracts in the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure</hi></ref> were rapidly translated into other languages. The poet <rs type="person" ref="bio.xml#vg_1885">Johannes Jørgensen</rs>, for instance, published several letters to <rs type="person" ref="bio.xml#vg_831">Bernard</rs> in the Danish magazine <hi rend="italics">Politiken</hi>.<ptr target="#note-t-35"/> A full bibliography of letter translations in this period does not exist, but there can be no doubt that translations of the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure</hi></ref> letters were also published elsewhere. They certainly were in Germany.</p>
+
+
+</div><div xml:id="intro.IV.2.4">
+<head n="2.4" xml:id="head.2.4"><hi rend="italics">Germany in the first decade of the twentieth century</hi></head>
+    
+    
+    
+
+<p xml:id="p.24" n="24">While Belgium was one of the first countries where Van Gogh’s work achieved recognition among a small avant-garde circle, it was also appreciated by progressive art lovers and connoisseurs in the artistically turbulent Germany of the turn of the century.<ptr target="#note-t-36"/> In both cases the focus was on the innovative work of Van Gogh’s French years, and again the recognition was supported by publications: the majority of the correspondence that had meanwhile become available dated from the same period.</p>
+    
+
+<p rend="indent" xml:id="p.25" n="25">The name Cassirer is involved in the early dissemination of Van Gogh’s name in Germany in two ways. In 1898 the cousins <rs type="person" ref="bio.xml#vg_1886">Paul</rs> and <rs type="person" ref="bio.xml#vg_1887">Bruno Cassirer</rs> established an art gallery and publishing house. They parted company in 1901, and from that moment on Paul, the art dealer, was one of the driving forces behind the spread of Van Gogh’s work in Germany, while Bruno, the publisher, did the same for the letters.<ptr target="#note-t-37"/> From 1902 Bruno Cassirer published the magazine <hi rend="italics">Kunst und Künstler</hi>; edited by the critic <rs type="person" ref="bio.xml#vg_1888">Emil Heilbut</rs>; it focused on fine and applied art.<ptr target="#note-t-38"/> In the 1904 and 1905 issues he published a series ‘Aus der Korrespondenz Vincent van Goghs’ – German translations of extracts of letters that had been in <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure de France</hi></ref> and <hi rend="italics">Van Nu en Straks</hi>. They were illustrated with letter sketches, drawings and paintings.<ptr target="#note-t-39"/></p>
+    
+
+<p rend="indent" xml:id="p.26" n="26"><hi rend="italics">Kunst und Künstler</hi> reached the specific group of people interested in art, but in 1906 <rs type="person" ref="bio.xml#vg_1887">Bruno Cassirer</rs> built the bridge to a much wider, more general readership by collecting the translated letters in a separate book, Vincent van Gogh, <hi rend="italics">Briefe</hi>, which was essentially an anthology of the (late) correspondence. The edition contained twelve illustrations of works and was edited by the translator <rs type="person" ref="bio.xml#vg_1889">Margarete Mauthner</rs>, who was also a collector and owned several drawings and paintings by Van Gogh – all from the artist’s period in the South of France. More than ten reprints appeared in various forms (differing numbers of illustrations, de luxe or cheaper book designs and the like).<ptr target="#note-t-40"/> Bruno Cassirer and his publishing activities thus made a considerable contribution to the letters’ fame in Germany, the country where Van Gogh struck the greatest chord in the decades after 1900.<ptr target="#note-t-41"/></p>
+
+
+</div><div xml:id="intro.IV.2.5">
+<head n="2.5" xml:id="head.2.5"><hi rend="italics">Netherlands, 1905: letters to Anthon van Rappard</hi></head>
+    
+    
+    
+
+<p xml:id="p.27" n="27">Van Gogh’s letters to <rs type="person" ref="bio.xml#vg_831">Emile Bernard</rs>, an artist’s letters in the true sense, are a sampler of Van Gogh’s thinking about life and art in the last years of his career as an artist. The equivalent in the early years are the letters he wrote in Dutch to <rs type="person" ref="bio.xml#vg_1306">Anthon van Rappard</rs>, who like Van Gogh was searching for his place in the art world and seeking the same sorts of subjects, such as labourers and farm workers, even though his social background and his art training could not have been more different.<ptr target="#note-t-42"/> </p>
+    
+
+<p rend="indent" xml:id="p.28" n="28">It is conceivable that the series of <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure</hi></ref> publications prompted the idea of publishing the letters to <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs>, who died in 1892.<ptr target="#note-t-43"/> They appeared in 1905 in the second year of publication of <hi rend="italics">Kritiek van Beeldende Kunsten en Kunstnijverheid</hi>. The monthly magazine printed a selection of the Van Rappard letters in every issue that year, occasionally accompanied by a brief discussion of Van Gogh. The August issue was actually devoted to him in its entirety and included a lengthy overview by Albert Plasschaert, the magazine’s senior editor. The letters were not illustrated.</p>
+    
+
+<p rend="indent" xml:id="p.29" n="29">More widespread recognition of Van Gogh’s work came about later in the Netherlands than in other countries, even though exhibitions had been staged in Rotterdam, Amsterdam and The Hague soon after his death. In contrast to the situation in Germany, it was, perhaps unsurprisingly, the Dutch part of his oeuvre that won the greatest acclaim. Many early works that had never been exhibited before were shown at three sensational exhibitions in 1903 at the Kunstzalen Oldenzeel in Rotterdam.<ptr target="#note-t-44"/> The publication of the <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> letters in <hi rend="italics">Kritiek van Beeldende Kunsten en Kunstnijverheid</hi> coincided with an important moment in the Dutch reception of Van Gogh – the major retrospective in the summer of the same year in the Stedelijk Museum in Amsterdam. There were some 450 works on show, both drawings and paintings, most of them from <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>’s collection. The introduction to the catalogue was written by her second husband, <rs type="person" ref="bio.xml#vg_1892">Johan Cohen Gosschalk</rs>, who also quoted from the letters and printed a series of excerpts at the back of the book.<ptr target="#note-t-45"/></p>
+
+
+</div></div>
+<div xml:id="intro.IV.3">
+<head n="3" xml:id="head.3"><hi rend="italics">The first standard editions</hi></head>
+    
+    
+    
+
+<p xml:id="p.30" n="30">With hindsight these efforts to publicize Van Gogh’s correspondence can be seen as preparatory moves towards the final breakthrough: the second decade of the twentieth century witnessed three publications that were crucial to knowledge of Van Gogh’s life and work and to the artist’s wider international reputation.</p>
+
+
+<div xml:id="intro.IV.3.1">
+<head n="3.1" xml:id="head.3.1"><hi rend="italics">The letters to Emile Bernard, 1911</hi></head>
+    
+    
+    
+
+<p xml:id="p.31" n="31">In 1893 <rs type="person" ref="bio.xml#vg_831">Emile Bernard</rs> embarked on the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure</hi></ref> series of extracts from the letters Van Gogh had written to him out of idealism, but something over fifteen years later the Parisian art dealer and publisher <rs type="person" ref="bio.xml#vg_1893">Ambroise Vollard</rs> decided that the time was right to crown Bernard’s preliminary work with a separate complete edition.<ptr target="#note-t-46"/> On 25 January 1910 he drew up a contract with Bernard: for 2,000 francs Bernard, as the owner of the manuscripts, sold the publication rights for a period of six years, during which Vollard could print as many copies as he wanted provided he adhered to the agreed design and sold them for at least 10 francs. On 18 October 1911 Bernard confirmed receipt of the sum due. Oddly, Vollard paid him another 840 francs on 23 January 1912 ‘for full payment regarding the edition of Van Gogh’s letters to him’.<ptr target="#note-t-47"/> It would seem that Bernard received a royalty for each copy sold, although there is no mention of this in the contract. It is also possible that the payment related to the introduction Bernard provided for the edition.</p>
+    
+
+<p rend="indent" xml:id="p.32" n="32">We do not know how many copies <rs type="person" ref="bio.xml#vg_1893">Vollard</rs> sold. Vollard’s surviving sales ledgers are far from complete and give us very little to go on. They do, though, reveal that the price paid for a copy was usually around 70 francs, which means that the discount for a batch of a hundred copies that was sold for 1,500 francs in November 1923 was considerable.</p>
+    
+
+<p rend="indent" xml:id="p.33" n="33">The design of the book was clearly conceived with an eye to the bibliophile market; nowadays it is a collectors’ item. The typography is generous, with wide margins, a hundred reproductions of Van Gogh’s drawings, letter sketches and paintings in black and white and two colour reproductions ‘hors texte’. Forty copies were printed on Japanese paper. The cover, designed by <rs type="person" ref="bio.xml#vg_831">Bernard</rs>, bears a simple ornament, the title and the publisher’s name in handwritten lettering, printed in orange and blue. The proportions within the text block are remarkable: just over eighty pages have been devoted to the texts of the letters, while the preliminary matter occupies seventy pages. It consists of a forty-three-page ‘Préface’ especially written for this edition by Bernard and four other articles by him about Van Gogh: the two introductions to the series of letters to Bernard and to Theo that had appeared in the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure de France</hi></ref>, the 1895 introduction to an edition of the letters in book form that had come to nothing, and the essay on Van Gogh that had been published in <hi rend="italics">Les hommes d’aujourd’hui</hi>.</p>
+    
+
+<p rend="indent" xml:id="p.34" n="34"><rs type="person" ref="bio.xml#vg_831">Bernard</rs> wrote in his introduction that he was reproducing the letters in full, including the peculiarities of Van Gogh’s French and the sometimes improper language, which, he asserted, had often been prompted by drink.<ptr target="#note-t-48"/> Nonetheless the text has been expurgated, either by replacing names with initials or with an X, or by rendering offensive or indelicate words simply by the initial letter followed by dots – the unintended result being to draw attention to such passages. Perhaps he felt that his friend’s memory required such corrections. But Bernard must also have been the source of another explanation, reported by <rs type="person" ref="bio.xml#vg_1907">Douglas Cooper</rs> in his English edition of these letters in 1938: ‘Bernard himself, it is true, wanted to publish the whole text, but at the last minute <rs type="person" ref="bio.xml#vg_1893">M. Vollard</rs> for personal reasons, partly on account of <rs type="person" ref="bio.xml#vg_981">Degas</rs>, saw fit to omit several words, not to mention whole sentences and paragraphs.’<ptr target="#note-t-49"/> There are other places where the Vollard text is not entirely accurate either, and <rs type="person" ref="bio.xml#vg_1907">Cooper</rs> included in his book a five-page list of ‘Emendations to the Published Text’ based on the original manuscripts.</p>
+
+
+</div><div xml:id="intro.IV.3.2">
+<head n="3.2" xml:id="head.3.2"><hi rend="italics">1914: Jo van Gogh-Bonger published</hi> Vincent van Gogh. Brieven aan zijn broeder</head>
+    
+    
+    
+
+<p xml:id="p.35" n="35">All these publications and exhibitions had aroused growing interest in Van Gogh’s life and work, and the wheels of the myth machine began to turn. Van Gogh’s sister <rs type="person" ref="bio.xml#vg_401">Elisabeth</rs> (Lies) wrote a memoir, <hi rend="italics">Persoonlijke herinneringen</hi> (1910), and at a stroke all sorts of unverifiable assertions about his youth were proclaimed as facts.<ptr target="#note-t-50"/> The numerous inaccuracies in the book were immediately denounced by <rs type="person" ref="bio.xml#vg_1890">Johan de Meester</rs>, who turned to <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> for his information.<ptr target="#note-t-51"/></p>
+    
+
+<p rend="indent" xml:id="p.36" n="36">The activities of the art lover and ‘art educationalist’ <rs type="person" ref="bio.xml#vg_1894">H.P. Bremmer</rs> had a major influence on the Van Gogh reception in the Netherlands. He published widely on Van Gogh, in the journals he ran, <hi rend="italics">Moderne Kunstwerken</hi> (1903-1910) and <hi rend="italics">Beeldende Kunst</hi> (1913-1938), and elsewhere.<ptr target="#note-t-52"/> He gave lessons and courses on modern art, frequently using Van Gogh to illustrate his ideas. Some of the people who attended his courses, mainly women, were very wealthy, and Bremmer advised them on purchasing art.<ptr target="#note-t-53"/> The most famous of the collectors he advised was <rs type="person" ref="bio.xml#vg_1895">Helene Kröller-Müller</rs>, who gave her name to the museum in Otterlo that now has some 260 paintings and drawings by Van Gogh in its collection, most of which came from her.</p>
+    
+
+<p rend="indent" xml:id="p.37" n="37">In 1914 <hi rend="italics">Brieven aan zijn broeder</hi>, edited by <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>, thus clearly fell into the most fertile soil conceivable.<ptr target="#note-t-54"/> It was a bulky, three-volume edition, in which she published only the letters from Vincent to Theo (and to her, after her marriage in 1889) along with a few family letters, such as letter <ref target="let098.xml">98</ref> to his <rs type="person" ref="bio.xml#vg_526 bio.xml#vg_524">parents</rs> and letter <ref target="let788.xml">788</ref> to his <rs type="person" ref="bio.xml#vg_524">mother</rs>. At last she had rid herself of the huge burden she had assumed on Theo’s death; her mission was over. She had originally intended to get the job done in the foreseeable future, but it took much longer than she had expected.</p>
+
+
+<p rend="indent" xml:id="p.38" n="38">In the foreword she described how, as Theo’s young wife, she had seen the drawer containing Vincent’s letters in their apartment in the cité Pigalle in Paris, and continued:</p>
+
+<quote>
+
+<p xml:id="p.39" n="39">After Vincent’s death Theo told me that some part of these letters had to be published, but death took him before he could do more than make a start on carrying out this plan.</p>
+
+
+<p rend="indent" xml:id="p.40" n="40">Almost twenty-four years have passed since then.</p>
+
+
+<p rend="indent" xml:id="p.41" n="41">It has taken a great deal of time to decipher and organize the letters, and this was all the more difficult because the dates were usually missing – but there was another reason that made me hold back from publishing them earlier. It would have been unfair to the dead [Vincent] to generate interest in his <hi rend="italics">person</hi> before the <hi rend="italics">work</hi> to which he gave his life was recognized and appreciated as it deserved to be. Many years passed before Vincent was recognized as a painter; now people can become acquainted with him and understand him as a man.</p>
+
+
+<p rend="indent" xml:id="p.42" n="42">May the letters be read with reverence.<ptr target="#note-t-55"/></p>
+</quote>
+    
+    
+
+<p xml:id="p.43" n="43">She herself had made a crucial contribution to the recognition of Van Gogh’s work in the intervening years. As the guardian of a significant part of the oeuvre she had done her utmost from the outset to exhibit and sell drawings and paintings. She had been entirely successful; for a long time art dealers and exhibition organizers in the Netherlands and beyond could not circumvent her if they wanted to do anything of any magnitude with Van Gogh’s work.<ptr target="#note-t-56"/></p>
+    
+
+<p rend="indent" xml:id="p.44" n="44">As her words reveal, she essentially saw the letters as a means of getting to know Van Gogh as a man. In other words she was not really concerned with their art historical value. The introduction that preceded the letters was consequently strictly biographical and, as such, the first really extensive description of the artist’s life based on the accounts and memories of reliable witnesses. The tone is sympathetic in that while she does not entirely gloss over certain difficult aspects of Van Gogh’s character, she records them compassionately, almost apologetically. And she constantly refers to the extraordinary bond between the brothers Vincent and Theo. It is clear from every word that this edition – a monument to Vincent – had to be a monument to Theo too.<ptr target="#note-t-57"/></p>
+
+
+<p rend="indent" xml:id="p.45" n="45">After almost a century of incessant study into Van Gogh’s life and work, we now know that <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>’s introduction suffers from a considerable number of errors and omissions, but given the possibilities open to her at the time it is nonetheless a creditable sketch of his life. Despite the personal, involved tone the account is very factual – a great contrast, deliberate or otherwise, to <rs type="person" ref="bio.xml#vg_1902">Julius Meier-Graefe</rs>’s rapturous outpourings and the idealizing tenor of <rs type="person" ref="bio.xml#vg_401">Elisabeth du Quesne-Van Gogh</rs>’s little book.</p>
+
+
+<p rend="indent" xml:id="p.46" n="46">Her introduction covers fifty-four pages, followed by the letters, divided into periods that coincided with the places Van Gogh was living or staying; this has since become standard practice. Each period was preceded by a very brief introduction summarizing the most important events. A great many of the letter sketches were illustrated. The letters were numbered consecutively throughout the publication – numbering that became standard and remained unchanged until the publication of the present edition.<ptr target="#note-t-58"/> It is clear from the preface that she had a lot of difficulty with the sequence and the dating; this is also evident from the surviving letters that had been in her possession; on them are jotted numbers that were often corrected several times. She also often noted dates on the manuscripts, only some of which she included in the published version.</p>
+
+
+<p rend="indent" xml:id="p.47" n="47">The letters were printed in the language in which Van Gogh wrote them; in practice this meant that the first two volumes covered the Dutch years and that volume 3 contained the (predominantly) French letters, beginning with Paris 1886. In principle it is a purely textual edition (not an annotated work), but in some places <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> felt compelled to add a footnote, usually to clarify the circumstances of what had been written, although she also put in an occasional literature reference or historical explanation. Most of these insertions occur in the letters from the years 1889-1890, the period of her marriage to Theo.</p>
+    
+
+<p rend="indent" xml:id="p.48" n="48">She writes nothing whatsoever about her editorial principles. In so far as she had formulated a standpoint for herself, she did not choose to burden her readers with it. The mores of the time when it came to publishing letters were very different from standards by which, all being well, present-day publishers treat their material. In literary publishing it was quite normal for an editor to edit the text as he saw fit, not just as regards typographic uniformity and the other often unavoidable changes needed to translate handwriting into print, but pure text editing too. <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> took full advantage of this ‘editorial licence’. Specifically, this meant that in many places she omitted a name, a few words or a whole passage, short or long. Sometimes she abridged a long string of edifying quotations or omitted all or part of long enumerations, probably on the grounds that one can have too much of a good thing, or perhaps simply to save space. In other cases she suppressed passages about issues that impinged on family sensitivities or might cast a slur on the reputation of family members who were still living.<ptr target="#note-t-59"/> One example is the abbreviation (but oddly enough not consistently) of <rs type="person" ref="bio.xml#vg_776">Kee Vo</rs>s’s name to the initials K.V. What she wrote to <rs type="person" ref="bio.xml#vg_388">Paul Gachet Jr</rs> concerning Van Gogh’s remarks about <rs type="person" ref="bio.xml#vg_389">Dr Gachet</rs>, particularly that he was ‘just as sick and exhausted’ as Vincent and Theo, is telling in this regard: ‘If you see something that you would not like to see in print – I can leave it out ... if you prefer, I can cut the sentence.’<ptr target="#note-t-60"/></p>
+    
+
+<p rend="indent" xml:id="p.49" n="49">Given <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>’s ties to the Van Gogh family, such interventions are understandable (which is not to say they were justified), but she also expunged from the correspondence – probably by mutual agreement – paragraphs about people who were still alive. It also appears that she wanted to conceal certain personal matters from prying eyes. On 14 June 1922 the art historian and publicist <rs type="person" ref="bio.xml#vg_1896">Gustave Coquiot</rs> wrote about the cuts in his notebook: ‘Mrs van G.-Bonger has been criticized for publishing certain distressing letters from Vincent. And yet she has kept some of the most distressing secrets ... what can these letters be!’<ptr target="#note-t-61"/></p>
+
+
+<p rend="indent" xml:id="p.50" n="50">A comparison of the manuscripts with the version in the 1914 edition throws up many more misreadings and omissions, and from a present-day, purist editing viewpoint one can censure her for her shortcomings. Yet she left intact the general picture of Van Gogh that emerges from his letters and produced a book that was a goldmine for generations of art lovers and art historians.</p>
+    
+
+<p rend="indent" xml:id="p.51" n="51">Aside from the bulky appearance of the edition, the plain, not needlessly academic approach reflected the ideology of the publisher, officially the Maatschappij voor Goede en Goedkoope Lectuur in Amsterdam, but known to the public as De Wereldbibliotheek or WB, after a series of publications for which it was known.<ptr target="#note-t-62"/> De Wereldbibliotheek’s purpose was to publish literature, attractively designed, at reasonable prices, so that good writing was accessible to a broad cross-section of the population. <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>’s choice of this publishing house was undoubtedly influenced by her socialist sympathies. People could subscribe to the editions. The three-volume set <hi rend="italics">Brieven aan zijn broeder</hi> cost <hi rend="italics">f</hi> 7.50 stitched, <hi rend="italics">f</hi> 10 bound.</p>
+    
+
+<p rend="indent" xml:id="p.52" n="52"><rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>’s surviving correspondence with the publishers reveals that 2,100 copies were printed (2,075 of them for sale);<ptr target="#note-t-63"/> the contract was signed on 18 January 1911 with the intention of bringing the book out in 1912, ‘but not before 1 November of that year, unless <rs type="person" ref="bio.xml#vg_1886">Paul Cassirer</rs> in Berlin also publishes the German edition of these letters earlier’.<ptr target="#note-t-64"/> It is clear that at an early stage the idea was that the Dutch edition and the German version (about which more later) should appear at about the same time. This is indeed what happened – but not until 1914.</p>
+    
+
+<p rend="indent" xml:id="p.53" n="53">Remarkably, <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> financed the publication herself. It was a considerable investment and one that would seem to indicate that the publisher was unwilling to bear the risk. To put it another way, this illustrates the efforts she was prepared to go to for Van Gogh: it was literally worth a very great deal to her to get the letters published. The surviving archive materials and Jo van Gogh-Bonger’s account book provide a picture of the financial side of the enterprise. Altogether she spent <hi rend="italics">f</hi> 5,785.99½ on the production of the first three volumes.<ptr target="#note-t-65"/> The publishers received 20% commission on the actual proceeds of sale; other costs, such as binding and a printing tax levied at the time, came out of the balance. Half of the remaining sum went to Jo van Gogh-Bonger.<ptr target="#note-t-66"/> She noted the income up to 1919 in her account book; it came to <hi rend="italics">f</hi> 4,721.03.<ptr target="#note-t-67"/> It emerges from the correspondence that she received another <hi rend="italics">f</hi> 3,581.83 for the 1919-1923 period, bringing the total proceeds for her to <hi rend="italics">f</hi> 8,302.88. This means that, after deducting costs, she earned just over <hi rend="italics">f</hi> 2,500 in the ten years it took to sell the whole edition, an average of <hi rend="italics">f</hi> 250 a year. Not exactly a generous return given the risk that she took. What is more it was seven years before she recouped her costs.</p>
+    
+
+<p rend="indent" xml:id="p.54" n="54">On the other hand, the venture had gone well enough for De Wereldbibliotheek to carry half of the production costs of the reprint they proposed in 1924, with a maximum of <hi rend="italics">f</hi> 5,000 for <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>. The other conditions remained virtually unchanged.<ptr target="#note-t-68"/> The edition was almost the same size as the first impression, 2,000 copies. The text was reset. Since relatively few stitched copies of the first edition had sold, it was decided that all the copies of the second edition should be bound. The three volumes sold for <hi rend="italics">f</hi> 15.</p>
+
+
+</div><div xml:id="intro.IV.3.3">
+<head n="3.3" xml:id="head.3.3"><hi rend="italics">1914: The letters to Theo translated into German</hi></head>
+    
+    
+    
+
+<p xml:id="p.55" n="55">With the series of extracts from the letters in <hi rend="italics">Kunst und Künstler</hi><ptr target="#note-t-69"/> and the subsequent anthology, <rs type="person" ref="bio.xml#vg_1887">Bruno Cassirer</rs> had whetted German readers’ appetite for more of Van Gogh’s letters. And yet in 1914, the year <hi rend="italics">Brieven aan zijn broeder</hi> came out in the Netherlands, it was his cousin and former business partner <rs type="person" ref="bio.xml#vg_1886">Paul Cassirer</rs> who published the German translation of these same letters.<ptr target="#note-t-70"/> <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> owned the rights, and we can identify at least two reasons why she chose to throw in her lot with Paul Cassirer for the major edition rather than Bruno, who one might think had a prior claim. To start with, she was upset because she had not been told about the publication of excerpts from the letters in the German magazine, nor in the anthology, which had been reprinted more than once. Bruno Cassirer had gone his own way, basing his publication on the excerpts printed in the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure</hi></ref> and <hi rend="italics">Van Nu en Straks</hi>. On 8 July 1910 he did suggest he might produce a larger, illustrated edition (in exchange for which he would stop reprinting his anthology), but this proposal was not accepted.<ptr target="#note-t-71"/></p>
+    
+
+<p rend="indent" xml:id="p.56" n="56">This aside, as an art dealer <rs type="person" ref="bio.xml#vg_1886">Paul Cassirer</rs> was an important conduit to the German art market for <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>, and he had sold a good many Van Goghs from 1900 onwards.<ptr target="#note-t-72"/> As early as 13 May 1909 he wrote to her: ‘As I have often told you, I should very much like to publish Van Gogh’s letters.’<ptr target="#note-t-73"/> His eagerness is apparent from the fact that he made Jo van Gogh-Bonger a number of specific financial proposals without having the slightest idea of the total size of the manuscript. Negotiations followed, Paul Cassirer went to see her to tie up a few loose ends, and a contract was signed on 25 July 1910. It specified an edition of 2,080 copies for sale, eighty of them in a de luxe version, although precisely what this involved was not specified.<ptr target="#note-t-74"/> There would also be a further hundred standard and fifteen de luxe copies that would not go into the trade. The result was a book in two heavy volumes. The letters in Dutch were translated by Leo Klein-Diepold, those in French by Carl Einstein.<ptr target="#note-t-75"/></p>
+
+
+</div></div>
+<div xml:id="intro.IV.4">
+<head n="4" xml:id="head.4">A flood of supplementary publications</head>
+
+
+    
+
+<p xml:id="p.57" n="57">In 1915 De Wereldbibliotheek – the firm that had published <hi rend="italics">Brieven aan zijn broeder</hi> – brought out a small monograph on Van Gogh by the art critic <rs type="person" ref="bio.xml#vg_1903">Just Havelaar</rs>. He was an admirer of Van Gogh and presented the artist as an apostle and a hero, a solitary fighter and sufferer who ‘was keenly sensible of the truth of his century’. At the back of the book, as was common practice at the time, the publishers printed an advertisement for other works on their list. In this case, appropriately, it was for the three-volume edition of the letters. Interestingly, however, Havelaar asserted in his text: ‘His letters have been published: 652 letters, 1660 pages of letters: there are far too many, far too many that we could easily do without; and to make a book of these precious “letters” that will continue to <hi rend="italics">live</hi> for posterity the three bulky volumes will have to be reduced to one.’<ptr target="#note-t-76"/> Havelaar’s ‘less is more’ position <hi rend="italics">avant la lettre</hi> was certainly not adopted in the decades that followed.</p>
+
+
+<div xml:id="intro.IV.4.1">
+<head n="4.1" xml:id="head.4.1"><hi rend="italics">Occasional publications up to 1945</hi></head>
+    
+    
+    
+
+<p xml:id="p.58" n="58">By about 1920 Van Gogh was recognized as an important artist not just by art experts and art historians but by a wider public in Europe and the United States. The Dutch and German editions of the letters to Theo were reprinted in 1924 and 1928 respectively. The letters to <rs type="person" ref="bio.xml#vg_831">Bernard</rs>, published by <rs type="person" ref="bio.xml#vg_1893">Vollard</rs> in 1911, appeared in German in 1921.<ptr target="#note-t-77"/> Britain made the acquaintance of the letters in 1913 by way of <hi rend="italics">The letters of a Post-Impressionist</hi>, a translation of the selection that <rs type="person" ref="bio.xml#vg_1889">Margarete Mauthner</rs> had made for <rs type="person" ref="bio.xml#vg_1887">Bruno Cassirer</rs>; the English translation by Anthony M. Ludovici was based on the German.<ptr target="#note-t-78"/> Ludovici’s translation was the basis for the first Japanese translation published in book form, which appeared in Tokyo in 1915. It was by the artist <rs type="person" ref="bio.xml#vg_1904">Shōhachi Kimura</rs>, who had published his translations of the letters in the journal <hi rend="italics">Seikatsu</hi> from September 1913.<ptr target="#note-t-79"/> The earliest Japanese translations of Van Gogh’s letters were published from February 1911 onwards in the magazine <hi rend="italics">Shirakaba</hi>; the translator was Kojima Kikuo, who worked from the German version.<ptr target="#note-t-80"/></p>
+    
+
+<p rend="indent" xml:id="p.59" n="59">Meanwhile, the story of Van Gogh’s life had captured a great many people’s imaginations; the fame and the myth of ‘Vincent’ grew and grew. The much-condemned little book of personal recollections by Van Gogh’s sister <rs type="person" ref="bio.xml#vg_401">Lies</rs> of 1910 was published in a German translation in 1911 (by Piper, <rs type="person" ref="bio.xml#vg_1902">Meier-Graefe</rs>’s regular publisher) and in an English version in 1913.<ptr target="#note-t-81"/> Following the lead of <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>’s biographical introduction, the first biographers emerged: Théodore Duret (<hi rend="italics">Van Gogh</hi>, 1919, revised in 1924), Julius Meier-Graefe (<hi rend="italics">Vincent</hi>, 1921), <rs type="person" ref="bio.xml#vg_1896">Gustave Coquiot</rs> (<hi rend="italics">Vincent van Gogh</hi>, 1923) and <rs type="person" ref="bio.xml#vg_1905">Louis Piérard</rs> (<hi rend="italics">La vie tragique de Vincent van Gogh</hi>, 1924).</p>
+    
+
+<p rend="indent" xml:id="p.60" n="60">Aside from the independent books and extensive publications in magazines and journals, letters from and to people other than Theo, <rs type="person" ref="bio.xml#vg_831">Bernard</rs> and <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> gradually began to surface. These ‘discoveries’ usually appeared in magazines and were rapidly disseminated to other countries by way of translations, reaching other parts of Europe beyond the west – the precise course of this process has by no means been mapped yet. With no pretensions to completeness, the publications that appeared up to 1945 aside from the autonomous editions are listed here in chronological order:<ptr target="#note-t-82"/></p>
+
+<list type="gloss" xml:id="list.1" n="1">
+<label>1893</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_521">Albert Aurier</rs> (letter <ref target="let853.xml">853</ref>), in <ref target="bibliolist.xml#Aurier1893">Aurier 1893</ref>, pp. 265-268.</item>
+<label>1905</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_1039">Paul Gauguin</rs> (letter <ref target="let706.xml">706</ref>), in <hi rend="italics">La Rénovation Esthétique</hi> (September 1905).<ptr target="#note-t-83"/></item>
+    <label>1906</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_1039">Paul Gauguin</rs> (letter <ref target="let739.xml">739</ref>), in Jean de Rotonchamps, <hi rend="italics">Paul Gauguin 1848-1903</hi>. Weimar 1906, pp. 57-59.<ptr target="#note-t-84"/></item>
+<label>1912</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_475">Anton Kerssemakers</rs> (facsimile, letter <ref target="let491.xml">491</ref>), in <hi rend="italics">De Groene Amsterdammer</hi>, 14 April 1912, p. 6.</item>
+<label>1914</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_142">Horace Mann Livens</rs> (letter <ref target="let569.xml">569</ref>, facsimile), in <hi rend="italics">Catalogue of the oil paintings and watercolours by Horace Mann Livens</hi>. William Marchant &amp; Co. The <rs type="person" ref="bio.xml#vg_825">Goupil</rs> Gallery, 5 Regent Street, London, S.W. February, 1914.<ptr target="#note-t-85"/></item>
+<label>1923</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_382">Joseph</rs> and <rs type="person" ref="bio.xml#vg_383">Marie Ginoux</rs> (letters <ref target="let842.xml">842</ref>, <ref target="let851.xml">851</ref> (also facsimile), <ref target="let871.xml">871</ref> and <ref target="let883.xml">883</ref>), in <ref target="bibliolist.xml#Coquiot1923">Coquiot 1923</ref>, pp. 221-226, 250-252. <rs type="person" ref="bio.xml#vg_1896">Coquiot</rs> also printed a facsimile of part of letter <ref target="let756.xml">756</ref> to <rs type="person" ref="bio.xml#vg_1350">Paul Signac</rs>. (See also below, under 1936)</item>
+<label>1926</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_505">Octave Maus</rs> (letter <ref target="let821.xml">821</ref>), in Madeleine Octave Maus, <hi rend="italics">Trente années de lutte pour l’art, 1884-1914</hi>. Brussels 1926, p. 100.</item>
+<label>1933</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_1145">Arnold Koning</rs> (letters <ref target="let618.xml">618</ref> and <ref target="let740.xml">740</ref>), in K. N., ‘Twee onbekende brieven van Vincent van Gogh aan den schilder A.H. Koning’, <hi rend="italics">De Telegraaf</hi>, 28 and 29 November 1933.</item>
+    <label>1936</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_1350">Paul Signac</rs> (letter <ref target="let756.xml">756</ref>), George Besson, ‘Paul Signac’, <hi rend="italics">Artistes &amp; Cie. Notes sur la Vie Artistique</hi> 10, no. 96 (June 1930), pp. 249-251.</item>
+<label>1938</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_1334">John Peter Russell</rs> (letters <ref target="let598.xml">598</ref>, <ref target="let627.xml">627</ref> and <ref target="let849.xml">849</ref>), in <hi rend="italics">L’Amour de l’Art</hi>, 19-7 (September 1938), pp. 281-286 and <hi rend="italics">The Burlington Magazine for Connoisseurs</hi> (September 1938), pp. 95-104.</item>
+    <label>1939</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_1039">Paul Gauguin</rs> (letter <ref target="let695.xml">695</ref>/<ref target="let687.xml">687</ref>),<ptr target="#note-t-86"/> in Claude Roger-Marx, ‘Lettres inédites de Vincent van Gogh et de Paul Gauguin’, <hi rend="italics">Europe. Revue Mensuelle</hi> 17, no.194 (15 February 1939), pp. 163-174.</item>
+
+</list>
+</div><div xml:id="intro.IV.4.2">
+<head n="4.2" xml:id="head.4.2"><hi rend="italics">Publications in book form between the wars</hi></head>
+    
+    
+    <div xml:id="intro.IV.4.2.1">
+        <head n="4.2.1" xml:id="head.4.2.1"><hi rend="italics">Reissues and translations</hi></head>
+        
+        
+        
+
+<p xml:id="p.61" n="61"><rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> died in 1925. It gave her great satisfaction to know that her edition of the letters was reprinted in 1923-1924. Outwardly it did not differ from the first edition of 1914. In the very short ‘Preface to the Second Edition’, she wrote:</p>
+    
+<quote>
+
+<p xml:id="p.62" n="62">What I so fervently hoped for the first edition has come to pass: they have found their way into people’s hearts.</p>
+		
+
+<p rend="indent" xml:id="p.63" n="63">The testimonials reach me from all parts of the world, how the pure humanity of the great artist touches, captivates and moves the readers of his letters.</p>
+		
+
+<p rend="indent" xml:id="p.64" n="64">And thus will this second edition – which does not differ from the first in any respect – make new friends too.<ptr target="#note-t-87"/></p></quote>
+
+        
+
+<p xml:id="p.65" n="65">The publication of this reprint proves that there was still a demand for this edition, as the German reprint of <hi rend="italics">Briefe an seinen Bruder</hi> in 1928 likewise demonstrates.<ptr target="#note-t-88"/> This, however, did differ from the first edition: <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>’s introduction was followed by a second introduction, written by her son, <rs type="person" ref="bio.xml#vg_418">Vincent Willem van Gogh</rs>, the owner of the estate; it was a brief biography of his mother titled ‘Treue, Widmung, Liebe’, in which he focused on her efforts to promote Van Gogh’s work and letters. He also quoted from her personal correspondence and diaries.</p>
+        
+
+<p rend="indent" xml:id="p.66" n="66">Although <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> had assumed his mother’s responsibilities and duties (including the moral ones) a relatively short time before, his introduction to the German reissue was not his first foray into print: it had already appeared in 1927 under the title ‘In Memoriam J. van Gogh-Bonger. Loyalty, Devotion, Love’ in the first major English edition of Van Gogh’s letters. <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> had previously made a number of attempts to interest British or American publishers, without success.<ptr target="#note-t-89"/> The English edition contained the letters up to 1886, in two volumes; two years later the letters from Van Gogh’s last years were added.<ptr target="#note-t-90"/> This late crossing of the English Channel reflects the relatively late general appreciation of Van Gogh’s work in Great Britain. The first exhibition in which his work was prominently shown (and caused a good deal of controversy) was <rs type="person" ref="bio.xml#vg_1906">Roger Fry</rs>’s legendary <hi rend="italics">Manet and the Post-Impressionists</hi>, which opened in the Grafton Galleries, London, in November 1910. It was not until 1923 that the Leicester Galleries staged the first solo exhibition.<ptr target="#note-t-91"/></p>
+        
+
+<p rend="indent" xml:id="p.67" n="67">The English translation of the letters to <rs type="person" ref="bio.xml#vg_831">Bernard</rs>, edited by <rs type="person" ref="bio.xml#vg_1907">Douglas Cooper</rs>, appeared in 1938. They were the last of the then known letters that had not been published in English, and their publication made one of the most important and attractive parts of the correspondence available to English speakers. The original edition by The Cresset Press in London was published simultaneously under licence by MoMA in New York, so that readers in the United States also had access to them.<ptr target="#note-t-92"/></p>
+        
+
+<p rend="indent" xml:id="p.68" n="68"><rs type="person" ref="bio.xml#vg_1907">Cooper</rs> was the first person to approach the publication of Van Gogh’s letters in a scholarly manner. He used the original manuscripts, not the <rs type="person" ref="bio.xml#vg_1893">Vollard</rs> edition, and was the first to annotate the letters.<ptr target="#note-t-93"/> He looked at the chronology with a critical eye and improved the order that Bernard had imposed in 1911.<ptr target="#note-t-94"/> Cooper’s order was adopted unchanged in editions of Van Gogh’s complete correspondence, in which the letters were later given the distinguishing B number. This, and his improvements to the text editing, made his a groundbreaking edition in Van Gogh studies; it was an example that surprisingly few authors followed.<ptr target="#note-t-95"/></p>
+        
+
+<p rend="indent" xml:id="p.69" n="69">The papers left by <rs type="person" ref="bio.xml#vg_1907">Douglas Cooper</rs>, which are held in the Getty Research Institute in Los Angeles, reveal that he got in touch with <rs type="person" ref="bio.xml#vg_831">Emile Bernard</rs> when he was preparing his edition. Although Bernard owned neither the title to the letters nor the copyright, he asked for and received 6,000 francs. He also demanded ‘by sentimental right’ that his ‘Préface’ to the <rs type="person" ref="bio.xml#vg_1893">Vollard</rs> edition should be included, but Cooper was not prepared to indulge him any further. He wrote of Bernard, ‘he is a very greedy and difficult person who is only interested in capitalizing all he can with regard to his now famous friends’, and described him as a ‘professional trouble maker’. The man who actually owned the copyright, <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs>, gave permission for publication without requiring financial compensation; he simply asked for a few copies.<ptr target="#note-t-96"/></p>
+
+
+</div><div xml:id="intro.IV.4.2.2">
+<head n="4.2.2" xml:id="head.4.2.2"><hi rend="italics">New editions</hi></head>
+    
+    
+    
+
+<p xml:id="p.70" n="70">By the early nineteen-thirties there was a growing realization that a cult had developed around Van Gogh, with all the uneasy feelings this engendered. <rs type="person" ref="bio.xml#vg_1908">A.M. Hammacher</rs> expressed them forcefully in 1931 in ‘Lusten en onlusten in den cultus van Vincent van Gogh’.<ptr target="#note-t-97"/> The high point of this cult status, at least for the time being, was the publication in 1934 of <rs type="person" ref="bio.xml#vg_1909">Irving Stone</rs>’s <hi rend="italics">Lust for life</hi>, the romanticized and dramatically overheated novel about Van Gogh’s life that was to have a defining impact on the general public’s image of the suffering artist. The successful film of the book made by <rs type="person" ref="bio.xml#vg_1922">Vincente Minelli</rs> in 1956 only served to reinforce this impression.</p>
+
+
+<div xml:id="intro.IV.4.2.2.1">
+<head n="4.2.2.1" xml:id="head.4.2.2.1"><hi rend="italics">Letters from Theo to Vincent</hi></head>
+    
+    
+    
+
+<p xml:id="p.71" n="71"><rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs>’s attitude, from the moment he took over the torch from his mother, can perhaps be interpreted as a deliberate reaction against this phenomenon of popularization and mythologizing. For the rest of his life he concentrated on collecting <hi rend="italics">facts</hi> and documents about and associated with Van Gogh.</p>
+    
+
+<p rend="indent" xml:id="p.72" n="72">As early as 1932 he made his first public contribution to this by publishing his father’s letters to his uncle in the years 1888-1890: Théo van Gogh, <hi rend="italics">Lettres à son frère Vincent</hi>.<ptr target="#note-t-98"/> Eleven hundred copies were printed.<ptr target="#note-t-99"/> All the forty-one letters it contains date from the last two years of Van Gogh’s life. They were printed in French, the language in which most of them had been written,<ptr target="#note-t-100"/> and they included the letters that <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>, Theo’s young wife, wrote to her brother-in-law Vincent. It is the largest group of surviving letters from a single correspondent <hi rend="italics">to</hi> Van Gogh.<ptr target="#note-t-101"/> These previously unknown letters obviously provided important additional information about Van Gogh’s letters and his work (and about their dating), but it was also the first time that the public had been able to form a real impression of the sort of man Theo was, and the kind of brother he was to Vincent. Suddenly the relationship between the brothers was thrown into much sharper focus and Vincent’s tone, attitude and opinions in his letters to Theo could better be put into perspective. While the edition was in some sense <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs>’s homage to his father, he must also have wanted to honour his mother, for he opened the book with an account of her life.<ptr target="#note-t-102"/></p>
+
+
+</div><div xml:id="intro.IV.4.2.2.2">
+<head n="4.2.2.2" xml:id="head.4.2.2.2"><hi rend="italics">The letters to Anthon van Rappard in book form</hi></head>
+    
+    
+    
+
+<p xml:id="p.73" n="73">The second important autonomous publication during this period was not actually a first, although it appeared to be so to a general international readership. In 1936 Van Gogh’s letters to <rs type="person" ref="bio.xml#vg_1306">Anthon van Rappard</rs>, the Dutch counterpart to the <rs type="person" ref="bio.xml#vg_831">Bernard</rs> letters, under the title <hi rend="italics">Letters to an artist. From Vincent van Gogh to Anton G.A. Ridder van Rappard 1881-1885</hi>, translated by Rela van Messel, were published by The Viking Press in New York. Walter Pach wrote the introduction.<ptr target="#note-t-103"/> Op 11 September 1936, the publisher’s representative B.W. Huebsch sent <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> ‘a copy of the 
+        limited edition’.<ptr target="#note-t-104"/> These letters had already been published in 1905 in the Dutch magazine <hi rend="italics">Kritiek van Beelden Kunsten en Kunstnijverheid</hi>, but given its limited circulation and the fact that the letters were printed in the original Dutch, they were not accessible to the now international readership of art historians and art lovers. <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> was initially not impressed by the translation, which was consequently ‘revised carefully’.<ptr target="#note-t-105"/> There was no information about Van Rappard in the introduction – an extraordinary omission.</p>
+    
+
+<p rend="indent" xml:id="p.74" n="74">The American edition of the <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> letters was followed in 1937 by a Dutch one: <hi rend="italics">Brieven van Vincent van Gogh aan Anthon G.A. Ridder v. Rappard 1881-1885</hi>. The owner, <rs type="person" ref="bio.xml#vg_1890">Johan de Meester</rs>’s widow <rs type="person" ref="bio.xml#vg_1891">Annie de Meester-Obreen</rs>, and <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> were both convinced that there had to be a Dutch edition.<ptr target="#note-t-106"/> The publisher, yet again, was De Wereldbibliotheek, which could by now justifiably be described as the Van Gogh family publisher.<ptr target="#note-t-107"/> The book was a relatively lavish production, with generous typography and illustrations of letter sketches and works by Van Gogh, <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> and even a few other artists. The sequence of the letters was different from that in the American edition. The Dutch edition probably amounted to 2,152 copies.<ptr target="#note-t-108"/> The advertisement for other works at the back of the book announced that the second edition of <hi rend="italics">Brieven aan zijn broeder</hi> was available for <hi rend="italics">f</hi> 10 and the edition of Theo’s letters to Vincent for <hi rend="italics">f</hi> 2.50 (bound).<ptr target="#note-t-109"/></p>
+
+</div>
+</div>
+</div></div>
+<div xml:id="intro.IV.5">
+<head n="5" xml:id="head.5"><hi rend="italics">The first collected edition of 1952-1954 and thereafter</hi></head>
+    
+    
+    
+
+<p xml:id="p.75" n="75">The 1923-1924 reprint of <hi rend="italics">Brieven aan zijn broeder</hi> was sold out in November 1941. De Wereldbibliotheek had wanted to print a new impression then, but the war made it impossible. Although the publishers were given permission in 1944 for a reprint in an edition of 1,000 copies, they did not pursue it.<ptr target="#note-t-110"/> After the war <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> conceived of a much more ambitious edition than the reprint proposed by the publishers. The books of letters up to the Second World War had contained either all the letters to one correspondent (Van Gogh to Theo, <rs type="person" ref="bio.xml#vg_831">Bernard</rs> and <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs>, Theo to Vincent) or a miscellany of extracts; the centenary of Vincent van Gogh’s birth provided the occasion to bring together all the correspondence known at that time in a single edition. Vincent van Gogh, <hi rend="italics">Verzamelde brieven</hi> in four volumes, a milestone in the history of the publication of Van Gogh’s correspondence, appeared between 1952 and 1954.<ptr target="#note-t-111"/> This edition was translated in its entirety into English (1958), French (1960) and German (1965).<ptr target="#note-t-112"/> These books became the essential point of reference for half a century of international Van Gogh research.</p>
+    
+
+<p rend="indent" xml:id="p.76" n="76">There were some substantial additions, including twenty-one mostly undated or incomplete letters and parts of letters from Vincent to Theo, mainly from the Nuenen period, and twenty-two letters to his sister <rs type="person" ref="bio.xml#vg_407">Wil</rs>.<ptr target="#note-t-113"/> <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> also managed to unearth a number of other previously unpublished letters.</p>
+
+
+<div xml:id="intro.IV.5.1">
+<head n="5.1" xml:id="head.5.1">Verzamelde brieven: <hi rend="italics">the views of Vincent Willem van Gogh</hi></head>
+    
+    
+    
+
+<p xml:id="p.77" n="77">In her edition of the letters to Theo in 1914, <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> said nothing about the way she perceived her task as the editor of the texts. Her son <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> had meanwhile developed ideas about this, and he provided an admittedly brief explanation of them in the anniversary edition he compiled. It emerges from the various prefaces and explanatory comments he included throughout the four volumes that he put the documentary nature of the edition first and left the ‘facts’ to speak for themselves, rather than add even more anecdotes or interpretations to the existing Van Gogh literature. In the preface to the first volume he wrote:</p>
+    
+    <quote>
+
+<p xml:id="p.78" n="78">Now all the letters of Vincent van Gogh on which I have been able to lay my hand have been brought together. A number have been added to those in the published collections (letters to his brother Theo, to <rs type="person" ref="bio.xml#vg_831">Emile Bernard</rs> and to <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs>). Some of them have never before been published (such as those to his youngest sister, which appear in the fourth volume). Others can be found in old newspapers, magazines and books, but only the initiated know how to find them. Parts of letters that have previously been omitted for one reason or another have also been included. In all cases the original language has been retained: Dutch, French, and in a few instances English. New illustrations have been added. The reproductions of others have been enlarged. They include fine drawings ...</p>
+    
+
+<p rend="indent" xml:id="p.79" n="79">In conclusion, I wish to say that this edition is exclusively documentary in nature.<ptr target="#note-t-114"/></p></quote>
+
+    
+
+<p xml:id="p.80" n="80">This in fact says all there is to be said about what the edition contains and aspires to be. It does, though, unintentionally create the misleading impression that the letters are only those of Van Gogh himself, whereas the last volume also contained the letters from Theo to Vincent and a few from other correspondents like <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs>, <rs type="person" ref="bio.xml#vg_831">Bernard</rs>, <rs type="person" ref="bio.xml#vg_407">Wil</rs>, <rs type="person" ref="bio.xml#vg_1350">Signac</rs> and <rs type="person" ref="bio.xml#vg_1334">Russell</rs>.</p>
+    
+
+<p rend="indent" xml:id="p.81" n="81">In the short preface to the second volume <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> again made his intentions clear. ‘As in the first volume, a significant number of new ones [i.e. letters] and documents omitted from previous editions have been added. Vincent’s character must come to the fore in all respects.’<ptr target="#note-t-115"/></p>
+    
+
+<p rend="indent" xml:id="p.82" n="82">As well as presenting the complete correspondence <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> also wanted to bring together all the available documents that were relevant to Van Gogh’s biography. He wrote in the first volume:</p>
+
+    <quote>
+
+<p xml:id="p.83" n="83">With a view to making the documentation on Vincent as complete as possible, the reminiscences of various people who knew him have been included. Most of them were published years ago, and are therefore known in their original form by very few people. In all cases the endeavour has been to include only that which is not rooted in fantasy.<ptr target="#note-t-116"/></p></quote>
+
+    
+
+<p xml:id="p.84" n="84">This can be read as a mission statement: <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> wanted to provide a counterweight to all the free interpretations, tall stories and myths about Van Gogh. He placed some of the additional items here and there between the letters to which they directly related, but the great majority of them were brought together at the end of the fourth volume.</p>
+    
+
+<p rend="indent" xml:id="p.85" n="85"><rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs>’s approach as a compiler was carefully considered, even though he did not address the fundamental editorial issue of the desirability and implications of this approach in the edition itself. A statement of principle of this kind was not yet a feature of the Dutch publishing culture, so that an explanation like the following, accompanying the <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> letters in volume 4, is particularly clear evidence that <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> had thought about, in this case, the philological problems of editing:</p>
+    <quote>
+
+<p xml:id="p.86" n="86">The spelling of the letters to <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> has been left much as it appears in the edition of 1937. In a rapid hand like Vincent’s, capital letters become ordinary letters, occasionally slightly larger than the others, but not always. Because of the speed, the punctuation marks have a tendency to become smaller or even barely visible. Someone like Vincent leaves capital letters and punctuation out because he is thinking so fast. Capital letters and punctuation have consequently been added in the letters to Theo where it seemed necessary for the convenience of the reader.<ptr target="#note-t-117"/></p></quote>
+
+    
+
+<p xml:id="p.87" n="87"><rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> likewise recorded something of his thought processes in the introduction to the <rs type="person" ref="bio.xml#vg_831">Bernard</rs> letters:</p>
+
+    <quote>
+
+<p xml:id="p.88" n="88">An English translation of Vincent’s letters to <rs type="person" ref="bio.xml#vg_831">Bernard</rs>, edited by Douglas Lord [i.e. <rs type="person" ref="bio.xml#vg_1907">Douglas Cooper</rs>], was published in 1938. He revised the order and set out in an appendix the omissions and changes that were made in the original text of 1911 in order to expurgate it somewhat.</p>
+        
+
+<p rend="indent" xml:id="p.89" n="89">The letters are reprinted here in their complete form (at least in so far as I have access to the material, since I do not own the originals).<ptr target="#note-t-118"/></p></quote>
+
+    
+
+<p xml:id="p.90" n="90">In the case of the <rs type="person" ref="bio.xml#vg_831">Bernard</rs> letters, <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> had at least provided a concise explanation, but when it came to the presentation of the letters to Willemien – which saw the light of day for the first time in the <hi rend="italics">Verzamelde brieven</hi> – he gave no elucidation whatsoever.</p>
+    
+
+<p rend="indent" xml:id="p.91" n="91"><rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> was faced with the problem of the different languages in a single edition. As we have seen, in the preface to the first volume he explained his decision to respect the original languages used by the correspondents. This had evidently provoked reactions from readers, for in the last volume he wrote:</p>
+    
+<quote>
+
+<p xml:id="p.92" n="92">There have again been requests from various quarters to translate the letters written in French into Dutch. However, it is doubtful whether there would then be many more readers. That the greater part of the text is in Dutch obviously bars access to foreigners. This is a pity for the general reader, who will have to wait and see whether there is ever a translation he can understand. In the first place, though, there must be an edition with the original text, in whichever language it was written; only then can we look further.<ptr target="#note-t-119"/></p></quote>
+
+
+
+<p xml:id="p.93" n="93">We owe to his determination on this point the fact that his book was until now the only edition in which all the correspondence available at the time was printed in the original languages.</p>
+
+
+</div><div xml:id="intro.IV.5.2">
+<head n="5.2" xml:id="head.5.2"><hi rend="italics">Design of the edition</hi></head>
+    
+    
+    
+
+<p xml:id="p.94" n="94">The <hi rend="italics">Verzamelde brieven</hi> begins with what can in fact be described as a reprint of the edition of the letters from Vincent to Theo. They take up the first three volumes. Clarifications by <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>, such as the occasional footnote and brief introductions to each new period, were retained, as was the original numbering; new additions were given the number of the previous letter with the suffix a, b, c and so on. What is new, however, is that from the start of Van Gogh’s career as an artist (beginning with his time in Brussels) <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> quotes by way of ‘documentation’ passages from literature that had meanwhile been published. Rather oddly, he numbered this background information, which he added at the end of each period, by using the letter numbers plus the suffixes referred to above (a, b, c and so on). A case in point comes after the last letter from Brussels, where he quotes extensively, under number 143a, from <rs type="person" ref="bio.xml#vg_1905">Louis Piérard</rs>’s <hi rend="italics">La vie tragique de Vincent van Gogh</hi> and prints two letters that he had received containing information about the period in question.<ptr target="#note-t-120"/> The last letter in the Paris period is followed, under numbers 462a to 462e, by extracts from letters that <rs type="person" ref="bio.xml#vg_282">Andries Bonger</rs> wrote to his parents from Paris, a number of passages from <rs type="person" ref="bio.xml#vg_1896">Gustave Coquiot</rs>, <hi rend="italics">Vincent van Gogh</hi>, a passage about Van Gogh from <rs type="person" ref="bio.xml#vg_1868">A.S. Hartrick</rs>’s autobiography and a quotation from the catalogue of the Van Gogh exhibition at Bernheim-Jeune’s in 1901.<ptr target="#note-t-121"/></p>
+    
+
+<p rend="indent" xml:id="p.95" n="95">Volume 4 contains the other correspondence and a lengthy documentation section. Here <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> introduced the numbering with identifiers for the different correspondents (the initial letters of their names) that has since become standard in the literature. He printed Van Gogh’s letters to <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs>, to <rs type="person" ref="bio.xml#vg_407">Willemien</rs> and to <rs type="person" ref="bio.xml#vg_831">Bernard</rs>, and Theo’s letters to Vincent; and reproduced commentaries in the publications from which they were taken. The Van Rappard section concluded with some additional information that V.W. van Gogh had gathered (R58a and R58b). In the section containing the letters from Theo to Vincent, the last of which was T41, V.W. van Gogh did not use T41a, b and so forth for the added documentation at the end, as one might have expected from the system he used elsewhere, but gave each item a new T number. There were, and this is indicative of his involvement in his father’s personal history, no fewer than sixteen of them (T42 to T57).</p>
+    
+
+<p rend="indent" xml:id="p.96" n="96">The next section in volume 4 was devoted to ‘Some additional information about different periods of Vincent’s life’. It contained a real miscellany of information, ranging from memories of Van Gogh that had been published in newspapers, magazines and books to notes compiled by <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> specifically for the edition containing facts and conjectures about the most diverse aspects (biographical and otherwise) of the lives of his uncle and his father, Vincent and Theo.<ptr target="#note-t-122"/> By adopting this broad-brush approach V.W. van Gogh, who wrote that he had used the newspaper cuttings his <rs type="person" ref="bio.xml#vg_416">mother</rs> had amassed, went a long way towards achieving his goal of making the publication ‘documentary in nature’.<ptr target="#note-t-123"/></p>
+    
+
+<p rend="indent" xml:id="p.97" n="97">The last section of the book was ‘The lineage of Vincent and Theo van Gogh’, a family history that <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> compiled from data collected by other people. He had not done any new research of his own, so he based his account on published material, other people’s genealogical research and a handwritten family history by <rs type="person" ref="bio.xml#vg_90">Maria Johanna van Gogh</rs> – Mr van Gogh’s sister Mietje.<ptr target="#note-t-124"/> The <hi rend="italics">Verzamelde brieven</hi> ends with an index of names covering the four volumes.</p>
+    
+
+<p rend="indent" xml:id="p.98" n="98">Although <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> thought that ‘an edition like this is too voluminous for a wide readership’,<ptr target="#note-t-125"/> it evidently met a need in the Netherlands. The market was clearly not soon saturated, since the edition was reissued as early as 1955 – this time with the four volumes bound into two. Two reprints followed in 1973 and 1974, again in two volumes.</p>
+
+
+</div><div xml:id="intro.IV.5.3">
+<head n="5.3" xml:id="head.5.3"><hi rend="italics">The impact of</hi> Verzamelde brieven: <hi rend="italics">new additions</hi></head>
+    
+    
+    <div xml:id="intro.IV.5.3.1">
+<head n="5.3.1" xml:id="head.5.3.1"><hi rend="italics">Various publications</hi></head>
+        
+        
+        
+
+<p xml:id="p.99" n="99"><rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs>’s edition represented the pinnacle of knowledge about the letters at that time. It was a rich source for decades of Van Gogh research. As the counterpart to J.-B. de la Faille’s oeuvre catalogue (published in 1928 and revised in 1970), it can unreservedly be described as the most important Van Gogh source of the twentieth century.</p>
+        
+
+<p rend="indent" xml:id="p.100" n="100">Complete translations in several languages came on to the market much more quickly than they had after the publication of <hi rend="italics">Brieven aan zijn broeder</hi> in 1914. Interestingly, the three-volume English edition, <hi rend="italics">The complete letters of Vincent van Gogh</hi>, published by Thames and Hudson in London in 1958, included several new additions to the corpus. As the foreword to this edition states, it contains five letters published for the first time, all from Vincent to Theo: letters <ref target="let048.xml">48</ref>, <ref target="let051.xml">51</ref>, <ref target="let687.xml">687</ref>,<ptr target="#note-t-126"/> <ref target="let714.xml">714</ref> and <ref target="let722.xml">722</ref>. There was also – as well as a facsimile, which had already been published in <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs>’s edition – the <hi rend="italics">text</hi> of a postcard from Van Gogh to <rs type="person" ref="bio.xml#vg_475">Kerssemakers</rs> (letter <ref target="let491.xml">491</ref>).<ptr target="#note-t-127"/> In the same year a licensed edition was published in Greenwich, Connecticut, by the New York Graphic Society.<ptr target="#note-t-128"/> The translations into Italian published in 1959,<ptr target="#note-t-129"/> French in 1960,<ptr target="#note-t-130"/> and German in 1965<ptr target="#note-t-131"/> incorporated these additions.</p>
+
+
+<p rend="indent" xml:id="p.101" n="101">Aside from the new material that art historians now had at their disposal in several languages, in the years that followed <hi rend="italics">Verzamelde brieven</hi> stimulated the publication of other newly discovered correspondence; time and again it appeared that there were still more letters from and to Van Gogh to be rescued from oblivion. Below we give a short list – again with no pretensions to completeness – of the various new letters that surfaced up to the publication of the complete Dutch edition, <hi rend="italics">De brieven van Vincent van Gogh</hi>, in 1990, which was another step forward in this respect.</p>
+<list type="gloss" xml:id="list.2" n="2">
+<label>1954</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_869">Eugène Boch</rs> (letter <ref target="let693.xml">693</ref>), in J. B. de la Faille, ‘Een onbekende brief van Vincent’, <hi rend="italics">Kroniek van Kunst en Kultuur</hi> 14-3 (1954), pp. 52-54. This letter was discovered in time for it to be included in volume 4 of the reprint of <hi rend="italics">Verzamelde brieven</hi> in 1955, as an appendix (pp. 371-372), and in the Italian and French translations referred to above.</item>
+    <label>1968</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_475">Anton Kerssemakers</rs> (letters <ref target="let478.xml">478</ref>, <ref target="let498.xml">498</ref>, <ref target="let511.xml">511</ref> and <ref target="let518.xml">518</ref>), in <hi rend="italics">Museumjournaal</hi> 13-3 (1968), pp. 175-178. This publication also contained the text of letter <ref target="let491.xml">491</ref>, which was printed in facsimile only in <hi rend="italics">Verzamelde brieven</hi>; the text was also printed in the translated versions. Hugo van der Perre had produced a description of the letters in 1961.<ptr target="#note-t-132"/></item>
+    <label>1973</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_812">Michiel de Zwart</rs> (letters <ref target="let315.xml">315</ref> and <ref target="let412.xml">412</ref>), in Ben Moritz, ‘Two unknown letters’, <hi rend="italics">Vincent. Bulletin of the Rijksmuseum Vincent van Gogh</hi> 2-4 (1973), pp. 25-28.</item>
+    <label>1975</label><item>Van Gogh to <rs type="person" ref="bio.xml#vg_450">Johannes van Hombergh</rs> (Mayor of Nuenen) (letter <ref target="let573.xml">573</ref>), in <ref target="bibliolist.xml#Tralbaut1975">Tralbaut 1975</ref>.</item>
+
+</list>
+</div><div xml:id="intro.IV.5.3.2">
+<head n="5.3.2" xml:id="head.5.3.2"><hi rend="italics">Facsimile edition, 1977</hi></head>
+    
+    
+    
+
+<p xml:id="p.102" n="102">The publication of the monumental <hi rend="italics">Verzamelde brieven</hi> did not mark the end of <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs>’s efforts to open up documentation.<ptr target="#note-t-133"/> In the nineteen-seventies he set himself the task of publishing in facsimile all Van Gogh’s late letters in French in the Van Gogh Museum<ptr target="#note-t-134"/> The de luxe two-volume edition, <hi rend="italics">Letters of Vincent van Gogh 1886-1890</hi>, came out in 1977.<ptr target="#note-t-135"/> It was bound in coarse linen (a reference to artist’s canvas), the two volumes came in a slipcase and the edition comprised 485 hand-numbered copies.</p>
+    
+
+<p rend="indent" xml:id="p.103" n="103">The short ‘Preface’ by Jean Leymarie in volume 1 is written in an unabashedly lyrical tone;<ptr target="#note-t-136"/> the closing sentence is typical: ‘His letters, restored here to their full subtlety, shine with the same lyric splendour as his pictures’.<ptr target="#note-t-137"/> This is followed by <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs>’s introduction explaining the motivation for the edition, which was made primarily for conservation reasons:</p>
+    
+<quote>
+
+<p xml:id="p.104" n="104">Vincent van Gogh’s letters are known to all lovers of art. They have appeared in several languages, and in many editions. What then is the purpose of reproducing so many of van Gogh’s letters in facsimile?</p>
+    
+
+<p rend="indent" xml:id="p.105" n="105">Although the words may have become familiar, the original letters housed in the Rijksmuseum Vincent van Gogh, Amsterdam, are frequently consulted by researchers. Partly this is because the very handwriting provides a key to the artist’s complex personality. Never less than clear, it still reflects the inner turmoil which fired his creativity. Partly it is because many of the letters are works of art in themselves. They were laid out with the greatest care and precision; many carry sketches of paintings then in progress which have subsequently become the very foundations of modern art.</p>
+    
+
+<p rend="indent" xml:id="p.106" n="106">Access to the originals now has to be restricted in the interests of preservation. They were written on cheap paper, and although in surprisingly good condition they have become brittle with age. They will survive only if facsimiles can be used instead.<ptr target="#note-t-138"/></p></quote>
+
+    
+
+<p xml:id="p.107" n="107">In the twenty-odd years between this and the previous edition <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs>’s tone had become considerably more relaxed and personal; he would not have permitted himself the appreciative remarks about the artistic importance of the letters in the early nineteen-fifties.</p>
+    
+
+<p rend="indent" xml:id="p.108" n="108">His argument for a facsimile edition – the vulnerability of the manuscripts – is wholly understandable. On the other hand, it is then not clear why the letters from earlier periods, in any event from Van Gogh’s years as an artist in Holland, were not also produced in facsimile and thus made available to researchers. As well as Vincent’s letters to Theo, the edition contained the letters to other people in the period in question – to be precise to <rs type="person" ref="bio.xml#vg_407">Willemien</rs>, or to Willemien and <rs type="person" ref="bio.xml#vg_524">Mrs van Gogh</rs> together, to Mrs van Gogh alone, to <rs type="person" ref="bio.xml#vg_869">Eugène Boch</rs> and to <rs type="person" ref="bio.xml#vg_1103">Isaäcson</rs>. All the letters were arranged in chronological order.</p>
+
+
+<p rend="indent" xml:id="p.109" n="109">The exclusive character of the book, the limited edition in which it was printed and the fact that, with a few exceptions, these were letters in French meant that the facsimiles never reached a wide readership. Nonetheless some researchers certainly derived great benefit from them. Among them was the Van Gogh specialist Ronald Pickvance, who only ever worked from the facsimile edition, never from the printed texts.</p>
+
+
+</div><div xml:id="intro.IV.5.3.3">
+<head n="5.3.3" xml:id="head.5.3.3"><hi rend="italics">Letters from Gauguin to Van Gogh</hi></head>
+    
+    
+    
+
+<p xml:id="p.110" n="110"><rs type="person" ref="bio.xml#vg_1907">Douglas Cooper</rs>’s English edition of the <rs type="person" ref="bio.xml#vg_831">Bernard</rs> letters in 1938 was the first example of a scholarly edition of Van Gogh’s letters. He was way ahead of his time. As he was again in 1983, when he edited an edition of the letters from <rs type="person" ref="bio.xml#vg_1039">Paul Gauguin</rs> to Van Gogh and to Theo and <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> in the Van Gogh Museum collection: Paul Gauguin, <hi rend="italics">45 Lettres à Vincent, Théo et Jo van Gogh</hi>.<ptr target="#note-t-139"/> Among them were no fewer than fifteen previously unpublished letters received by Van Gogh: <ref target="let581.xml">581</ref>, <ref target="let586.xml">586</ref>, <ref target="let646.xml">646</ref>, <ref target="let675.xml">675</ref>, <ref target="let688.xml">688</ref>, <ref target="let692.xml">692</ref>, <ref target="let734.xml">734</ref>, <ref target="let737.xml">737</ref>, <ref target="let817.xml">817</ref>, <ref target="let828.xml">828</ref>, <ref target="let840.xml">840</ref>, <ref target="let844.xml">844</ref>, <ref target="let859.xml">859</ref>, <ref target="let884.xml">884</ref> and <ref target="let892.xml">892</ref>.</p>
+    
+
+<p rend="indent" xml:id="p.111" n="111">The relationship between Van Gogh and <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> is one of the most famous in the history of modern art, and it is extraordinary that Gauguin’s letters to Van Gogh had never been published before. True, partial facsimiles of a few letters<ptr target="#note-t-140"/> were published in 1975 (and that was none too soon), but <rs type="person" ref="bio.xml#vg_1907">Cooper</rs> was the first to make a thorough job of it. To some extent his work can be seen as a supplement to the facsimile edition. But whereas that edition printed the letters without any commentary or explanatory notes, at most a number and pagination – as if to let the letters speak for themselves – Cooper provided a great deal of additional information. The edition opens with a chronological overview of all the letters it contains, a brief bibliography and a lengthy introduction about the relationship between Gauguin and the Van Gogh brothers. These are followed by the forty-five letters, first those to Theo, then those to Vincent. They are presented in facsimile (black and white) and in a line-by-line transcription. The transcription is accompanied by marginal notes providing art historical and biographical background information and arguments in support of the dating. At the end of the book there is a ‘Chronologie de la correspondance’ listing all the letters known to have been exchanged (in other words both the extant letters and the ones that have not survived).</p>
+    
+
+<p rend="indent" xml:id="p.112" n="112">Although later researchers identified omissions and errors,<ptr target="#note-t-141"/> there can be no question that <rs type="person" ref="bio.xml#vg_1907">Cooper</rs> once again demonstrated that the publication of Van Gogh’s correspondence could be raised to a higher scholarly standard.</p>
+
+
+</div></div><div xml:id="intro.IV.5.4">
+<head n="5.4" xml:id="head.5.4"><hi rend="italics">Jan Hulsker</hi></head>
+    
+    
+    
+
+<p xml:id="p.113" n="113">An irony of history is that none of the important editions of Van Gogh’s correspondence is associated with the name of the man who was most influential in research into the letters in the second half of the twentieth century: Jan Hulsker. A Dutch scholar, his work on a film on Van Gogh in the early fifties sparked a fascination with the artist’s letters. From then on he worked tirelessly to systematically order and date Van Gogh’s correspondence. He was driven by an ambition to place as many facts as possible about Van Gogh’s life in the right context. <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> granted him the privilege of examining the family documents before they went to a public collection, and this enabled him to devote himself to studying the letters.</p>
+    
+
+<p rend="indent" xml:id="p.114" n="114">Several times Hulsker published previously unknown documents that threw new light on important events and circumstances in Van Gogh’s life, among them four letters from <rs type="person" ref="bio.xml#vg_647">Roulin</rs> to Van Gogh (and five from Roulin to Theo),<ptr target="#note-t-142"/> the letters Rev. <rs type="person" ref="bio.xml#vg_663">Salles</rs> and <rs type="person" ref="bio.xml#vg_568">Dr Peyron</rs> wrote Theo from Arles and Saint-Rémy, and the passages about Vincent in the correspondence between Theo and his <rs type="person" ref="bio.xml#vg_526 bio.xml#vg_524">parents</rs>.<ptr target="#note-t-143"/> <hi rend="italics">Van Gogh door Van Gogh. De brieven als commentaar op zijn werk</hi> was a groundbreaking work for the identification of the works mentioned in the letters and for their dating.<ptr target="#note-t-144"/> This book, claimed Hulsker in his foreword, ‘incorporated <hi rend="italics">every</hi> mention in the letters of paintings, drawings and lithographs [Van Gogh] was planning to make, was working on, had sent or had something to say about in some other connection’.<ptr target="#note-t-145"/> The letter sketches were reproduced and the arguments supporting the dating of the letters were set out. Hulsker’s dating of the letters – various suggestions for changes by subsequent researchers notwithstanding – is still the foundation underpinning the biography. It was Hulsker’s misfortune that <hi rend="italics">Van Gogh door Van Gogh</hi> was only published in Dutch (all the passages in French were translated too): had the book been translated into English, his work would have achieved much broader international recognition a good deal earlier.<ptr target="#note-t-146"/></p>
+
+
+<p rend="indent" xml:id="p.115" n="115">Art history was not Hulsker’s field; the letters were the beginning and end of all his publications. His profound knowledge of Van Gogh’s life enabled him to produce several standard works, including the documentary biography of Vincent and Theo (<hi rend="italics">Lotgenoten. Het leven van Vincent en Theo van Gogh</hi>, published in English as<hi rend="italics"> Vincent and Theo van Gogh. A dual biography</hi>)<ptr target="#note-t-147"/> and the catalogue of all Van Gogh’s works, published for the first time in 1977 and reprinted in 1996 with countless additions and corrections (<hi rend="italics">The new complete Van Gogh: paintings, drawings, sketches</hi>). In his own field, the letters, he edited one book that has been reprinted many times, the selection <hi rend="italics">Een leven in brieven</hi> (1980),<ptr target="#note-t-148"/> which has been the introduction to the letters for many tens of thousands of Dutch-speaking readers.</p>
+
+
+<p rend="indent" xml:id="p.116" n="116">It goes without saying that we have made full use of Hulsker’s work in the present edition. In the early years of the research work we corresponded with him about various details and problems relating to the correspondence, particularly to do with identifications of works of art and the dating of letters. Hulsker had a habit of committing all the new ideas that occurred to him to paper and sending them to the staff of the Van Gogh Museum. His notes proved invaluable in the research into drawings, paintings and letters. Much of his work on the letters found a place in the last major edition of Van Gogh’s correspondence, which appeared in 1990 on the occasion of the centenary of Van Gogh’s death. In their notes to readers, the editors Han van Crimpen and Monique Berends-Albert wrote that in the ‘analysis of the content’ ... Jan Hulsker ‘undertook groundbreaking work and greatly enhanced his reputation. We have taken every advantage of this author’s advice in preparing the present edition.’<ptr target="#note-t-149"/></p> 
+
+
+</div></div>
+<div xml:id="intro.IV.6">
+<head n="6" xml:id="head.6"><hi rend="italics">De brieven</hi> 1990: a large edition for a small readership</head>
+
+    
+
+
+<p xml:id="p.117" n="117">The fame Van Gogh garnered over the years gradually developed into (or merged with) his immense popularity. In the first decades after his death, the various activities of <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>, avant-garde artists and admirers, art dealers and newspaper editors worked together to make the public, little by little, more receptive to Van Gogh’s work, but in the second half of the twentieth century the disparate aspects that governed his fame and reputation – his work, his personality and his letters – each took on its own publicity dynamic, without a great deal of interdependence.</p>
+
+
+<p rend="indent" xml:id="p.118" n="118">This did not prevent all the stops from being pulled out in such an important year as the centenary of his death. A number of major Van Gogh exhibitions were staged in 1990, and the artist suddenly became even more of a focus of attention than usual. Alongside monographic exhibitions there were also initial steps to explore Van Gogh’s artistic contacts with other artists and his influence on later generations.</p>
+
+
+<p rend="indent" xml:id="p.119" n="119">The Van Gogh Museum seized the opportunity presented by the memorial year to produce a new edition of Van Gogh’s complete correspondence, in other words with all the known letters from and to Van Gogh. All the knowledge amassed since the appearance of the previous major edition, the <hi rend="italics">Verzamelde brieven</hi> of 1952-1954, was incorporated: the newly discovered letters and the latest dating findings. The publisher was SDU in The Hague.</p>
+
+
+<p rend="indent" xml:id="p.120" n="120">This edition again included previously unpublished letters, an impressive twenty-one of them:<ptr target="#note-t-150"/></p>
+    
+<list type="bulleted" xml:id="list.3" n="3">
+    <item>Van Gogh to <rs type="person" ref="bio.xml#vg_789">Betsy Tersteeg</rs>, written in a sketchbook for her (letter <ref target="let024.xml">24</ref>);</item>
+<item>Van Gogh to <rs type="person" ref="bio.xml#vg_298">Egbert Borchers</rs> (letter <ref target="let043.xml">43</ref>);</item>
+<item><rs type="person" ref="bio.xml#vg_407">Willemien</rs> to Vincent and Theo (letter <ref target="let063.xml">63</ref>);</item>
+<item><rs type="person" ref="bio.xml#vg_412">Anna</rs> to Vincent (letter <ref target="let064.xml">64</ref>);</item>
+<item>three letters from Vincent to Theo, one partial (letters <ref target="let105.xml">105</ref>, <ref target="let362.xml">362</ref> (the second sheet, in <hi rend="italics">De brieven</hi> 1990 as no. 364), and <ref target="let423.xml">423</ref>);</item>
+<item>Theo to Vincent (letter <ref target="let901.xml">901</ref>);<ptr target="#note-t-151"/></item>
+<item>three telegrams from Vincent to Theo (letters <ref target="let486.xml">486</ref>, <ref target="let487.xml">487</ref> and <ref target="let488.xml">488</ref>);</item>
+<item>two letters from Van Gogh to <rs type="person" ref="bio.xml#vg_812">Michiel de Zwart</rs> (letters <ref target="let320.xml">320</ref> and <ref target="let328.xml">328</ref>);</item>
+<item>Van Gogh to <rs type="person" ref="bio.xml#vg_297">Charles Angrand</rs> (letter <ref target="let570.xml">570</ref>);</item>
+<item>two letters from <rs type="person" ref="bio.xml#vg_1145">Arnold Koning</rs> to Van Gogh (letters <ref target="let727.xml">727</ref> and <ref target="let746.xml">746</ref>);</item>
+<item><rs type="person" ref="bio.xml#vg_1233">Christian Mourier-Petersen</rs> to Van Gogh (letter <ref target="let742.xml">742</ref>);</item>
+<item><rs type="person" ref="bio.xml#vg_663">Frédéric Salles</rs> to Van Gogh (letter <ref target="let769.xml">769</ref>);</item>
+<item><rs type="person" ref="bio.xml#vg_505">Octave Maus</rs> to Van Gogh (letter <ref target="let818.xml">818</ref>);</item>
+    <item>the card announcing the birth of <rs type="person" ref="bio.xml#vg_418">Vincent Willem van Gogh</rs> from Theo and <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> (letter <ref target="let848.xml">848</ref>);</item>
+    <item><rs type="person" ref="bio.xml#vg_383">Marie Ginoux-Julien</rs> to Van Gogh (letter <ref target="let882.xml">882</ref>).</item>
+</list>
+
+
+<p xml:id="p.121" n="121">Following the example of the French translation, the whole correspondence was placed in chronological order in <hi rend="italics">De brieven</hi>, in other words no longer grouped by correspondent. This meant a complete renumbering.<ptr target="#note-t-152"/> All the letter sketches were illustrated in black and white. Bound in four yellow volumes, <hi rend="italics">De brieven</hi> was the most comprehensive edition of the correspondence ever published.</p>
+
+
+<p rend="indent" xml:id="p.122" n="122">The museum and the publisher deliberately elected to make the edition accessible to a wide public. One result of this was the decision to print all the letters in modern Dutch spelling (but otherwise to leave the nineteenth-century language as intact as possible) and to translate the letters in French into modern Dutch. It meant that the host of researchers and enthusiasts who could not read Dutch could derive little if any benefit from the new state of the art, nor from the enlargement of the corpus.</p>
+
+
+</div>
+<div xml:id="intro.IV.7">
+<head n="7" xml:id="head.7">Conclusion</head>
+    
+    
+    
+
+<p xml:id="p.123" n="123">The edition we present here is a new step on the road described above (<hi rend="italics">Painted with words</hi>, published in the autumn of 2007, was a foretaste). It is easy enough with hindsight to point to shortcomings in previous editions, but the editing standards of today were simply not an issue in the past, particularly in the Netherlands, where ‘scholarly editions’ are a relatively recent phenomenon. Furthermore, the Van Gogh Museum and the Huygens Institute made resources and manpower available on an unprecedented scale for the Van Gogh Letters Project, of which our edition is the result.</p>
+
+
+<p rend="indent" xml:id="p.124" n="124">This edition has taken every possible advantage of the research into Van Gogh’s works and letters that has been done in more than a century. The self-evident endeavour to draw upon and present as much relevant material as possible is coupled with the expectation that the use of new digital media will open up the complete corpus to a much greater extent than was possible in the past.</p>
+
+
+
+</div>
+                
+        </div>
+    </body>
+</text>
+            
+            <standOff>
+                <listAnnotation xml:lang="en" type="notes">
+                    <note n="1" xml:id="note-t-1"><p>This chapter is in part a reworking of Jansen <hi rend="italics">et al.</hi> 2002.</p></note>
+                    <note n="2" xml:id="note-t-2"><p>On the Van Gogh myth see among others <ref target="bibliolist.xml#Zemel1980">Zemel 1980</ref>, <ref target="bibliolist.xml#KōderaandRosenberg1993">Kōdera and Rosenberg 1993</ref> and <ref target="bibliolist.xml#Koldehoff2003">Koldehoff 2003</ref>. On the early reception of Van Gogh’s work also <ref target="bibliolist.xml#Exhib.cat.Essen1990">exhib. cat. Essen 1990</ref>.</p></note>
+                    <note n="3" xml:id="note-t-3"><p><ref target="bibliolist.xml#Aurier1890">Aurier 1890</ref>, pp. 24-29.</p></note>
+                    <note n="4" xml:id="note-t-4"><p>See the ‘Préface’ in <hi rend="italics">Lettres à Bernard</hi> 1911, p. 7, and <ref target="bibliolist.xml#VanGogh2007">Van Gogh 2007</ref>, pp. 13-14.</p></note>
+                    <note n="5" xml:id="note-t-5"><p>See letter <ref target="let716.xml">716</ref>, <hi rend="italics">Additional</hi> and <ref target="let716.xml#n-2">n. 2</ref>.</p></note>
+                    <note n="6" xml:id="note-t-6"><p>FR b937, Paris, 8 September 1890. Van Gogh’s letter to <rs type="person" ref="bio.xml#vg_521">Aurier</rs> (letter <ref target="let853.xml">853</ref>) was included in <ref target="bibliolist.xml#Aurier1893">Aurier 1893</ref>, pp. 265-268, the first of Van Gogh’s letters ever published in a book.</p>
+        
+
+<p rend="indent">At some point Theo must have lent <rs type="person" ref="bio.xml#vg_521">Aurier</rs> the letters from the Saint-Rémy period for a while. <rs type="person" ref="bio.xml#vg_416">Jo</rs> did the same shortly afterwards and did not get these letters back until after 27 March 1892: ‘one evening he gave you the bundle of letters dated from Saint-Rémy – but the next morning he needed them to look for something and sent the maid to ask for them back. But later on ... I think I did give you that bundle of letters dated from Saint-Rémy. I’ve finally finished sorting out all the letters (everything he wrote from 1872 onwards) and it’s just the ones from the Saint-Rémy period that I’m missing. Then I suddenly remembered that I gave them to you. ... I would be really, really pleased if you could have a look through your papers – if you don’t have them I don’t know what’s happened to them – and that would be a real shame because it was such an important time and they are the only ones missing from the correspondence which I’m preparing for the press. ... This is so rewarding for me because it’s the only thing I can do in memory of my husband and Vincent.’ (Jo van Gogh-Bonger to Albert Aurier, 27 March 1892, FR b1510).</p></note>
+                    <note n="7" xml:id="note-t-7"><p>Cf. <ref target="bibliolist.xml#Welsh-Ovcharov1974">Welsh-Ovcharov 1974</ref>, <ref target="bibliolist.xml#Zemel1980">Zemel 1980</ref> and <ref target="bibliolist.xml#Stein1986">Stein 1986</ref>, pp. 176-194.</p></note>
+                    <note n="8" xml:id="note-t-8"><p>Published in <ref target="bibliolist.xml#Pickvance1992">Pickvance 1992</ref>.</p></note>
+                    <note n="9" xml:id="note-t-9"><p>FR b4550-III, 14 November 1891.</p></note>
+                    <note n="10" xml:id="note-t-10"><p>FR b4550-IV, 24 February 1892.</p></note>
+                    <note n="11" xml:id="note-t-11"><p>See <ref target="#intro.IV.3.2">1914: <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> published <hi rend="italics">Vincent van Gogh. Brieven aan zijn broeder</hi></ref>.</p></note>
+                    <note n="12" xml:id="note-t-12"><p>This emerges from her diary entries for the first few months of 1892 (FR b4450-IV). In December 1890 <rs type="person" ref="bio.xml#vg_588">Van Eeden</rs>, editor of the innovative literary journal <ref target="bibliolist.xml#journal_NieuweGids"><hi rend="italics">De Nieuwe Gids</hi></ref>, had published an appreciative if somewhat ambivalent article about Van Gogh’s art to mark his death; there is an English translation in <ref target="bibliolist.xml#Stein1986">Stein 1986</ref>, pp. 241-246. <rs type="person" ref="bio.xml#vg_416">Jo</rs>’s relations with Jan Veth were problematic because of his reservations about Van Gogh’s work; nonetheless there was some talk at this time about Veth’s assisting her in publishing the letters (FR b2084). In February 1893 <ref target="bibliolist.xml#journal_NieuweGids"><hi rend="italics">De Nieuwe Gids</hi></ref> ran a favourable review of the exhibition in Kunstzaal Panorama in Amsterdam written by <rs type="person" ref="bio.xml#vg_847">Veth</rs>.</p></note>
+                    <note n="13" xml:id="note-t-13"><p><ref target="bibliolist.xml#Exhib.cat.Amsterdam1892-1893">Exhib. cat. Amsterdam 1892-1893</ref>.</p></note>
+                    <note n="14" xml:id="note-t-14"><p><rs type="person" ref="bio.xml#vg_1881">Roland Holst</rs> also quoted two passages from <rs type="person" ref="bio.xml#vg_831">Bernard</rs>’s article on Van Gogh in <hi rend="italics">Les hommes d’aujourd’hui</hi> (<ref target="bibliolist.xml#Bernard1891">Bernard 1891</ref>).</p></note>
+                    <note n="15" xml:id="note-t-15"><p><hi rend="italics">Van Nu en Straks</hi> 1 (1893) 3 (August), pp. 1-36.</p></note>
+                    <note n="16" xml:id="note-t-16"><p>See G. van Kerckhoven, ‘Het Van Goghnummer van <hi rend="italics">Van Nu en Straks</hi>. De rol van <rs type="person" ref="bio.xml#vg_1882">Henry van de Velde</rs> bij het tot stand komen van het derde nummer van de <hi rend="italics">eerste reeks</hi>’ (undated typescript, Van Gogh Museum Library).</p></note>
+                    <note n="17" xml:id="note-t-17"><p>See <ref target="bibliolist.xml#Greer2007">Greer 2007</ref>.</p></note>
+                    <note n="18" xml:id="note-t-18"><p>See Fred Leeman, ‘Van Goghs postume roem in de Lage Landen’, in <ref target="bibliolist.xml#Exhib.cat.Essen1990">exhib. cat. Essen 1990</ref>, pp. 162-181, esp. 173-174 (Dutch edition).</p></note>
+                    <note n="19" xml:id="note-t-19"><p>See <ref target="bibliolist.xml#Hammacher1970">Hammacher 1970</ref>, p. 19; and <hi rend="italics">Van Nu en Straks</hi> 1982, pp. xv-xvi.</p></note>
+                    <note n="20" xml:id="note-t-20"><p>See <hi rend="italics">Van Nu en Straks</hi> 1988, vol. 1, pp. 342-343 and vol. 2, p. 178 (n. 2). The packet turned up after all a short while later. </p></note>
+                    <note n="21" xml:id="note-t-21"><p>See also the Introduction in <ref target="bibliolist.xml#VanGogh2007">Van Gogh 2007</ref>. Shortly after Van Gogh’s death <rs type="person" ref="bio.xml#vg_389">Paul Gachet</rs> toyed with the idea of publishing something about him; Theo reminded him of this and wrote that <hi rend="italics">L’Art &amp; Critique</hi> would be willing to run the piece. ‘I can’t tell you how delighted I’d be to read what you thought of him in print. .... If you have continued your research on him, you really shouldn’t just leave it in a drawer where only a few lucky people could read it’ (FR b2015, 12 September 1890). Theo had offered to translate early Dutch letters into French for Gachet. ‘These letters could be very helpful to us if we want to describe how you become a painter and the growing realization that you have no choice but to go on in this direction’ (FR b2016, 12 August 1890). See also <ref target="bibliolist.xml#Pickvance1992">Pickvance 1992</ref>, pp. 142-147.</p></note>
+                    <note n="22" xml:id="note-t-22"><p>In 1901 she married the artist <rs type="person" ref="bio.xml#vg_1892">Johan Cohen Gosschalk</rs>, who died in 1912. Through this second marriage her name became Cohen Gosschalk-Bonger, but we shall continue to call her Van Gogh-Bonger, as is customary in the literature. This was the name with which she signed the preface to the reprint of <hi rend="italics">Brieven aan zijn broeder</hi> in 1924.</p></note>
+                    <note n="23" xml:id="note-t-23"><p>See <ref target="bibliolist.xml#Accountbook">Account book 2002</ref>, Introduction, esp. pp. 21-26.</p></note>
+                    <note n="24" xml:id="note-t-24"><p><ref target="bibliolist.xml#Bernard1891">Bernard 1891</ref>. On <rs type="person" ref="bio.xml#vg_831">Bernard</rs>’s efforts in greater detail: <ref target="bibliolist.xml#VanGogh2007">Van Gogh 2007</ref>, Introduction.</p></note>
+                    <note n="25" xml:id="note-t-25"><p>See <ref target="bibliolist.xml#Exhib.cat.Mannheim1990">exhib. cat. Mannheim 1990</ref>, pp. 100, 292-293(cf. for the address: FR b833).</p></note>
+                    <note n="26" xml:id="note-t-26"><p>See <ref target="bibliolist.xml#Accountbook">Account book 2002</ref>, pp. 24-25; in 1891 <rs type="person" ref="bio.xml#vg_831">Bernard</rs> also had photographs taken of twelve of Van Gogh’s works and marketed them as a set to generate money for an exhibition. See <ref target="bibliolist.xml#Larsson1993">Larsson 1993</ref>, pp. 127-128.</p></note>
+                    <note n="27" xml:id="note-t-27"><p><hi rend="italics">Lettres à Bernard</hi> 1911, Introduction, pp. 40-41.</p></note>
+                    <note n="28" xml:id="note-t-28"><p><ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure de France</hi></ref> 4 (April 1893), p. 329. <rs type="person" ref="bio.xml#vg_831">Bernard</rs>’s introductions to this series and to the series of letters to Theo (see below) were reprinted in <hi rend="italics">Lettres à Bernard</hi> 1911.</p></note>
+                    <note n="29" xml:id="note-t-29"><p>Amsterdam, <hi rend="italics">RPK</hi>, inv. no. F 735.</p></note>
+                    <note n="30" xml:id="note-t-30"><p><ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure de France</hi></ref> 4 (May 1893), p. 20. In the Vollard edition (1911) <rs type="person" ref="bio.xml#vg_831">Bernard</rs> decided on a different solution: there he reproduced the passage correctly, but added a note to the effect that he did not share Van Gogh’s views. See letter <ref target="let632.xml#n-23">632, n. 23</ref>.</p></note>
+                    <note n="31" xml:id="note-t-31"><p><hi rend="italics">Lettres à Bernard</hi> 1911, Introduction, p. 41.</p></note>
+                    <note n="32" xml:id="note-t-32"><p>See <ref target="bibliolist.xml#Accountbook">Account book 2002</ref>, Introduction, p. 20, and p. 94 (they cost <hi rend="italics">f</hi> 51.70½).</p></note>
+                    <note n="33" xml:id="note-t-33"><p>FR b830-831. <rs type="person" ref="bio.xml#vg_1884">Alfred Vallette</rs>, the publisher of the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure de France</hi></ref>, asked <rs type="person" ref="bio.xml#vg_416">Jo</rs>’s brother <rs type="person" ref="bio.xml#vg_282">Andries</rs>, who was still living in Paris at the time, to translate the extracts that had been selected from the Dutch letters into French.</p></note>
+                    <note n="34" xml:id="note-t-34"><p>One example is the Dutch newspaper <hi rend="italics">De Telegraaf,</hi> which commented on the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure</hi></ref> publication in May 1893 (8, 11 and 21 May). <hi rend="italics">Het Vaderland</hi> did something similar in August 1893, when the <hi rend="italics">Van Nu en Straks</hi> publication came out (4, 19, 22, 24, 25 and 26 August 1893).</p></note>
+                    <note n="35" xml:id="note-t-35"><p><ref target="bibliolist.xml#Exhib.cat.Copenhagen1984">Exhib. cat. Copenhagen 1984</ref>, p. 30. Young Danish artists and collectors showed an early interest in the Neo-Impressionists, not least because of <rs type="person" ref="bio.xml#vg_1039">Paul Gauguin</rs>’s links with their country. Gauguin’s wife <rs type="person" ref="bio.xml#vg_1040">Mette Gad</rs> was Danish, and the couple lived briefly in Copenhagen (1884-1885). However, Gauguin wanted to continue his artistic career in France and abandoned his family. Mette, who had contacts in artistic and aristocratic circles, promoted her husband’s work. See <ref target="bibliolist.xml#Wildenstein2001">Wildenstein 2001</ref>, pp. 178-179.</p></note>
+                    <note n="36" xml:id="note-t-36"><p>See among others <ref target="bibliolist.xml#Exhib.cat.Amsterdam2006">exhib. cat. Amsterdam 2006</ref> and <ref target="bibliolist.xml#Saltzman1998">Saltzman 1998</ref>, pp. 95-158.</p></note>
+                    <note n="37" xml:id="note-t-37"><p>See <ref target="bibliolist.xml#Feilchenfeldt1988">Feilchenfeldt 1988</ref>, Feilchenfeldt in <ref target="bibliolist.xml#Exhib.cat.Essen1990">exhib. cat. Essen 1990</ref> (Dutch edition), and <ref target="bibliolist.xml#Brühl1991">Brühl 1991</ref>, pp. 334-336.</p></note>
+                    <note n="38" xml:id="note-t-38"><p><ref target="bibliolist.xml#Brühl1991">Brühl 1991</ref>, pp. 246-286.</p></note>
+                    <note n="39" xml:id="note-t-39"><p>In 1914, however, it was <rs type="person" ref="bio.xml#vg_1886">Paul Cassirer</rs> who published the <hi rend="italics">Briefe an seinen Bruder</hi>; see <ref target="#intro.IV.3.2">1914: Jo van Gogh-Bonger published <hi rend="italics">Vincent van Gogh. Brieven aan zijn broeder</hi></ref>. </p></note>
+                    <note n="40" xml:id="note-t-40"><p><hi rend="italics">Briefe</hi> 1906. 31,000 copies were sold in 1932. Cf. B. Plachta, ‘Franz Kafka reads the letters of Vincent van Gogh’, <hi rend="italics">Variants</hi> 2-3 (2004), pp. 173-194, esp. p. 176.</p></note>
+                    <note n="41" xml:id="note-t-41"><p>Needless to say, these published letters alone were not responsible for Van Gogh’s great success in Germany in the first decades of the twentieth century. But it is beyond our present scope to explore, for instance, <rs type="person" ref="bio.xml#vg_1886">Paul</rs> Cassirer’s activities, the Secession exhibitions in Berlin (the first with Van Goghs in 1901), the immense influence of <rs type="person" ref="bio.xml#vg_1902">Julius Meier-Graefe</rs>’s writings about Van Gogh or the prestigious Sonderbund exhibition in Cologne in 1912.</p></note>
+                    <note n="42" xml:id="note-t-42"><p>See further the chapter on ‘Correspondents’, <ref target="introII.xml#intro.II.3.1"><rs type="person" ref="bio.xml#vg_1306">Anthon van Rappard</rs></ref> .</p></note>
+                    <note n="43" xml:id="note-t-43"><p>It is not clear who actually owned the letters at that time. At some point they came into the possession of the man of letters <rs type="person" ref="bio.xml#vg_1890">Johan de Meester</rs> (<ref target="bibliolist.xml#Exhib.cat.Amsterdam1974">exhib. cat. Amsterdam 1974</ref>, p. 15), but the January issue of the series in <hi rend="italics">Kritiek van Beeldende Kunsten en Kunstnijverheid</hi> discussed below acknowledged ‘support from several others’ and thanked Van Rappard’s widow for her ‘kindness’ (p. 228). On 18 January 1936 Johan de Meester’s widow <rs type="person" ref="bio.xml#vg_1891">Annie de Meester-Obreen</rs> informed <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> that ‘I myself wrote a short piece for one of the American papers that were interested, explaining <hi rend="italics">how</hi> the letters came into my husband’s hands and <hi rend="italics">who</hi> <rs type="person" ref="bio.xml#vg_1890">Johan de Meester</rs> and <rs type="person" ref="bio.xml#vg_1306">Anton van Rappard</rs> were’ (FR b6996-3).</p></note>
+                    <note n="44" xml:id="note-t-44"><p>For these exhibitions at the Oldenzeel gallery see: <ref target="bibliolist.xml#OpdeCoul2002">Op de Coul 2002</ref>.</p></note>
+                    <note n="45" xml:id="note-t-45"><p>Exhib. cat. Amsterdam 1905. <rs type="person" ref="bio.xml#vg_1892">Cohen Gosschalk</rs> included passages both from the letters to Theo and from the letters to <rs type="person" ref="bio.xml#vg_831">Bernard</rs> that had appeared in the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure de France</hi></ref>. <hi rend="italics">En passant</hi> he also quoted from a draft letter to <rs type="person" ref="bio.xml#vg_1039">Paul Gauguin</rs> (pp. 50-51). See <ref target="RM23.xml">RM23</ref>.</p></note>
+                    <note n="46" xml:id="note-t-46"><p><rs type="person" ref="bio.xml#vg_1893">Vollard</rs> had not been particularly successful in selling Van Gogh’s work in the 1890s. See <ref target="bibliolist.xml#Pratt2006">Pratt 2006</ref>.</p></note>
+                    <note n="47" xml:id="note-t-47"><p>These and subsequent data about the creation and sale of <hi rend="italics">Lettres à Emile Bernard</hi> are derived from the <rs type="person" ref="bio.xml#vg_1893">Vollard</rs> archives in the documentation department of the Musée d’Orsay, Paris.</p></note>
+                    <note n="48" xml:id="note-t-48"><p><hi rend="italics">Lettres à Bernard</hi> 1911, pp. 41-42.</p></note>
+                    <note n="49" xml:id="note-t-49"><p><hi rend="italics">Letters to Bernard</hi> 1938, p. 7. <rs type="person" ref="bio.xml#vg_981">Degas</rs> was a good customer of <rs type="person" ref="bio.xml#vg_1893">Vollard</rs>’s, and also published his prints through him. He must have known that Van Gogh had written unflatteringly about him in letter <ref target="let655.xml">655</ref>; the passage in question had already appeared in the <ref target="bibliolist.xml#journal_MercureDeFrance"><hi rend="italics">Mercure de France</hi></ref> of May 1893 (p. 12).</p></note>
+                    <note n="50" xml:id="note-t-50"><p><rs type="person" ref="bio.xml#vg_401">Du Quesne-Van Gogh</rs> 1910. The book was translated into German and English (<ref target="bibliolist.xml#DuQuesne-VanGogh1911">Du Quesne-Van Gogh 1911</ref> and 1913 respectively).</p></note>
+                    <note n="51" xml:id="note-t-51"><p>See <rs type="person" ref="bio.xml#vg_1890">De Meester</rs> 1911, especially the very long note 6 on pp. 289-292.</p></note>
+                    <note n="52" xml:id="note-t-52"><p>In 1911 <rs type="person" ref="bio.xml#vg_1894">Bremmer</rs> published <hi rend="italics">Vincent van Gogh. Inleidende beschouwingen</hi> (Amsterdam 1911), a didactic introduction to Van Gogh’s work for a general readership; the aim of the book was ‘not to praise this man and elevate him above all others through abstract argumentation or enthusiastic words, but to demonstrate his greatness with his work as the example, in other words through that work itself’ (p. 1).</p></note>
+                    <note n="53" xml:id="note-t-53"><p>On <rs type="person" ref="bio.xml#vg_1894">Bremmer</rs> as a promoter of Van Gogh see <ref target="bibliolist.xml#Balk2003">Balk 2003</ref> and <ref target="bibliolist.xml#Balk2006">Balk 2006</ref>, esp. pp. 236-242.</p></note>
+                    <note n="54" xml:id="note-t-54"><p><hi rend="italics">Brieven</hi> 1914.</p></note>
+                    <note n="55" xml:id="note-t-55"><p><hi rend="italics">Brieven</hi> 1914, p. [vii].</p></note>
+                    <note n="56" xml:id="note-t-56"><p>On <rs type="person" ref="bio.xml#vg_416">Jo</rs>’s contact with art dealers and exhibition organizers, see: <ref target="bibliolist.xml#Feilchenfeldt1988">Feilchenfeldt 1988</ref>, <ref target="bibliolist.xml#Accountbook">Account book 2002</ref> and <ref target="bibliolist.xml#Meyjes2007">Meyjes 2007</ref>. </p></note>
+                    <note n="57" xml:id="note-t-57"><p>The line from 2 Samuel 1:23, ‘And in their death they were not divided’, which Jo took as the motto for this edition, was also the motto of <rs type="person" ref="bio.xml#vg_590">George Eliot</rs>’s <hi rend="italics"><ref target="bibliolist.xml#_lit_43">The mill on the Floss</ref></hi> (1860) and the last words of the novel – on the gravestone of Tom and Maggie Tulliver.</p></note>
+                    <note n="58" xml:id="note-t-58"><p>One exception is the numbering used by Van Crimpen and Berends in <hi rend="italics">De brieven</hi> 1990, but that was not generally accepted internationally. Letters from Van Gogh to others and from others to Van Gogh that were published later were given a different system of numbering. See also <ref target="#intro.IV.5.2">Design of the edition</ref>.</p></note>
+                    <note n="59" xml:id="note-t-59"><p>The family attached great importance to protecting their privacy; when the possibility of publishing Van Gogh’s letters was discussed in 1893, <rs type="person" ref="bio.xml#vg_407">Willemien</rs> thought it might be better not to go ahead with it while <rs type="person" ref="bio.xml#vg_524">Mrs van Gogh</rs> was still alive: She wrote to <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>: ‘Will Vincent’s letters be in De Telegraaf too? The Rev. ter Haar read letters to <rs type="person" ref="bio.xml#vg_831">Bernard</rs> there. Do you want that second issue of the Mercure de France back? I sometimes wonder whether it wouldn’t be better to put off publishing all the letters while Ma’s still alive, and then do it without holding anything back – everything’ (Nijmegen, 22 May 1893, FR b2821).</p></note>
+                    <note n="60" xml:id="note-t-60"><p>FR b2153, letter from <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs> to <rs type="person" ref="bio.xml#vg_388">Paul Gachet Jr</rs>, 27 February 1912. She, incidentally, saw no reason to intervene in this case for, as she added (very much in the spirit of Van Gogh), ‘who doesn’t suffer from their nerves?’. See also letter <ref target="let893.xml">893</ref>, <hi rend="italics">Additional</hi>.</p></note>
+                    <note n="61" xml:id="note-t-61"><p>FR b7159.</p></note>
+                    <note n="62" xml:id="note-t-62"><p>We will also refer to the publishers as De Wereldbibliotheek; the official name underwent minor changes over the years. For this publishing house see <ref target="bibliolist.xml#DeGlas1989">De Glas 1989</ref>.</p></note>
+                    <note n="63" xml:id="note-t-63"><p>This is noted on the statement up to 1 July 1914, dated 21 September 1914. Sales figures, contract, payments and <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>’s correspondence with De Wereldbibliotheek are in the Van Gogh Museum Documentation (Vincent van Gogh Foundation archives).</p></note>
+                    <note n="64" xml:id="note-t-64"><p><rs type="person" ref="bio.xml#vg_416">Jo</rs> had agreed with <rs type="person" ref="bio.xml#vg_1886">Cassirer</rs> that the German edition should be published by 1 November 1912 at the latest (contract, Van Gogh Museum Documentation (Vincent van Gogh Foundation archives)).</p></note>
+                    <note n="65" xml:id="note-t-65"><p><ref target="bibliolist.xml#Accountbook">Account book 2002</ref>, entries 97/11, 97/13, 97/17 and 97/30.</p></note>
+                    <note n="66" xml:id="note-t-66"><p>Statements in Van Gogh Museum Documentation (Vincent van Gogh Foundation archives).</p></note>
+                    <note n="67" xml:id="note-t-67"><p><ref target="bibliolist.xml#Accountbook">Account book 2002</ref>, entries 98/3, 98/4, 98/5, 98/6 and 98/7.</p></note>
+                    <note n="68" xml:id="note-t-68"><p>Letter from De Wereldbibliotheek to <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>, 24 February 1924.</p></note>
+                    <note n="69" xml:id="note-t-69"><p>See <ref target="#intro.IV.2.4">Germany in the first decade of the twentieth century</ref>.</p></note>
+                    <note n="70" xml:id="note-t-70"><p><hi rend="italics">Briefe</hi> 1914.</p></note>
+                    <note n="71" xml:id="note-t-71"><p>FR b3956 and b3957, letters from <rs type="person" ref="bio.xml#vg_1887">Bruno Cassirer</rs> to <rs type="person" ref="bio.xml#vg_1892">Johan Cohen Gosschalk</rs>. </p></note>
+                    <note n="72" xml:id="note-t-72"><p>See <ref target="bibliolist.xml#Feilchenfeldt1988">Feilchenfeldt 1988</ref>, passim, and <ref target="bibliolist.xml#Accountbook">Account book 2002</ref>, esp. p. 28.</p></note>
+                    <note n="73" xml:id="note-t-73"><p>Information about the background to the German edition is based on <ref target="bibliolist.xml#FeilchenfeldtandBrandis2005">Feilchenfeldt and Brandis 2005</ref>, pp. 189-193.</p></note>
+                    <note n="74" xml:id="note-t-74"><p><ref target="bibliolist.xml#FeilchenfeldtandBrandis2005">Feilchenfeldt and Brandis 2005</ref> states that the de luxe edition was 100 copies (p. 189).</p></note>
+                    <note n="75" xml:id="note-t-75"><p>There is nothing in <rs type="person" ref="bio.xml#vg_416">Jo van Gogh-Bonger</rs>’s account book about the money she received from <rs type="person" ref="bio.xml#vg_1886">Cassirer</rs> for the German edition.</p></note>
+                    <note n="76" xml:id="note-t-76"><p><ref target="bibliolist.xml#Havelaar1915">Havelaar 1915</ref>, pp. 7-8. <rs type="person" ref="bio.xml#vg_1903">Havelaar</rs> went on to acknowledge that he, too, eagerly ‘read through and devoured this immense mass ... from the first letter to the last, with undiminished attention’ (p. 8). He also refers repeatedly to Van Gogh’s letters in his text.</p></note>
+                    <note n="77" xml:id="note-t-77"><p><hi rend="italics">Briefe an Bernard</hi> 1921. The text of the letters was preceded by no more than a brief biography; the translators were Louis Bellmont and Hans Graber.</p></note>
+                    <note n="78" xml:id="note-t-78"><p><hi rend="italics">Letters of a Post-Impressionist</hi> 1913.</p></note>
+                    <note n="79" xml:id="note-t-79"><p>See Nakatani Nobuo, ‘Van Gogh’s influence on modern Japanese painting’, in <ref target="bibliolist.xml#KōderaandRosenberg1993">Kōdera and Rosenberg 1993</ref>, p. 88, and Kinoshita Nagahiro, ‘Van Gogh in modern Japanese literature’, in <ref target="bibliolist.xml#KōderaandRosenberg1993">Kōdera and Rosenberg 1993</ref>, p. 185.</p></note>
+                    <note n="80" xml:id="note-t-80"><p>See Takashina Shūi, ‘The formation of the “Van Gogh mythology” in Japan’, in <ref target="bibliolist.xml#KōderaandRosenberg1993">Kōdera and Rosenberg 1993</ref>, pp. 151-153.</p></note>
+                    <note n="81" xml:id="note-t-81"><p><rs type="person" ref="bio.xml#vg_401">Du Quesne-Van Gogh</rs> 1911 and <ref target="bibliolist.xml#DuQuesne-VanGogh1913">Du Quesne-Van Gogh 1913</ref>.</p></note>
+                    <note n="82" xml:id="note-t-82"><p>The list contains only first publications, not reprints, repeats or translations. Likewise it does not include the publications of the letters to Theo, <rs type="person" ref="bio.xml#vg_831">Bernard</rs> and <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> already discussed.</p></note>
+                    <note n="83" xml:id="note-t-83"><p><ref target="bibliolist.xml#Bernard1994">Bernard 1994</ref>, vol. 1, pp. 105-107. Subsequently included in <hi rend="italics">Lettres à Bernard</hi> 1911 as letter 22.</p></note>
+                    <note n="84" xml:id="note-t-84"><p>Subsequently included in, among others, <hi rend="italics">Künstlerbriefe aus dem neunzehnten Jahrhundert</hi> published by <rs type="person" ref="bio.xml#vg_1887">Bruno Cassirer</rs>, ed. Else Cassirer. Erste Auflage. Berlin 1914, pp. 681-682.</p></note>
+                    <note n="85" xml:id="note-t-85"><p>This letter was circulated more widely through an article by E.V. Lucas, ‘A wanderer’s notebook. Van Gogh again’, <hi rend="italics">Sunday Times</hi>, 17 February 1929, p. 14.</p></note>
+                    <note n="86" xml:id="note-t-86"><p>The reason that two numbers are given here is that we have placed the two sheets that were printed at the time as a single letter with two different letters; see letter <ref target="let687.xml">687</ref> under <hi rend="italics">Additional</hi>.</p></note>
+                    <note n="87" xml:id="note-t-87"><p><hi rend="italics">Brieven</hi> 1923-1924. Again the publisher was De Wereldbibliotheek.</p></note>
+                    <note n="88" xml:id="note-t-88"><p><hi rend="italics">Briefe</hi> 1928. This reprint came from the same publisher as the first edition, <rs type="person" ref="bio.xml#vg_1886">Paul Cassirer</rs>.</p></note>
+                    <note n="89" xml:id="note-t-89"><p>FR b6265, b5943 and b5946. </p></note>
+                    <note n="90" xml:id="note-t-90"><p><hi rend="italics">The letters of Vincent van Gogh to his brother, 1872-1886</hi>. Two vols. London: Constable &amp; Co Ltd. Boston and New York: Houghton Mifflin Co. 1927. <hi rend="italics">Further letters of Vincent van Gogh to his brother, 1886-1889</hi>. London: Constable &amp; Co Ltd. Boston and New York: Houghton Mifflin Co. 1929 (<hi rend="italics">Letters</hi> 1927-1929). Contrary to the date on the title page, the edition also includes the letters written in 1890. <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> wrote of this edition that his mother ‘had translated about two-thirds [into English] by her death in 1925’ (<hi rend="italics">The complete letters</hi> 1958, p. XI). We do not know who was responsible for the rest of the translations.</p></note>
+                    <note n="91" xml:id="note-t-91"><p>See <ref target="bibliolist.xml#Bailey2006">Bailey 2006</ref>, pp. 17-35.</p></note>
+                    <note n="92" xml:id="note-t-92"><p><rs type="person" ref="bio.xml#vg_1907">Cooper</rs> used the pseudonym Douglas Lord. A photographic reprint of the MoMA edition appeared in 2003 (<hi rend="italics">Letters to Bernard</hi> 2003).</p></note>
+                    <note n="93" xml:id="note-t-93"><p><rs type="person" ref="bio.xml#vg_1907">Cooper</rs> subsequently produced another pioneering edition, this time of the letters that Theo and Vincent van Gogh received from <rs type="person" ref="bio.xml#vg_1039">Paul Gauguin</rs> (<hi rend="italics">Gauguin lettres</hi> 1983). See <ref target="#intro.IV.5.3.3">Letters from Gauguin to Van Gogh</ref>.</p></note>
+                    <note n="94" xml:id="note-t-94"><p>Graber had also made some changes to it in the German edition of 1921.</p></note>
+                    <note n="95" xml:id="note-t-95"><p>The three-volume edition <hi rend="italics">Lettres illustrées de Vincent van Gogh (1888-1890)</hi> (<hi rend="italics">Lettres illustrées</hi> 2003) is to some extent similar. The second volume contains the texts of the letters with explanatory notes in the margin. (Vol. 1 contains the facsimiles, vol. 3 commentaries to the letters by the compiler.)</p></note>
+                    <note n="96" xml:id="note-t-96"><p>The copy <rs type="person" ref="bio.xml#vg_1907">Cooper</rs> dedicated to him is held in the library of the Van Gogh Museum.</p></note>
+                    <note n="97" xml:id="note-t-97"><p><hi rend="italics">De Gids</hi> 95 (1931), vol. 2, pp. 98-121.</p></note>
+                    <note n="98" xml:id="note-t-98"><p><hi rend="italics">Lettres de Theo van Gogh</hi> 1932. Again, the publisher was De Wereldbibliotheek.</p></note>
+                    <note n="99" xml:id="note-t-99"><p>Stock statement by De Wereldbibliotheek for <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs>, undated. (Van Gogh Museum Documentation (Vincent van Gogh Foundation archives)).</p></note>
+                    <note n="100" xml:id="note-t-100"><p>In the case of the letters written in Dutch, the original version was printed after the French translation.</p></note>
+                    <note n="101" xml:id="note-t-101"><p>There are virtually no surviving letters from Theo to Vincent dating from previous years.</p></note>
+                    <note n="102" xml:id="note-t-102"><p><hi rend="italics">Lettres de Theo van Gogh</hi> 1932, pp. 7-16. This was a slightly expanded version of the biography in <hi rend="italics">Letters</hi> 1927-1929 and <hi rend="italics">Briefe</hi> 1928.</p></note>
+                    <note n="103" xml:id="note-t-103"><p><hi rend="italics">Letters to Van Rappard</hi> 1936.</p></note>
+                    <note n="104" xml:id="note-t-104"><p>FR b6996-22. This special edition comprised 650 numbered copies. There was a second printing within a month (FR b6996-26). In England Constable published an edition under licence on 12 October: this was the American typesetting – the introduction was cut to one page (FR b6996-28). <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> had given permission for publication on 27 March 1936 (FR b6996-15).</p></note>
+                    <note n="105" xml:id="note-t-105"><p>FR b6996-9, b6996-10 and b6996-15.</p></note>
+                    <note n="106" xml:id="note-t-106"><p>The Viking Press in New York had tried to interest publishers in Germany, Scandinavia and France, but without success (FR b6996-1).</p></note>
+                    <note n="107" xml:id="note-t-107"><p><rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> helped finance this edition. Letter from De Wereldbibliotheek to V.W. van Gogh, 6 May 1938 (Van Gogh Museum Documentation (Vincent van Gogh Foundation archives)). Wereldbibliotheek director Nico van Suchtelen had agreed to pay <rs type="person" ref="bio.xml#vg_1891">Annie de Meester-Obreen</rs> 10% of the selling price (FR b6996-26).</p></note>
+                    <note n="108" xml:id="note-t-108"><p>Receipt of 25 May 1938 (Van Gogh Museum Documentation (Vincent van Gogh Foundation archives)).</p></note>
+                    <note n="109" xml:id="note-t-109"><p>The German translation of the letters to <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> came out in Vienna in the same year (<hi rend="italics">Briefe an Van Rappard</hi> 1937). It was B.W. Heubsch who had established the contact (FR b6996-22).</p></note>
+                    <note n="110" xml:id="note-t-110"><p>Letter from De Wereldbibliotheek to <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs>, 22 November 1941 and 28 August 1944 (Van Gogh Museum Documentation (Vincent van Gogh Foundation archives)).</p></note>
+                    <note n="111" xml:id="note-t-111"><p><hi rend="italics">Verzamelde brieven</hi> 1952-1954. Vol. 1 was published in 1952 volumes 2 and 3 in 1953, vol. 4 in 1954. Almost needless to say, the publisher was De Wereldbibliotheek.</p></note>
+                    <note n="112" xml:id="note-t-112"><p>The English version included a translation of the preliminary matter; the French edition did not, but it did place all the letters in chronological order, rather than by correspondent, for the first time. The German edition was annotated.</p></note>
+                    <note n="113" xml:id="note-t-113"><p>After <rs type="person" ref="bio.xml#vg_407">Willemien</rs> van Gogh’s death in 1941, <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> acquired these twenty-two letters plus a letter about Vincent written by <rs type="person" ref="bio.xml#vg_647">Joseph Roulin</rs> to Willemien on 8 January 1889 (numbered W10 in the edition).</p></note>
+                    <note n="114" xml:id="note-t-114"><p><hi rend="italics">Verzamelde brieven</hi> 1952-1954, vol. 1, p. V.</p></note>
+                    <note n="115" xml:id="note-t-115"><p><hi rend="italics">Verzamelde brieven</hi> 1952-1954, vol. 2, p. [5].</p></note>
+                    <note n="116" xml:id="note-t-116"><p><hi rend="italics">Verzamelde brieven</hi> 1952-1954, vol. 1, p. V.</p></note>
+                    <note n="117" xml:id="note-t-117"><p><hi rend="italics">Verzamelde brieven</hi> 1952-1954, vol. 4, p. 9.</p></note>
+                    <note n="118" xml:id="note-t-118"><p><hi rend="italics">Verzamelde brieven</hi> 1952-1954, vol. 4, p. 189.</p></note>
+                    <note n="119" xml:id="note-t-119"><p><hi rend="italics">Verzamelde brieven</hi> 1952-1954, vol. 4, p. 5.</p></note>
+                    <note n="120" xml:id="note-t-120"><p><hi rend="italics">Verzamelde brieven</hi> 1952-1954, vol. 1, pp. 223-230.</p></note>
+                    <note n="121" xml:id="note-t-121"><p><hi rend="italics">Verzamelde brieven</hi> 1952-1954, vol. 3, pp. 170-176. Number 462b is missing. This may be a printer’s error, but it could also mean that something was scrapped at a later stage.</p></note>
+                    <note n="122" xml:id="note-t-122"><p><rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> also included the biographical article about his mother that he had written for <hi rend="italics">Lettres de Theo van Gogh</hi> 1932, this time in Dutch, and two articles published on the occasion of her death on 2 September 1925. See <hi rend="italics">Verzamelde brieven</hi> 1952-1954, vol. 4, pp. 243-253.</p></note>
+                    <note n="123" xml:id="note-t-123"><p><hi rend="italics">Verzamelde brieven</hi> 1952-1954, vol. 1, p. vi; and vol. 2, p. [5].</p></note>
+                    <note n="124" xml:id="note-t-124"><p><hi rend="italics">Verzamelde brieven</hi> 1952-1954, vol. 4, p. 347. Here V.W. van Gogh completed a chapter originally drafted by his son <rs type="person" ref="bio.xml#vg_1910">Theo</rs>, who embarked on it in 1940. Theo was a member of the Resistance in the Second World War and was shot by a German firing squad on 8 March 1945. V.W. van Gogh dedicated the family history to the memory of his son.</p></note>
+                    <note n="125" xml:id="note-t-125"><p><hi rend="italics">Verzamelde brieven</hi> 1952-1954, vol. 4, p. 5. The print run figures are not entirely clear and appear to differ from one volume to the next; for instance 1,600 copies of volume 1 were printed, and 1,900 of the last volume (Van Gogh Museum Documentation (Vincent van Gogh Foundation archives)).</p></note>
+                    <note n="126" xml:id="note-t-126"><p>See letter <ref target="let687.xml">687</ref>, <hi rend="italics">Additional</hi>, for our changes to the composition.</p></note>
+                    <note n="127" xml:id="note-t-127"><p>Another newly published letter in the English edition is outside the scope of our edition; it is a letter from Theo van Gogh to <rs type="person" ref="bio.xml#vg_1039">Paul Gauguin</rs>.</p></note>
+                    <note n="128" xml:id="note-t-128"><p>‘The translation, as far it was not done by Mrs <rs type="person" ref="bio.xml#vg_416">J. van Gogh-Bonger</rs>, the revision of the first English edition, the translation of all the inserts and of the balance of Volume III, was done by Mr C. de Dood, of Amsterdam’ (so wrote <rs type="person" ref="bio.xml#vg_418">V.W. van Gogh</rs> in <hi rend="italics">The Complete Letters</hi> 1958, pp. XI-XII). A second edition was published in Boston in 1988, likewise by the New York Graphic Society, and a ‘second reprinted edition’ by Thames and Hudson in London in 1999.</p></note>
+                    <note n="129" xml:id="note-t-129"><p><hi rend="italics">Tutte le lettere di V. van Gogh</hi>. Translated by Marisa Donvito and Beatrice Casavecchia. ‘Silvana’ editoriale d’arte. 3 vols. Milan 1959.</p></note>
+                    <note n="130" xml:id="note-t-130"><p><hi rend="italics">Correspondance complète de Vincent van Gogh</hi>. Traduction de Maurice Beerblock et Louis Roëlandt. Introduction et notes de Georges Charensol. Gallimard / Grasset. 3 vols. Paris 1960.</p></note>
+                    <note n="131" xml:id="note-t-131"><p><hi rend="italics">Sämtliche Briefe</hi>. Ed. Fritz Erpel. Translation Eva Schumann. Kindler Verlag, Zurich and Henschel Verlag, Berlin, 1965. 6 vols. Annotated and volume 6 filled entirely with ‘Dokumente und Zeugnisse’.</p></note>
+                    <note n="132" xml:id="note-t-132"><p><ref target="bibliolist.xml#VandePerre1961">Van de Perre 1961</ref>.</p></note>
+                    <note n="133" xml:id="note-t-133"><p>The embargos on the family archive, which had been transferred to the Vincent van Gogh Foundation in 1962, were to be lifted in the nineteen-nineties.</p></note>
+                    <note n="134" xml:id="note-t-134"><p>The Van Gogh Museum was opened in 1973 and was known as the Rijksmuseum Vincent van Gogh until it acquired independent status in July 1994. </p></note>
+                    <note n="135" xml:id="note-t-135"><p>Published by The Scolar Press Limited, London, in association with Meulenhoff International BV, Amsterdam.</p></note>
+                    <note n="136" xml:id="note-t-136"><p>Leymarie had a number of publications on Van Gogh to his name and held various eminent posts in the international museum world.</p></note>
+                    <note n="137" xml:id="note-t-137"><p><hi rend="italics">Letters facsimile</hi> 1977, p. VIII.</p></note>
+                    <note n="138" xml:id="note-t-138"><p><hi rend="italics">Letters facsimile</hi> 1977, p. IX.</p></note>
+                    <note n="139" xml:id="note-t-139"><p><hi rend="italics">Gauguin lettres</hi> 1983.</p></note>
+                    <note n="140" xml:id="note-t-140"><p>These were letters <ref target="let583.xml">583</ref>, <ref target="let654.xml">654</ref> and <ref target="let859.xml">859</ref>, parts of which were reproduced in facsimile in the catalogue to the exhibition <hi rend="italics">Oeuvres écrites de Gauguin et Van Gogh</hi> in the Institut Néerlandais in Paris in 1975.</p></note>
+                    <note n="141" xml:id="note-t-141"><p>It proved, for instance, that a letter <rs type="person" ref="bio.xml#vg_1907">Cooper</rs> assumed was meant for Theo must actually have been written to Vincent (letter <ref target="let576.xml">576</ref>; letter 24 in Cooper’s book). See also <ref target="bibliolist.xml#Merlhès1989">Merlhès 1989</ref>, p. 56, and Roland Dorn’s book review in <hi rend="italics">Oud Holland</hi> 99-4 (1985), pp. 324-328. </p></note>
+                    <note n="142" xml:id="note-t-142"><p>The four letters from <rs type="person" ref="bio.xml#vg_647">Roulin</rs> to Vincent van Gogh are <ref target="let773.xml">773</ref>, <ref target="let775.xml">775</ref>, <ref target="let796.xml">796</ref> and <ref target="let814.xml">814</ref>.</p></note>
+                    <note n="143" xml:id="note-t-143"><p>We refer here only to <ref target="bibliolist.xml#Hulsker1972">Hulsker 1972</ref>, <ref target="bibliolist.xml#Hulsker1974-2">Hulsker 1974-2</ref> and <ref target="bibliolist.xml#Hulsker1989">Hulsker 1989</ref>. Fifteen essays from the 1958-1993 period, including these, were collected in <hi rend="italics">Van Gogh in close-up</hi> (<ref target="bibliolist.xml#Hulsker1993-2">Hulsker 1993-2</ref>).</p></note>
+                    <note n="144" xml:id="note-t-144"><p><ref target="bibliolist.xml#Hulsker1973">Hulsker 1973</ref>.</p></note>
+                    <note n="145" xml:id="note-t-145"><p><ref target="bibliolist.xml#Hulsker1973">Hulsker 1973</ref>, p. 6.</p></note>
+                    <note n="146" xml:id="note-t-146"><p>Hulsker’s dating research ultimately resulted in <hi rend="italics">Vincent van Gogh. A guide to his work and letters</hi> (<ref target="bibliolist.xml#Hulsker1993-1">Hulsker 1993-1</ref>). There, however, he did not explain the reasoning behind his dating.</p></note>
+                    <note n="147" xml:id="note-t-147"><p><ref target="bibliolist.xml#Hulsker1985">Hulsker 1985</ref> and 1990-1 respectively.</p></note>
+                    <note n="148" xml:id="note-t-148"><p><ref target="bibliolist.xml#Hulsker1980">Hulsker 1980</ref>.</p></note>
+                    <note n="149" xml:id="note-t-149"><p><hi rend="italics">De brieven</hi> 1990, p. XIII.</p></note>
+                    <note n="150" xml:id="note-t-150"><p>These twenty-one new letters exclude letters meanwhile made public in other works, such as the <rs type="person" ref="bio.xml#vg_647">Roulin</rs> letters published by Hulsker and the <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> letters edited by <rs type="person" ref="bio.xml#vg_1907">Cooper</rs>.</p></note>
+                    <note n="151" xml:id="note-t-151"><p>Shortly before the publication of <hi rend="italics">De brieven</hi>, letter <ref target="let901.xml">901</ref> (in the Van Gogh Museum collection) was published in the German magazine <hi rend="italics">Der Spiegel</hi> (22 January 1990, pp. 178-179). This was done without the knowledge or cooperation of the museum.</p></note>
+                    <note n="152" xml:id="note-t-152"><p>For the majority of the dates the editors relied, as we have indicated, on Jan Hulsker’s insights, at the same time taking into account suggestions put forward by others, notably Ronald Pickvance and Roland Dorn, who have done a great deal of work on dating, especially in the 1888-1890 period. See esp. <ref target="bibliolist.xml#Exhib.cat.NewYork1984">exhib. cat. New York 1984</ref>; <ref target="bibliolist.xml#Exhib.cat.NewYork1986">exhib. cat. New York 1986</ref>; <ref target="bibliolist.xml#Exhib.cat.Mannheim1987">exhib. cat. Mannheim 1987</ref> and <ref target="bibliolist.xml#Dorn1990">Dorn 1990</ref>.</p></note>
+                </listAnnotation>
+            </standOff>
+
+        </TEI>

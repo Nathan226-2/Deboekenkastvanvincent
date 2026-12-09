@@ -1,0 +1,620 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh XML to another format.
+            The processed document came from file:/Users/feniam/Library/CloudStorage/OneDrive-KNAW/Documents/Van%20Gogh/tei/about/credits.xml 
+            It is work in progress. 
+            The conversion was done at 2026-02-05T14:40:38.972182+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="about"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+            <teiHeader>
+                <fileDesc>
+                    <titleStmt>
+                <title xml:lang="en">Vincent van Gogh: The Letters. Credits and acknowledgements</title>
+            </titleStmt>
+                    
+
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+            <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+            <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p></licence></availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+                    <sourceDesc>
+                        <p>Original document</p>
+                    </sourceDesc>
+                </fileDesc> 
+            </teiHeader>
+            
+            <text>
+    <body divRole="doc-translations">
+        <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            
+            <head xml:id="head.en.0">Credits and acknowledgements</head>
+
+            
+                    
+                
+
+                <div xml:id="div.en.1">
+                    <head xml:id="head.en.1" n="1">Directors’ foreword</head>
+
+                    
+<p xml:id="p.3" n="3">The Romantic writer Johann Wolfgang von Goethe famously
+                        said ‘Create, artist, do not talk!’ In his view, marble and paint were for
+                        artists and language was the province of writers and poets. Vincent van Gogh
+                        thought otherwise; in his letters to his brother Theo and to other artists
+                        he stressed that these two art forms were equal in terms of their power to
+                        evoke and express, to give form and substance to emotions and impressions.
+                        To him good art was literature, literature was art; shoulder to shoulder
+                        they would endure: ‘There are so many people, especially among our pals, who
+                        imagine that words are nothing. On the contrary, don’t you think, it’s as
+                        interesting and as difficult to say a thing well as to paint a thing.
+                        There’s the art of lines and colours, but there’s the art of words that will
+                        last just the same.’ In these letters expressing his innermost thoughts, Van
+                        Gogh, the modern artist par excellence, unwittingly left a literary monument
+                        of his own. It can be said without exaggeration that this is the most
+                        impressive artist’s correspondence we know. These letters are unique in that
+                        they convey his personal ideas and recount his eventful life in vivid,
+                        unadorned language that lends them universal validity. Van Gogh had a
+                        passionate, almost fanatical temperament and expressed himself without
+                        reservation. It is the insight they give us into the development of a
+                        ground-breaking artist – a man who did not hesitate to reveal his most human
+                        side – that makes these letters so fascinating.</p>
+
+                    
+<p rend="indent" xml:id="p.4" n="4">As soon as letters written by Van Gogh were first
+                        published – by his friend Emile Bernard in 1893, three years after the
+                        artist’s death – their quality was recognized, and they have become
+                        increasingly appreciated by a growing readership ever since. Over the years
+                        there have been many translations and collections, ranging from complete
+                        editions to selections and compilations, frequently reprinted to meet the
+                        continuing need of art historians, art lovers and the general reader to
+                        explore Van Gogh’s literary legacy.</p>
+
+                    
+<p rend="indent" xml:id="p.5" n="5">It has been almost twenty years since the appearance of
+                        the last complete Dutch edition and more than fifty years since the
+                        publication of the correspondence in English, French and German editions, so
+                        it is high time that the letters were published again according to
+                        present-day standards in a form that answers modern needs and expectations.
+                        The edition presented here, however, aspires to be more than a reprint of
+                        the familiar corpus of letters. For the first time Van Gogh’s correspondence
+                        has been annotated with commentaries that clarify the historical context,
+                        thus closing for many readers the gap of some 130 years. The notes to the
+                        letters identify the hundreds of people who are mentioned, explain the
+                        background to events, and trace as far as possible the hundreds of books and
+                        magazines to which Van Gogh refers and from which he quotes. The dating of
+                        all the letters has been re-examined and in many cases corrected and, last
+                        but not least, the 2,000 or so works of art that Van Gogh discusses – his
+                        own and those by other artists – are identified and illustrated so that the
+                        reader has a complete picture of Van Gogh’s musée imaginaire. We can
+                        literally see what he saw, experience the way – as a young art lover and
+                        later as an artist – he learned from the art of predecessors and
+                        contemporaries. We see how his own art developed from its earliest
+                        beginnings, betraying few signs of talent, to the epoch-making work he
+                        produced less than ten years later. Van Gogh’s own commentary on this
+                        pictorial archive creates a marriage of word and image never before possible
+                        – a synthesis that significantly sharpens our perception and deepens our
+                        understanding of Van Gogh’s artistic and intellectual horizons.</p>
+
+                    
+<p rend="indent" xml:id="p.6" n="6">This new and innovative edition of Van Gogh’s complete
+                        correspondence is the product of fifteen years of research. The Van Gogh
+                        Museum, which leads the field in Van Gogh research worldwide, holds over
+                        ninety percent of all the surviving letters, so it was obvious that the
+                        museum should take the initiative to produce a scholarly edition that makes
+                        these fragile documents available to all in a form faithful to their
+                        original content and appearance. The production of a scholarly edition calls
+                        for specialist methods and skills, and so in 1993 the museum contacted the
+                        Huygens Institute of the Royal Netherlands Academy of Arts and Sciences, the
+                        national centre of excellence for textual research. The combined expertise
+                        of these two organizations guaranteed the best possible result, valid in
+                        both art-historical and scholarly terms.</p>
+
+                    
+<p rend="indent" xml:id="p.7" n="7">The Van Gogh Letters Project began in November 1994
+                        with a team of three researchers. The objective was to produce a fully
+                        annotated edition of the original letters accompanied by a new English
+                        translation so as to meet the demand for a reliable source edition and serve
+                        the needs of international readers and researchers. A core group (1994–1998)
+                        consisting of the editors Leo Jansen and Hans Luijten, Louis van Tilborgh
+                        and Dick van Vliet set out the basic principles and outlined the best way
+                        the project could be realized.</p>
+
+                    
+<p rend="indent" xml:id="p.8" n="8">In 2004 the new media that had emerged in the 1990s and
+                        the rapidly changing role of the printed book in the scholarly world
+                        prompted a reconsideration of the way in which the letters, translations and
+                        commentaries should be published. After careful reflection it was decided
+                        that the new age called for a new approach. This integral scholarly web
+                        edition includes extensive notes, facsimiles of all the letters and search
+                        facilities. The book edition is based on this scholarly edition. Complete,
+                        in-depth and detailed, this unique combination meets the needs of lovers of
+                        Van Gogh and specialists alike.</p>
+
+                    
+<p rend="indent" xml:id="p.9" n="9">Since 1994 the Van Gogh Museum and the Huygens
+                        Institute have made the best possible use of each other’s resources, and we
+                        are confident that the result far surpasses our expectations. The outcome
+                        enables us to share our labour-intensive research with a wider readership.
+                        Bringing together the expertise of the two organizations has led to
+                        publications which are innovative both as art-historical literature and as
+                        scholarly editions, thus punctuating the academic debate in the two
+                        disciplines. They are a milestone in the history of the Van Gogh Museum and
+                        the Huygens Institute.</p>
+                    
+<p rend="indent" xml:id="p.10" n="10">Research of this duration involving two institutions
+                        and a production phase of almost two years inevitably concerns a great many
+                        people. It is impossible to do justice to them all here; they receive the
+                        praise that is their due in the Acknowledgements. Nevertheless, we should
+                        like to spotlight some of the main players because of their special role in
+                        the project. As the current directors of our organizations, we should like
+                        to begin by thanking our predecessors, Professor R. de Leeuw in the Van Gogh
+                        Museum and Professor H.T.M. van Vliet and Professor H. Braakhuis in the
+                        Huygens Institute. They took the brave decision to embark on this project,
+                        and to continue with it when it became apparent that the original estimate
+                        of five years was woefully inadequate. During his time as director of the
+                        Van Gogh Museum, John Leighton stood firm and saw to it that the move
+                        towards new publishing forms was carefully prepared. If these men had been
+                        less steadfast, the project would never have seen the light of day.</p>
+
+                    
+<p rend="indent" xml:id="p.11" n="11">Reaching an international readership is wholly
+                        dependent on excellent translations. We have been fortunate in securing the
+                        services of a team of eminent translators to English. Our thanks go to
+                        coordinating editor Michael Hoyle, responsible for the English manuscript,
+                        and the distinguished translators Sue Dyson, Imogen Forster, Lynne Richards,
+                        John Rudge and Diane Webb.</p>
+
+                    
+<p rend="indent" xml:id="p.12" n="12">An editorial board made up of Professor M. van
+                        Buuren, Dr R. Dorn, Professor R.E.O. Ekkart, Emeritus Professor J.D.F. van
+                        Halsema, S. van Heugten, Professor A. Kets-Vree, Dr L. van Tilborgh and
+                        Emeritus Professor E. van Uitert supervised the progress of the project.
+                        From the perspective of their different academic disciplines they monitored
+                        the quality of the scholarly apparatus, directed the research and made their
+                        knowledge available, particularly in such important phases as setting up the
+                        research and establishing the appropriate structure for the editions. They
+                        also read the manuscript or parts of it with a critical eye – a considerable
+                        drain on their time but of immense benefit to the researchers. We are deeply
+                        indebted to them for their contribution. The same unreserved praise goes to
+                        Chris Stolwijk, Head of Research at the Van Gogh Museum, and to Annemarie
+                        Kets-Vree, Deputy Director of the Huygens Institute, who both supervised the
+                        project, and to Marije Vellekoop, for her contribution to the research.</p>
+
+                    
+<p rend="indent" xml:id="p.13" n="13">The Letters Project received a great deal of
+                        assistance from other bodies as well. We are particularly grateful for the
+                        financial – not to mention moral – support we received from the Vincent van
+                        Gogh Foundation, which has given the museum the vast majority of the letters
+                        on permanent loan. Furthermore, we are deeply indebted to Pieter and
+                        Françoise Geelen of the Turing Foundation, the Prins Bernhard Cultuurfonds,
+                        Linea d’Ombra, the International Music and Art Foundation, Shigeru Myojin
+                        and Sherif Nadar, the Orentreich Family Foundation, Ernst Nijkerk (for the
+                        donation in memory of Inge Nijkerk-von der Laden), Rabobank, Samsung, KPN,
+                        Noortman Master Paintings, Bob P. Haboldt, Colnaghi, the City of Amsterdam,
+                        Amsterdam Partners and the Mondriaan Foundation for their extraordinarily
+                        generous financial support, which underpinned the whole project and made the
+                        print and web editions possible. The contribution and expertise of
+                        Metamorfoze, the Nationaal Programma voor het Behoud van het Papieren
+                        Erfgoed (National Programme for the Preservation of Heritage Works on
+                        Paper), in association with Pictura Imaginis &amp; Kleurgamma BV, enabled us
+                        to convert the whole of the letters collection into digital form.</p>
+
+                    
+<p rend="indent" xml:id="p.14" n="14">In conclusion, we should like to express our sincere
+                        gratitude to the many colleagues in both our organizations who contributed
+                        to the research and to the production of the publication for longer or
+                        shorter periods. They are mentioned by name in the Acknowledgements; we
+                        confine ourselves here to thanking them wholeheartedly for the part they
+                        played, be it in the spotlight or behind the scenes.</p>
+
+                    
+<p rend="indent" xml:id="p.15" n="15">Our special thanks go to all the institutions and
+                        private individuals who so generously made image material available,
+                        particularly the Kröller-Müller Museum in Otterlo.</p>
+
+                    
+<p rend="indent" xml:id="p.16" n="16">Finally, it would be seriously remiss not to mention
+                        the three editors of this edition, who deserve our great respect and deep
+                        admiration for their achievement. Leo Jansen and Hans Luijten have devoted
+                        fifteen years of their professional lives to the project. Starting with a
+                        blank canvas, they designed and carried out the research, conceived the plan
+                        for the editions, and supervised other colleagues and students who
+                        contributed to the project. Held in high esteem internationally, they have
+                        brought their knowledge of the letters and of Van Gogh’s life and work and
+                        their scholarly passion to bear on this edition. For the last seven years
+                        the team has included Nienke Bakker, whose familiarity with Van Gogh’s
+                        letters of the 1888–1890 period and command of French are outstanding. Over
+                        the years the authors have shared their knowledge with colleagues in the Van
+                        Gogh Museum and in the international world of Van Gogh scholarship, making
+                        an essential contribution to the museum’s reputation as an international
+                        research institution.</p>
+
+                    
+<p rend="indent" xml:id="p.17" n="17">We trust that countless readers all over the world
+                        share our gratitude to the editors and to all those who have made this
+                        superb edition possible.</p>
+
+<space unit="lines" quantity="1" dim="vertical"/>
+                    
+<p xml:id="p.18" n="18">Axel Rüger<lb type="editorial"/>Director Van Gogh Museum<lb type="editorial"/>Henk
+                        Wals<lb type="editorial"/>Director Huygens Institute KNAW</p>
+
+<space unit="lines" quantity="1" dim="vertical"/>
+                    
+<p rend="indent" xml:id="p.19" n="19">October 2009</p>
+                </div>
+
+                <div xml:id="div.en.2">
+                    <head xml:id="head.en.2" n="2">Acknowledgements</head>
+
+                    
+<p xml:id="p.20" n="20">A great many people worked on the preliminary
+                        research and on the production of this web edition, and many more made
+                        important contributions in countless ways. Over and above those mentioned in
+                        the Director’s foreword, who were instrumental in creating this edition of
+                        the Van Gogh letters, the editors wish to thank the following people for
+                        their enthusiasm, dedication and support, and for their indispensable
+                        contributions in highly diverse fields, each from their own perspective.</p>
+
+                    
+<p rend="indent" xml:id="p.21" n="21">The editors were supported in their research by Elly
+                        Cassee (1994-1998), Wouter van der Veen (1999-2000) and Chris Stolwijk
+                        (2000-2001).</p>
+
+                    
+<p rend="indent" xml:id="p.22" n="22">Our thanks go to the members of the steering
+                        committee: Professor R. de Leeuw, J. Leighton, A. Rüger, S. van Heugten and
+                        Dr C. Stolwijk in the Van Gogh Museum; Professor H.T.M. van Vliet, Dr H.
+                        Wals and Professor A. Kets-Vree in the Huygens Institute; and the members of
+                        the editorial board: Professor M. van Buuren, Dr R. Dorn, Professor R.E.O.
+                        Ekkart, Emeritus Professor J.D.F. van Halsema, Dr L. van Tilborgh and
+                        Emeritus Professor E. van Uitert.</p>
+
+                    
+<p rend="indent" xml:id="p.23" n="23">We were always able to call upon the Vincent van Gogh
+                        Foundation for help and we are deeply grateful to the members of its board,
+                        and to Han Veenenbos, secretary of the Foundation, for the generous support
+                        we received from them.</p>
+
+                    
+<p rend="indent" xml:id="p.24" n="24">We thank Monique Hageman, Mirjam Koelewijn, Harold
+                        Konickx and Renske Suijver for their valuable support in the research and in
+                        the preparation of the print and web editions.</p>
+
+                    
+<p rend="indent" xml:id="p.25" n="25">Angeline Biesheuvel, Peter Bosman, Nienke de Bruijn,
+                        Niki de Bruin, Tin Lok Chan, Steven Claeyssens, Gaston Franssen, Mariëlle
+                        van Gelderen, Jeroen Hendriks, Simonka de Jong, Harold Konickx, Melanie
+                        Kooyman, Andrea van Leerdam, Willemijn Lindenhovius, Susanne Lorenz, Sacha
+                        Mols, Anneleen Post, Marielle Rebel, Carolien Schouten, Marcia Schouten,
+                        Elisabeth Veenstra and Sietske van Zanten, all students on work placement,
+                        assisted us with boundless enthusiasm.</p>
+
+                    
+<p rend="indent" xml:id="p.26" n="26">We thank all the staff of the Van Gogh Museum for
+                        their unstinting help and immense dedication over the last few years,
+                        particularly our present directors Axel Rüger and Rik van Koetsveld, and
+                        Joost van Aalderen, Jacob de Baan, Edwin Becker, Marijke Blankman, Martine
+                        Blok, Suzanne Bogman, René Boitelle, Natalie Bos, Patricia Bosboom, Geeta
+                        Bruin, Isolde Cael, Frédérique Haanen, Ella Hendriks, Esther Hoofwijk, Brian
+                        Kerkhoven, Bob Konijn, Geri Klazema, Corine Mennink, Alex Nikken, Rianne
+                        Norbart, Devi Ormond, Fieke Pabst, Marianne Peereboom, Maaike Postmus,
+                        Jacqueline Rutten, Edith Schreurs, Patricia Schuil, Frans Stive, Serge Taal,
+                        Heidi Vandamme, Anita Vriend, Nienke Witte, Johan Worrell and Roelie
+                        Zwikker, and our colleagues at Van Gogh Museum Enterprises, Josette van
+                        Gemert, Mariëlle Gerritsen, Ellen Jansen, Cor Krelekamp, Marije Wissink and
+                        Melchert Zwetsman. A special word of thanks goes to Louis van Tilborgh and
+                        Marije Vellekoop for their editorial support and assistance in correcting
+                        the images.</p>
+
+                    
+<p rend="indent" xml:id="p.27" n="27">Peter Boot, Bram Buitendijk, Karina van Dalen-Oskam,
+                        Bas Doppen, Ronald Haentjens Dekker, Connie Klützow, Meindert Kroese, Ramona
+                        Land and Joris van Zundert of the Huygens Institute gave us generous and
+                        indispensable support. They succeeded in integrating many thousands of text
+                        and image files and giving them the necessary functionality. Letter texts in
+                        different versions, annotations, commentaries and illustrations combine to
+                        form a network of multifarious information on several levels. The web
+                        edition supplied by the e-research department of the Huygens Institute is
+                        the best possible way of putting that material at the user’s disposal.
+                        Design agency Zeezeilen provided the site with an elegant and intuitive
+                        design.</p>
+
+                    
+<p rend="indent" xml:id="p.28" n="28">Thanks, too, to the staff of the Morgan Library &amp;
+                        Museum in New York, particularly Charles E. Pearce Jr, Rhoda Eitel-Porter,
+                        Jennifer Tonkovich, Margaret Holben Ellis, Karen Banks and Patricia Emerson,
+                        for their help in researching and publishing Van Gogh’s letters to Emile
+                        Bernard. Our gratitude also goes to the Fondation Custodia in Paris,
+                        especially Hans Buijs.</p>
+
+                    
+<p rend="indent" xml:id="p.29" n="29">For assistance in answering the most diverse
+                        questions we were able to call upon Martin Bailey, Pieter Biesboer, Richard
+                        Bionda, Thierry Bodin, Saskia de Bodt, R. de Boer, Annette Bourrut
+                        Lacouture, Yvon Brohez, Hans Bronkhorst, David Brooks, Ton de Brouwer, J.
+                        Buisman, Gerhard C. Cadée, K. Cameron, Leslie Carlyle, Elizabeth C. Childs,
+                        Dieuwertje Dekkers, Wout Dijk, D.S. van Dorsser Keus, H.F. van Dorsser
+                        Keus-De Zwart, Ann Dumas, Donato Esposito, F.W.G. Eversteijn, Walter
+                        Feilchenfeldt, Marina Ferretti, K.J. Fielding, Maryvonne Grandfils, L. le
+                        Guillou, Marcel Hanssens, Koos Havelaar, Egbert Haverkamp-Begemann, Liesbeth
+                        Heenk, Erik Hennekam, M. den Hollander, P.N. Holtrop, Bridget Howlett, Jan
+                        Hulsker (†), Alphons Jaakke, Dominique Janssens, Laurence B. Kanter, Cor
+                        Kerstens, W. de Keyzer, Jan Kiviet, Tsukasa Kodera, David Kresh, David Lee,
+                        Fred Leeman, Francina Lhoste, A.P. van der Linden, Waltraud Linder-Beroud,
+                        Nico Lingbeek, Ger Luijten, Liede Maas, Marsha Malinowski, Leo van Maris,
+                        Michel Martinez, Geraldine McDonald, Teio Meedendorp, Victor Merlhès, Rev.
+                        John William Morgan, Alexandra R. Murphy, A. Nelemans, Hans den Nijs,
+                        Monique Nonne, Hans van Oosterom, J. Pasveer, Ronald Pickvance, Bodo
+                        Plachta, Arlette Playoust, Johan Poort, Henk Porck, Maxime Préaud,
+                        Pierre-Lin Renié, Ineke Ris, Martin Royalton Kisch, J.F. Seijlhouwer, Aaron
+                        Sheon, Robert Smallwood, Jan Smelik, D. Smits, Anne-Marie Springer, Susan
+                        Alyson Stein, Rev. Penny Clare Stephens, Isabelle Taudière, Belinda Thomson,
+                        Herwig Todts, Joke Valentijn, Rev. John Martin Vanderlure Willmington,
+                        Vincent Vanhamme, Natascha Veldhorst, Annemarie Vels Heijn, Aukje Vergeest,
+                        Robert Verhoogt, P.H.A. Voskuil, K. Wauters, Gabriel P. Weisberg, Michael
+                        Wentworth, Ernst van de Wetering and Jos Zijlstra.</p>
+
+                    
+<p rend="indent" xml:id="p.30" n="30">Bureau Metamorfoze in The Hague was responsible for
+                        digitizing the whole letters collection. The painstaking colour correction
+                        of these images was done by Maurice Tromp of Kleurgamma. Thijs Quispel
+                        photographed the works in the museum collection.</p>
+
+                    
+<p rend="indent" xml:id="p.31" n="31">We consider ourselves fortunate in having had a very
+                        dedicated group of translators as members of our team; their patience,
+                        loyalty and staying power never failed to astonish us. We owe a great debt
+                        of gratitude to Michael Hoyle, Diane Webb, John Rudge, Lynne Richards,
+                        Imogen Forster and Sue Dyson.</p>
+
+                    
+<p rend="indent" xml:id="p.32" n="32">Special thanks are due to Michael Raeburn, Paul van
+                        Calster, Philip Watson, Catherine Blake and Cécile Krings for their
+                        unsurpassed editorial work on the book edition, from which the web edition
+                        also greatly benefited.</p>
+
+                    
+<p rend="indent" xml:id="p.33" n="33">The printers of the book edition, Die Keure in
+                        Bruges, made a magnificent job of the colour separations, and our special
+                        thanks go to Dirk Libeer, Frank Libeer, Jan van Zwam, Liesbeth Matthijs,
+                        Anja Delaere and Bart Spriet.</p>
+
+                    
+<p rend="indent" xml:id="p.34" n="34">We should also like to acknowledge the generous
+                        cooperation we received from the Koninklijke Bibliotheek (The Hague); the
+                        Netherlands Institute for Art History (RKD, The Hague); the Kröller-Müller
+                        Museum (Otterlo); the Rijksprentenkabinet and the Rijksmuseum (Amsterdam);
+                        the Nederlands Bijbelgenootschap (Haarlem); the Koninklijk Nederlands
+                        Meteorologisch Instituut (KNMI, De Bilt); the AMVC-Letterenhuis (Antwerp);
+                        Bibliothèque Nationale de France – Cabinet des Estampes (Paris); Musée
+                        d’Orsay (Paris); Musée Goupil (Bordeaux); Club d’histoire locale de
+                        Courrières; the British Library (London); the British Museum (London); the
+                        Dutch university libraries; numerous museums, archives, libraries, auction
+                        houses (particularly Christie’s &amp; Sotheby’s), art dealers and gallery
+                        owners in the Netherlands and beyond.</p>
+
+                    <space unit="lines" quantity="1" dim="vertical"/>
+                    
+<p xml:id="p.35" n="35">The editors<lb type="editorial"/>Leo Jansen, Hans Luijten and Nienke
+                        Bakker</p>
+
+                    <space unit="lines" quantity="1" dim="vertical"/>
+                    
+<p xml:id="p.36" n="36">October 2009</p>
+                </div>
+
+                <div xml:id="div.en.3">
+                    <head xml:id="head.en.3" n="3">Credits 2009</head>
+                    <div xml:id="div.en.3.3">
+                        <head xml:id="head.en.7">Editors</head>
+                        
+                    <p xml:id="p.37" n="37">Leo Jansen<lb type="editorial"/> Hans Luijten<lb type="editorial"/> Nienke Bakker</p>
+                    
+                    <p xml:id="p.38" n="38"><hi rend="italics">With contributions by</hi><lb type="editorial"/> Wouter van der Veen<lb type="editorial"/> Elly Cassee<lb type="editorial"/> Chris Stolwijk</p>
+
+                    <p xml:id="p.39" n="39"><hi rend="italics">With the assistance of</hi><lb type="editorial"/> Monique Hageman<lb type="editorial"/> Mirjam Koelewijn<lb type="editorial"/>
+                        Harold Koninckx<lb type="editorial"/> Renske Suijver</p></div>
+                        
+                    <div xml:id="div.en.3.4">
+                        <head xml:id="head.en.8">Head of Research, Van Gogh Museum</head>
+                        
+<p xml:id="p.40" n="40">Chris Stolwijk</p>
+                    </div>
+
+                    <div xml:id="div.en.3.5">
+                        <head xml:id="head.en.9">Research group leader, Huygens
+                            Institute</head>
+                        
+<p xml:id="p.41" n="41">Annemarie Kets-Vree</p>
+                    </div>
+
+                    <div xml:id="div.en.3.6">
+                        <head xml:id="head.en.10">Translation</head>
+                        
+<p xml:id="p.42" n="42">
+                            <hi rend="italics">General editor</hi><lb type="editorial"/> Michael Hoyle<lb type="editorial"/>
+                            <hi rend="italics">Letters in Dutch</hi><lb type="editorial"/> Lynne Richards<lb type="editorial"/> John
+                            Rudge<lb type="editorial"/> Diane Webb<lb type="editorial"/>
+                            <hi rend="italics">Letters in French</hi><lb type="editorial"/> Sue Dyson<lb type="editorial"/> Imogen Forster<lb type="editorial"/>
+                            <hi rend="italics">Annotations</hi><lb type="editorial"/> Imogen Forster<lb type="editorial"/> Lynne
+                            Richards<lb type="editorial"/> John Rudge<lb type="editorial"/> Diane Webb<lb type="editorial"/>
+                            <hi rend="italics">Essays, Chronology and lists</hi><lb type="editorial"/> Michael
+                            Hoyle<lb type="editorial"/> Lynne Richards </p>
+                    </div>
+
+                    <div xml:id="div.en.3.7">
+                        <head xml:id="head.en.11">Web edition</head>
+                        
+<p xml:id="p.43" n="43">
+                            <hi rend="italics">Project leader</hi><lb type="editorial"/> Peter Boot, with the assistance
+                            of Marianne Peereboom<lb type="editorial"/>
+                            <hi rend="italics">Development</hi><lb type="editorial"/> Huygens Institute development
+                            group:<lb type="editorial"/> Bram Buitendijk (lead programmer)<lb type="editorial"/> Ronald Haentjens
+                            Dekker (team lead)<lb type="editorial"/> Bas Doppen (usability advice)<lb type="editorial"/> Meindert
+                            Kroese (programmer)<lb type="editorial"/> Ramona Land (project assistant)<lb type="editorial"/>
+                            <hi rend="italics">Design</hi><lb type="editorial"/> Zeezeilen (www.zzln.nl)<lb type="editorial"/>
+                            <hi rend="italics">Picture research</hi><lb type="editorial"/> Lieve Compernolle<lb type="editorial"/> Geri
+                            Klazema<lb type="editorial"/> Fieke Pabst<lb type="editorial"/>
+                            <hi rend="italics">Map design</hi><lb type="editorial"/> Geert Verscheure<lb type="editorial"/>
+                            <hi rend="italics">Colour separations</hi><lb type="editorial"/> Die Keure, Bruges<lb type="editorial"/>
+                            <hi rend="italics">Colour proofing</hi><lb type="editorial"/> Tijdsbeeld &amp; Pièce Montée,
+                            Ghent: Hannelore Duflou, Ronny Gobyn, Bregje Provo, Kristin Van
+                            Damme<lb type="editorial"/> Van Gogh Museum: Louis van Tilborgh<lb type="editorial"/>
+                            <hi rend="italics">Digital photography Van Gogh letters</hi><lb type="editorial"/> Bureau
+                            Metamorfoze, The Hague </p>
+                    </div>
+
+                    <div xml:id="div.en.3.8">
+                        <head xml:id="head.en.12">Colour proofing Van Gogh letters</head>
+                        
+<p xml:id="p.44" n="44">Kleurgamma, Amsterdam</p>
+
+                        
+<p xml:id="p.45" n="45">This web edition is part of the Van Gogh Letters
+                            Project executed under the auspices of the Van Gogh Museum, Amsterdam,
+                            and the Huygens Institute (Royal Netherlands Academy of Arts and
+                            Sciences), The Hague.</p>
+                    </div>
+
+                    <div xml:id="div.en.3.9">
+                        <head xml:id="head.en.13">Supporters</head>
+                        
+<p xml:id="p.46" n="46">The Van Gogh Museum would like to express its
+                            heartfelt thanks to the following supporters for their contributions to
+                            the Van Gogh Letters Project:</p>
+                        
+<p xml:id="p.47" n="47"> Vincent van Gogh Foundation/Stichting<lb type="editorial"/>
+                            Turing Foundation<lb type="editorial"/> International Music &amp; Art Foundation<lb type="editorial"/>
+                            Prins Bernard Cultuurfonds<lb type="editorial"/> Linea d'Ombra<lb type="editorial"/> Metamorfoze<lb type="editorial"/>
+                            Shigeru Myojin and Sherif Nadar<lb type="editorial"/> Orentreich Family Foundation<lb type="editorial"/>
+                            Ernst Nijkerk, a donation in memory of Inge Nijkerk-von der Laden<lb type="editorial"/>
+                            Rabobank<lb type="editorial"/> Samsung<lb type="editorial"/> KPN<lb type="editorial"/> Noortman Master Paintings<lb type="editorial"/> Bob
+                            P. Haboldt<lb type="editorial"/> Colnaghi<lb type="editorial"/> City of Amsterdam<lb type="editorial"/> Amsterdam
+                            Partners<lb type="editorial"/> Mondriaan Foundation </p>
+                    </div>
+
+                    <div xml:id="div.en.3.10">
+                        <head xml:id="head.en.14">Photographic credits</head>
+                        
+<p xml:id="p.48" n="48">All works of art are reproduced by kind
+                            permission of the owners. Specific acknowledgements are listed
+                            below.</p>
+                        
+<p xml:id="p.49" n="49"> Alinari Archives, Florence: Ill. 2745<lb type="editorial"/>
+                            Artothek, Bayer &amp; Mitko: Ill. 2937<lb type="editorial"/> Artothek, Blauel/Gnamm:
+                            Ills. 117, 2472, 2703, 2781<lb type="editorial"/> Alain Basset: Ills. 1233, 2214<lb type="editorial"/>
+                            Bernheim-Jeune, Paris: Ill. 684<lb type="editorial"/>
+                            <hi rend="italics">Bildarchiv Preussischer Kulturbesitz SMB</hi><lb type="editorial"/> Jörg
+                            Peter Anders: Ills. 151, 1932, 2366, 2814<lb type="editorial"/> Ursula Gerstenberger:
+                            Ill. 2141<lb type="editorial"/> Elke Walford: Ill. 1134<lb type="editorial"/> Bridgeman/Alinari Archives,
+                            Florence: Ill. 2766<lb type="editorial"/> Martin Bühler: Ills. 2544, 2932, 2940<lb type="editorial"/> Ebbe
+                            Carlsson: Ill. 1448<lb type="editorial"/> Comune di Milano: Ill. 2761<lb type="editorial"/> Courtesy of
+                            the Board of Trustees, National Gallery of Art, Washington, DC: Ills.
+                            102, 226, 2144, 2145, 2419, 2624, 2671, 2676, 2826, 2880, 2903,
+                            3053<lb type="editorial"/> The Detroit Institute of Arts, 2007: Ills. 2552, 2673<lb type="editorial"/> C.
+                            Devleeschouwer: Ills. 253, 1722<lb type="editorial"/> Lars Engelhardt: Ill. 1004<lb type="editorial"/>
+                            English Heritage Photo Library: Ill. 441<lb type="editorial"/> Denis Farley: Ill.
+                            1135<lb type="editorial"/> Foundation Johan Maurits van Nassau: Ill. 1671<lb type="editorial"/> Patrick
+                            Goetelen, Geneva: Ill. 2838<lb type="editorial"/> Erik Gould: Ill. 1384<lb type="editorial"/> Grafisch
+                            Buro Lefevre: Ill. 2495<lb type="editorial"/> Robert Hashimoto: Ill. 2887<lb type="editorial"/> Ole Haupt:
+                            Ills. 283, 497, 579, 2143, 2547, 2796<lb type="editorial"/> Robert Hellebranth: Ill.
+                            42<lb type="editorial"/> Luiz Hossaka: Ills. 2882, 2893<lb type="editorial"/> Imaging Department ©
+                            President and Fellows of Harvard College: Ills. 1309, 2177, 2423, 2619,
+                            2695, 2715<lb type="editorial"/> Instituut Collectie Nederland, Tim Koster: Ill.
+                            1732<lb type="editorial"/> Frédéric Jaulmes: Ills. 67, 72, 74, 76, 666, 729, 730, 732,
+                            1272, 1366, 1401, 2266, 2267, 2268, 2269, 2270, 2271, 2272, 2288<lb type="editorial"/>
+                            Pernille Klemp: Ill. 2242<lb type="editorial"/> Kunsthaus Zurich, 2008: Ill. 2593<lb type="editorial"/>
+                            Michel Lacanaud: Ills. 2246, 3064<lb type="editorial"/> Jacques Lathion: Ills. 1421,
+                            2618<lb type="editorial"/> Daniel Lefebvre: Ill. 1235<lb type="editorial"/> Lefrancq, Mons, 2005: Ill.
+                            2328<lb type="editorial"/> Moreau-Nélaton: Ill. 2273<lb type="editorial"/> Musée d'Orsay, Paris: Ill.
+                            1747<lb type="editorial"/> Musée de Roubaix, Arnaud Loubry: Ill. 324<lb type="editorial"/> Musées
+                            d'Angers, Pierre David: Ill. 1761<lb type="editorial"/> The Nelson Gallery Foundation,
+                            2007, Jamison Miller: Ill. 2819<lb type="editorial"/> Reproductiefonds/Lukas: Ills. 33,
+                            142, 442, 446, 480, 517, 540, 623, 627, 629, 695, 800, 825, 831, 855,
+                            890, 982, 1002, 1022, 1024, 1052, 1098, 1173, 1188, 1220, 1293, 1297,
+                            1299, 1300, 1303, 1304, 1313, 1314, 1403, 1411, 1607, 1848, 1849, 2165,
+                            2166, 2167, 2168, 2172, 3008, 3041<lb type="editorial"/> Rheinisches Bildarchiv, Cologne:
+                            Ills. 377, 1063, 2518, 2553, 2605<lb type="editorial"/> Rijksbureau voor Kunsthistorische
+                            Documentatie, The Hague: Ills. 185, 1295, 1952<lb type="editorial"/>
+                            <hi rend="italics">RMN:</hi> Ills. 1292, 1406, 1712, 1725, 1753, 2158,
+                            2239<lb type="editorial"/> Daniel Arnaudet: Ills. 870, 1750<lb type="editorial"/> Jean-Gilles Berizzi:
+                            Ills. 68, 73, 1425, 1707, 1734<lb type="editorial"/> Gérard Blot: Ills. 60, 347, 405,
+                            439, 443, 604, 1417, 1708, 1760, 2207, 2744, 2827, 2913, 2914, 2931<lb type="editorial"/>
+                            Gérard Blot/Christian Jean: Ill. 1755<lb type="editorial"/> Harry Bréjat: Ill. 1666<lb type="editorial"/>
+                            Agence Bulloz: Ill. 71<lb type="editorial"/> Béatrice Hatala: Ill. 147<lb type="editorial"/> Christian
+                            Jean: Ill. 1697<lb type="editorial"/> Hervé Lewandowski: Ills. 99, 103, 114, 145, 227,
+                            313, 315, 354, 371, 567, 664, 677, 683, 685, 922, 983, 1608, 1691, 1710,
+                            1711, 1715, 1723, 1751, 1758, 2102, 2160, 2161, 2209, 2248, 2299, 2698,
+                            2710, 2723, 2845, 2862, 2884<lb type="editorial"/> Thierry Le Mage: Ills. 469, 1709,
+                            2282<lb type="editorial"/> René-Gabriel Ojéda: Ill. 66<lb type="editorial"/> Jacques Quecq d'Henripret:
+                            Ill. 2312<lb type="editorial"/> Franck Raux: Ills. 1661, 1726<lb type="editorial"/> Jean Schormans: Ill.
+                            1891<lb type="editorial"/> The Royal Collection © 2007 Her Majesty Queen Elizabeth II:
+                            Ills. 1775, 1776, 1777, 1778, 1813, 1814<lb type="editorial"/> Sotheby's Amsterdam: Ill.
+                            1856<lb type="editorial"/> Speltdoorn, Brussels: Ills. 138, 139, 140, 447, 630, 1146,
+                            1150, 2208<lb type="editorial"/> Stichting Vrienden van het Mauritshuis: Ills. 372, 406,
+                            1886, 1901, 2162<lb type="editorial"/> John Stoel: Ills. 202, 462, 3037<lb type="editorial"/> Tate London
+                            2008: Ills. 263, 1700, 2123, 2465<lb type="editorial"/> Claude Thériez: Ill. 1714<lb type="editorial"/>
+                            Trustees of Princeton University, Bruce M. White: Ills. 59, 2733<lb type="editorial"/>
+                            James Via: Ill. 1670<lb type="editorial"/> Katherine Wetzel: Ill. 2335<lb type="editorial"/> Joseph
+                            Zehavi: Ill. 2631<lb type="editorial"/> O. Zimmerman: Ill. 1748 </p>
+
+                        
+<p xml:id="p.50" n="50">Every effort has been made to trace and credit
+                            all known holders of copyright or reproduction rights in the pictures;
+                            the publishers apologize for any errors or omissions and welcome these
+                            being brought to their attention. Interested parties are requested to
+                            contact the Van Gogh Museum, Publications Department, P.O. Box 75366,
+                            1070 AJ Amsterdam, publications@vangoghmuseum.nl.</p>
+                        
+<space unit="lines" quantity="1" dim="vertical"/>
+                        
+                        
+<p xml:id="p.51" n="51">October 2009</p>
+                    </div> 
+                </div>
+            <div xml:id="div.en.4">
+                <head xml:id="head.en.4" n="4">Credits 2026</head>
+                
+                <div xml:id="div.en.4.3">
+                    <head xml:id="head.en.15">Editors</head>
+                    
+                    <p xml:id="p.52" n="52">Leo Jansen<lb type="editorial"/> Hans Luijten<lb type="editorial"/> Nienke Bakker</p>
+                    </div>
+                
+                <div><head xml:id="head.en.16">eDITem - Huygens Institute</head>
+                    
+                    <p xml:id="p.53" n="53">Mariken Teeuwen, head research group Digital Editions<lb type="editorial"/>Elli Bleeker, co-project manager<lb type="editorial"/>Peter Boot, co-project manager<lb type="editorial"/>Leo Jansen, senior researcher<lb type="editorial"/>Sahba Manouchehri<lb type="editorial"/>Fenia Menexi<lb type="editorial"/>Beatrice Nava<lb type="editorial"/>
+                    </p>
+                </div>
+                
+                
+                <div><head>TextAnnoViz - Digital Infrastructure</head>
+                <p xml:id="p.54" n="54">TextAnnoViz – Digital Infrastructure<lb type="editorial"/>Hennie Brugman, team coordination<lb type="editorial"/>Bram Buitendijk, developer<lb type="editorial"/>Bas Doppen, UI/UX design<lb type="editorial"/>Sebastiaan van Daalen, front-end developer<lb type="editorial"/>Maarten van Gompel, developer<lb type="editorial"/>Hayco de Jong, developer<lb type="editorial"/>Bas Leenknegt, front-end developer<lb type="editorial"/>Dirk Roorda, developer<lb type="editorial"/>
+                </p>
+                </div>
+
+                <div><head>Van Gogh Museum</head>
+                <p xml:id="p.55" n="55"><hi rend="italics">Project Managers</hi><lb type="editorial"/>Anniek Meinders, head of Publications<lb type="editorial"/>Roxanne van den Bosch, coordinating editor<lb type="editorial"/><hi rend="italics">Data Management</hi><lb type="editorial"/>Marjolein Stege, collection registrar<lb type="editorial"/>Marianne Nouwen, collection information manager<lb type="editorial"/>Niels van Neck, application manager<lb type="editorial"/>Dennis van Holten, information specialist<lb type="editorial"/><hi rend="italics">Research</hi><lb type="editorial"/>Teio Meedendorp, senior researcher<lb type="editorial"/>
+                    
+                </p>
+                </div>
+        </div>
+        </div>
+    
+    </body>
+</text>
+            
+            <standOff>
+                <listAnnotation xml:lang="en" type="notes">
+                    
+                </listAnnotation>
+            </standOff>
+
+        </TEI>

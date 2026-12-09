@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Anthon van Rappard. The Hague, on or about Thursday, 18 January 1883.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let302"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b8356V2006</idno>
+                  <altIdentifier type="jlb">
+                     <idno>302</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>302</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>R22</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>303</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="26.9"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="21"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1883-01-18">The Hague, on or about Thursday, 18 January 1883</date>
+               <placeName>The Hague</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_1306" type="person">Anthon van Rappard</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b8356V2006 (r)" xml:id="surf-pb-1r">
+         <graphic url="VGM001001604_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b8356V2006 (v)" xml:id="surf-pb-1v">
+         <graphic url="VGM001001604_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Amice Rappard,</p>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">Blijft het met Uw beterschap goed vooruitgaan? <lb type="transcriptional" n="3" xml:id="l-3"/>Zeer verlangend ben ik naar nieuws van U. <lb type="transcriptional" n="4" xml:id="l-4"/>Dezer dagen heb ik gekocht 21 deelen <lb type="transcriptional" n="5" xml:id="l-5"/>Graphic<c type="kk">,</c> nl. 1870-1880<c type="kp">.</c> Wat zegt ge <lb type="transcriptional" n="6" xml:id="l-6"/>daarvan? Ik ontvang ze nog deze week <lb type="transcriptional" n="7" xml:id="l-7"/>hoop ik<c type="kp">.</c> Ik heb ze zeer goedkoop<c type="kk">,</c> ge <lb type="transcriptional" n="8" xml:id="l-8"/>begrijpt<c type="kk">,</c> anders zou ik zoo iets niet <lb type="transcriptional" n="9" xml:id="l-9"/>aankunnen. Maar ik hoorde ze te krijgen <lb type="transcriptional" n="10" xml:id="l-10"/>waren en heb er iemand voor opgewarmd <lb type="transcriptional" n="11" xml:id="l-11"/>die er ook belang in stelde.<ptr target="#note-t-1"/>
+            </p>
+            <lb type="transcriptional" n="12" xml:id="l-12"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Sedert Uw ziekte heb ik hard gewerkt op <lb type="transcriptional" n="13" xml:id="l-13"/>
+               <hi rend="italics">Black &amp; White</hi> teekeningen, en ik hoop <lb type="transcriptional" n="14" xml:id="l-14"/>uit die Graphics nog wel een en ander <lb type="transcriptional" n="15" xml:id="l-15"/>te leeren betreffende de krachten van zwart <lb type="transcriptional" n="16" xml:id="l-16"/>en wit. Ik wou wij elkaar weer <lb type="transcriptional" n="17" xml:id="l-17"/>eens spreken konden, want kerel<c type="kk">,</c> wat is <lb type="transcriptional" n="18" xml:id="l-18"/>er nog veel te doen!</p>
+            <lb type="transcriptional" n="19" xml:id="l-19"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Waar ik dezen laatsten tijd bijzonder <lb type="transcriptional" n="20" xml:id="l-20"/>op gesjouwd heb is koppen – <hi rend="italics">Heads</hi>
+               <lb type="transcriptional" n="21" xml:id="l-21"/>
+               <hi rend="italics">of the people</hi> – o.a. Visscherskoppen <lb type="transcriptional" n="22" xml:id="l-22"/>met zuidwesters<c type="kp">.</c>
+               <ptr target="#note-t-2"/>
+            </p>
+            <lb type="transcriptional" n="23" xml:id="l-23"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Als ik nu de Graphics eens doorgekeken <lb type="transcriptional" n="24" xml:id="l-24"/>heb zal ik er U opnieuw meer uitvoerig <lb type="transcriptional" n="25" xml:id="l-25"/>over schrijven. Ik zal daardoor natuurlijkerwijs <lb type="transcriptional" n="26" xml:id="l-26"/>veel dubbelen krijgen.</p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="27" xml:id="l-27"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Nu recommandeer ik mij voor <lb type="transcriptional" n="28" xml:id="l-28"/>nader berigt omtrent de partij <lb type="transcriptional" n="29" xml:id="l-29"/>die gij gekocht hebt<c type="kk">,</c> niet alleen of <lb type="transcriptional" n="30" xml:id="l-30"/>er al dan niet dubbelen bij zijn <lb type="transcriptional" n="31" xml:id="l-31"/>maar ook in ’t algemeen welke <lb type="transcriptional" n="32" xml:id="l-32"/>interessante bladen gij vindt.</p>
+            <lb type="transcriptional" n="33" xml:id="l-33"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">Ik heb van Percy Thomas Macquoid een <lb type="transcriptional" n="34" xml:id="l-34"/>meisjeskopje, dat prachtig mooi is, gevonden<c type="kk">,</c>
+               <lb type="transcriptional" n="35" xml:id="l-35"/>eene houtsnee <hi rend="italics">naar een schilderij</hi> van hem<c type="kp">.</c>
+               <ptr target="#note-t-3"/>
+               <lb type="transcriptional" n="36" xml:id="l-36"/>andere mooie bladen die ik sedert vond zijn o.a.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="37" xml:id="l-37"/>
+            <list type="gloss" xml:id="list.orig.1" n="1"><label>B. Constant.</label> <item>Fellahs malades au bord du Nil<ptr target="#note-t-4"/></item>
+            <lb type="transcriptional" n="38" xml:id="l-38"/>
+           
+               <label><hi rend="italics">Julien</hi> Dupré</label> <item>Gardeuse de vaches<ptr target="#note-t-5"/></item>
+            <lb type="transcriptional" n="39" xml:id="l-39"/>
+            
+              <label> <hi rend="italics">Smith</hi></label>
+               <item><hi rend="italics">A street in South Lambeth</hi>
+               <ptr target="#note-t-6"/></item>
+            <lb type="transcriptional" n="40" xml:id="l-40"/>
+           <label>Ridley</label>  <item>Boatrace.<ptr target="#note-t-7"/></item>
+            <lb type="transcriptional" n="41" xml:id="l-41"/>
+               <label>Robinson</label> <item>d<hi rend="super">o</hi> <ptr target="#note-t-8"/></item>
+            <lb type="transcriptional" n="42" xml:id="l-42"/>
+           <label>Green.</label>  <item>Street in Whitechapel<ptr target="#note-t-9"/></item>
+            <lb type="transcriptional" n="43" xml:id="l-43"/>
+           <label>Regamey</label> <item>Prison in New York<ptr target="#note-t-10"/></item>
+            <lb type="transcriptional" n="44" xml:id="l-44"/>
+           <label>Thulstrup</label> <item>Workroom in Sailors hospital or home<ptr target="#note-t-11"/></item>
+            <lb type="transcriptional" n="45" xml:id="l-45"/>
+            <label>Abbey</label>  <item><hi rend="italics">Wintergirl</hi>
+               <ptr target="#note-t-12"/></item>
+            <lb type="transcriptional" n="46" xml:id="l-46"/>
+               <label><space dim="horizontal" unit="chars" quantity="2"/>,,</label>  <item>Peter Stuyvesandt<ptr target="#note-t-13"/></item>
+            <lb type="transcriptional" n="47" xml:id="l-47"/>
+         <label>Reinhardt</label> <item>Fishermen.<ptr target="#note-t-14"/></item>
+            <lb type="transcriptional" n="48" xml:id="l-48"/>
+           <label>Barnard</label> <item>6 bladen<ptr target="#note-t-15"/></item>
+            <lb type="transcriptional" n="49" xml:id="l-49"/>
+           <label>Ed<c type="kp">.</c> Frère</label> <item>Woodgatherers<ptr target="#note-t-16"/></item>
+            <lb type="transcriptional" n="50" xml:id="l-50"/>
+            <label>Buckmann</label> <item>donkeys on Hampsteadheath<ptr target="#note-t-17"/></item>
+            <lb type="transcriptional" n="51" xml:id="l-51"/>
+               <label><space dim="horizontal" unit="chars" quantity="2"/>,,</label><item>Gathering poppies<ptr target="#note-t-18"/></item>
+            <lb type="transcriptional" n="52" xml:id="l-52"/>
+            <label>Walker</label>  <item>Tip girls (Charbonnières)<c type="kp">.</c>
+               <ptr target="#note-t-19"/></item>
+            </list>
+         
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+            <lb type="transcriptional" n="53" xml:id="l-53"/>
+            <p xml:id="p.orig.24" n="24">Ik heb die Graphic niet zonder <lb type="transcriptional" n="54" xml:id="l-54"/>moeite gekregen. Zoo b.v<c type="kp">.</c>
+               <lb type="transcriptional" n="55" xml:id="l-55"/>heb ik voor den Jood van wien <lb type="transcriptional" n="56" xml:id="l-56"/>ik ze kocht twee portretten van <lb type="transcriptional" n="57" xml:id="l-57"/>zijn vader &amp; moeder moeten maken <lb type="transcriptional" n="58" xml:id="l-58"/>(twee van ieder!)<c type="kp">.</c>
+               <ptr target="#note-t-20"/>
+            </p>
+            <lb type="transcriptional" n="59" xml:id="l-59"/>
+            <p rend="indent" xml:id="p.orig.25" n="25">Maar is ’t niet een gelukkige <lb type="transcriptional" n="60" xml:id="l-60"/>vonst!<ptr target="#note-t-a"/> Maar ’t is zoo mal <lb type="transcriptional" n="61" xml:id="l-61"/>ze reeds mijn eigendom zijn en ik <lb type="transcriptional" n="62" xml:id="l-62"/>ze nog niet eens gezien heb. Zij <lb type="transcriptional" n="63" xml:id="l-63"/>berusten nl. met eene groote andere partij <lb type="transcriptional" n="64" xml:id="l-64"/>boeken in een verkooplokaal doch <lb type="transcriptional" n="65" xml:id="l-65"/>de jood lost ze deze week.</p>
+            <lb type="transcriptional" n="66" xml:id="l-66"/>
+            <p rend="indent" xml:id="p.orig.26" n="26">Bij die boeken is la Mascarade humaine<c type="kk">,</c>
+               <lb type="transcriptional" n="67" xml:id="l-67"/>100 lith<c type="kp">.</c> van Gavarni<c type="kk">,</c>
+               <ptr target="#note-t-21"/> ik heb die <lb type="transcriptional" n="68" xml:id="l-68"/>doch hebt gij die reeds? En de Jood <lb type="transcriptional" n="69" xml:id="l-69"/>heeft nog meer dingen er bij die <lb type="transcriptional" n="70" xml:id="l-70"/>waarschijnlijk goed zijn.</p>
+            <lb type="transcriptional" n="71" xml:id="l-71"/>
+            <p rend="indent" xml:id="p.orig.27" n="27">Nu<c type="kk">,</c> spoedig meer<c type="kk">,</c> ik hoop <lb type="transcriptional" n="72" xml:id="l-72"/>het met Uw beterschap goed vooruit <lb type="transcriptional" n="73" xml:id="l-73"/>gaat<c type="kk">,</c> in haast<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="74" xml:id="l-74"/>
+            <p xml:id="p.orig.28" n="28">t. à t.</p>
+            <lb type="transcriptional" n="75" xml:id="l-75"/>
+            <p xml:id="p.orig.29" n="29">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear friend <rs type="person" ref="bio.xml#vg_1306">Rappard</rs>,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Are you continuing to make a good recovery? I do so long to have news of you. I recently bought 21 volumes of The Graphic, namely 1870-1880. What do you say about that? I’ll receive them this week, I hope. I got them very cheaply, you understand, otherwise I couldn’t have managed it. But I heard that they were for sale and got someone else interested who also appreciates them.<ptr target="#note-t-1"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">Since your illness I’ve been working hard on <hi rend="italics">Black and White</hi> drawings, and I hope to learn a thing or two from these Graphics about the strengths of black and white. I wish we could talk to each other again, because, old chap, what a lot there still is to do!</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">What I’ve been toiling at in particular lately is heads — <hi rend="italics">Heads of the people</hi> — including fishermen’s heads with sou’westers.<ptr target="#note-t-2"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">When I’ve looked through The Graphics I’ll write to you about them at greater length. Of course I’m bound to have many duplicates. 
+</p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">Now I’ll be pleased to hear more about the batch that you bought, not just whether or not there are duplicates but also in general what interesting prints you find.</p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">I found a girl’s head by <rs type="person" ref="bio.xml#vg_1188">Percy Macquoid</rs> that’s wonderfully fine, a woodcut <hi rend="italics">after a painting</hi> by him.<ptr target="#note-t-3"/> Other fine prints I’ve found since include</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <list type="gloss" xml:id="list.eng.1" n="1">
+               <label><rs type="person" ref="bio.xml#vg_733">B. Constant</rs></label>  <item>Sick fellahs beside the Nile<ptr target="#note-t-4"/></item>
+            
+               <label><hi rend="italics"><rs type="person" ref="bio.xml#vg_1006">Julien</rs></hi> Dupré</label>  <item>Herdswoman<ptr target="#note-t-5"/></item>
+          
+               <label><rs type="person" ref="bio.xml#vg_1370"> <hi rend="italics">Smith</hi></rs></label><item><hi rend="italics">A street in South Lambeth</hi><ptr target="#note-t-6"/></item>
+           
+               <label><rs type="person" ref="bio.xml#vg_1314">Ridley</rs></label>   <item>Boat race<ptr target="#note-t-7"/></item>
+          
+              <label> <rs type="person" ref="bio.xml#vg_1311">Robinson</rs></label>  <item>ditto<ptr target="#note-t-8"/></item>
+         
+               <label><rs type="person" ref="bio.xml#vg_1058 bio.xml#vg_1059">Green</rs></label>   <item>Street in Whitechapel<ptr target="#note-t-9"/></item>
+          
+               <label><rs type="person" ref="bio.xml#vg_1302">Régamey</rs></label>  <item>Prison in New York<ptr target="#note-t-10"/></item>
+        
+              <label> <rs type="person" ref="bio.xml#vg_1388">Thulstrup</rs></label>  <item>Workroom in Sailors hospital or home<ptr target="#note-t-11"/></item>
+            
+               <label><rs type="person" ref="bio.xml#vg_838">Abbey</rs></label><item><hi rend="italics">Winter girl</hi><ptr target="#note-t-12"/></item>
+               
+               <label><space dim="horizontal" unit="chars" quantity="2"/>,,</label>   <item>Peter Stuyvesandt<ptr target="#note-t-13"/></item>
+            
+              <label> <rs type="person" ref="bio.xml#vg_1297">Reinhart</rs></label>  <item>Fishermen<ptr target="#note-t-14"/></item>
+           
+               <label><rs type="person" ref="bio.xml#vg_210">Barnard</rs></label>  <item>6 sheets<ptr target="#note-t-15"/></item>
+           
+               <label><rs type="person" ref="bio.xml#vg_1023">Ed. Frère</rs></label>  <item>Wood gatherers<ptr target="#note-t-16"/></item>
+          
+              <label> <rs type="person" ref="bio.xml#vg_1518">Buckman</rs></label>  <item>donkeys on Hampstead Heath<ptr target="#note-t-17"/></item>
+               <label><space dim="horizontal" unit="chars" quantity="2"/>,,</label>   <item>Gathering poppies<ptr target="#note-t-18"/>
+           </item>
+               <label><rs type="person" ref="bio.xml#vg_1429">Walker</rs></label>   <item>Tip girls (Miners)<ptr target="#note-t-19"/></item>
+            </list>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.24" corresp="p.orig.24" n="24">
+               </p><pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/>
+            <p xml:id="p.trans.25" corresp="p.orig.25" n="25">I had to go to some trouble to get The Graphic. For example, I had to do two portraits (two of each!) of the father and mother of the <rs type="person" ref="bio.xml#vg_293">Jew</rs> I bought them from.<ptr target="#note-t-20"/> But isn’t it a lucky find!</p>
+            <p rend="indent" xml:id="p.trans.26" corresp="p.orig.26" n="26"> But it’s so odd that they’re already my property and yet I still haven’t seen them. They’re stored with another large batch of books in a saleroom, but the <rs type="person" ref="bio.xml#vg_293">Jew</rs> will get them out this week.</p>
+            <p rend="indent" xml:id="p.trans.27" corresp="p.orig.27" n="27">Among the books is La mascarade humaine, 100 lithographs by <rs type="person" ref="bio.xml#vg_1043">Gavarni</rs>.<ptr target="#note-t-21"/> I have them but do you? And the <rs type="person" ref="bio.xml#vg_293">Jew</rs> has other things as well that are probably good.</p>
+            <p rend="indent" xml:id="p.trans.28" corresp="p.orig.28" n="28">Well, more soon. I hope you make a good recovery, in haste.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.29" corresp="p.orig.29" n="29">Ever yours,</p>
+            <p xml:id="p.trans.30" corresp="p.orig.30" n="30">Vincent</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>In the previous letter to Theo (<ref target="let301.xml">letter 301</ref>), of on or about Saturday, 13 January 1883, Vincent wrote: ‘Rappard is getting better, I have a letter from him’ (see <ref target="let301.xml#p.orig.18">here</ref>). In the present letter to Van Rappard he hopes that he is <hi rend="italics">continuing</hi> to make a good recovery (see <ref target="#p.orig.2">here</ref>). Furthermore, around 14 January Van Gogh must have got hold of a sou’wester (cf. <ref target="let301.xml">see letter 301</ref>). Given that he says that ‘lately’ he has been ‘toiling’ at heads with sou’westers, several days at least must have passed. Accordingly, this letter is dated on or about Thursday, 18 January 1883. See also <ref target="bibliolist.xml#Cat.Amsterdam1996">cat. Amsterdam 1996</ref>, pp. 197-198.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Van Rappard’s illness <ref target="let290.xml">(290)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>Van Gogh bought the 21 volumes, which had remained unsold at a book auction in The Hague, for 21 guilders from the Jewish bookseller <rs type="person" ref="bio.xml#vg_293">Blok</rs>, who had bought them up: <ref target="let304.xml">see letter 304</ref>. By way of comparison, Van Gogh paid 3.10 guilders rent per week (<ref target="let320.xml">letter 320</ref>); Theo sent 150 francs, which amounted to about 75 guilders, each month.</p>
+            <p rend="indent">Van Gogh was partly induced to make this large purchase by <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs>’s acquisition of a batch of magazines dating from 1870 to 1876 (<ref target="let287.xml">see letter 287</ref>).</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>For the drawings of fishermen’s heads with a sou’wester, <rs type="artwork" ref="artwork.xml#noill_454">F 1016 / JH 304</rs>; <rs type="artwork" ref="artwork.xml#ill_2425">F 1017 / JH 302</rs>; <rs type="artwork" ref="artwork.xml#noill_455">F 1015 / JH 307</rs>; <rs type="artwork" ref="artwork.xml#noill_456">F 1012 / JH 308</rs>; <rs type="artwork" ref="artwork.xml#noill_457">F 1011 / JH 309</rs> and <rs type="artwork" ref="artwork.xml#noill_458">F 1014 / JH 310</rs>, <ref target="let301.xml#note-t-5">see letter 301, n. 5.</ref>
+            </p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1188">Percy Thomas Macquoid</rs>, <hi rend="italics">Girl of Pont-Aven</hi>, in<ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics"> The Illustrated London News</hi></ref> 69 (30 December 1876), p. 617 (title page). <rs type="artwork" ref="artwork.xml#ill_1091">Ill. 1091</rs>.</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>
+               <rs type="person" ref="bio.xml#vg_733">Jean-Joseph Benjamin-Constant</rs>, <hi rend="italics">Sick people waiting for the Nile to rise</hi>, in <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> 26 (9 September 1882), pp. 568-569. <rs type="artwork" ref="artwork.xml#ill_704">Ill. 704</rs>. The French title suggests that Van Gogh had a version of this print from a French magazine. </p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>By <hi rend="italics">Gardeuse de vaches</hi> by <rs type="person" ref="bio.xml#vg_1006">Julien Dupré</rs> he means <rs type="artwork" ref="artwork.xml#ill_794">
+                  <hi rend="italics">Dans la prairie</hi>
+               </rs> (In the meadow): <ref target="let292.xml#note-t-9">see letter 292, n. 9.</ref>
+            </p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>Probably <rs type="person" ref="bio.xml#vg_1370">[G.]F. Smith</rs>, <hi rend="italics">Sunday morning in the New Cut, Lambeth</hi>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 60 (27 January 1872), pp. 88-89. <rs type="artwork" ref="artwork.xml#ill_1348">Ill. 1348</rs>. The New Cut (now Lower Marsh) is in North Lambeth.</p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>Most probably <rs type="person" ref="bio.xml#vg_1314">Matthew White Ridley</rs>’s <hi rend="italics">The Oxford and Cambridge Universities boat-race: Hammersmith Bridge on a race day</hi>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 60 (23 March 1872), engraved by <rs type="person" ref="bio.xml#vg_1382">Joseph Swain</rs>, pp. 288-289, which Van Gogh mentions in <ref target="let304.xml">letter 304</ref>. <rs type="artwork" ref="artwork.xml#ill_2026">Ill. 2026</rs>.</p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>There were at least three ‘boat races’ by <rs type="person" ref="bio.xml#vg_1311">C. Robinson</rs> in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref>:<hi rend="italics"> A sketch at the international boat-race</hi> 60 (15 June 1872), pp. 584-585 (<rs type="artwork" ref="artwork.xml#ill_1282">Ill. 1282</rs>), <hi rend="italics">Sketches at the Oxford and Cambridge boat-race</hi> 72 (20 April 1878), p. 369 and <hi rend="italics">The Oxford and Cambridge boatrace: The press boat in a fog on Saturday morning, and the race postponed. The race on Monday morning</hi> 76 (27 March 1880), p 289. <rs type="artwork" ref="artwork.xml#ill_2027">Ill. 2027</rs>. The estate also has Robinson’s <hi rend="italics">Irish sketches: going to church</hi> (t*547) from the issue of 27 March 1880, and so the last of the three is the most likely candidate.</p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>Which print by <rs type="person" ref="bio.xml#vg_1059">Henry Towneley Green</rs> or <rs type="person" ref="bio.xml#vg_1058">Charles Green</rs> this is has not been established. The street life in Charles Green’s print <rs type="artwork" ref="artwork.xml#noill_459">
+                  <hi rend="italics">Street acrobats</hi>
+               </rs>, in <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> 3 (4 March 1871), p. 209 (t*158) does not look particularly impoverished, which makes Whitechapel rather unlikely. And there is little likelihood that Henry Towneley Green’s <rs type="artwork" ref="artwork.xml#noill_460">
+                  <hi rend="italics">‘St. Giles’s-in-the-Fields’</hi>
+               </rs>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 60 (20 April 1872), p. 385, is meant, because in the accompanying commentary a distinction is made between Whitechapel and St Giles’s.</p>
+         </note>
+         <note n="10" xml:id="note-t-10">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1302">Félix Régamey</rs> had done a series of four engravings entitled <hi rend="italics">American sketches</hi> (‘American prison life’) consisting of: <hi rend="italics">Prison life on Blackwell’s Island – No. 1. Returning from work</hi>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 68 (19 February 1876), p. 180. <rs type="artwork" ref="artwork.xml#ill_1251">Ill. 1251</rs>. <hi rend="italics">Blackwell’s Island penitentiary, New York – Dining-room</hi>, engraved by William James  Palmer, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 68 (4 March 1876), p. 228. <rs type="artwork" ref="artwork.xml#ill_1247">Ill. 1247</rs>. <hi rend="italics">Blackwell’s Island, New York: Dinner time</hi>, which consists of two scenes: <hi rend="italics">Leaving the spoons</hi> and <hi rend="italics">Taking bread</hi>, , engraved by <rs type="person" ref="bio.xml#vg_1582">William James  Palmer</rs> in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 68 (18 March 1876), p. 269. (<rs type="artwork" ref="artwork.xml#ill_2055">Ill. 2055</rs>), and <hi rend="italics">Prison life in Blackwell’s Island, New York – Outdoor work</hi>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 68 (17 June 1876), p. 588. <rs type="artwork" ref="artwork.xml#ill_1248">Ill. 1248</rs>. The first two and the last are in the estate (t*140; t*828 and t*787).</p>
+         </note>
+         <note n="11" xml:id="note-t-11">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1388">Thure de Thulstrup</rs>, <hi rend="italics">Sailors’ snug harbor, Staten Island – The work-room</hi>, in <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> 26 (12 August 1882), pp. 504-505. <rs type="artwork" ref="artwork.xml#ill_1378">Ill. 1378</rs>.</p>
+         </note>
+         <note n="12" xml:id="note-t-12">
+            <p>For <rs type="person" ref="bio.xml#vg_838">Abbey</rs>’s <rs type="artwork" ref="artwork.xml#ill_2021">
+                  <hi rend="italics">Winter</hi>
+               </rs>, <ref target="let295.xml#note-t-4">see letter 295, n. 4.</ref>
+            </p>
+         </note>
+         <note n="13" xml:id="note-t-13">
+            <p>Although Van Gogh put ditto marks under the name <rs type="person" ref="bio.xml#vg_838">Abbey</rs>, he must mean <rs type="person" ref="bio.xml#vg_878">George Henry Boughton</rs>, <rs type="artwork" ref="artwork.xml#ill_2018">
+                  <hi rend="italics">Peter Stuyvesandt and the maiden</hi>
+               </rs>: <ref target="let295.xml#note-t-3">see letter 295, n. 3.</ref>
+            </p>
+         </note>
+         <note n="14" xml:id="note-t-14">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1297">Charles Stanley Reinhart</rs>, <hi rend="italics">Making home for Christmas</hi>, engraved by <rs type="person" ref="bio.xml#vg_1610">W. Zimmerman</rs>, in <hi rend="italics">Harper’s Christmas Pictures Paper. Christmas 1882. Done by The Tile Club &amp; its literary Friends</hi>, p. 12; also included in <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> 26 (2 December 1882), pp. 772-773. <rs type="artwork" ref="artwork.xml#ill_1256">Ill. 1256</rs>.</p>
+         </note>
+         <note n="15" xml:id="note-t-15">
+            <p>Which six sheets by <rs type="person" ref="bio.xml#vg_210">Frederick Barnard</rs> these were cannot be determined; scores of prints are preserved in the estate, most of them from <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref>.</p>
+         </note>
+         <note n="16" xml:id="note-t-16">
+            <p>The wood engraving <hi rend="italics">Gathering wood</hi>, after <rs type="person" ref="bio.xml#vg_1023">Edouard Frère</rs>, <hi rend="italics">Gathering wood near Ecouen</hi> (1875), in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 68 (22 January 1876), p. 81. <rs type="artwork" ref="artwork.xml#ill_859">Ill. 859</rs>.</p>
+         </note>
+         <note n="17" xml:id="note-t-17">
+            <p>Since Van Gogh uses the plural ‘donkeys’ in his title, he must mean the print <hi rend="italics">Quiet times: A sketch on Hampstead Heath</hi>, engraved by <rs type="person" ref="bio.xml#vg_1518">H. Buckman</rs>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 67 (9 October 1875), p. 353. <rs type="artwork" ref="artwork.xml#ill_655">Ill. 655</rs>. <rs type="person" ref="bio.xml#vg_907">Edwin Buckman</rs>,<hi rend="italics"> The Londoner’s holiday – Hampstead Heath</hi>, in <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> 4 (9 September 1871), pp. 252-253 shows only one donkey. <rs type="artwork" ref="artwork.xml#ill_656">Ill. 656</rs>. Moreover, most of the prints listed here also come from <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref>.</p>
+         </note>
+         <note n="18" xml:id="note-t-18">
+            <p>
+               <rs type="person" ref="bio.xml#vg_907">Edwin Buckman</rs>, <hi rend="italics">For the London market</hi>, engraved by <rs type="person" ref="bio.xml#vg_1554">Moritz Klinkicht</rs>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 66 (12 June 1875), p. 557. The commentary accompanying the print refers to ‘gathering “pinks”’ (p. 558). <rs type="artwork" ref="artwork.xml#ill_2057">Ill. 2057</rs>.</p>
+         </note>
+         <note n="19" xml:id="note-t-19">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1429">Francis S. Walker</rs>, <hi rend="italics">Group of tip girls</hi>; engraved by <rs type="person" ref="bio.xml#vg_1582">William James Palmer</rs>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 66 (27 February 1875), p. 193. Van Gogh writes Waller, but it should be Walker, whose print is also in the estate. <rs type="artwork" ref="artwork.xml#ill_1413">Ill. 1413</rs> (t*136).</p>
+         </note>
+         <note n="20" xml:id="note-t-20">
+            <p>These four portraits are not known. The portrait of the <rs type="person" ref="bio.xml#vg_293">bookseller</rs> himself drawn by Van Gogh is, however: <hi rend="italics">Jozef Blok, the bookseller</hi> (<rs type="artwork" ref="artwork.xml#ill_2407">F 993 / JH 254</rs>), <ref target="let280.xml">see letter 280</ref>. Making the drawings should be seen as part of the purchase. For the Jewish bookseller <rs type="person" ref="bio.xml#vg_293">Jozef Blok</rs>, <ref target="let199.xml#note-t-7">see letter 199, n. 7.</ref>
+            </p>
+         </note>
+         <note n="21" xml:id="note-t-21">
+            <p>
+               <ref target="bibliolist.xml#_lit_266">
+                  <hi rend="italics">La mascarade humaine, 100 grandes compositions par Gavarni</hi>
+               </ref>. Introduction par <rs type="person" ref="bio.xml#vg_652">Ludovic Halévy</rs>. Paris 1881.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>Variant of ‘vondst’.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

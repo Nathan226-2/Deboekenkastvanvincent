@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh XML to another format.
+            The processed document came from file:/Users/feniam/Library/CloudStorage/OneDrive-KNAW/Documents/Van%20Gogh/tei/about/bibliographicalabbreviations.xml 
+            It is work in progress. 
+            The conversion was done at 2026-02-05T14:56:54.629405+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="about"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+            <teiHeader>
+                <fileDesc>
+                    <titleStmt>
+                <title>Vincent van Gogh: The Letters. Sources and archives</title>
+            </titleStmt>
+                    
+
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+            <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+            <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p></licence></availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+                    <sourceDesc>
+                        <p>Original document</p>
+                    </sourceDesc>
+                </fileDesc> 
+            </teiHeader>
+            
+            <text>
+    <body divRole="doc-translations">
+        <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            
+            <head xml:id="head.en.0">Sources and archives</head>
+
+            
+                    
+                    <list type="gloss" xml:id="list.1" n="1">
+                        <label>
+                            <hi rend="italics">ACA</hi>
+                        </label>
+                        <item>Archives Communales et Etat Civil Arles</item>
+                        <label>
+                            <hi rend="italics">ACCD</hi>
+                        </label>
+                        <item>Archives Communales de Colfontaine et Dour</item>
+                        <label>
+                            <hi rend="italics">ADM</hi>
+                        </label>
+                        <item>Archives Départementales Marseille</item>
+                        <label>
+                            <hi rend="italics">AEM</hi>
+                        </label>
+                        <item>Archives de L’Etat Mons</item>
+                        <label>
+                            <hi rend="italics">AP</hi>
+                        </label>
+                        <item>Archives de Paris</item>
+                        <label>
+                            <hi rend="italics">ARA</hi>
+                        </label>
+                        <item>Algemeen Rijksarchief Den Haag / National Archives, The Hague</item>
+                        <label>B</label>
+                        <item>Bartsch. <hi rend="italics">The illustrated Bartsch</hi>. General editor
+                        Walter L. Strauss. In progress. New York 1978-...</item>
+                        <label>
+                            <hi rend="italics">BHIC</hi>
+                        </label>
+                        <item>Brabants Historisch Informatiecentrum / Brabant Historical Information Centre, ’s-Hertogenbosch</item>
+                        <label>
+                            <hi rend="italics">BLGNP</hi>
+                        </label>
+                        <item><hi rend="italics">Biografisch lexicon voor de geschiedenis van het
+                                Nederlands protestantisme</hi>. D. Nauta <hi rend="italics">et al</hi>.
+                            4 vols. Kampen 1978-1988.</item>
+                        <label>
+                            <hi rend="italics">BLL</hi>
+                        </label>
+                        <item>British Library London</item>
+                        <label>
+                            <hi rend="italics">BNP</hi>
+                        </label>
+                        <item><hi rend="italics">Catalogue général des livres imprimés de la
+                                Bibliothèque Nationale</hi>. 231 vols. Paris 1897-1981.</item>
+                        <label>
+                            <hi rend="italics">Brinkman</hi>
+                        </label>
+                        <item><hi rend="italics">Brinkman’s catalogus der boeken, plaat- en
+                                kaartwerken, die in Nederland zijn uitgegeven of herdrukt</hi>. In progress. Amsterdam 1850-...</item>
+                        <label>BVG</label>
+                        <item>Bibiliotheek Van Gogh Museum (Van Gogh Museum Library), Amsterdam</item>
+                        <label>
+                            <hi rend="italics">BWPGN</hi>
+                        </label>
+                        <item><hi rend="italics">Biografisch woordenboek van protestantse godgeleerden
+                                in Nederland</hi>. J.P. de Bie <hi rend="italics">et al</hi>. 5 vols.
+                            The Hague 1919-1949.</item>
+                        <label>
+                            <hi rend="italics">DoA</hi>
+                        </label>
+                        <item><hi rend="italics">Dictionary of Art</hi>. Ed. Jane Turner. 34 vols. New York 1996.</item>
+                        <label>F</label>
+                        <item>Faille (see <ref target="bibliolist.xml#DelaFaille1970">De la Faille 1970</ref>)</item>
+                        <label>FR</label>
+                        <item>Family Records, Van Gogh Museum (Vincent van Gogh
+                            Foundation), Amsterdam</item>
+                        <label>
+                            <hi rend="italics">GAB</hi>
+                        </label>
+                        <item>Gemeentearchief  / Municipal Archives Breda</item>
+                        <label>
+                            <hi rend="italics">GAC</hi>
+                        </label>
+                        <item>Gauguin correspondence (see <hi rend="italics">Gauguin lettres</hi> 1983)</item>
+                        <label>
+                            <hi rend="italics">GAH</hi>
+                        </label>
+                        <item>Gemeentearchief Den Haag  / Municipal Archives The Hague</item>
+                        <label>
+                            <hi rend="italics">GAHo</hi>
+                        </label>
+                        <item>Gemeentearchief  / Municipal Archives Hoogeveen</item>
+                        <label>
+                            <hi rend="italics">GAK</hi>
+                        </label>
+                        <item>Gemeentearchief  / Municipal Archives Kampen</item>
+                        <label>
+                            <hi rend="italics">GAL</hi>
+                        </label>
+                        <item>Gemeentearchief  / Municipal Archives Leiden</item>
+                        <label>
+                            <hi rend="italics">GAM</hi>
+                        </label>
+                        <item>Gemeentearchief  / Municipal Archives Maastricht</item>
+                        <label>
+                            <hi rend="italics">GAS</hi>
+                        </label>
+                        <item>Gemeentearchief  / Municipal Archives ’s-Hertogenbosch</item>
+                        <label>
+                            <hi rend="italics">GASG</hi>
+                        </label>
+                        <item>Gemeentearchief   / Municipal Archives St.-Gilles</item>
+                        <label>
+                            <hi rend="italics">GAU</hi>
+                        </label>
+                        <item>Gemeentearchief  / Municipal Archives Utrecht</item>
+                        <label>
+                            <hi rend="italics">GAW</hi>
+                        </label>
+                        <item>Gemeentearchief  / Municipal Archives Weesp</item>
+                        <label>
+                            <hi rend="italics">GRI</hi>
+                        </label>
+                        <item>Getty Research Institute Los Angeles</item>
+                        <label>H</label>
+                        <item>Hollstein. <hi rend="italics">Dutch and Flemish etchings, engravings and
+                                woodcuts, c. 1450-1700</hi>. F.W.H. Hollstein <hi rend="italics">et
+                            al</hi>. In progress. Amsterdam 1949-...</item>
+                        <label>Hymn</label>
+                        <item>Hymns. <hi rend="italics">Het boek der psalmen, nevens de
+                                Gezangen bij de Hervormde Kerk van Nederland in gebruik ...</hi>
+                            Amsterdam and Haarlem 1849, bound together with <hi rend="italics">Evangelische
+                                gezangen, om nevens het boek der psalmen bij den openbare godsdienst
+                                in de Nederlands Hervormde gemeenten gebruikt te worden ...</hi>
+                            Amsterdam, Haarlem and Groningen 1851. Van Gogh also quoted from <hi rend="italics">Vervolgbundel op de evangelische gezangen</hi> of 1869. To
+                            collate the <hi rend="italics">Hymns</hi> we used a copy of <hi rend="italics">Hymns ancient and modern</hi>. London n.d. (Amsterdam, Van Gogh
+                            Museum Library, shelf mark BVG 12026, BVG 3034 and BVG 12027
+                            respectively).</item>
+                        <label>JH</label>
+                        <item>Jan Hulsker (see <ref target="bibliolist.xml#Hulsker1996">Hulsker 1996</ref>)</item>
+                        <label>
+                            <hi rend="italics">KJ</hi>
+                        </label>
+                        <item>
+                            <hi rend="italics">King James</hi>
+                        </item>
+                        <label>
+                            <hi rend="italics">KNMI</hi>
+                        </label>
+                        <item> <hi rend="italics">Koninklijk Nederlands Meteorologisch Instituut, Meteorological Archives, De Bilt</hi> </item>
+                        <label>
+                            <hi rend="italics">LAL</hi>
+                        </label>
+                        <item>Lambeth Archives London</item>
+                        <label>
+                            <hi rend="italics">LCL</hi>
+                        </label>
+                        <item>Loeb Classical Library</item>
+                        <label>
+                            <hi rend="italics">Météo-France</hi>
+                        </label>
+                        <item><hi rend="italics">Annales du bureau central météorologique de
+                            France, publiées par E. Mascart, année 1888-1890</hi>, and <hi rend="italics">Bulletin annuel de la commission météorologique du
+                                département des Bouches-du-Rhône, année 1888-1890</hi> (Marseille 1889). Paris,
+                            Bibliothèque Météo-France.</item>
+                        <label>
+                            <hi rend="italics">NBG</hi>
+                        </label>
+                        <item>Nederlands Bijbelgenootschap Haarlem</item>
+                        <label>
+                            <hi rend="italics">NNBW</hi>
+                        </label>
+                        <item><hi rend="italics">Nieuw Nederlandsch biografisch woordenboek</hi>. P.C.
+                            Molhuysen <hi rend="italics">et al</hi>. 10 vols. Leiden 1911-1937.</item>
+                        <label>
+                            <hi rend="italics">NS</hi>
+                        </label>
+                        <item>New series (Nieuwe serie)</item>
+                        <label>
+                            <hi rend="italics">OED</hi>
+                        </label>
+                        <item><hi rend="italics">Oxford English Dictionary</hi>. 20 vols. (<ref target=" http://www.oed.com/">http://www.oed.com/</ref>). Oxford 2000.
+                                </item>
+                        <label>
+                            <hi rend="italics">RAL</hi>
+                        </label>
+                        <item>Regionaal Archief  / Regional Archives Leiden</item>
+                        <label>
+                            <hi rend="italics">RAW</hi>
+                        </label>
+                        <item>Regionaal Archief / Regional Archives West-Brabant, Oudenbosch</item>
+                        <label>
+                            <hi rend="italics">RHC</hi>
+                        </label>
+                        <item>Regionaal Historisch Centrum Eindhoven</item>
+                        <label>Rhy. ps.</label>
+                        <item>Rhyming psalms (Berijmde psalmen). <hi rend="italics">Het boek der
+                                psalmen, nevens de Gezangen bij de Hervormde Kerk van Nederland in
+                                gebruik ...</hi> Amsterdam and Haarlem 1849, bound with <hi rend="italics">Evangelische gezangen, om nevens het boek der psalmen
+                                bij den openbare godsdienst in de Nederlands Hervormde gemeenten
+                                gebruikt te worden ...</hi> Amsterdam, Haarlem and Groningen 1851
+                            (Amsterdam, Van Gogh Museum Library, shelf mark BVG 12026).</item>
+                        <label>
+                            <hi rend="italics">RKD</hi>
+                        </label>
+                        <item>Rijksbureau voor Kunsthistorische Documentatie, Den Haag / Netherlands Institute for Art History, The Hague</item>
+                        <label>
+                            <hi rend="italics">RPK</hi>
+                        </label>
+                        <item>Rijksprentenkabinet Amsterdam</item>
+                        <label>
+                            <hi rend="italics">SAA</hi>
+                        </label>
+                        <item>Stadsarchief Antwerpen / City Archives Antwerp</item>
+                        <label>
+                            <hi rend="italics">SAAm</hi>
+                        </label>
+                        <item>Stadsarchief / City Archives Amsterdam</item>
+                        <label>
+                            <hi rend="italics">SAB</hi>
+                        </label>
+                        <item>Stadsarchief Brussel / City Archives Brussels</item>
+                        <label>
+                            <hi rend="italics">SAD</hi>
+                        </label>
+                        <item>Streekarchief / Regional Archives Langs Aa en Dommel</item>
+                        <label>
+                            <hi rend="italics">SADo</hi>
+                        </label>
+                        <item>Stadsarchief / City Archives Dordrecht</item>
+                        <label>
+                            <hi rend="italics">SAICOM</hi>
+                        </label>
+                        <item>Sauvegarde des Archives industrielles du Couchant de Mons</item>
+                        <label>
+                            <hi rend="italics">SB</hi>
+                        </label>
+                        <item>
+                            <hi rend="italics">Sainte Bible</hi>
+                        </item>
+                        <label>
+                            <hi rend="italics">SV</hi>
+                        </label>
+                        <item>
+                            <hi rend="italics">Statenvertaling Bijbel</hi>
+                        </item>
+                        <label>
+                            <hi rend="italics">TB</hi>
+                        </label>
+                        <item><hi rend="italics">Thieme-Becker</hi>. U. Thieme and F. Becker, <hi rend="italics">Allgemeines Lexikon der bildenden Künstler von der
+                                Antike bis zur Gegenwart</hi>. 37 vols. Munich 1992.</item>
+                        <label>
+                            <hi rend="italics">TLF</hi>
+                        </label>
+                        <item><hi rend="italics">Trésor de la langue française. Dictionnaire de la
+                                langue du XIXe et du XXe siècle (1789-1960)</hi>. Publié sous la
+                            direction de Paul Imbs. 16 vols. Paris 1971-1994 (<ref target="http://atilf.atilf.fr/">http://atilf.atilf.fr/</ref>).</item>
+                        <label>
+                            <hi rend="italics">UBA</hi>
+                        </label>
+                        <item>Universiteitsbibliotheek Amsterdam / Library of the University of Amsterdam</item>
+                        <label>
+                            <hi rend="italics">VGM</hi>
+                        </label>
+                        <item>Van Gogh Museum Amsterdam</item>
+                        <label>W</label>
+                        <item>Wildenstein (cat. no. in <ref target="bibliolist.xml#Wildenstein2001">Wildenstein 2001</ref> followed by
+                            ‘/’ and cat. no. in <ref target="bibliolist.xml#Wildenstein1963">Wildenstein 1963</ref>)</item>
+                        <label>
+                            <hi rend="italics">WNT</hi>
+                        </label>
+                        <item><hi rend="italics">Woordenboek der Nederlandsche taal</hi> (<ref target="http://gtb.inl.nl/">http://gtb.inl.nl/</ref>).</item>
+                    </list>
+                
+        </div>
+    </body>
+</text>
+            
+            <standOff>
+                <listAnnotation xml:lang="en" type="notes">
+                    
+                </listAnnotation>
+            </standOff>
+
+        </TEI>

@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. Saint-Rémy-de-Provence, Tuesday, 31 December 1889 or Wednesday, 1 January 1890.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let833"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0669V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>833</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>833</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>620</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>835</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/2" commodity="size-hor" unit="cm" quantity="28.8"/>
+                            <measure n="1/2" commodity="size-ver" unit="cm" quantity="19.3"/>
+                            <measure n="2/2" commodity="size-hor" unit="cm" quantity="28.8"/>
+                            <measure n="2/2" commodity="size-ver" unit="cm" quantity="19.3"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1889-01-31">Tuesday, 31 December 1889 or Wednesday, 1 January 1890</date>
+               <placeName>Saint-Rémy-de-Provence</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0669aV1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000912_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-1r-4" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="b0669aV1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000912_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0669bV1962r" xml:id="surf-pb-2r">
+         <graphic url="VGM001000913_01_n.jpg"/>
+         <zone xml:id="zone-pb-2r-5" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0669bV1962v" xml:id="surf-pb-2v">
+         <graphic url="VGM001000913_02_n.jpg"/>
+         <zone xml:id="zone-pb-2v-6" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="fr" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">mon cher frère,</p>
+            <lb type="transcriptional" n="1*" xml:id="l-1s"/>
+            <p xml:id="p.orig.2" n="2">Merci beaucoup de ta <lb type="transcriptional" n="2" xml:id="l-2"/>lettre du 22 Dec<c type="kp">.</c>
+               <ptr target="#note-t-1"/> contenant un billet <lb type="transcriptional" n="3" xml:id="l-3"/>de 50 fr.; d’abord je te souhaite à toi et <lb type="transcriptional" n="4" xml:id="l-4"/>à Jo une heureuse année et regrette <lb type="transcriptional" n="5" xml:id="l-5"/>de t’avoir peutetre, bien involontairement <lb type="transcriptional" n="6" xml:id="l-6"/>néamoins, causé de l’inquiétude, car <lb type="transcriptional" n="7" xml:id="l-7"/>M. Peyron a dû t’écrire que j’ai encore <lb type="transcriptional" n="8" xml:id="l-8"/>une fois eu la tête bien dérangée.<ptr target="#note-t-2"/>
+            </p>
+            <lb type="transcriptional" n="9" xml:id="l-9"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">A l’heure que je t’écris je n’ai pas <lb type="transcriptional" n="10" xml:id="l-10"/>encore vu M. Peyron donc je ne sais <lb type="transcriptional" n="11" xml:id="l-11"/>pas s’il t’a écrit quelquechôse sur mes <lb type="transcriptional" n="12" xml:id="l-12"/>tableaux. Il est venu me parler pendant <lb type="transcriptional" n="13" xml:id="l-13"/>que j’étais malade qu’il avait reçu de <lb type="transcriptional" n="14" xml:id="l-14"/>tes nouvelles et si je voulais exposer <lb type="transcriptional" n="15" xml:id="l-15"/>mes tableaux oui ou non<c type="kp">.</c> Alors je lui <lb type="transcriptional" n="16" xml:id="l-16"/>avais dit que j’aimais encore mieux <lb type="transcriptional" n="17" xml:id="l-17"/>ne pas les exposer<c type="kp">.</c> Ce qui n’avait pas de <lb type="transcriptional" n="18" xml:id="l-18"/>raison d’être et j’espère donc qu’ils sont <lb type="transcriptional" n="19" xml:id="l-19"/>partis quand même. Mais enfin je <lb type="transcriptional" n="20" xml:id="l-20"/>regrette de ne pas avoir pu aujourd’hui <lb type="transcriptional" n="21" xml:id="l-21"/>voir M. P. pour savoir ce qu’il t’a écrit<c type="kp">.</c>
+               <lb type="transcriptional" n="22" xml:id="l-22"/>Enfin, cela ne me parait pas important <lb type="transcriptional" n="23" xml:id="l-23"/>en somme<c type="kk">,</c> puisque tu dis que ça part le <lb type="transcriptional" n="24" xml:id="l-24"/>3 Janvier seulement<c type="kk">,</c> tu recevras celle–ci <lb type="transcriptional" n="25" xml:id="l-25"/>à temps encore.</p>
+            <lb type="transcriptional" n="26" xml:id="l-26"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Quel malheur pour Gauguin cet enfant <lb type="transcriptional" n="27" xml:id="l-27"/>tombé de la fenêtre et lui ne pouvant pas <lb type="transcriptional" n="28" xml:id="l-28"/>être là,<ptr target="#note-t-3"/> je pense souvent à lui<c type="kk">,</c> comme <lb type="transcriptional" n="29" xml:id="l-29"/>il a ses misères celui là malgré son activité <lb type="transcriptional" n="30" xml:id="l-30"/>et tant de qualités hors ligne.</p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="31" xml:id="l-31"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Je trouve parfait que la soeur <lb type="transcriptional" n="32" xml:id="l-32"/>vienne t’assister lorsque Jo accouchera<c type="kp">.</c>
+               <lb type="transcriptional" n="33" xml:id="l-33"/>Puisse cela marcher bien – je <lb type="transcriptional" n="34" xml:id="l-34"/>pense beaucoup à vous autres<c type="kk">,</c> je <lb type="transcriptional" n="35" xml:id="l-35"/>vous l’assure<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="36" xml:id="l-36"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Maintenant ce que tu dis de <lb type="transcriptional" n="37" xml:id="l-37"/>mon travail certes cela m’est agréable <lb type="transcriptional" n="38" xml:id="l-38"/>mais je pense toujours à ce sacré <lb type="transcriptional" n="39" xml:id="l-39"/>métier dans lequel on est pris comme <lb type="transcriptional" n="40" xml:id="l-40"/>dans un filet et où l’on devient moins <lb type="transcriptional" n="41" xml:id="l-41"/>pratique que les autres<c type="kp">.</c> Enfin inutile <lb type="transcriptional" n="42" xml:id="l-42"/>hélas de se faire du mauvais sang sur <lb type="transcriptional" n="43" xml:id="l-43"/>cela – et il faut faire comme on peut. <lb type="transcriptional" n="44" xml:id="l-44"/>Drôle que j’avais travaillé avec un <lb type="transcriptional" n="45" xml:id="l-45"/>calme parfait à des toiles que tu <lb type="transcriptional" n="46" xml:id="l-46"/>verras bientôt et que tout à coup <lb type="transcriptional" n="47" xml:id="l-47"/>sans raison aucune l’égarement m’a <lb type="transcriptional" n="48" xml:id="l-48"/>encore repris.</p>
+            <lb type="transcriptional" n="49" xml:id="l-49"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">Si Gauguin était <hi rend="italics">trop</hi> aux abois je <lb type="transcriptional" n="50" xml:id="l-50"/>crois que je lui proposerais encore d’aller <lb type="transcriptional" n="51" xml:id="l-51"/>vivre ensemble là où il reste<c type="kk">,</c>
+               <ptr target="#note-t-a"/> pouvant <lb type="transcriptional" n="52" xml:id="l-52"/>nous nourrir à deux de ce que cela <lb type="transcriptional" n="53" xml:id="l-53"/>coûte ici pour moi seul.</p>
+            <lb type="transcriptional" n="54" xml:id="l-54"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">Je ne sais ce que va me conseiller <lb type="transcriptional" n="55" xml:id="l-55"/>M. Peyron mais tout en tenant <lb type="transcriptional" n="56" xml:id="l-56"/>compte de ce qu’il me dira je crois 
+<pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+               <lb type="transcriptional" n="57" xml:id="l-57"/>que lui moins que jamais osera se <lb type="transcriptional" n="58" xml:id="l-58"/>prononcer sur la possibilité pour moi <lb type="transcriptional" n="59" xml:id="l-59"/>de vivre comme auparavant. Il est <lb type="transcriptional" n="60" xml:id="l-60"/>à craindre que ces crises reviendront. <lb type="transcriptional" n="61" xml:id="l-61"/>Mais ce n’est pas du tout une raison <lb type="transcriptional" n="62" xml:id="l-62"/>pour ne pas essayer un peu de se <lb type="transcriptional" n="63" xml:id="l-63"/>distraire.</p>
+            <lb type="transcriptional" n="64" xml:id="l-64"/>
+            <p rend="indent" xml:id="p.orig.9" n="9">Car l’entassement de tous ces aliénés <lb type="transcriptional" n="65" xml:id="l-65"/>dans ce vieux cloitre<c type="kk">,</c> cela devient <lb type="transcriptional" n="66" xml:id="l-66"/>je crois une chôse dangereuse où <lb type="transcriptional" n="67" xml:id="l-67"/>l’on risque de perdre tout ce qu’on <lb type="transcriptional" n="68" xml:id="l-68"/>pourrait encore avoir gardé de bon sens<c type="kp">.</c>
+               <lb type="transcriptional" n="69" xml:id="l-69"/>Non pas que j’y tienne à ceci ou à <lb type="transcriptional" n="70" xml:id="l-70"/>cela de préférence<c type="kk">,</c> je me suis habitué <lb type="transcriptional" n="71" xml:id="l-71"/>à l’existence ici mais faudra pas <lb type="transcriptional" n="72" xml:id="l-72"/>oublier d’essayer un peu le contraire<c type="kp">.</c>
+               <lb type="transcriptional" n="73" xml:id="l-73"/>Quoi qu’il en soit tu vois que je t’ecris <lb type="transcriptional" n="74" xml:id="l-74"/>avec un calme relatif.</p>
+            <lb type="transcriptional" n="75" xml:id="l-75"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">Très intéressant ce que tu écris <lb type="transcriptional" n="76" xml:id="l-76"/>de la visite de M. Lauzet. je <lb type="transcriptional" n="77" xml:id="l-77"/>crois que lorsque je t’enverrai les <lb type="transcriptional" n="78" xml:id="l-78"/>toiles qui sont encore ici il reviendra <lb type="transcriptional" n="79" xml:id="l-79"/>bien encore une fois et si j’étais là 
+<pb f="1r" n="4" xml:id="pb-orig-1r-4" facs="#zone-pb-1r-4"/>
+               <lb type="transcriptional" n="80" xml:id="l-80"/>je crois que je me mettrais aussi à <lb type="transcriptional" n="81" xml:id="l-81"/>lithographier<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="82" xml:id="l-82"/>
+            <p rend="indent" xml:id="p.orig.11" n="11">Peut être ces toiles en question feraient <lb type="transcriptional" n="83" xml:id="l-83"/>l’affaire de Reid<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="84" xml:id="l-84"/>
+            <p rend="indent" xml:id="p.orig.12" n="12">Surtout il faut que je ne perde pas mon <lb type="transcriptional" n="85" xml:id="l-85"/>temps<c type="kk">,</c> je vais me remettre au travail <lb type="transcriptional" n="86" xml:id="l-86"/>aussitôt que m. Peyron le permettra <lb type="transcriptional" n="87" xml:id="l-87"/>et s’il ne le permet pas<c type="kk">,</c> alors je coupe <lb type="transcriptional" n="88" xml:id="l-88"/>net avec ici<c type="kp">.</c> C’est cela qui me tient <lb type="transcriptional" n="89" xml:id="l-89"/>encore relativement en équilibre <lb type="transcriptional" n="90" xml:id="l-90"/>et j’ai encore un tas d’idées pour <lb type="transcriptional" n="91" xml:id="l-91"/>de nouveaux tableaux.</p>
+            <lb type="transcriptional" n="92" xml:id="l-92"/>
+            <p rend="indent" xml:id="p.orig.13" n="13">Ah pendant que j’etais malade il <lb type="transcriptional" n="93" xml:id="l-93"/>tombait de la neige humide et fondante<c type="kk">,</c>
+               <lb type="transcriptional" n="94" xml:id="l-94"/>je me suis levé la nuit pour regarder <lb type="transcriptional" n="95" xml:id="l-95"/>le paysage – jamais jamais la <lb type="transcriptional" n="96" xml:id="l-96"/>nature m’a paru si touchante et si <lb type="transcriptional" n="97" xml:id="l-97"/>sensitive.</p>
+            <lb type="transcriptional" n="98" xml:id="l-98"/>
+            <p rend="indent" xml:id="p.orig.14" n="14">Les idées relativement superstitieuses <lb type="transcriptional" n="99" xml:id="l-99"/>qu’on a ici sur la peinture me rendent <lb type="transcriptional" n="100" xml:id="l-100"/>melancoliques plus que je ne saurais <lb type="transcriptional" n="101" xml:id="l-101"/>te dire parfois parce que c’est toujours <lb type="transcriptional" n="102" xml:id="l-102"/>au fond un peu vrai qu’un peintre <lb type="transcriptional" n="103" xml:id="l-103"/>comme homme est trop absorbé par <lb type="transcriptional" n="104" xml:id="l-104"/>ce que voient ses yeux et ne maitrise <lb type="transcriptional" n="105" xml:id="l-105"/>pas assez le reste de sa vie<c type="kp">.</c>
+            </p>
+            <pb f="2r" n="5" xml:id="pb-orig-2r-5" facs="#zone-pb-2r-5"/>
+            <lb type="transcriptional" n="106" xml:id="l-106"/>
+            <p rend="indent" xml:id="p.orig.15" n="15">Si tu voyais la lettre que Gauguin <lb type="transcriptional" n="107" xml:id="l-107"/>m’a écrit la derniere fois<ptr target="#note-t-4"/> tu en serais <lb type="transcriptional" n="108" xml:id="l-108"/>touché comme il pense droit<c type="kk">,</c> et <lb type="transcriptional" n="109" xml:id="l-109"/>un homme si fort presqu’immobilisé <lb type="transcriptional" n="110" xml:id="l-110"/>c’est malheureux ça<c type="kp">.</c> Et Pissarro aussi<c type="kk">,</c>
+               <lb type="transcriptional" n="111" xml:id="l-111"/>Guillaumin de même<c type="kp">.</c> Quelle <lb type="transcriptional" n="112" xml:id="l-112"/>affaire quelle affaire.</p>
+            <lb type="transcriptional" n="113" xml:id="l-113"/>
+            <p rend="indent" xml:id="p.orig.16" n="16">Je viens de recevoir une lettre <lb type="transcriptional" n="114" xml:id="l-114"/>de la mère et de Wil aussi<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="115" xml:id="l-115"/>
+            <p rend="indent" xml:id="p.orig.17" n="17">Ces jours ci tu auras avec Jo bien <lb type="transcriptional" n="116" xml:id="l-116"/>des angoisses par moments et <lb type="transcriptional" n="117" xml:id="l-117"/>un mauvais passage à passer. <lb type="transcriptional" n="118" xml:id="l-118"/>Mais ce sont de ces chôses sans quoi <lb type="transcriptional" n="119" xml:id="l-119"/>la vie ne serait pas la vie et cela <lb type="transcriptional" n="120" xml:id="l-120"/>rend grave. C’est une bien bonne <lb type="transcriptional" n="121" xml:id="l-121"/>idée que Wil va être là.</p>
+            <lb type="transcriptional" n="122" xml:id="l-122"/>
+            <p rend="indent" xml:id="p.orig.18" n="18">Pour ce qui me regarde ne t’inquiètes <lb type="transcriptional" n="123" xml:id="l-123"/>pas trop<c type="kk">,</c> je me defends avec calme <lb type="transcriptional" n="124" xml:id="l-124"/>contre la maladie et je crois que <lb type="transcriptional" n="125" xml:id="l-125"/>de ces jours ci je pourrai reprendre le <lb type="transcriptional" n="126" xml:id="l-126"/>travail.</p>
+            <pb f="2v" n="6" xml:id="pb-orig-2v-6" facs="#zone-pb-2v-6"/>
+            <lb type="transcriptional" n="127" xml:id="l-127"/>
+            <p rend="indent" xml:id="p.orig.19" n="19">Et cela me sera encore une <lb type="transcriptional" n="128" xml:id="l-128"/>leçon de chercher à travailler <lb type="transcriptional" n="129" xml:id="l-129"/>avec droiture sans trop d’arriere <lb type="transcriptional" n="130" xml:id="l-130"/>pensées qui troublent la conscience<c type="kp">.</c>
+               <lb type="transcriptional" n="131" xml:id="l-131"/>Un tableau<c type="kk">,</c> un livre<c type="kk">,</c> il ne <lb type="transcriptional" n="132" xml:id="l-132"/>faut pas les mepriser et si c’est <lb type="transcriptional" n="133" xml:id="l-133"/>mon devoir de faire cela il ne <lb type="transcriptional" n="134" xml:id="l-134"/>faut pas que je désire autre <lb type="transcriptional" n="135" xml:id="l-135"/>chôse.</p>
+            <lb type="transcriptional" n="136" xml:id="l-136"/>
+            <p rend="indent" xml:id="p.orig.20" n="20">Il est temps que cette lettre parte<c type="kk">,</c>
+               <lb type="transcriptional" n="137" xml:id="l-137"/>encore une fois merci de la <lb type="transcriptional" n="138" xml:id="l-138"/>tienne et bonne poignée <lb type="transcriptional" n="139" xml:id="l-139"/>de main à toi et à Jo<c type="kk">,</c> crois <lb type="transcriptional" n="140" xml:id="l-140"/>moi </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="141" xml:id="l-141"/>
+            <p xml:id="p.orig.21" n="21">tout à toi</p>
+            <lb type="transcriptional" n="142" xml:id="l-142"/>
+            <p xml:id="p.orig.22" n="22">Vincent.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear brother,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Thanks very much for your letter of 22 Dec.<ptr target="#note-t-1"/> containing a 50-franc note; first I wish you and <rs type="person" ref="bio.xml#vg_416">Jo</rs> a happy New Year and am sorry for having perhaps made you anxious, quite unwittingly nonetheless, for <rs type="person" ref="bio.xml#vg_568">Mr Peyron</rs> must have written to you that my mind has once again been very disturbed.<ptr target="#note-t-2"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">At the moment of writing to you I haven’t yet seen <rs type="person" ref="bio.xml#vg_568">Mr Peyron</rs>, so I don’t know if he’s written anything to you about my paintings. He came to tell me while I was ill that he’d received news from you, and if I wanted to exhibit my paintings, yes or no. So I told him that I’d much rather not exhibit them. Which had no justification, and so I hope that they’ve gone off all the same. But anyway, I regret not having been able to see Mr P. today to find out what he wrote to you. Anyway, this doesn’t appear very important to me on the whole, since you say that they only go off on 3 January, you’ll still receive this in time.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">What a misfortune for <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>, that <rs type="person" ref="bio.xml#vg_79">child</rs> falling out of the window and he unable to be there,<ptr target="#note-t-3"/> I often think of him, what troubles that one has, despite his energy and so many matchless qualities.
+</p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">I consider it perfect that our <rs type="person" ref="bio.xml#vg_407">sister</rs> is coming to help you when <rs type="person" ref="bio.xml#vg_416">Jo</rs> has her confinement. May it go well – I think a great deal of you both, I can assure you.</p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">Now what you say about my work certainly is agreeable to me, but I still think of this bloody profession in which one is caught as if in a net and in which one becomes less practical than others. Anyway, useless alas to fret about this – and one must do as one can. Odd that I’d worked perfectly calmly on canvases that you’ll soon see, and that all at once, without any reason, the confusion took hold of me again.</p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">If <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> was in <hi rend="italics">too</hi> much of a fix I think I’d again suggest to him going to live together where he’s staying, as we’d be able to feed the two of us on what it costs here for myself alone.</p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">I don’t know what <rs type="person" ref="bio.xml#vg_568">Mr Peyron</rs> is going to advise me to do, but while taking account of what he’ll tell me I think 
+<pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/> that he’ll dare less than ever to pronounce on the possibility of me living like before. It’s to be feared that these crises will recur. But it’s not at all a reason for not trying a to distract oneself a little.</p>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">For the crowding together of all these lunatics in this old cloister is, I believe, becoming a dangerous thing in which one risks losing all the good sense one might still have retained. Not that I’m set on this or that by preference, I’ve become used to life here, but mustn’t forget to try the opposite a little. Whatever the case, you can see that I’m writing to you with relative calm.</p>
+            <p rend="indent" xml:id="p.trans.10" corresp="p.orig.10" n="10">Very interesting what you write about <rs type="person" ref="bio.xml#vg_1149">Mr Lauzet</rs>’s visit. I think that when I send you the canvases that are still here he’ll certainly come back once more, and if I were there 
+<pb f="1r" n="4" xml:id="pb-trans-1r-4" facs="#zone-pb-1r-4"/> I think I’d also start doing lithographs.</p>
+            <p rend="indent" xml:id="p.trans.11" corresp="p.orig.11" n="11">Perhaps the canvases in question would fit the bill for <rs type="person" ref="bio.xml#vg_623">Reid</rs>.</p>
+            <p rend="indent" xml:id="p.trans.12" corresp="p.orig.12" n="12">Above all I mustn’t waste my time, I’m going to set to work again as soon as <rs type="person" ref="bio.xml#vg_568">Mr Peyron</rs> will allow it, and if he doesn’t allow it then I’ll make a clean break with here. It’s that that keeps me still relatively balanced, and again I have a whole lot of ideas for new paintings.</p>
+            <p rend="indent" xml:id="p.trans.13" corresp="p.orig.13" n="13">Ah, while I was ill, damp, melting snow was falling, I got up in the night to look at the landscape – never, never has nature appeared so touching and so sensitive to me.</p>
+            <p rend="indent" xml:id="p.trans.14" corresp="p.orig.14" n="14">The relatively superstitious ideas people have here about painting make me more melancholy than I could tell you sometimes, because there’s always basically some truth in it that as a man a painter is too absorbed by what his eyes see and doesn’t have enough mastery of the rest of his life.
+</p><pb f="2r" n="5" xml:id="pb-trans-2r-5" facs="#zone-pb-2r-5"/>
+            <p rend="indent" xml:id="p.trans.15" corresp="p.orig.15" n="15">If you saw the letter <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> wrote me last time<ptr target="#note-t-4"/> you’d be touched by how upright his thoughts are, and for such a strong man to be almost immobilized is an unhappy thing. And <rs type="person" ref="bio.xml#vg_1268">Pissarro</rs> too, <rs type="person" ref="bio.xml#vg_1065">Guillaumin</rs> the same. What a business, what a business.</p>
+            <p rend="indent" xml:id="p.trans.16" corresp="p.orig.16" n="16">I’ve just received a letter from <rs type="person" ref="bio.xml#vg_524">Mother</rs>, and from <rs type="person" ref="bio.xml#vg_407">Wil</rs> too.</p>
+            <p rend="indent" xml:id="p.trans.17" corresp="p.orig.17" n="17">In the next few days you’ll have many anxieties with <rs type="person" ref="bio.xml#vg_416">Jo</rs> at times, and a bad time to get through. But these are things without which life wouldn’t be life, and that makes one solemn. It’s a really good idea that <rs type="person" ref="bio.xml#vg_407">Wil</rs>’s going to be there.</p>
+            <p rend="indent" xml:id="p.trans.18" corresp="p.orig.18" n="18">As for me, don’t worry too much. I’m calmly defending myself against the illness, and I think that I’ll be able to get back to work one of these days.
+</p><pb f="2v" n="6" xml:id="pb-trans-2v-6" facs="#zone-pb-2v-6"/>
+            <p rend="indent" xml:id="p.trans.19" corresp="p.orig.19" n="19">And this will be another lesson to me to try and work straightforwardly and without too many reservations that trouble the consciousness. A painting, a book, these mustn’t be despised, and if it’s my duty to do this, I mustn’t wish for something else.</p>
+            <p rend="indent" xml:id="p.trans.20" corresp="p.orig.20" n="20">It’s time for this letter to go off, thanks again for yours, and good handshake to you and <rs type="person" ref="bio.xml#vg_416">Jo</rs>, believe me</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.21" corresp="p.orig.21" n="21">Ever yours,</p>
+            <p xml:id="p.trans.22" corresp="p.orig.22" n="22">Vincent.</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Vincent wishes Theo and Jo a happy new year (see <ref target="#p.orig.2">here</ref>). He assumes that Theo will receive the present letter before the paintings are sent on 3 January (see <ref target="#p.orig.3">here</ref>). For this reason we have dated the letter to Tuesday, 31 December 1889 or Wednesday, 1 January 1890.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Willemien is staying with Theo and Jo <ref target="let825.xml">(825)</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="ogt_2">
+            <p>Jo’s pregnancy <ref target="let786.xml">(786)</ref>
+            </p>
+         </note>
+         <note n="3" xml:id="ogt_3">
+            <p>Entry for the Les Vingt exhibition in Brussels <ref target="let792.xml">(792)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>This was <ref target="let830.xml">letter 830</ref>.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>Van Gogh had had another attack, exactly one year after the first. He said in <ref target="let836.xml">letter 836</ref> that this one ‘ended in a week’ (meaning from about 24 December to about 30 December); <rs type="person" ref="bio.xml#vg_416">Jo</rs> wrote: ‘perhaps the thought of last year made him extremely anxious on Christmas Day’ (FR b4299). Theo’s <ref target="let835.xml">letters 835</ref> and <ref target="let838.xml">838</ref> reveal that <rs type="person" ref="bio.xml#vg_568">Peyron</rs> had written to tell him that Vincent had tried to poison himself by eating paint, as he had done during the previous attack (<ref target="let797.xml#note-t-6">see letter 797, n. 6</ref>).</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>’s son <rs type="person" ref="bio.xml#vg_79">Jean-René</rs> had fallen out of a window. <ref target="let830.xml#note-t-14">See letter 830, n. 14.</ref>
+            </p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>This was <ref target="let828.xml">letter 828</ref>.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>Read: ‘habite’.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

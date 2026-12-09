@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. Arles, Tuesday, 12 June 1888.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let623"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0537V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>623</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>623</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>496</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>626</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="35.5"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="23.2"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1888-06-12">Tuesday, 12 June 1888</date>
+               <placeName>Arles</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0537V1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000722_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-1r-4" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="b0537V1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000722_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="fr" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Mon cher Theo,</p>
+            <lb type="transcriptional" n="1*" xml:id="l-1s"/>
+            <p xml:id="p.orig.2" n="2">Lundi matin j’ai reçu ton <lb type="transcriptional" n="2" xml:id="l-2"/>mandat telegraphique de 50 francs dont je te <lb type="transcriptional" n="3" xml:id="l-3"/>remercie bien<c type="kp">.</c>– Seulement je n’ai pas encore <lb type="transcriptional" n="4" xml:id="l-4"/>reçu ta lettre ce qui me surprenait un peu<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="5" xml:id="l-5"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">J’ai recu une lettre de Gauguin qui dit avoir <lb type="transcriptional" n="6" xml:id="l-6"/>reçu de toi une lettre contenant 50 fr. ce dont <lb type="transcriptional" n="7" xml:id="l-7"/>il etait très touché et dans laquelle tu lui disais <lb type="transcriptional" n="8" xml:id="l-8"/>un mot du projet.<ptr target="#note-t-1"/> Comme moi je t’avais envoyé <lb type="transcriptional" n="9" xml:id="l-9"/>ma lettre à lui<c type="kk">,</c> il n’avait lorsqu’il écrivait <lb type="transcriptional" n="10" xml:id="l-10"/>pas encore reçu la proposition plus nette<c type="kp">.</c>
+               <ptr target="#note-t-2"/>
+            </p>
+            <lb type="transcriptional" n="11" xml:id="l-11"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Mais il dit qu’il a l’expérience que lorsqu’il était <lb type="transcriptional" n="12" xml:id="l-12"/>avec son ami Laval à la Martinique à eux <lb type="transcriptional" n="13" xml:id="l-13"/>deux ils s’en tiraient à meilleur compte qu’un <lb type="transcriptional" n="14" xml:id="l-14"/>des deux seuls<c type="kk">,</c> qu’il était donc bien <lb type="transcriptional" n="15" xml:id="l-15"/>d’accord sur les avantages qu’aurait une vie <lb type="transcriptional" n="16" xml:id="l-16"/>en commun.<ptr target="#note-t-3"/>
+            </p>
+            <lb type="transcriptional" n="17" xml:id="l-17"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Il dit que ses douleurs d’entrailles continuent <lb type="transcriptional" n="18" xml:id="l-18"/>toujours encore et il me parait bien triste<c type="kp">.</c>
+               <lb type="transcriptional" n="19" xml:id="l-19"/>Il parle d’une esperance qu’il a de trouver <lb type="transcriptional" n="20" xml:id="l-20"/>un capital de six cent mille francs pour établir <lb type="transcriptional" n="21" xml:id="l-21"/>un marchand de tableaux impressioniste et qu’il <lb type="transcriptional" n="22" xml:id="l-22"/>expliquerait son plan et qu’il voudrait que toi tu fus <lb type="transcriptional" n="22a" xml:id="l-22a"/>à la tête de cette entreprise<c type="kp">.</c>
+               <ptr target="#note-t-4"/>
+            </p>
+            <lb type="transcriptional" n="23" xml:id="l-23"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Je ne serais pas étonné si cette espérance est <lb type="transcriptional" n="24" xml:id="l-24"/>un fata morgana<c type="kk">,</c> un mirage de la <lb type="transcriptional" n="25" xml:id="l-25"/>dèche. plus on est dans la dèche – surtout <lb type="transcriptional" n="26" xml:id="l-26"/>lorsqu’on est malade – plus on pense à <lb type="transcriptional" n="27" xml:id="l-27"/>des possibilités pareilles<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="28" xml:id="l-28"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">J’y vois donc dans ce plan surtout une <lb type="transcriptional" n="29" xml:id="l-29"/>preuve de plus qu’il se morfond et que <lb type="transcriptional" n="30" xml:id="l-30"/>le mieux serait de le mettre à flot le plus vite <lb type="transcriptional" n="31" xml:id="l-31"/>possible.</p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="32" xml:id="l-32"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">Il dit que lorsque les matelots ont à <lb type="transcriptional" n="33" xml:id="l-33"/>deplacer un lourd fardeau ou une ancre <lb type="transcriptional" n="34" xml:id="l-34"/>à lever<c type="kk">,</c> pour pouvoir soulever un plus grand <lb type="transcriptional" n="35" xml:id="l-35"/>poids<c type="kk">,</c> pour être capable d’un effort extrême<c type="kk">,</c> ils <lb type="transcriptional" n="36" xml:id="l-36"/>chantent tous ensemble pour se soutenir <lb type="transcriptional" n="37" xml:id="l-37"/>et se donner du ton. Que c’est là ce <lb type="transcriptional" n="38" xml:id="l-38"/>qui manque aux artistes. Je serais donc bien <lb type="transcriptional" n="39" xml:id="l-39"/>etonné s’il n’etait pas content de venir. mais <lb type="transcriptional" n="40" xml:id="l-40"/>les frais de l’hotel<ptr target="#note-t-5"/> &amp; de voyage sont encore <lb type="transcriptional" n="41" xml:id="l-41"/>compliqués de la note du medecin<c type="kk">,</c> ainsi ce <lb type="transcriptional" n="42" xml:id="l-42"/>sera bien difficile<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="43" xml:id="l-43"/>
+            <p rend="indent" xml:id="p.orig.9" n="9">Mais il me semble qu’il devrait laisser <lb type="transcriptional" n="44" xml:id="l-44"/>la dette en plan et des tableaux en gage <lb type="transcriptional" n="45" xml:id="l-45"/>si c’est qu’il vienne ici<c type="kk">,</c> et si les gens n’acceptent <lb type="transcriptional" n="46" xml:id="l-46"/>pas cela laisser la dette en plan sans tableaux en gage. <lb type="transcriptional" n="47" xml:id="l-47"/>J’ai bien été obligé de faire la même chose <lb type="transcriptional" n="48" xml:id="l-48"/>pour venir à Paris<ptr target="#note-t-6"/> et quoique j’ai eu une <lb type="transcriptional" n="49" xml:id="l-49"/>perte de bien des choses alors cela <lb type="transcriptional" n="50" xml:id="l-50"/>ne peut se faire autrement dans des cas comme <lb type="transcriptional" n="51" xml:id="l-51"/>cela et mieux vaut marcher en avant quand même que rester dans le marasme<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="52" xml:id="l-52"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">Je ne suis pas parti pour S<hi rend="super">tes</hi> Maries – <lb type="transcriptional" n="53" xml:id="l-53"/>ils ont fini de peindre la maison et j’avais <lb type="transcriptional" n="54" xml:id="l-54"/>à payer et puis j’ai à prendre provision <lb type="transcriptional" n="55" xml:id="l-55"/>de toiles assez considerable<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="56" xml:id="l-56"/>
+            <p rend="indent" xml:id="p.orig.11" n="11">et des cinquante francs il me reste un <lb type="transcriptional" n="57" xml:id="l-57"/>louis<ptr target="#note-t-7"/> et nous n’avons que mardi matin<c type="kk">,</c>
+               <lb type="transcriptional" n="58" xml:id="l-58"/>encore cela etait donc guere possible <lb type="transcriptional" n="59" xml:id="l-59"/>que je parte et je crains pour la <lb type="transcriptional" n="60" xml:id="l-60"/>semaine prochaine que ce sera pas encore <lb type="transcriptional" n="61" xml:id="l-61"/>possible pas non plus<c type="kp">.</c>–</p>
+            <pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+            <lb type="transcriptional" n="62" xml:id="l-62"/>
+            <p rend="indent" xml:id="p.orig.12" n="12">j’ai appris avec plaisir que Mouries est <lb type="transcriptional" n="63" xml:id="l-63"/>venu loger chez toi<c type="kp">.</c>–<ptr target="#note-t-8"/>
+            </p>
+            <lb type="transcriptional" n="64" xml:id="l-64"/>
+            <p rend="indent" xml:id="p.orig.13" n="13">Si Gauguin préférerait aventurer de se <lb type="transcriptional" n="65" xml:id="l-65"/>relancer dans les affaires maintenant – s’il <lb type="transcriptional" n="66" xml:id="l-66"/>a reellement des espérances de faire quelque <lb type="transcriptional" n="67" xml:id="l-67"/>chôse à Paris – mon dieu qu’il y aille <lb type="transcriptional" n="68" xml:id="l-68"/>mais je crois qu’il serait plus sage de <lb type="transcriptional" n="69" xml:id="l-69"/>venir ici pour un an au moins<c type="kk">,</c>
+               <lb type="transcriptional" n="70" xml:id="l-70"/>j’ai vu ici quelqu’un qui a ete au Tonkin <lb type="transcriptional" n="71" xml:id="l-71"/>et était malade en revenant de cet aimable <lb type="transcriptional" n="72" xml:id="l-72"/>pays – il s’est refait ici<c type="kp">.</c>
+               <ptr target="#note-t-9"/>
+            </p>
+            <lb type="transcriptional" n="73" xml:id="l-73"/>
+            <p rend="indent" xml:id="p.orig.14" n="14">J’ai deux ou trois nouveaux dessins <lb type="transcriptional" n="74" xml:id="l-74"/>et aussi 2 ou trois nouvelles etudes <lb type="transcriptional" n="75" xml:id="l-75"/>peintes<c type="kp">.</c>
+               <ptr target="#note-t-10"/>
+            </p>
+            <lb type="transcriptional" n="76" xml:id="l-76"/>
+            <p rend="indent" xml:id="p.orig.15" n="15">J’ai été un jour à Tarascon<c type="kk">,</c> malheureusement <lb type="transcriptional" n="77" xml:id="l-77"/>il faisait un tel soleil et une telle poussière ce <lb type="transcriptional" n="78" xml:id="l-78"/>jour que je suis rentré bredouille<c type="kp">.</c>
+               <ptr target="#note-t-11"/>
+            </p>
+            <lb type="transcriptional" n="79" xml:id="l-79"/>
+            <p rend="indent" xml:id="p.orig.16" n="16">On m’a signalé à Marseille <hi rend="italics">2</hi> Monticelli<c type="kk">,</c>
+               <lb type="transcriptional" n="80" xml:id="l-80"/>bouquet de fleurs à 250 fr. et figures. C’etait l’ami de Russell<c type="kk">,</c>
+               <lb type="transcriptional" n="81" xml:id="l-81"/>Mac Knight<c type="kk">,</c> qui les y avait vus. J’aurais grande envie <lb type="transcriptional" n="82" xml:id="l-82"/>d’y aller une fois à Marseilles.</p>
+            <lb type="transcriptional" n="83" xml:id="l-83"/>
+            <p rend="indent" xml:id="p.orig.17" n="17">Je continue toujours à trouver les motifs <lb type="transcriptional" n="84" xml:id="l-84"/>d’ici tres beaux et tres interessants et <lb type="transcriptional" n="85" xml:id="l-85"/>malgré les contrariétés des frais<c type="kk">,</c> tout de même <lb type="transcriptional" n="86" xml:id="l-86"/>il me semble qu’il y ait une meilleure chance <lb type="transcriptional" n="87" xml:id="l-87"/>dans le midi que dans le nord.</p>
+            <lb type="transcriptional" n="88" xml:id="l-88"/>
+            <p rend="indent" xml:id="p.orig.18" n="18">Si tu voyais la <hi rend="italics">Camargue</hi> – <lb type="transcriptional" n="89" xml:id="l-89"/>et bien d’autres endroits – tu serais comme <lb type="transcriptional" n="90" xml:id="l-90"/>moi très surpris de voir que cela a <lb type="transcriptional" n="91" xml:id="l-91"/>un caractere absolument à la Ruysdael.</p>
+            <pb f="1r" n="4" xml:id="pb-orig-1r-4" facs="#zone-pb-1r-4"/>
+            <lb type="transcriptional" n="92" xml:id="l-92"/>
+            <p rend="indent" xml:id="p.orig.19" n="19">J’ai un nouveau motif en train<c type="kk">,</c> des champs <lb type="transcriptional" n="93" xml:id="l-93"/>à perte de vue verts &amp; jaunes que j’ai deja <lb type="transcriptional" n="94" xml:id="l-94"/>deux fois dessiné et que je recommence en <lb type="transcriptional" n="95" xml:id="l-95"/>tableau<ptr target="#note-t-12"/> absolument comme un Salomon <lb type="transcriptional" n="96" xml:id="l-96"/>Konink<c type="kk">,</c> tu sais l’eleve de Rembrandt qui <lb type="transcriptional" n="97" xml:id="l-97"/>faisait les immenses campagnes plates<c type="kp">.</c>
+               <ptr target="#note-t-13"/>
+            </p>
+            <lb type="transcriptional" n="98" xml:id="l-98"/>
+            <p rend="indent" xml:id="p.orig.20" n="20">Ou c’est comme du Michel ou comme Jules Dupré <lb type="transcriptional" n="99" xml:id="l-99"/>mais enfin c’est tout autre chose que des jardins de <lb type="transcriptional" n="100" xml:id="l-100"/>roses. Il est vrai que je n’ai parcouru qu’un <lb type="transcriptional" n="101" xml:id="l-101"/>côté de la Provence et que de l’autre côté il y a la <lb type="transcriptional" n="102" xml:id="l-102"/>nature que fait par exemple Claude Monet.<ptr target="#note-t-14"/>
+            </p>
+            <lb type="transcriptional" n="103" xml:id="l-103"/>
+            <p rend="indent" xml:id="p.orig.21" n="21">Je suis bien curieux de savoir comment fera Gauguin<c type="kp">.</c>
+               <lb type="transcriptional" n="104" xml:id="l-104"/>il dit qu’il a fait acheter dans le temps chez Durand Ruel pour <lb type="transcriptional" n="105" xml:id="l-105"/>35 mille d’impressionistes<ptr target="#note-t-15"/> et qu’il espère faire la même chôse <lb type="transcriptional" n="106" xml:id="l-106"/>encore pour toi<c type="kp">.</c>– Seulement c’est si mauvais<c type="kk">,</c> lorsque <lb type="transcriptional" n="107" xml:id="l-107"/>l’on commence à avoir du mal avec la santé on ne <lb type="transcriptional" n="108" xml:id="l-108"/>peut plus risquer des coups de tête et je crois <lb type="transcriptional" n="109" xml:id="l-109"/>que ce que Gauguin a maintenant de plus solide c’est sa <lb type="transcriptional" n="110" xml:id="l-110"/>peinture<c type="kk">,</c> et les meilleures affaires qu’il puisse faire ses propres <lb type="transcriptional" n="111" xml:id="l-111"/>tableaux. Il est probable qu’il t’aura écrit de ces <lb type="transcriptional" n="112" xml:id="l-112"/>jours-ci<c type="kk">,</c> moi j’ai répondu à sa lettre samedi dernier<c type="kp">.</c>
+               <lb type="transcriptional" n="113" xml:id="l-113"/>Je crois que ce serait bien lourd de payer tout ce qu’il doit <lb type="transcriptional" n="114" xml:id="l-114"/>là et le voyage &amp;c<c type="kp">.</c> &amp;c. <hi rend="italics">Si Russell lui prenait un tableau</hi> –<lb type="transcriptional" n="115" xml:id="l-115"/> mais il a la maison qu’il bâtit qui le gêne.<ptr target="#note-t-16"/> Je crois que <lb type="transcriptional" n="116" xml:id="l-116"/>j’écrirai pourtant à cet effet. j’ai moimême à lui envoyer <lb type="transcriptional" n="117" xml:id="l-117"/>quelque chose pour notre échange <lb type="transcriptional" n="118" xml:id="l-118"/>et si c’est que Gauguin <hi rend="italics">veut</hi> venir alors je pourrais demander <lb type="transcriptional" n="119" xml:id="l-119"/>avec aplomb. Il est certain que si en échange de l’argent <lb type="transcriptional" n="120" xml:id="l-120"/>qu’on donnerait à G. on achète ses tableaux au prix actuel <lb type="transcriptional" n="121" xml:id="l-121"/>ce n’est aucunément de l’argent perdu<c type="kp">.</c> Je voudrais bien <lb type="transcriptional" n="122" xml:id="l-122"/>que tu eusses tous ses tabl. de la Martinique. enfin faisons <lb type="transcriptional" n="123" xml:id="l-123"/>ce que nous pouvons<c type="kp">.</c> Poignee de main<c type="kk">,</c>
+               <lb type="transcriptional" n="124" xml:id="l-124"/>j’espère que tu écriras bientôt<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="124*" xml:id="l-124s"/>
+            <p xml:id="p.orig.22" n="22">t<c type="kp">.</c> à t<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="125" xml:id="l-125"/>
+            <p xml:id="p.orig.23" n="23">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="126" xml:id="l-126"/>
+            <p xml:id="p.orig.24" n="24">Qu’est ce que le buste de femme de Rodin au Salon<c type="kk">,</c>
+               <lb type="transcriptional" n="127" xml:id="l-127"/>c’est pas possible que ce soit le buste de Mrs<c type="kp">.</c> Russell – qu’il doit avoir <lb type="transcriptional" n="128" xml:id="l-128"/>en train pourtant.–<ptr target="#note-t-17"/>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="129" xml:id="l-129"/>
+            <p xml:id="p.orig.25" n="25">Est ce que notre ami Mouries n’a pas un accent magistral. bropaplement il poit <lb type="transcriptional" n="130" xml:id="l-130"/>douchour encore tu gondjac afeec telloo<c type="kp">.</c>
+               <ptr target="#note-t-a"/>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear Theo,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">On Monday morning I received your telegraphed money order for 50 francs, for which I thank you kindly. But I haven’t yet received your letter, which surprised me a little.</p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">I’ve received a letter from <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>, who said he’d received a letter from you containing 50 francs, by which he was very touched, and in which you said a few words about the plan.<ptr target="#note-t-1"/> As I had sent you my letter to him, he hadn’t yet received the more clear-cut proposal when he wrote.<ptr target="#note-t-2"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">But he says that he has the experience that when he was in Martinique with his friend <rs type="person" ref="bio.xml#vg_1148">Laval</rs>, the two of them together managed better than either one of them alone, and that he therefore fully agreed on the advantages a life in common would have.<ptr target="#note-t-3"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">He says the pains in his bowels are still continuing, and he seems quite unhappy to me. He talks about a hope he has of finding capital of six hundred thousand francs to set up a dealer in Impressionist paintings, and that he would explain his plan and that he’d like you to be at the head of this business.<ptr target="#note-t-4"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">I shouldn’t be surprised if that hope is a fata Morgana, a mirage that goes with being broke. The more broke you are — especially when you’re ill — the more you think of such possibilities.</p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">So I see first and foremost in this plan yet another proof that he’s despondent, and that the best thing would be get him back on his feet as quickly as possible. 
+</p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">He says that when sailors have to move a heavy load or raise an anchor, in order to be able to lift a greater weight, to be able to make an enormous effort, they all sing together to support each other and to give each other energy. That it’s just what artists lack. So I’d be really surprised if he weren’t glad to come. But the costs of the hotel<ptr target="#note-t-5"/> and the journey are made even more complicated by the doctor’s bill, so it will be jolly hard.</p>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">But it seems to me that he should ditch the debt and leave some paintings as security if he’s going to come here, and if the people don’t agree to that, leave the debt in the lurch without any paintings as security. Wasn’t I forced to do the same thing in order to come to Paris?<ptr target="#note-t-6"/> And although I suffered the loss of many things then, it can’t be done otherwise in cases like that, and it’s better to go forward anyway than to go on being depressed.</p>
+            <p rend="indent" xml:id="p.trans.10" corresp="p.orig.10" n="10">I haven’t left for Saintes-Maries — they’ve finished painting the house and I had to pay, and I also have to buy quite a considerable supply of canvas. </p>
+            <p rend="indent" xml:id="p.trans.11" corresp="p.orig.11" n="11">And out of the fifty francs I’ve got one louis<ptr target="#note-t-7"/> left and we’re only Tuesday morning, and so it was hardly possible for me to leave and I fear it won’t yet be possible next week either. 
+</p><pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/>
+            <p rend="indent" xml:id="p.trans.12" corresp="p.orig.12" n="12">I was pleased to learn that <rs type="person" ref="bio.xml#vg_1233">Mourier</rs> has come to lodge with you.<ptr target="#note-t-8"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.13" corresp="p.orig.13" n="13">If <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> would prefer to take the risk of throwing himself back into business at this point — if he really has hopes of doing something in Paris — for Heaven’s sake let him go there, but I think he’d be wiser to come here for a year at least; I’ve seen someone here who had been to Tonkin and was ill when he came back from that delightful region — he recovered here.<ptr target="#note-t-9"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.14" corresp="p.orig.14" n="14">I have two or three new drawings and also 2 or three new painted studies.<ptr target="#note-t-10"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.15" corresp="p.orig.15" n="15">I went to Tarascon one day, unfortunately there was so much sun and dust that day that I came home empty-handed.<ptr target="#note-t-11"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.16" corresp="p.orig.16" n="16">I’ve had reports of <hi rend="italics">2</hi> 
+               <rs type="person" ref="bio.xml#vg_1240">Monticelli</rs>s in Marseille, a bouquet of flowers at 250 francs and figures. It was <rs type="person" ref="bio.xml#vg_1334">Russell</rs>’s friend, <rs type="person" ref="bio.xml#vg_1189">MacKnight</rs>, who had seen them there. I’d very much like to go there sometime, to Marseille.</p>
+            <p rend="indent" xml:id="p.trans.17" corresp="p.orig.17" n="17">I still continue to find the subjects here very beautiful and interesting, and despite the vexations of expenses, I nevertheless think there’s a better chance in the south than in the north.</p>
+            <p rend="indent" xml:id="p.trans.18" corresp="p.orig.18" n="18">If you saw the <hi rend="italics">Camargue</hi> — and many other places — like me, you’d be very surprised to see that it has a character absolutely à la <rs type="person" ref="bio.xml#vg_1333">Ruisdael</rs>. 
+    </p><pb f="1r" n="4" xml:id="pb-trans-1r-4" facs="#zone-pb-1r-4"/>
+            <p rend="indent" xml:id="p.trans.19" corresp="p.orig.19" n="19">I have a new subject on the go, green and yellow fields as far as the eye can see, which I’ve already drawn twice and am starting again as a painting,<ptr target="#note-t-12"/> just like a <rs type="person" ref="bio.xml#vg_1135">Salomon Koninck</rs>, you know, <rs type="person" ref="bio.xml#vg_1295">Rembrandt</rs>’s pupil who made the vast flat landscapes.<ptr target="#note-t-13"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.20" corresp="p.orig.20" n="20">Or it’s like something by <rs type="person" ref="bio.xml#vg_1228">Michel</rs> or like <rs type="person" ref="bio.xml#vg_986">Jules Dupré</rs>, but it’s really quite different from rose gardens. It’s true that I’ve only visited one part of Provence, and in the other part there’s the countryside that <rs type="person" ref="bio.xml#vg_1222">Claude Monet</rs> does, for example.<ptr target="#note-t-14"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.21" corresp="p.orig.21" n="21">I’m very curious to know what <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> will do. He says that in the past he got people to buy Impressionists to the tune of 35 thousand at <rs type="person" ref="bio.xml#vg_359">Durand-Ruel</rs>’s,<ptr target="#note-t-15"/> and that he hopes to do the same thing again for you. But it’s so bad, when you start having trouble with your health you can no longer risk sudden impulses, and I think Gauguin’s most solid asset is now his painting, and the best business he could do, his own paintings. It’s likely that he’ll have written to you in the past few days; I answered his letter last Saturday. I believe it would be pretty hard to pay all he owes over there and his fare, &amp;c. &amp;c. <hi rend="italics">If <rs type="person" ref="bio.xml#vg_1334">Russell</rs> bought a painting from him </hi>— but he has the house he’s building, which puts him in financial difficulties.<ptr target="#note-t-16"/> But I’ll still write to that effect, I think. I have to send him something myself for our exchange, and if Gauguin <hi rend="italics">wishes</hi> to come, then I’ll be able to ask with confidence. It’s certain that if in exchange for the money we’d give G. we buy his paintings at the current price, it’s in no way money wasted. I’d very much like you to have all his paintings of Martinique. Anyway, let’s do what we can. Handshake, I hope you’ll write soon.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.22" corresp="p.orig.22" n="22">Ever yours,</p>
+            <p xml:id="p.trans.23" corresp="p.orig.23" n="23">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.24" corresp="p.orig.24" n="24">What’s <rs type="person" ref="bio.xml#vg_1319">Rodin</rs>’s bust of a woman in the Salon? It can’t possibly be the bust of <rs type="person" ref="bio.xml#vg_147">Mrs Russell</rs> — which he must be working on, though.<ptr target="#note-t-17"/>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.25" corresp="p.orig.25" n="25">Doesn’t our friend <rs type="person" ref="bio.xml#vg_1233">Mourier</rs> have a terrific accent? He bropaply alvays trinks brendy viz vater.</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Vincent thanks Theo for the 50 francs he sent – the second instalment for June – and writes that it is ‘only Tuesday morning’ (see <ref target="#p.orig.11">here</ref>). He has meanwhile abandoned his plan of going to Saintes-Maries on 10 June (see <ref target="let621.xml">letter 621</ref>). This means that it must have been Tuesday, 12 June 1888.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Gauguin coming to Arles <ref target="let602.xml">(602)</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="ogt_2">
+            <p>Gauguin’s illness <ref target="let581.xml">(581)</ref>
+            </p>
+         </note>
+         <note n="3" xml:id="ogt_3">
+            <p>The plan to go back to Saintes-Maries <ref target="let621.xml">(621)</ref>
+            </p>
+         </note>
+         <note n="4" xml:id="ogt_4">
+            <p>Request to Russell to buy a painting from Gauguin <ref target="let582.xml">(582)</ref>
+            </p>
+         </note>
+         <note n="5" xml:id="ogt_5">
+            <p>The proposed exchange with Russell <ref target="let589.xml">(589)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>’s letter to Vincent and Theo’s to Gauguin are not known. The latter must have been the reply to Gauguin’s letter to Theo of 22 May 1888. Gauguin thanked Theo for sending him 50 francs somewhere around 5-8 June. See <hi rend="italics">Correspondance Gauguin</hi> 1984, pp. 176, 184.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>This is the letter from Vincent to <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>, enclosed with <ref target="let621.xml">letter 621</ref> to Theo of 5 or 6 June. Gauguin forwarded the Van Gogh brothers’ letter, in which they suggested he might go to Arles, to <rs type="person" ref="bio.xml#vg_1357">Emile Schuffenecker</rs> to read, as we learn from a letter written in the second week of June. See <ref target="bibliolist.xml#Merlhès1989">Merlhès 1989</ref>, p. 68. </p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> and <rs type="person" ref="bio.xml#vg_1148">Laval</rs> sailed together from Saint-Nazaire to Panama on 10 April 1887, and then on to Martinique in about the middle of May. Weakened by malaria and dysentery, Gauguin returned to France, arriving about 13 November. See <ref target="bibliolist.xml#Exhib.cat.Washington1988">exhib. cat. Washington 1988</ref>, pp. 44-45. Laval came back to Pont-Aven later, but before about 25 July 1888; <ref target="let646.xml">see letter 646</ref>.</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>In the letter to <rs type="person" ref="bio.xml#vg_1357">Emile Schuffenecker</rs> (<ref target="#note-t-2">n. 2</ref> above) <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> set out his plans, for which he hoped Albert Dauprat and Henri Cottu, rich friends of <rs type="person" ref="bio.xml#vg_1148">Laval</rs>’s, would provide him with capital to the tune of 500,000 francs. See Wildenstein 2001, p. 610 and <ref target="bibliolist.xml#Merlhès1989">Merlhès 1989</ref>, p. 70. </p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> had written to Theo on 22 May 1888 and told him that by then he had already been living on credit at Madame Gloanec’s inn for three months (GAC 2).</p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>Evidently Van Gogh left Antwerp without paying off his debts; this may have been one reason for his unannounced departure for Paris. Cf. <ref target="let567.xml">letter 567</ref>.</p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>A louis was a coin worth 20 francs.</p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1233">Mourier-Petersen</rs> arrived at Theo’s apartment in rue Lepic on 6 June 1888, and stayed with him until about 15 August 1888. See <ref target="bibliolist.xml#Larsson1993">Larsson 1993</ref>, pp. 26-27 (n. 95), 29.</p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>This was <rs type="person" ref="bio.xml#vg_515">Paul Eugène Milliet</rs>, second lieutenant in the 3rd Zouave Regiment, which was garrisoned in the Caserne Calvin, the barracks in boulevard des Lices in Arles (<ref target="let628.xml">see letter 628</ref>). He had been in Tonkin from 12 January 1885 to 20 August 1887 (Paris, Archives Nationales, Fonds de la Légion d’honneur). Tonkin is the area that now makes up the greater part of northern Vietnam; it had been a French protectorate since 1883 and became part of French Indochina in 1887.</p>
+         </note>
+         <note n="10" xml:id="note-t-10">
+            <p>Van Gogh’s wording leads us to think that this was a related group of drawings and paintings of the same subjects. The description ‘two or three’ could indicate that the subjects were not yet all worked out to the same extent. Among the new works were in any event the drawing <hi rend="italics">Farmhouse</hi> (<rs type="artwork" ref="artwork.xml#ill_2625">F 1478 / JH 1444</rs>) and the painting based on it <hi rend="italics">Farmhouse</hi> (<rs type="artwork" ref="artwork.xml#ill_2624">F 565 / JH 1443</rs>). There was also the drawing <hi rend="italics">Wheat stacks</hi> (<rs type="artwork" ref="artwork.xml#ill_2622">F 1425 / JH 1441</rs>), which not long afterwards served as the preliminary study for <hi rend="italics">Wheat stacks</hi> (<rs type="artwork" ref="artwork.xml#ill_2623">F 425 / JH 1442</rs>). A third new drawing was <hi rend="italics">The harvest</hi> (<rs type="artwork" ref="artwork.xml#ill_2620">F 1483 / JH 1439</rs>); this, like F 1425, was filled in with different shades of watercolour and served as the preliminary study for the painting <hi rend="italics">The harvest</hi> (<rs type="artwork" ref="artwork.xml#ill_2621">F 412 / JH 1440</rs>) which Van Gogh refers to later in the letter. He had already done the drawing <hi rend="italics">The harvest</hi> (<rs type="artwork" ref="artwork.xml#ill_2619">F 1484 / JH 1438</rs>) before this. See <ref target="bibliolist.xml#Exhib.cat.Amsterdam2005">exhib. cat. Amsterdam 2005</ref>, p. 192. Another of the new studies was <hi rend="italics">Wheatfield</hi> (<rs type="artwork" ref="artwork.xml#ill_2648">F 564 / JH 1475</rs>), an initial exploration of the subject of F 412.</p>
+         </note>
+         <note n="11" xml:id="note-t-11">
+            <p>This expedition to Tarascon, around 20 km to the north of Arles, probably took place on 10 or 11 June: the weather was hot and sunny then, and the mistral was blowing – most probably the cause of the dust he mentions (<hi rend="italics">Météo-France</hi>).</p>
+         </note>
+         <note n="12" xml:id="note-t-12">
+            <p>The two drawings are <hi rend="italics">The harvest</hi> (<rs type="artwork" ref="artwork.xml#ill_2619">F 1484 / JH 1438</rs>) and <hi rend="italics">The harvest</hi> (<rs type="artwork" ref="artwork.xml#ill_2620">F 1483 / JH 1439</rs>); the painting is <hi rend="italics">The harvest</hi> (<rs type="artwork" ref="artwork.xml#ill_2621">F 412 / JH 1440</rs>).</p>
+         </note>
+         <note n="13" xml:id="note-t-13">
+            <p>Van Gogh actually means <rs type="person" ref="bio.xml#vg_1127">Philips de Koninck</rs>, who painted flat landscapes and was thought for a long time to have been one of <rs type="person" ref="bio.xml#vg_1295">Rembrandt</rs>’s pupils. <rs type="person" ref="bio.xml#vg_1135">Salomon Koninck</rs> was also a follower of Rembrandt, but he tended to concentrate on paintings of scholars in their studies and biblical scenes. See W. Sumowski, <hi rend="italics">Gemälde der Rembrandt-Schüler</hi>. 6 vols. Landau 1983, vol. 3, pp. 1530-1535, 1627-1630.</p>
+         </note>
+         <note n="14" xml:id="note-t-14">
+            <p>The part of Provence that Van Gogh knew is a largely flat agricultural region. In the spring of 1884 <rs type="person" ref="bio.xml#vg_1222">Monet</rs> had painted Mediterranean mountain landscapes in Menton in the south of France and in Bordighera, just over the Italian border. In the spring of 1888 he worked in Antibes, a resort near Nice. See Joachim Pissarro, <hi rend="italics">Monet and the Mediterranean</hi>. New York 1997, pp. 74-144. Some of the works painted in 1884 could be seen from 8 May to 8 June 1887 at the <hi rend="italics">Exposition internationale de peinture et de sculpture</hi> at <rs type="person" ref="bio.xml#vg_552">Georges Petit</rs>’s gallery, which Theo and Vincent had gone to together. <ref target="let798.xml">See letter 798</ref> and Wildenstein 1996, cat. nos. 854, 855, 859.</p>
+         </note>
+         <note n="15" xml:id="note-t-15">
+            <p>In the 1881-1883 period <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> introduced clients to the <rs type="person" ref="bio.xml#vg_359">Durand-Ruel</rs> gallery and mediated in purchases. See <hi rend="italics">Correspondance Gauguin</hi> 1984, pp. 352-353.</p>
+         </note>
+         <note n="16" xml:id="note-t-16">
+            <p>After his second stay on the Breton island of Belle-Île in the summer of 1887, <rs type="person" ref="bio.xml#vg_1334">Russell</rs> decided to build a house for himself and his family in Port-Goulphar. He was the first foreigner to live permanently on the island. The locals called his house and studio, which he had designed himself in the style of an English manor, ‘Le Chateau de l’Anglais’ – the Englishman’s castle. See <ref target="bibliolist.xml#Galbally1977">Galbally 1977</ref>, p. 45 and <ref target="bibliolist.xml#Exhib.cat.Sydney2001">exhib. cat. Sydney 2001</ref>, p. 32 (with ill.). The family moved into the new house in the summer of 1888 (<ref target="let647.xml">see letter 647</ref>).</p>
+         </note>
+         <note n="17" xml:id="note-t-17">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1319">Auguste Rodin</rs>’s <hi rend="italics">Madame Vicuňa</hi>, 1888 (Paris, Musée d’Orsay) was exhibited at the Salon (under the title <hi rend="italics">Portrait de Mme M.V...</hi>). <rs type="artwork" ref="artwork.xml#ill_1292">Ill. 1292</rs>. He did not complete the <hi rend="italics">Bust of Mrs Russell</hi>, 1888-1889, silver (Morlaix, Musée de Morlaix) until later. <rs type="artwork" ref="artwork.xml#ill_2184">Ill. 2184</rs>. See <ref target="bibliolist.xml#Exhib.cat.Sydney2001">exhib. cat. Sydney 2001</ref>, pp. 32, 51, 127(cat. nos. 45-46), 129 (n. 42), and <ref target="let647.xml#note-t-4">letter 647, n. 4.</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>Read: ‘probablement il boit toujours encore du cognac avec de l’eau’.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Theo van Gogh to Vincent van Gogh. Paris, Thursday, 5 January 1882.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let197"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0190aV1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>197</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>197</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>169</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>198</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/2" commodity="size-hor" unit="cm" quantity="27.4"/>
+                            <measure n="1/2" commodity="size-ver" unit="cm" quantity="20.8"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+               <date when="1882-01-05">Thursday, 5 January 1882</date>
+               <placeName>Paris</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0190aV1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000215_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1r-2" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0190aV1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000215_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-3" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">19, Boulevard Montmartre, 19</p>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">Goupil &amp; C<hi rend="super">ie</hi>
+            </p>
+            <lb type="transcriptional" n="3" xml:id="l-3"/>
+            <p xml:id="p.orig.3" n="3">Editeurs-Imprimeurs</p>
+            <lb type="transcriptional" n="4" xml:id="l-4"/>
+            <p xml:id="p.orig.4" n="4">Tableaux &amp; Objets d’Art</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="3*" xml:id="l-3s"/>
+            <p xml:id="p.orig.5" n="5">Paris, le 5 Jan<c type="kp">.</c>
+               <supplied>188</supplied>2</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="5" xml:id="l-5"/>
+            <p xml:id="p.orig.6" n="6">Waarde Vincent</p>
+            <lb type="transcriptional" n="6" xml:id="l-6"/>
+            <p xml:id="p.orig.7" n="7">Je twee brieven heb ik ontvangen <lb type="transcriptional" n="7" xml:id="l-7"/>&amp; dank er je voor je mij op de hoogte houd <lb type="transcriptional" n="8" xml:id="l-8"/>hoe de zaken loopen.<ptr target="#note-t-1"/> Dat je te s’Hage <lb type="transcriptional" n="9" xml:id="l-9"/>voor goed geinstaleerd ben<c type="kk">,</c> vind ik <lb type="transcriptional" n="10" xml:id="l-10"/>zeer goed &amp; hoop zoo veel ik kan te zullen <lb type="transcriptional" n="11" xml:id="l-11"/>doen om je er door te helpen tot je zelf <lb type="transcriptional" n="12" xml:id="l-12"/>kunt gaan verdienen; maar wat ik niet <lb type="transcriptional" n="13" xml:id="l-13"/>goed vind is de manier waarop je het <lb type="transcriptional" n="14" xml:id="l-14"/>aangelegd heb om Pa &amp; Moe te verlaten.(1)<ptr target="#note-t-2"/>
+               <lb type="transcriptional" n="15" xml:id="l-15"/>Dat je het daar niet goed uit kon houden <lb type="transcriptional" n="16" xml:id="l-16"/>is mogelijk &amp; dat je van zienswijze met <lb type="transcriptional" n="17" xml:id="l-17"/>menschen die hun gansche leven buiten 
+<pb f="1r" n="2" xml:id="pb-orig-1r-2" facs="#zone-pb-1r-2"/>
+               <lb type="transcriptional" n="18" xml:id="l-18"/>hebben gewoond &amp; niet in de gelegenheid zijn <lb type="transcriptional" n="19" xml:id="l-19"/>geweest om het moderne leven mee te leven, <lb type="transcriptional" n="20" xml:id="l-20"/>verschilt<c type="kk">,</c> is niet anders dan natuurlijk, maar <lb type="transcriptional" n="21" xml:id="l-21"/>wat bliksem maakte je zoo kinderachtig &amp; <lb type="transcriptional" n="22" xml:id="l-22"/>zoo onbeschaamd om op de manier waarop <lb type="transcriptional" n="23" xml:id="l-23"/>je het aangelegd hebt Pa &amp; Moe het leven bitter <lb type="transcriptional" n="24" xml:id="l-24"/>&amp; bijna onmogelijk te maken.(2) Het is niet <lb type="transcriptional" n="25" xml:id="l-25"/>moeielijk om te vechten met iemand die <lb type="transcriptional" n="26" xml:id="l-26"/>reeds vermoeid is.(3) Toen Pa er mij over <lb type="transcriptional" n="27" xml:id="l-27"/>schreef dacht ik nog aan misverstand <lb type="transcriptional" n="28" xml:id="l-28"/>maar je zegt zelf in je brief<c type="kk">,</c> Wat de verhouding <lb type="transcriptional" n="29" xml:id="l-29"/>tusschen Pa &amp; mij betreft<c type="kk">,</c> dat zal zich zoo gauw niet <lb type="transcriptional" n="30" xml:id="l-30"/>redresseeren.(4) Ken je hem dan niet &amp; weet je niet <lb type="transcriptional" n="31" xml:id="l-31"/>dat Pa niet kan leven zoolang er geharrewar <lb type="transcriptional" n="32" xml:id="l-32"/>tusschen jelui beiden is.(5) Coute qui coute<c type="kk">,</c> je <lb type="transcriptional" n="33" xml:id="l-33"/>
+               <hi rend="italics">ben verplicht</hi> te zorgen dat die zaak in orde <lb type="transcriptional" n="34" xml:id="l-34"/>komt &amp; ik verzeker je dat je eens allemachtig <lb type="transcriptional" n="35" xml:id="l-35"/>veel spijt zult hebben deze zaak zoo <lb type="transcriptional" n="36" xml:id="l-36"/>ruw behandeld te hebben.(6) Je hebt nu Mauve <lb type="transcriptional" n="37" xml:id="l-37"/>die je aantrekt &amp; daar je overdrijft is ieder <lb type="transcriptional" n="38" xml:id="l-38"/>die niets van hem heeft niet naar je zin <lb type="transcriptional" n="39" xml:id="l-39"/>omdat je in iedereen de zelfde kwaliteiten <lb type="transcriptional" n="40" xml:id="l-40"/>zoekt.(7) Is het niet bitter voor Pa als hij zich door <lb type="transcriptional" n="41" xml:id="l-41"/>iemand die zegt meer vrijdenkend te zijn(8) <lb type="transcriptional" n="42" xml:id="l-42"/>dan hij &amp; die hij au fond mogelijk van tijd <lb type="transcriptional" n="43" xml:id="l-43"/>tot tijd beneid<ptr target="#note-t-a"/> om helderder inzichten, tot <lb type="transcriptional" n="44" xml:id="l-44"/>niets gereduceerd ziet.(9) Telt dan <hi rend="italics">zijn</hi> leven 
+<pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+               <lb type="transcriptional" n="45" xml:id="l-45"/>voor niets?(10) Ik begrijp je niet.–(11)</p>
+            <lb type="transcriptional" n="46" xml:id="l-46"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">Schrijf mij weer eens als je kunt(12) &amp; groet Mauve <lb type="transcriptional" n="47" xml:id="l-47"/>&amp; Jet van mij<c type="kp">.</c> Steeds</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="48" xml:id="l-48"/>
+            <p xml:id="p.orig.9" n="9">tt<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="49" xml:id="l-49"/>
+            <p xml:id="p.orig.10" n="10">Theo</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">[Letterhead: Goupil Paris]</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Paris, 5 Jan. 1882</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.3" corresp="p.orig.3" n="3">My dear Vincent,</p>
+            <p xml:id="p.trans.4" corresp="p.orig.4" n="4">I received your two letters and thank you for keeping me informed about how things are going.<ptr target="#note-t-1"/> I think it very good that you’re permanently installed in The Hague, and hope to do as much as I can to help you until you can start earning yourself, but what I don’t like is the way you’ve contrived to leave <rs type="person" ref="bio.xml#vg_524 bio.xml#vg_526">Pa and Ma</rs>.(1)<ptr target="#note-t-2"/> It’s possible that you couldn’t bear to stay there, and it’s no more than natural that you differ in your way of thinking from people who have spent their whole lives in the country 
+<pb f="1r" n="2" xml:id="pb-trans-1r-2" facs="#zone-pb-1r-2"/> and haven’t had the opportunity to partake of modern life, but what the devil made you so childish and so shameless as to contrive in this way to make Pa and Ma’s life miserable and nearly impossible?(2) It isn’t difficult to fight with someone who’s already weary.(3) When Pa wrote to me about it, I thought it was a misunderstanding, but you yourself say in your letter, As far as the relations between Pa and me are concerned, they can’t be put to rights so quickly.(4) Don’t you know him, and don’t you know that Pa can’t live as long as there’s bad blood between the two of you?(5) It’s your <hi rend="italics">duty</hi> to set things straight at all costs, and I assure you that some day you’ll mightily regret having handled this matter so harshly.(6) Now you have <rs type="person" ref="bio.xml#vg_323">Mauve</rs> who attracts you, and because you carry things too far, anyone who isn’t like him doesn’t appeal to you, because you’re looking for the same qualities in everyone.(7) Is it not hard for Pa to see himself reduced to nothing by someone who professes to be more free-thinking(8) than him, and whom he probably occasionally envies deep down for his keener perception?(9) Does <hi rend="italics">his</hi> life 
+<pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/> count for nothing?(10) I don’t understand you.(11)</p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">Write to me again when you can,(12) and give my regards to <rs type="person" ref="bio.xml#vg_321 bio.xml#vg_323">Mauve and Jet</rs>. Always</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.6" corresp="p.orig.6" n="6">Ever yours,</p>
+            <p xml:id="p.trans.7" corresp="p.orig.7" n="7">Theo</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Letter headed: ‘<hi rend="italics">[</hi>Paris, le<hi rend="italics">]</hi> 5 Jan_ <hi rend="italics">[</hi>188<hi rend="italics">]</hi>2.’</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Van Gogh’s quarrel with his parents (<ref target="let194.xml">194</ref>)</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>Theo is referring to <ref target="let194.xml">letters 194</ref> and <ref target="let196.xml">196</ref>.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>Vincent wrote note numbers on Theo’s letter and sent it back to him (<ref target="let199.xml">letter 199</ref>). These numbers, which he placed in brackets obliquely above twelve words in the letter, are printed here inline.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>Read: ‘benijdt’ (‘envies’).</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

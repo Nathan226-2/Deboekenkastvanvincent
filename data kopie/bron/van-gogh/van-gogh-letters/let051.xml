@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. Paris, Monday, 27 September 1875.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let051"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0052V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>051</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>051</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>39b</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>050</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="26.7"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="21"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1875-09-27">Monday, 27 September 1875</date>
+               <placeName>Paris</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0052V1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000055_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1r-2" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0052V1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000055_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-3" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Goupil &amp; C<hi rend="super">ie</hi>
+            </p>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">Editeurs Imprimeurs</p>
+            <lb type="transcriptional" n="3" xml:id="l-3"/>
+            <p xml:id="p.orig.3" n="3">Estampes Françaises &amp; Étrangères</p>
+            <lb type="transcriptional" n="4" xml:id="l-4"/>
+            <p xml:id="p.orig.4" n="4">Tableaux Modernes</p>
+            <lb type="transcriptional" n="5" xml:id="l-5"/>
+            <p xml:id="p.orig.5" n="5">Rue Chaptal, 9, PARIS.</p>
+            <lb type="transcriptional" n="6" xml:id="l-6"/>
+            <p xml:id="p.orig.6" n="6">Succursales à la Haye, Londres, Berlin, New-York.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="7" xml:id="l-7"/>
+            <p xml:id="p.orig.7" n="7">Paris, le 27 Sept. <supplied>187</supplied>5.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="8" xml:id="l-8"/>
+            <p xml:id="p.orig.8" n="8">Waarde Theo,</p>
+            <lb type="transcriptional" n="9" xml:id="l-9"/>
+            <p xml:id="p.orig.9" n="9">“Het koninkrijk Gods komt niet met uiterlijk gelaat: <lb type="transcriptional" n="10" xml:id="l-10"/>het koninkrijk Gods is binnen in Ulieden.”<ptr target="#note-t-1"/> “De Zoon <lb type="transcriptional" n="11" xml:id="l-11"/>des Menschen is niet gekomen om gediend te worden, <lb type="transcriptional" n="12" xml:id="l-12"/>maar om te dienen”,<ptr target="#note-t-2"/> en wij die Zijne volgelingen, <lb type="transcriptional" n="13" xml:id="l-13"/>Christenen, willen worden, wij zijn niet meer dan <lb type="transcriptional" n="14" xml:id="l-14"/>onzen Meester.─<ptr target="#note-t-3"/> Zalig zijn de armen van geest,<ptr target="#note-t-4"/>
+               <lb type="transcriptional" n="15" xml:id="l-15"/>zalig zijn de reinen van hart.<ptr target="#note-t-5"/>
+            </p>
+            <lb type="transcriptional" n="16" xml:id="l-16"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">De weg is eng die ten Leven leidt, en weinigen zijn er <lb type="transcriptional" n="17" xml:id="l-17"/>die denzelven vinden.<ptr target="#note-t-6"/> Strijdt om in te gaan door <lb type="transcriptional" n="18" xml:id="l-18"/>de enge poort, want velen zullen zoeken in te gaan <lb type="transcriptional" n="19" xml:id="l-19"/>en zullen niet kunnen.─<ptr target="#note-t-7"/>
+            </p>
+            <lb type="transcriptional" n="20" xml:id="l-20"/>
+            <p rend="indent" xml:id="p.orig.11" n="11">Mijn broeder<c type="kk">,</c> laat ons voorzichtig zijn; laat ons <lb type="transcriptional" n="21" xml:id="l-21"/>vragen aan Hem die daarboven is, Die ook voor ons 
+<pb f="1r" n="2" xml:id="pb-orig-1r-2" facs="#zone-pb-1r-2"/>
+               <lb type="transcriptional" n="22" xml:id="l-22"/>bidt,<ptr target="#note-t-8"/> dat Hij ons niet uit de wereld wegneme, maar <lb type="transcriptional" n="23" xml:id="l-23"/>dat Hij ons beware van den booze.─<ptr target="#note-t-9"/> Ja laat ons nuchteren <lb type="transcriptional" n="24" xml:id="l-24"/>zijn en waken,<ptr target="#note-t-10"/> laat ons vertrouwen op God met ons <lb type="transcriptional" n="25" xml:id="l-25"/>gansche hart, en niet steunen op ons verstand.<ptr target="#note-t-11"/> Laat <lb type="transcriptional" n="26" xml:id="l-26"/>ons van Hem vragen dat Hij ons dwinge in te komen;<ptr target="#note-t-12"/>
+               <lb type="transcriptional" n="27" xml:id="l-27"/>dat Hij ons geve een Christenleven te volbrengen; dat <lb type="transcriptional" n="28" xml:id="l-28"/>Hij ons leere ons zelven te verloochenen, ons kruis dagelijks <lb type="transcriptional" n="29" xml:id="l-29"/>op te nemen en Hem te volgen;<ptr target="#note-t-13"/> zacht moedig, lang moedig<ptr target="#note-t-14"/>
+               <lb type="transcriptional" n="30" xml:id="l-30"/>te zijn en nederig van hart.<ptr target="#note-t-15"/>
+            </p>
+            <lb type="transcriptional" n="31" xml:id="l-31"/>
+            <p rend="indent" xml:id="p.orig.12" n="12">Een deel dat niet zal weggenomen worden,<ptr target="#note-t-16"/> een bron <lb type="transcriptional" n="32" xml:id="l-32"/>des levenden waters<c type="kk">,</c>
+               <ptr target="#note-t-17"/> springende tot in het eeuwige Leven,<ptr target="#note-t-18"/>
+               <lb type="transcriptional" n="33" xml:id="l-33"/>dat zijn de goede gaven die de Hoorder der Gebeden,<ptr target="#note-t-19"/>
+               <lb type="transcriptional" n="34" xml:id="l-34"/>de Gever van alle volmaakte giften,<ptr target="#note-t-20"/> geven wil dengenen <lb type="transcriptional" n="35" xml:id="l-35"/>die Hem daarom bidden.─</p>
+            <lb type="transcriptional" n="36" xml:id="l-36"/>
+            <p rend="indent" xml:id="p.orig.13" n="13">En boven dit alles nog de verzekering dat er is <lb type="transcriptional" n="37" xml:id="l-37"/>“Een Huis des Vaders waarin vele woningen zijn”<ptr target="#note-t-21"/> en <lb type="transcriptional" n="38" xml:id="l-38"/>dat zoo wanneer Hij ons daar plaats zal bereid <lb type="transcriptional" n="39" xml:id="l-39"/>hebben<ptr target="#note-t-22"/> Hij ons allen tot zich zal trekken.─<ptr target="#note-t-23"/> En tot <lb type="transcriptional" n="40" xml:id="l-40"/>onzen troost in het leven, op den weg naar <lb type="transcriptional" n="41" xml:id="l-41"/>dat Vaderhuis “de Trooster, de Geest der <lb type="transcriptional" n="42" xml:id="l-42"/>Waarheid,<ptr target="#note-t-24"/> die ons in de waarheid zal leiden”.─<ptr target="#note-t-25"/>
+               <pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+               <lb type="transcriptional" n="43" xml:id="l-43"/>Toch heeft het Christenleven zijn donkere zijde <lb type="transcriptional" n="44" xml:id="l-44"/>ook; ’t is vooral mannenwerk.</p>
+            <lb type="transcriptional" n="45" xml:id="l-45"/>
+            <p rend="indent" xml:id="p.orig.14" n="14">Zij die wandelen met God,<ptr target="#note-t-26"/> Gods vrienden, Gods <lb type="transcriptional" n="46" xml:id="l-46"/>vromen, Zij die Hem aanbidden in Geest en in <lb type="transcriptional" n="47" xml:id="l-47"/>Waarheid,<ptr target="#note-t-27"/> zijn beproefd en gelouterd,<ptr target="#note-t-28"/> en hebben <lb type="transcriptional" n="48" xml:id="l-48"/>menigmaal van God een doorn in ’t vleesch<ptr target="#note-t-29"/>
+               <lb type="transcriptional" n="49" xml:id="l-49"/>gekregen; zalig zullen wij zijn als wij het, met <lb type="transcriptional" n="50" xml:id="l-50"/>onzen vader, Paulus zullen kunnen nazeggen: <lb type="transcriptional" n="51" xml:id="l-51"/>
+toen ik een kind was sprak ik als een kind<c type="kk">,</c> was <lb type="transcriptional" n="52" xml:id="l-52"/>ik gezind als een kind<c type="kk">,</c> maar nu ik een man <lb type="transcriptional" n="53" xml:id="l-53"/>geworden ben heb ik te niet gedaan hetgeen <lb type="transcriptional" n="54" xml:id="l-54"/>eens kinds was,<ptr target="#note-t-30"/> en ben ik geworden, en heeft <lb type="transcriptional" n="55" xml:id="l-55"/>God mij gemaakt: droevig maar altijd blijde.<ptr target="#note-t-31"/>
+            </p>
+            <lb type="transcriptional" n="56" xml:id="l-56"/>
+            <p rend="indent" xml:id="p.orig.15" n="15">Schrijf mij eens spoedig, en groet alle bekenden <lb type="transcriptional" n="57" xml:id="l-57"/>en geloof mij</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="58" xml:id="l-58"/>
+            <p xml:id="p.orig.16" n="16">Uw liefh. broeder.</p>
+            <lb type="transcriptional" n="59" xml:id="l-59"/>
+            <p xml:id="p.orig.17" n="17">Vincent.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">[Letterhead: Goupil Paris]</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Paris, 27 Sept. 1875.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.3" corresp="p.orig.3" n="3">My dear Theo,</p>
+            <p xml:id="p.trans.4" corresp="p.orig.4" n="4">‘The kingdom of God cometh not with observation: the kingdom of God is within you.’<ptr target="#note-t-1"/> ‘The Son of man came not to be ministered unto, but to minister’,<ptr target="#note-t-2"/> and we who want to become His disciples, Christians, we are no better than our Master.<ptr target="#note-t-3"/> Blessed are the poor in spirit,<ptr target="#note-t-4"/> blessed are the pure in heart.<ptr target="#note-t-5"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">Narrow is the way, which leadeth unto Life, and few there be that find it.<ptr target="#note-t-6"/> Strive to enter in at the strait gate: for many will seek to enter in, and shall not be able.<ptr target="#note-t-7"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">My brother, let us take care; let us ask Him who is above, who also maketh intercession for us,<ptr target="#note-t-8"/>
+               <pb f="1r" n="2" xml:id="pb-trans-1r-2" facs="#zone-pb-1r-2"/> that He should not take us out of the world, but that He should keep us from the evil.<ptr target="#note-t-9"/> Yea, let us watch and be sober,<ptr target="#note-t-10"/> let us trust in the Lord with all our heart, and lean not unto our own understanding.<ptr target="#note-t-11"/> Let us ask that He compel us to come in,<ptr target="#note-t-12"/> that He give us a Christian life to fulfil; that He teach us to deny ourselves, daily to take up our cross and to follow Him;<ptr target="#note-t-13"/> to be meek, longsuffering,<ptr target="#note-t-14"/> and lowly in heart.<ptr target="#note-t-15"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">A part which shall not be taken away,<ptr target="#note-t-16"/> a well of living water<ptr target="#note-t-17"/> springing up into everlasting life,<ptr target="#note-t-18"/> these are the good gifts that He who heareth prayer,<ptr target="#note-t-19"/> the Giver of all perfect gifts,<ptr target="#note-t-20"/> will give to those who pray to Him for them.</p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">And in addition to all this, the assurance that there is ‘a house of the Father in which there are many mansions,<ptr target="#note-t-21"/> and that when He has prepared a place for us there<ptr target="#note-t-22"/> He will draw all men unto Him.<ptr target="#note-t-23"/> And to comfort us in this life, on our way to our Father’s house, ‘the Comforter, the Spirit of Truth,<ptr target="#note-t-24"/> who will guide us into all truth’.<ptr target="#note-t-25"/>
+               <pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/> The Christian life nevertheless has its dark side too; it is mainly men’s work.</p>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">Those who walk with God,<ptr target="#note-t-26"/> God’s friends, God’s pious followers, those who worship Him in Spirit and in Truth,<ptr target="#note-t-27"/> have been proved and tried,<ptr target="#note-t-28"/> and have oft-times received from God a thorn in the flesh;<ptr target="#note-t-29"/> blessed will we be when we can repeat after our father, Paul: when I was a child, I spake as a child, I understood as a child: but now that I have become a man, I put away childish things,<ptr target="#note-t-30"/> and I became, and God made me: sorrowful, yet alway rejoicing.<ptr target="#note-t-31"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.10" corresp="p.orig.10" n="10">Write to me soon, and give my regards to all my acquaintances, and believe me</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.11" corresp="p.orig.11" n="11">Your loving brother</p>
+            <p xml:id="p.trans.12" corresp="p.orig.12" n="12">Vincent.</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Letter headed: ‘<hi rend="italics">[</hi>Paris, le<hi rend="italics">]</hi> 27 Sept. <hi rend="italics">[</hi>187<hi rend="italics">]</hi>5.’</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>
+               <ref cRef="bible-Luke/17//20-21">Luke 17:20-21</ref>.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>
+               <ref cRef="bible-Matt/20/28/">Matt. 20:28</ref> and <ref cRef="bible-Mark/10/45/">Mark 10:45</ref>.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>Cf. <ref cRef="bible-Luke/6/40/">Luke 6:40</ref>.</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>
+               <ref cRef="bible-Matt/5/3/">Matt. 5:3</ref>.</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>
+               <ref cRef="bible-Matt/5/8/">Matt. 5:8</ref>.</p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>Cf. <ref cRef="bible-Matt/7/14/">Matt. 7:14</ref>.</p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>
+               <ref cRef="bible-Luke/13/24/">Luke 13:24</ref>.</p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>
+               <ref cRef="bible-Rom/8/34/">Rom. 8:34</ref>.</p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>
+               <ref cRef="bible-John/17/15/">John 17:15</ref>.</p>
+         </note>
+         <note n="10" xml:id="note-t-10">
+            <p>
+               <ref cRef="bible-1 Thess/5/6/">1 Thess. 5:6</ref>, <ref cRef="bible-1 Pet/4/7/">1 Pet. 4:7</ref> and <ref cRef="bible-1 Pet/5/8/">1 Pet. 5:8</ref>.</p>
+         </note>
+         <note n="11" xml:id="note-t-11">
+            <p>
+               <ref cRef="bible-Prov/3/5/">Prov. 3:5</ref>.</p>
+         </note>
+         <note n="12" xml:id="note-t-12">
+            <p>
+               <ref cRef="bible-Luke/14/23/">Luke 14:23</ref>.</p>
+         </note>
+         <note n="13" xml:id="note-t-13">
+            <p>Cf. <ref cRef="bible-Matt/16/24/">Matt. 16:24</ref> and <ref cRef="bible-Luke/9/23/">Luke 9:23</ref>.</p>
+         </note>
+         <note n="14" xml:id="note-t-14">
+            <p>Cf. <ref cRef="bible-Gal/5/22/">Gal. 5:22</ref>, <ref cRef="bible-Eph/4/2/">Eph. 4:2</ref> and <ref cRef="bible-Col/3/12/">Col. 3:12</ref>.</p>
+         </note>
+         <note n="15" xml:id="note-t-15">
+            <p>
+               <ref cRef="bible-Matt/11/29/">Matt. 11:29</ref>.</p>
+         </note>
+         <note n="16" xml:id="note-t-16">
+            <p>
+               <ref cRef="bible-Luke/10/42/">Luke 10:42</ref>.</p>
+         </note>
+         <note n="17" xml:id="note-t-17">
+            <p>
+               <ref cRef="bible-John/4/11/">John 4:11</ref>.</p>
+         </note>
+         <note n="18" xml:id="note-t-18">
+            <p>
+               <ref cRef="bible-John/4/14/">John 4:14</ref>.</p>
+         </note>
+         <note n="19" xml:id="note-t-19">
+            <p>
+               <ref cRef="bible-Rhy. ps/65/1/">Rhy. ps. 65:1</ref>, based on <ref cRef="bible-Ps/65/3/">Ps. 65:3</ref> (in <hi rend="italics">KJ</hi>
+               <ref cRef="bible-Ps/65/2/">Ps. 65:2</ref>).</p>
+         </note>
+         <note n="20" xml:id="note-t-20">
+            <p>
+               <ref cRef="bible-Jas/1/17/">Jas. 1:17</ref>; cf. <ref cRef="bible-hymn/163/8/">hymn 163:8</ref>, ‘Gij, gever aller gaven’ (Thou, giver of all gifts).</p>
+         </note>
+         <note n="21" xml:id="note-t-21">
+            <p>
+               <ref cRef="bible-John/14/2/">John 14:2</ref>.</p>
+         </note>
+         <note n="22" xml:id="note-t-22">
+            <p>
+               <ref cRef="bible-John/14/2/">John 14:2</ref>.</p>
+         </note>
+         <note n="23" xml:id="note-t-23">
+            <p>
+               <ref cRef="bible-John/12/32/">John 12:32</ref>.</p>
+         </note>
+         <note n="24" xml:id="note-t-24">
+            <p>Cf. <ref cRef="bible-John/14//16-17">John 14:16-17</ref>.</p>
+         </note>
+         <note n="25" xml:id="note-t-25">
+            <p>
+               <ref cRef="bible-John/16/13/">John 16:13</ref>.</p>
+         </note>
+         <note n="26" xml:id="note-t-26">
+            <p>Cf. <ref cRef="bible-Micah/6/8/">Micah 6:8</ref>.</p>
+         </note>
+         <note n="27" xml:id="note-t-27">
+            <p>
+               <ref cRef="bible-John/4/24/">John 4:24</ref>.</p>
+         </note>
+         <note n="28" xml:id="note-t-28">
+            <p>Cf. <ref cRef="bible-Ps/66/10/">Ps. 66:10</ref>.</p>
+         </note>
+         <note n="29" xml:id="note-t-29">
+            <p>
+               <ref cRef="bible-2 Cor/12/7/">2 Cor. 12:7</ref>.</p>
+         </note>
+         <note n="30" xml:id="note-t-30">
+            <p>
+               <ref cRef="bible-1 Cor/13/11/">1 Cor. 13:11</ref>.</p>
+         </note>
+         <note n="31" xml:id="note-t-31">
+            <p>
+               <ref cRef="bible-2 Cor/6/10/">2 Cor. 6:10</ref>.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

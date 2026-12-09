@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. Arles, on or about Monday, 25 June 1888.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let631"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0545V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>631</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>631</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>504</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>640</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/2" commodity="size-hor" unit="cm" quantity="21.9"/>
+                            <measure n="1/2" commodity="size-ver" unit="cm" quantity="17.4"/>
+                            <measure n="2/2" commodity="size-hor" unit="cm" quantity="21.9"/>
+                            <measure n="2/2" commodity="size-ver" unit="cm" quantity="17.4"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1888-06-25">on or about Monday, 25 June 1888</date>
+               <placeName>Arles</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0545aV1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000730_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-1r-4" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="b0545aV1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000730_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0545bV1962r" xml:id="surf-pb-2r">
+         <graphic url="VGM001000731_01_n.jpg"/>
+         <zone xml:id="zone-pb-2r-5" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-2r-8" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="b0545bV1962v" xml:id="surf-pb-2v">
+         <graphic url="VGM001000731_02_n.jpg"/>
+         <zone xml:id="zone-pb-2v-6" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-2v-7" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="fr" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Mon cher Theo,</p>
+            <lb type="transcriptional" n="1*" xml:id="l-1s"/>
+            <p xml:id="p.orig.2" n="2">Si nous prenons <lb type="transcriptional" n="2" xml:id="l-2"/>une pièce entière de toile ordinaire <lb type="transcriptional" n="3" xml:id="l-3"/>voici alors le prix net que je viens <lb type="transcriptional" n="4" xml:id="l-4"/>d’apprendre par hasard:<ptr target="#note-t-1"/>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="5" xml:id="l-5"/>
+            <p xml:id="p.orig.3" n="3">
+               <hi rend="italics">Toile ordinaire jaune à grain</hi>
+               <hi rend="italics">N</hi>
+               <hi rend="super"><hi rend="italics">o</hi></hi>
+               <hi rend="italics"> 0</hi><c type="kp">.</c>
+               <ptr target="#note-t-2"/>
+            </p>
+            <lb type="transcriptional" n="6" xml:id="l-6"/>
+            <p xml:id="p.orig.4" n="4">Largeur deux mètres</p>
+            <lb type="transcriptional" n="7" xml:id="l-7"/>
+            <p xml:id="p.orig.5" n="5">Piece entière 10 mètres de long</p>
+            <lb type="transcriptional" n="8" xml:id="l-8"/>
+            <p xml:id="p.orig.6" n="6">Prix 40 francs</p>
+            <lb type="transcriptional" n="9" xml:id="l-9"/>
+            <p xml:id="p.orig.7" n="7">la remise est certainement de 25%; <lb type="editorial" n="10" xml:id="l-10"/>probablement prix de fabrique – <lb type="editorial" n="10a" xml:id="l-10a"/>de première <lb type="transcriptional" n="11" xml:id="l-11"/>main – 33 1/3%<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="12" xml:id="l-12"/>
+            <p xml:id="p.orig.8" n="8">Voici donc une occasion pour <lb type="transcriptional" n="13" xml:id="l-13"/>vérifier les prix de Tasset. <lb type="transcriptional" n="14" xml:id="l-14"/>Laissant de côté ou non les <lb type="transcriptional" n="15" xml:id="l-15"/>5 mètres que j’avais demandées<c type="kk">,</c>
+               <lb type="transcriptional" n="16" xml:id="l-16"/>le mieux serait de prendre <lb type="transcriptional" n="17" xml:id="l-17"/>une piece entière<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="18" xml:id="l-18"/>
+            <p rend="indent" xml:id="p.orig.9" n="9">Ayant récemment acheté des <lb type="transcriptional" n="19" xml:id="l-19"/>toiles dont je garderai les chassis <lb type="transcriptional" n="20" xml:id="l-20"/>l’avantage est sérieux<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="21" xml:id="l-21"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">Pour faire une toile de 30 – ne <lb type="transcriptional" n="22" xml:id="l-22"/>comptant pas le chassis que j’ai – <lb type="transcriptional" n="23" xml:id="l-23"/>la toile me coûte pas 1.50 <lb type="transcriptional" n="23a" xml:id="l-23a"/>(au prix <lb type="transcriptional" n="23b" xml:id="l-23b"/>susmentionné) <lb type="transcriptional" n="24" xml:id="l-24"/>et actuellement avec le chassis 4 fr. <lb type="transcriptional" n="25" xml:id="l-25"/>Comptez 1 fr<c type="kp">.</c> pour le chassis – qui <lb type="transcriptional" n="26" xml:id="l-26"/>coute moins; sur chaque toile <lb type="transcriptional" n="27" xml:id="l-27"/>de 30 cela fait une difference <lb type="transcriptional" n="28" xml:id="l-28"/>de 1.50 et plus. ce plus va <lb type="transcriptional" n="29" xml:id="l-29"/>pour le port qui sera de 5 francs.–</p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="30" xml:id="l-30"/>
+            <p rend="indent" xml:id="p.orig.11" n="11">Vois un peu – si tu peux – <lb type="transcriptional" n="31" xml:id="l-31"/>ce que dit Tasset lorsque tu <lb type="transcriptional" n="32" xml:id="l-32"/>lui demanderas prix de la pièce<ptr target="#note-t-a"/>
+               <lb type="transcriptional" n="33" xml:id="l-33"/>mais ce que je te dis pour le prix <lb type="transcriptional" n="34" xml:id="l-34"/>de la piece est ainsi et tu <lb type="transcriptional" n="35" xml:id="l-35"/>pourras comparer.–</p>
+            <lb type="transcriptional" n="36" xml:id="l-36"/>
+            <p rend="indent" xml:id="p.orig.12" n="12">Te rappelles tu dans les <lb type="transcriptional" n="37" xml:id="l-37"/>petits dessins un pont de <lb type="transcriptional" n="38" xml:id="l-38"/>bois avec lavoir – une vue de <lb type="transcriptional" n="39" xml:id="l-39"/>ville dans le fond.–<ptr target="#note-t-3"/> je viens de <lb type="transcriptional" n="40" xml:id="l-40"/>peindre ce motif-là en grand <lb type="transcriptional" n="41" xml:id="l-41"/>format.–<ptr target="#note-t-4"/>
+            </p>
+            <lb type="transcriptional" n="42" xml:id="l-42"/>
+            <p rend="indent" xml:id="p.orig.13" n="13">Je dois te prévenir que tout le <lb type="transcriptional" n="43" xml:id="l-43"/>monde va trouver que je <lb type="transcriptional" n="44" xml:id="l-44"/>travaille trop vite<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="45" xml:id="l-45"/>
+            <p rend="indent" xml:id="p.orig.14" n="14">N’en crois rien<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="46" xml:id="l-46"/>
+            <p rend="indent" xml:id="p.orig.15" n="15">N’est ce pas l’emotion<c type="kk">,</c> la sincérité <lb type="transcriptional" n="47" xml:id="l-47"/>du sentiment de la nature qui <lb type="transcriptional" n="48" xml:id="l-48"/>nous mène et – si ces émotions <lb type="transcriptional" n="49" xml:id="l-49"/>sont quelquefois si fortes qu’on <lb type="transcriptional" n="50" xml:id="l-50"/>travaille – sans sentir qu’on <lb type="transcriptional" n="51" xml:id="l-51"/>travaille – lorsque quelquefois <lb type="transcriptional" n="52" xml:id="l-52"/>les touches viennent avec <lb type="transcriptional" n="53" xml:id="l-53"/>une suite et des rapports entre eux <lb type="transcriptional" n="54" xml:id="l-54"/>comme les mots dans un discours <lb type="transcriptional" n="55" xml:id="l-55"/>ou dans une lettre – <pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+               <lb type="transcriptional" n="56" xml:id="l-56"/>il faut alors se souvenir que cela <lb type="transcriptional" n="57" xml:id="l-57"/>n’a pas toujours été ainsi et que <lb type="transcriptional" n="58" xml:id="l-58"/>dans l’avenir il y aura aussi bien <lb type="transcriptional" n="59" xml:id="l-59"/>des jours lourds sans inspiration<c type="kp">.</c>
+               <lb type="transcriptional" n="60" xml:id="l-60"/>Donc il faut battre le fer pendant <lb type="transcriptional" n="61" xml:id="l-61"/>qu’il est chaud et mettre les <lb type="transcriptional" n="62" xml:id="l-62"/>barres forgées de côté.–</p>
+            <lb type="transcriptional" n="63" xml:id="l-63"/>
+            <p rend="indent" xml:id="p.orig.16" n="16">Je n’ai pas encore la moitié <lb type="transcriptional" n="64" xml:id="l-64"/>des 50 toiles présentables <lb type="transcriptional" n="65" xml:id="l-65"/>en public et il me les faut toutes <lb type="transcriptional" n="66" xml:id="l-66"/>dans cette année.</p>
+            <lb type="transcriptional" n="67" xml:id="l-67"/>
+            <p rend="indent" xml:id="p.orig.17" n="17">Je sais d’avance que l’on les <lb type="transcriptional" n="68" xml:id="l-68"/>critiquera d’<hi rend="italics">hâtives</hi><c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="69" xml:id="l-69"/>
+            <p rend="indent" xml:id="p.orig.18" n="18">Je sais aussi que j’espère bien garder <lb type="transcriptional" n="70" xml:id="l-70"/>mon raisonnement de cet hiver <lb type="transcriptional" n="71" xml:id="l-71"/>lorsque nous avons causé d’une <lb type="transcriptional" n="72" xml:id="l-72"/>association d’artistes<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="73" xml:id="l-73"/>
+            <p rend="indent" xml:id="p.orig.19" n="19">Non pas que je garde grande envie <lb type="transcriptional" n="74" xml:id="l-74"/>ou espoir pour la réaliser mais <lb type="transcriptional" n="75" xml:id="l-75"/>cela étant un raisonnement <lb type="transcriptional" n="76" xml:id="l-76"/>sérieux<c type="kk">,</c> reste à garder son <lb type="transcriptional" n="77" xml:id="l-77"/>sérieux et garder le droit d’y <lb type="transcriptional" n="78" xml:id="l-78"/>revenir<c type="kk">,</c> sur cette question<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="79" xml:id="l-79"/>
+            <p rend="indent" xml:id="p.orig.20" n="20">Si Gauguin ne viendrait pas <lb type="transcriptional" n="80" xml:id="l-80"/>travailler avec moi alors je <lb type="transcriptional" n="81" xml:id="l-81"/>n’ai d’autre ressource pour contre<c type="shy">-</c>
+               <lb type="transcriptional" n="82" xml:id="l-82"/>balancer mes dépenses que mon <lb type="transcriptional" n="83" xml:id="l-83"/>travail.</p>
+            <pb f="1r" n="4" xml:id="pb-orig-1r-4" facs="#zone-pb-1r-4"/>
+            <lb type="transcriptional" n="84" xml:id="l-84"/>
+            <p rend="indent" xml:id="p.orig.21" n="21">Cette perspective ne m’effraye que <lb type="transcriptional" n="85" xml:id="l-85"/>médiocrement<c type="kp">.</c> Si la santé ne me <lb type="transcriptional" n="86" xml:id="l-86"/>trahit pas j’abbatrai mes toiles et <lb type="transcriptional" n="87" xml:id="l-87"/>dans le nombre il y en aura qui <lb type="transcriptional" n="88" xml:id="l-88"/>pourront aller.</p>
+            <lb type="transcriptional" n="89" xml:id="l-89"/>
+            <p rend="indent" xml:id="p.orig.22" n="22">Je suis presque reconcilié avec <lb type="transcriptional" n="90" xml:id="l-90"/>le verger qui n’était pas sur <lb type="transcriptional" n="91" xml:id="l-91"/>chassis et son pendant au pointillé<c type="kp">.</c>
+               <ptr target="#note-t-5"/>
+               <lb type="transcriptional" n="92" xml:id="l-92"/>Dans le nombre ils pourront aller<c type="kp">.</c>
+               <lb type="transcriptional" n="93" xml:id="l-93"/>Seulement je travaille avec <lb type="transcriptional" n="94" xml:id="l-94"/>
+               <hi rend="italics">moins de mal</hi> en pleine chaleur <lb type="transcriptional" n="95" xml:id="l-95"/>qu’alors au printemps.–</p>
+            <lb type="transcriptional" n="96" xml:id="l-96"/>
+            <p rend="indent" xml:id="p.orig.23" n="23">Bientôt je t’enverrai quelques <lb type="transcriptional" n="97" xml:id="l-97"/>toiles roulées et les autres à fur &amp; <lb type="transcriptional" n="98" xml:id="l-98"/>à mesure que cela soit possible <lb type="transcriptional" n="99" xml:id="l-99"/>de les rouler.</p>
+            <lb type="transcriptional" n="100" xml:id="l-100"/>
+            <p rend="indent" xml:id="p.orig.24" n="24">Je voudrais bien doubler <lb type="transcriptional" n="101" xml:id="l-101"/>la commande pour les <hi rend="italics">blancs</hi>
+               <lb type="transcriptional" n="102" xml:id="l-102"/>
+               <hi rend="italics">de zinc</hi>. Ce blanc de zinc <lb type="transcriptional" n="103" xml:id="l-103"/>est un peu cause que ça sèche <lb type="transcriptional" n="104" xml:id="l-104"/>si lentement mais il a d’autres <lb type="transcriptional" n="105" xml:id="l-105"/>avantages dans les melanges.–</p>
+            <pb f="2r" n="5" xml:id="pb-orig-2r-5" facs="#zone-pb-2r-5"/>
+            <lb type="transcriptional" n="106" xml:id="l-106"/>
+            <p rend="indent" xml:id="p.orig.25" n="25">Est ce que cela ne faisait pas plaisir <lb type="transcriptional" n="107" xml:id="l-107"/>chez Guillaumin cet hiver – d’y <lb type="transcriptional" n="108" xml:id="l-108"/>trouver le palier et l’escalier même<c type="kk">,</c>
+               <lb type="transcriptional" n="109" xml:id="l-109"/>sans compter l’atelier – tout plein <lb type="transcriptional" n="110" xml:id="l-110"/>de toiles. Tu comprends dès lors <lb type="transcriptional" n="111" xml:id="l-111"/>que j’ai une certaine ambition non <lb type="transcriptional" n="112" xml:id="l-112"/>pour le <hi rend="italics">nombre</hi> de toiles mais pour <lb type="transcriptional" n="113" xml:id="l-113"/>que l’ensemble de ces toiles tout de <lb type="transcriptional" n="114" xml:id="l-114"/>même représente un vrai labeur <lb type="transcriptional" n="115" xml:id="l-115"/>de ta part autant que de ma part.</p>
+            <lb type="transcriptional" n="116" xml:id="l-116"/>
+            <p rend="indent" xml:id="p.orig.26" n="26">Les blés cela a été <lb type="transcriptional" n="117" xml:id="l-117"/>une occasion de travailler <lb type="transcriptional" n="118" xml:id="l-118"/>comme les vergers en fleurs.<ptr target="#note-t-6"/>
+            </p>
+            <lb type="transcriptional" n="119" xml:id="l-119"/>
+            <p rend="indent" xml:id="p.orig.27" n="27">Et je n’ai que juste le temps pour <lb type="transcriptional" n="120" xml:id="l-120"/>me préparer pour la nouvelle campagne<c type="kk">,</c>
+               <lb type="transcriptional" n="121" xml:id="l-121"/>celle des vignes.</p>
+            <lb type="transcriptional" n="122" xml:id="l-122"/>
+            <p rend="indent" xml:id="p.orig.28" n="28">Et entre les deux je voudrais encore <lb type="transcriptional" n="123" xml:id="l-123"/>faire des marines.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="124" xml:id="l-124"/>
+            <p xml:id="p.orig.29" n="29">Les vergers representaient le rose <lb type="transcriptional" n="125" xml:id="l-125"/>et le blanc<c type="kk">,</c>
+            </p>
+            <lb type="transcriptional" n="126" xml:id="l-126"/>
+            <p xml:id="p.orig.30" n="30">les bles le jaune<c type="kk">,</c>
+            </p>
+            <lb type="transcriptional" n="127" xml:id="l-127"/>
+            <p xml:id="p.orig.31" n="31">les marines le bleu<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="128" xml:id="l-128"/>
+            <p xml:id="p.orig.32" n="32">Peutêtre que maintenant je vais <lb type="transcriptional" n="129" xml:id="l-129"/>un peu chercher des verts<c type="kp">.</c>
+               <lb type="transcriptional" n="130" xml:id="l-130"/>Or l’automne – cela donne <lb type="transcriptional" n="131" xml:id="l-131"/>toute la gamme de la lyre<c type="kp">.</c>
+               <ptr target="#note-t-b"/>
+            </p>
+            <pb f="2v" n="6" xml:id="pb-orig-2v-6" facs="#zone-pb-2v-6"/>
+            <lb type="transcriptional" n="132" xml:id="l-132"/>
+            <p rend="indent" xml:id="p.orig.33" n="33">Je suis bien curieux de savoir <lb type="transcriptional" n="133" xml:id="l-133"/>ce que fera Gauguin – le principal <lb type="transcriptional" n="134" xml:id="l-134"/>c’est de ne pas le décourager – <lb type="transcriptional" n="135" xml:id="l-135"/>je pense toujours que tout son <lb type="transcriptional" n="136" xml:id="l-136"/>plan n’était qu’une toquade<c type="kp">.</c>
+               <ptr target="#note-t-7"/>
+            </p>
+            <lb type="transcriptional" n="137" xml:id="l-137"/>
+            <p rend="indent" xml:id="p.orig.34" n="34">Sais tu ce que je voudrais encore <lb type="transcriptional" n="138" xml:id="l-138"/>te repéter à toi – ceci – que <lb type="transcriptional" n="139" xml:id="l-139"/>mes désirs personnels sont <lb type="transcriptional" n="140" xml:id="l-140"/>subordonnés à l’interet de plusieurs <lb type="transcriptional" n="141" xml:id="l-141"/>et qu’il me semble toujours qu’un <lb type="transcriptional" n="142" xml:id="l-142"/>autre pourrait profiter de <lb type="transcriptional" n="143" xml:id="l-143"/>l’argent que je dépense seul<c type="kp">.</c>
+               <lb type="transcriptional" n="144" xml:id="l-144"/>Soit Vignon<c type="kk">,</c> soit Gauguin<c type="kk">,</c> soit <lb type="transcriptional" n="145" xml:id="l-145"/>Bernard<c type="kk">,</c> soit un autre.–</p>
+            <lb type="transcriptional" n="146" xml:id="l-146"/>
+            <p rend="indent" xml:id="p.orig.35" n="35">Et que pour ces combinaisons<c type="kk">,</c>
+               <lb type="transcriptional" n="147" xml:id="l-147"/>même si elles entraineraient <lb type="transcriptional" n="148" xml:id="l-148"/>mon déplacement<c type="kk">,</c> je suis prêt<c type="kp">.</c>
+               <lb type="transcriptional" n="149" xml:id="l-149"/>Deux personnes qui s’entendent <lb type="transcriptional" n="150" xml:id="l-150"/>ne dépensent – et même trois – <lb type="transcriptional" n="151" xml:id="l-151"/>pas beaucoup plus qu’un.–</p>
+            <lb type="transcriptional" n="152" xml:id="l-152"/>
+            <p rend="indent" xml:id="p.orig.36" n="36">Pas non plus en couleur.</p>
+            <lb type="transcriptional" n="153" xml:id="l-153"/>
+            <p rend="indent" xml:id="p.orig.37" n="37">Alors – sans compter le surplus <lb type="transcriptional" n="154" xml:id="l-154"/>de travaux accomplis – il y <lb type="transcriptional" n="155" xml:id="l-155"/>aurait pour toi la satisfaction <lb type="transcriptional" n="156" xml:id="l-156"/>d’en nourrir deux ou trois <lb type="transcriptional" n="157" xml:id="l-157"/>au lieu d’un.–</p>
+            <pb f="2v" n="7" xml:id="pb-orig-2v-7" facs="#zone-pb-2v-7"/>
+            <lb type="transcriptional" n="158" xml:id="l-158"/>
+            <p rend="indent" xml:id="p.orig.38" n="38">Ceci pour plus tot ou plus tard<c type="kp">.</c>
+               <lb type="transcriptional" n="159" xml:id="l-159"/>Et pourvu que moi je sois aussi <lb type="transcriptional" n="160" xml:id="l-160"/>fort que les autres<c type="kp">.</c> saches bien <lb type="transcriptional" n="161" xml:id="l-161"/>ceci que difficilement on pourrait <lb type="transcriptional" n="162" xml:id="l-162"/>être trompé vu que s’ils font <lb type="transcriptional" n="163" xml:id="l-163"/>des difficultés pour travailler <lb type="transcriptional" n="164" xml:id="l-164"/>je les connais aussi ces difficultés.– et je saurais <lb type="transcriptional" n="165" xml:id="l-165"/>ce qui en était peut-être.</p>
+            <lb type="transcriptional" n="166" xml:id="l-166"/>
+            <p rend="indent" xml:id="p.orig.39" n="39">Or on aurait parfaitement le droit – <lb type="transcriptional" n="167" xml:id="l-167"/>et même possiblement le devoir – <lb type="transcriptional" n="168" xml:id="l-168"/>de pousser au travail<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="169" xml:id="l-169"/>
+            <p rend="indent" xml:id="p.orig.40" n="40">Et voilà ce qu’il faut faire.</p>
+            <lb type="transcriptional" n="170" xml:id="l-170"/>
+            <p rend="indent" xml:id="p.orig.41" n="41">Si je suis seul ma foi je n’y <lb type="transcriptional" n="171" xml:id="l-171"/>peux rien – j’ai alors moins le <lb type="transcriptional" n="172" xml:id="l-172"/>besoin de compagnie que celui <lb type="transcriptional" n="173" xml:id="l-173"/>d’un travail effréné et voilà <lb type="transcriptional" n="174" xml:id="l-174"/>pourquoi hardiment je commande <lb type="transcriptional" n="175" xml:id="l-175"/>toile et couleurs. Alors seulement <lb type="transcriptional" n="176" xml:id="l-176"/>je ressens la vie lorsque je <lb type="transcriptional" n="177" xml:id="l-177"/>pousse raide le travail<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="178" xml:id="l-178"/>
+            <p rend="indent" xml:id="p.orig.42" n="42">Et en compagnie j’en sentirais <lb type="transcriptional" n="179" xml:id="l-179"/>un peu moins le besoin ou plutôt <lb type="transcriptional" n="180" xml:id="l-180"/>je travaillerais à des choses plus <lb type="transcriptional" n="181" xml:id="l-181"/>compliquées.</p>
+            <lb type="transcriptional" n="182" xml:id="l-182"/>
+            <p rend="indent" xml:id="p.orig.43" n="43">Mais isolé je ne compte que <lb type="transcriptional" n="183" xml:id="l-183"/>sur mon exaltation dans de <lb type="transcriptional" n="184" xml:id="l-184"/>certains moments et je me laisse 
+<pb f="2r" n="8" xml:id="pb-orig-2r-8" facs="#zone-pb-2r-8"/>
+               <lb type="transcriptional" n="185" xml:id="l-185"/>aller à des extravagances alors<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="186" xml:id="l-186"/>
+            <p rend="indent" xml:id="p.orig.44" n="44">Ainsi les toiles que j’ai achetees <lb type="transcriptional" n="187" xml:id="l-187"/>ici il n’y a vraiment pas longtemps <lb type="transcriptional" n="188" xml:id="l-188"/>sont à peu près toutes couvertes<c type="kp">.</c>
+               <lb type="transcriptional" n="189" xml:id="l-189"/>Lorsque je t’enverrai des toiles <lb type="transcriptional" n="190" xml:id="l-190"/>roulées tu pourras peut-être <lb type="transcriptional" n="191" xml:id="l-191"/>ôter des chassis pas mal de chôses <lb type="transcriptional" n="192" xml:id="l-192"/>sans conséquence.</p>
+            <lb type="transcriptional" n="193" xml:id="l-193"/>
+            <p rend="indent" xml:id="p.orig.45" n="45">De façon à pouvoir à la fin <lb type="transcriptional" n="194" xml:id="l-194"/>de l’année disons en montrer <lb type="transcriptional" n="195" xml:id="l-195"/>50 à Pissarro et aux autres<c type="kp">.</c>– <lb type="transcriptional" n="196" xml:id="l-196"/>Et le reste cela c’est des études <lb type="transcriptional" n="197" xml:id="l-197"/>qui seront un fonds de renseignements <lb type="transcriptional" n="198" xml:id="l-198"/>et étant bien séchées on peut <lb type="transcriptional" n="199" xml:id="l-199"/>les garder en portefeuille ou <lb type="transcriptional" n="200" xml:id="l-200"/>dans une armoire sans que cela <lb type="transcriptional" n="201" xml:id="l-201"/>prenne beaucoup de place.</p>
+            <lb type="transcriptional" n="202" xml:id="l-202"/>
+            <p rend="indent" xml:id="p.orig.46" n="46">Poignée de main à toi et <lb type="transcriptional" n="203" xml:id="l-203"/>aux copains si tu en <lb type="transcriptional" n="204" xml:id="l-204"/>vois<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="205" xml:id="l-205"/>
+            <p xml:id="p.orig.47" n="47">t<c type="kp">.</c> à t<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="206" xml:id="l-206"/>
+            <p xml:id="p.orig.48" n="48">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear Theo,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">If we take a whole piece of ordinary canvas, this is the net price, which I’ve just found out by chance:<ptr target="#note-t-1"/>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.3" corresp="p.orig.3" n="3">
+               <hi rend="italics">Ordinary rough yellow canvas, no. 0</hi>
+               <ptr target="#note-t-2"/>
+            </p>
+            <p xml:id="p.trans.4" corresp="p.orig.4" n="4">Width two metres</p>
+            <p xml:id="p.trans.5" corresp="p.orig.5" n="5">Whole piece 10 metres long</p>
+            <p xml:id="p.trans.6" corresp="p.orig.6" n="6">Price 40 francs</p>
+            <p xml:id="p.trans.7" corresp="p.orig.7" n="7">The discount is definitely 25%;<lb type="editorial" n="10" xml:id="l-en-10"/> probably the price from the factory —<lb type="editorial" n="10" xml:id="l-en-10a"/> at first hand — 33 1/3%.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.8" corresp="p.orig.8" n="8">So here’s an opportunity to check <rs type="person" ref="bio.xml#vg_784">Tasset</rs>’s prices. Leaving aside, or not, the 5 metres that I’d requested, the best thing would be to take a whole piece.</p>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">Having recently bought some canvases from which I’ll keep the stretching frames, it’s a big saving.</p>
+            <p rend="indent" xml:id="p.trans.10" corresp="p.orig.10" n="10">To do a no. 30 canvas — not counting the stretching frame, which I have — the canvas doesn’t cost me 1.50 (at the price quoted above) and at present, with the stretching frame, 4 francs. Count 1 franc for the stretching frame — which costs less; on every no. 30 canvas that makes a difference of 1.50, and more. This extra goes for carriage, which will be 5 francs. 
+</p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.11" corresp="p.orig.11" n="11">See — if you can — what <rs type="person" ref="bio.xml#vg_785">Tasset</rs> says when you ask him the price by the piece, but what I’m telling you about the price by the piece is just so, and you’ll be able to compare.</p>
+            <p rend="indent" xml:id="p.trans.12" corresp="p.orig.12" n="12">Do you remember among the small drawings a wooden bridge with a washing-place — a view of a town in the background?<ptr target="#note-t-3"/> I’ve just painted that subject in large format.<ptr target="#note-t-4"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.13" corresp="p.orig.13" n="13">I must warn you that everyone will find that I work too quickly.</p>
+            <p rend="indent" xml:id="p.trans.14" corresp="p.orig.14" n="14">Don’t you believe a word of it.</p>
+            <p rend="indent" xml:id="p.trans.15" corresp="p.orig.15" n="15">Isn’t it the emotion, the sincerity of our feeling for nature, that leads us and — if these emotions are sometimes so strong that we work — without feeling that we’re working — when sometimes the brushstrokes come in a sequence and in relation one to another like the words in a speech or a letter — 
+<pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/> then we have to remember that it hasn’t always been like that, and that in the future there will also be quite a few heavy days without inspiration. So we have to strike while the iron’s hot and lay aside the bars we forge.</p>
+            <p rend="indent" xml:id="p.trans.16" corresp="p.orig.16" n="16">I don’t yet have half of the 50 canvases fit to be presented in public, and I need all of them by the end of this year.</p>
+            <p rend="indent" xml:id="p.trans.17" corresp="p.orig.17" n="17">I know in advance that they’ll be criticized as <hi rend="italics">hasty</hi>.</p>
+            <p rend="indent" xml:id="p.trans.18" corresp="p.orig.18" n="18">I also know that I very much hope to stick to my argument of the past winter, when we talked about an association of artists.</p>
+            <p rend="indent" xml:id="p.trans.19" corresp="p.orig.19" n="19">Not that I still have a great desire or hope to bring it about, but as it was a serious argument, we have to retain our seriousness and retain the right to come back to it, to this question.</p>
+            <p rend="indent" xml:id="p.trans.20" corresp="p.orig.20" n="20">If <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> weren’t to come to work with me, then I have no other resources to balance my expenses but my work. 
+</p><pb f="1r" n="4" xml:id="pb-trans-1r-4" facs="#zone-pb-1r-4"/>
+            <p rend="indent" xml:id="p.trans.21" corresp="p.orig.21" n="21">This prospect only mildly frightens me. If my health doesn’t let me down I’ll do a whole heap of my canvases and out of that lot there’ll be some that will do.</p>
+            <p rend="indent" xml:id="p.trans.22" corresp="p.orig.22" n="22">I’m almost reconciled with the orchard, which wasn’t on a stretching frame, and its pendant with the stippling.<ptr target="#note-t-5"/> Out of the whole lot, they’ll do. But I’m working with <hi rend="italics">less trouble</hi> in the full heat than back in the spring.</p>
+            <p rend="indent" xml:id="p.trans.23" corresp="p.orig.23" n="23">Soon I’ll send you some rolled canvases, and the rest as and when it’s possible to roll them up.</p>
+            <p rend="indent" xml:id="p.trans.24" corresp="p.orig.24" n="24">I’d very much like to double the order for the <hi rend="italics">zinc whites</hi>. This zinc white is part of the reason why everything dries so slowly, but it has other advantages in the mixtures. 
+</p><pb f="2r" n="5" xml:id="pb-trans-2r-5" facs="#zone-pb-2r-5"/>
+            <p rend="indent" xml:id="p.trans.25" corresp="p.orig.25" n="25">Wasn’t it pleasant at <rs type="person" ref="bio.xml#vg_1065">Guillaumin</rs>’s last winter — finding the landing and even the stairs, not to mention the studio — chock-full of canvases? You understand since then that I have a certain ambition, not about the <hi rend="italics">number</hi> of canvases, but that these canvases as a whole should, after all, represent a real labour on your part as well as mine.</p>
+            <p rend="indent" xml:id="p.trans.26" corresp="p.orig.26" n="26">The wheatfields — that has been an opportunity to work, like the orchards in blossom.<ptr target="#note-t-6"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.27" corresp="p.orig.27" n="27">And I only just have time to prepare myself for the new campaign, the one on the vineyards.</p>
+            <p rend="indent" xml:id="p.trans.28" corresp="p.orig.28" n="28">And between the two I’d like to do some more seascapes.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.29" corresp="p.orig.29" n="29">The orchards represented pink and white,</p><p xml:id="p.trans.29a" corresp="p.orig.29" n="29"> the wheatfields yellow, the seascapes blue.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.30" corresp="p.orig.30" n="30">Perhaps now I’ll have a try at doing greens. Now autumn — that gives you the whole range of tones. 
+</p><pb f="2v" n="6" xml:id="pb-trans-2v-6" facs="#zone-pb-2v-6"/>
+            <p rend="indent" xml:id="p.trans.31" corresp="p.orig.31" n="31">I’m quite curious to know what <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs> will do — the main thing is not to discourage him — I still think his whole plan was just a whim.<ptr target="#note-t-7"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.32" corresp="p.orig.32" n="32">Do you know what I’d like to tell you once again — this — that my personal desires are subordinate to the interests of a number of people, and that it always seems to me that another person could benefit from the money I spend by myself. Either <rs type="person" ref="bio.xml#vg_1415">Vignon</rs>, or Gauguin, or <rs type="person" ref="bio.xml#vg_831">Bernard</rs>, or someone else.</p>
+            <p rend="indent" xml:id="p.trans.33" corresp="p.orig.33" n="33">And that for these arrangements, even if they’d involve my moving, I’m prepared. Two people who get along don’t spend — and even three — much more than one.</p>
+            <p rend="indent" xml:id="p.trans.34" corresp="p.orig.34" n="34">No more on colours, either.</p>
+            <p rend="indent" xml:id="p.trans.35" corresp="p.orig.35" n="35">So — without counting the surplus of finished works — there would be the satisfaction for you of providing for two or three people instead of one. 
+</p><pb f="2v" n="7" xml:id="pb-trans-2v-7" facs="#zone-pb-2v-7"/>
+            <p rend="indent" xml:id="p.trans.36" corresp="p.orig.36" n="36">This for sooner or later. And as long as I’m as strong as the others. You can be sure of this, that it would be hard for us to be deceived, seeing that if they make difficulties about working, I know those difficulties too. And I’d perhaps know what it was all about.</p>
+            <p rend="indent" xml:id="p.trans.37" corresp="p.orig.37" n="37">Now, we’d have a perfect right — and perhaps even a duty — to urge them to work.</p>
+            <p rend="indent" xml:id="p.trans.38" corresp="p.orig.38" n="38">And that’s what we have to do.</p>
+            <p rend="indent" xml:id="p.trans.39" corresp="p.orig.39" n="39">If I’m alone, my word, I can’t do anything about that — then I have less need for company than for frantic work, and that’s why I’m boldly ordering canvas and paints. And so I only feel life when I’m working at full stretch.</p>
+            <p rend="indent" xml:id="p.trans.40" corresp="p.orig.40" n="40">And in company I’d feel a bit less need to do that, or rather, I’d work on more complicated things.</p>
+            <p rend="indent" xml:id="p.trans.41" corresp="p.orig.41" n="41">But in isolation I can count only on my excitement at certain moments, and then I let myself 
+<pb f="2r" n="8" xml:id="pb-trans-2r-8" facs="#zone-pb-2r-8"/> run to extravagances.</p>
+            <p rend="indent" xml:id="p.trans.42" corresp="p.orig.42" n="42">And so the canvases I bought here really not so long ago are almost all covered. When I send you the rolled up canvases you could perhaps take quite a few unimportant things off their stretching frames.</p>
+            <p rend="indent" xml:id="p.trans.43" corresp="p.orig.43" n="43">So as to be able, at the end of the year, let’s say, to show 50 of them to <rs type="person" ref="bio.xml#vg_1268">Pissarro</rs> and the others. And the rest, it’s studies, which will be a source of information, and being thoroughly dried, we can keep them in a portfolio or in a cupboard without their taking up a lot of space.</p>
+            <p rend="indent" xml:id="p.trans.44" corresp="p.orig.44" n="44">Handshake to you, and to the pals if you see any of them.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.45" corresp="p.orig.45" n="45">Ever yours,</p>
+            <p xml:id="p.trans.46" corresp="p.orig.46" n="46">Vincent</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>The letter must date from after <ref target="let630.xml">letter 630</ref> of 23 June in which Van Gogh is still complaining about the rain, and before <ref target="let634.xml">letter 634</ref> of about 28 June in which he writes that he worked on the sower yesterday and today. This sower – an important subject to him – is not mentioned in the present letter. The remark ‘The wheatfields – that has been an opportunity to work’ (see <ref target="#p.orig.26">here</ref>), and the fact that he told Bernard on 27 June: ‘I have seven studies of wheatfields’ (see letter 633, <ref target="let633.xml#p.orig.19">here</ref>) also place the letter in the last week of June. This is borne out by his statement that he bought his canvases ‘really not so long ago’ (see <ref target="#p.orig.44">here</ref>) – and that was shortly before 15 June (see <ref target="let625.xml">letter 625</ref>) – and his request to Theo to double the order for zinc white (see <ref target="#p.orig.24">here</ref>) – this refers to <ref target="let629.xml">letter 629</ref> of 21 June, in which Vincent asked for new paint from Tasset. For all these reasons we, like Merlhès, have dated the letter on or about Monday, 25 June 1888.</p>
+            <p rend="indent">The letter has given rise to various datings. Pickvance put the date at about 16 June, but given that Van Gogh bought new canvas between 12 and 15 June and he says in the present letter that he has painted on all he has, this seems highly unlikely. Hulsker and <hi rend="italics">De brieven</hi> 1990 dated it about 7 July, but it is clear from the letter that it has not yet been decided that Gauguin will go to Arles (see <ref target="#p.orig.20">here</ref> and <ref target="#p.orig.33">here</ref>), whereas this was known on 1 July (see <ref target="let635.xml">letter 635</ref>). Dorn, finally, dated the <ref target="let027.xml">letter 27</ref> June (see <ref target="bibliolist.xml#Hulsker1993-1">Hulsker 1993-1</ref>, p. 32; <ref target="bibliolist.xml#Dorn1998">Dorn 1998</ref>, p. 25).</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Gauguin coming to Arles <ref target="let602.xml">(602)</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="ogt_2">
+            <p>Plans for a society of artists <ref target="let584.xml">(584)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>In <ref target="let639.xml">letter 639</ref> Van Gogh said that he knew what the price of ‘ordinary canvas’ was through the catalogue of the Parisian paint merchant <rs type="person" ref="bio.xml#vg_302">Bourgeois</rs>. In <ref target="let625.xml">letter 625</ref> he had suggested ordering this type of canvas from <rs type="person" ref="bio.xml#vg_785">Tasset</rs>. He had enclosed a new order for Tasset with <ref target="let629.xml">letter 629</ref>; it no doubt included the five metres of canvas he mentions later in this letter.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>‘Toile jaune’ (literally ‘yellow canvas’) is coarse canvas that has not been bleached.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>
+               <hi rend="italics">Canal with bridge and washerwomen</hi> (<rs type="artwork" ref="artwork.xml#ill_2596">F 1473 / JH 1405</rs>). Theo had received the drawing in May; <ref target="let602.xml#note-t-1">see letter 602, n. 1.</ref>
+            </p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>
+               <hi rend="italics">Canal with washerwomen</hi> (<rs type="artwork" ref="artwork.xml#ill_2659">F 427 / JH 1490</rs>), which measures 74 x 61 cm.</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>The paintings <hi rend="italics">Orchard bordered by cypresses</hi> (<rs type="artwork" ref="artwork.xml#ill_2587">F 513 / JH 1389</rs>) and <hi rend="italics">Orchard with peach trees in blossom</hi> (<rs type="artwork" ref="artwork.xml#ill_2591">F 551 / JH 1396</rs>).</p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>See for Van Gogh’s paintings of orchards in blossom in March-April 1888: <ref target="let600.xml#note-t-7;">letter 600, n. 7;</ref> for his paintings of wheatfields: <ref target="let629.xml#note-t-3">letter 629, n. 3.</ref>
+            </p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>
+               <ref target="let623.xml#note-t-4">See letter 623, n. 4,</ref> for <rs type="person" ref="bio.xml#vg_1039">Gauguin</rs>’s plan.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>Read: ‘à la pièce’.</p>
+         </note>
+         <note n="b" xml:id="note-t-b">
+            <p>Conflation of two expressions: ‘toute la gamme’ (the whole gamut from first to last) and ‘toute la lyre’ (the whole caboodle).</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

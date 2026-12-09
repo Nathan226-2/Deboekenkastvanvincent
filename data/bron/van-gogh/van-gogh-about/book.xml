@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?editem template="about"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+            <teiHeader>
+                <fileDesc>
+                    <titleStmt>
+                <title xml:lang="en">Vincent van Gogh, The Letters. Book editions</title>
+            </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+            <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+            <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p></licence></availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+                    <sourceDesc>
+                        <p>Original document</p>
+                    </sourceDesc>
+                </fileDesc> 
+            </teiHeader>
+            
+            <text>
+    <body divRole="doc-translations">
+        <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            
+            <head xml:id="head.en.0">Book editions</head>
+                <div xml:id="div.en.1">
+                    <head xml:id="head.en.1" n="1">Vincent van Gogh: The Letters. The Complete, Illustrated and Annotated Edition</head>
+                    <p xml:id="p.1" n="1">This internationally acclaimed six-volume edition of Vincent van Gogh’s letters was originally published in three languages: Dutch, English and French. This edition features every work of art mentioned in the letters, not only the drawings and paintings by Van Gogh himself, but also those that inspired him.</p> 
+                    
+                    <space dim="vertical" quantity="1" unit="line"/>
+                    
+                    <p xml:id="p.2" n="2">Leo Jansen, Hans Luijten and Nienke Bakker (eds.)</p>                  
+                    <p xml:id="p.3" n="3">2,180 pages, over 4,000 illustrations, 6-volume set in slipcase</p>                   
+                    <p xml:id="p.4" n="4">Van Gogh Museum / Huygens Institute</p> 
+                    
+                    <space dim="vertical" quantity="1" unit="line"/>
+                    
+                    <p xml:id="p.5" n="5">Publisher, Mercatorfonds, 2009</p>                
+                    <p xml:id="p.6" n="6">Dutch edition: Amsterdam University Press, 2009</p>                   
+                    <p xml:id="p.7" n="7">English edition: Thames and Hudson, 2009</p>                   
+                    <p xml:id="p.8" n="8">French edition: Actes Sud, 2009</p>  
+                    
+                    <space dim="vertical" quantity="1" unit="line"/>
+                    
+                    <p xml:id="p.9" n="9">These editions are no longer in print but can be consulted in libraries worldwide.</p>   
+                    
+                    <space dim="vertical" quantity="1" unit="line"/>
+                    
+                    <p xml:id="p.10" n="10"><hi rend="italics">Translation</hi></p>                   
+                    <p xml:id="p.11" n="11">Chinese: Shanghai Fine Arts and Publishing House, 2015</p> 
+                    
+                    <space dim="vertical" quantity="1" unit="line"/>
+                    
+                    <p xml:id="p.12" n="12"><hi rend="italics">Awards</hi></p>                  
+                    <p xml:id="p.13" n="13">The Van Gogh Letters project received a Grand Prix in the Research category of the European Union Prize for Cultural Heritage 2010 (Europa Nostra Award).</p> 
+                    <p xml:id="p.14" n="14"><hi rend="italics">Vincent van Gogh – The Letters</hi> won the Apollo Book Award, the Spear’s Book Award and the Banister Fletcher Book Award.</p>
+
+                </div>
+
+                <div xml:id="div.en.2">
+                    <head xml:id="head.en.2" n="2">Vincent van Gogh: The Essential Letters</head>
+
+                                      
+                    <p xml:id="p.15" n="15">Editors Leo Jansen, Hans Luijten and Nienke Bakker selected the 265 most important Van Gogh letters, illustrated with more than 100 letter sketches.</p> 
+                    
+                    <space dim="vertical" quantity="1" unit="line"/>
+                    
+                    <p xml:id="p.16" n="16"><hi rend="italics">Translations</hi></p>                   
+                    <p xml:id="p.17" n="17">Arabic: <hi rend="italics">Vincent van Gogh. The Essential Letters</hi>, Al Kotob Khan, Cairo, 2017
+                        
+                    </p>                  
+                    <p xml:id="p.18" n="18">Dutch: <hi rend="italics">Vincent van Gogh. De kunst van het woord. Zijn mooiste brieven</hi>, Carrera, Amsterdam, 2014; Vincent van Gogh. Ik heb een vuur in mij. Zijn mooiste brieven, Hollands Diep, Amsterdam, 2016 </p>                
+                    <p xml:id="p.19" n="19">English: <hi rend="italics">Vincent van Gogh. Ever Yours: The Essential Letters</hi>, Yale University Press, New Haven and London, 2015</p>        
+                    <p xml:id="p.20" n="20">French: <hi rend="italics">L’Art des mots. Vincent van Gogh, lettres</hi>, Actes Sud, Arles, 2015</p>            
+                    <p xml:id="p.21" n="21">German: <hi rend="italics">Vincent van Gogh – Die Briefe. Manch einer hat ein großes Feuer in seiner Seele</hi>, Beck Verlag, Munich, 2017</p>     
+                    <p xml:id="p.22" n="22">Italian: <hi rend="italics">Vincent van Gogh. Scrivere la vita</hi>, Donzelli Editore, Rome, 2013</p>
+                    <p xml:id="p.23" n="23">Japanese: <hi rend="italics">Vincent van Gogh. The Essential Letters</hi>, Shinchosha, Tokyo, 2020</p>
+                    <p xml:id="p.24" n="24">Norwegian: <hi rend="italics">Vincent van Gogh. Å skrive livet</hi>, Aschehoug Forlag, Oslo, 2014</p>
+                    <p xml:id="p.25" n="25">Turkish: <hi rend="italics">Dostlukla. Seçme Mektuplar</hi>, Yapı Kredi, Istanbul, 2015</p>   
+                    
+                    <space dim="vertical" quantity="1" unit="line"/>
+                    
+                    <p xml:id="p.26" n="26">The translations of Van Gogh’s letters were made possible with funding from the Dutch Foundation for Literature.</p>  
+                </div>
+
+                <div xml:id="div.en.3">
+                    <head xml:id="head.en.3" n="3">Vincent van Gogh: A Life in Letters</head>
+                                     
+                    <p xml:id="p.27" n="27">A remarkable selection covering all aspects of Vincent van Gogh’s life and offering valuable insights into the creative process behind his many famous works. The 76 letters in this new anthology were selected and introduced by the editors. This captivating, richly illustrated collection of letters opens a window into the mind of one of history’s greatest artists.</p> 
+                    
+                    <space dim="vertical" quantity="1" unit="line"/>
+                    
+                    <p xml:id="p.28" n="28">Nienke Bakker, Leo Jansen, Hans Luijten (eds.)</p>                   
+                    <p xml:id="p.29" n="29">Van Gogh Museum / Huygens Institute</p>  
+                    
+                    <space dim="vertical" quantity="1" unit="line"/>
+                    
+                    <p xml:id="p.30" n="30"><hi rend="italics">Translations</hi></p>                  
+                    <p xml:id="p.31" n="31">Dutch: <hi rend="italics">Troost voor bedroefde harten. Brieven van Vincent van Gogh</hi>, Prometheus, Amsterdam, 2020</p>  
+                    <p xml:id="p.32" n="32">English: <hi rend="italics">Vincent van Gogh: A Life in Letters</hi>, Thames and Hudson, London/New York, 2020</p>                   
+                </div>
+                   
+
+                    </div>
+    </body>
+</text>
+        </TEI>

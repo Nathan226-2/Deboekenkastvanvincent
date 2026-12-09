@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. Arles, on or about Thursday, 5 April 1888.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let593"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0515V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>593</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>593</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>475</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>595</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="26.3"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="20.3"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1888-04-05">on or about Thursday, 5 April 1888</date>
+               <placeName>Arles</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0515V1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000692_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-1r-4" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="b0515V1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000692_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="fr" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Mon cher Theo,</p>
+            <lb type="transcriptional" n="1*" xml:id="l-1s"/>
+            <p xml:id="p.orig.2" n="2">Suis obligé <lb type="transcriptional" n="2" xml:id="l-2"/>de t’écrire puisque je t’envoie <lb type="transcriptional" n="3" xml:id="l-3"/>une commande de couleurs <lb type="transcriptional" n="4" xml:id="l-4"/>laquelle si tu la commandes <lb type="transcriptional" n="5" xml:id="l-5"/>chez Tasset &amp; l’Hôte Rue Fontaine<c type="kk">,</c>
+               <ptr target="#note-t-1"/>
+               <lb type="transcriptional" n="6" xml:id="l-6"/>tu ferais bien – puisqu’ils me <lb type="transcriptional" n="7" xml:id="l-7"/>connaissent – de leur dire <lb type="transcriptional" n="8" xml:id="l-8"/>que je compte sur une <lb type="transcriptional" n="9" xml:id="l-9"/>remise au moins équivalente <lb type="transcriptional" n="10" xml:id="l-10"/>aux frais de transport que moi je <lb type="transcriptional" n="11" xml:id="l-11"/>payerai volontiers – ils n’ont <lb type="transcriptional" n="12" xml:id="l-12"/>pas à faire l’expédition<c type="kk">,</c> c’est <lb type="transcriptional" n="13" xml:id="l-13"/>nous qui la payerons<c type="kk">,</c>
+               <hi rend="italics">mais la</hi>
+               <lb type="transcriptional" n="14" xml:id="l-14"/>
+               <hi rend="italics">remise devrait être dans ce</hi>
+               <lb type="transcriptional" n="15" xml:id="l-15"/>
+               <hi rend="italics">cas de 20%</hi>.– S’ils veulent <lb type="transcriptional" n="16" xml:id="l-16"/>te l’accorder – selon ce que je <lb type="transcriptional" n="17" xml:id="l-17"/>suis porté à croire – ils pourront <lb type="transcriptional" n="18" xml:id="l-18"/>me fournir jusqu’à nouvel ordre <lb type="transcriptional" n="19" xml:id="l-19"/>et il s’agit donc pour eux d’une <lb type="transcriptional" n="20" xml:id="l-20"/>commande importante.–</p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="21" xml:id="l-21"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Tu demanderas – je t’en prie – au <lb type="transcriptional" n="22" xml:id="l-22"/>père Tasset ou au père l’Hôte le <lb type="transcriptional" n="23" xml:id="l-23"/>tout dernier prix de <hi rend="italics">10 mètres</hi>
+               <lb type="transcriptional" n="24" xml:id="l-24"/>de sa toile au plâtre ou <lb type="transcriptional" n="25" xml:id="l-25"/>absorbante – et me feras parvenir <lb type="transcriptional" n="26" xml:id="l-26"/>le résultat de la discussion que <lb type="transcriptional" n="27" xml:id="l-27"/>tu auras probablement avec ce <lb type="transcriptional" n="28" xml:id="l-28"/>monsieur pour livraison de <lb type="transcriptional" n="29" xml:id="l-29"/>la marchandise ci dessus mentionnée<c type="kp">.</c>
+               <lb type="transcriptional" n="30" xml:id="l-30"/>Voici la commande:</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="31" xml:id="l-31"/>
+            <table xml:id="table.orig.1" n="1">
+              <row> <cell>20 Blanc d’argent gros tubes</cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell>
+               <cell><space dim="horizontal" unit="chars" quantity="3"/> </cell></row>            
+               <row><cell>10 idem blanc de zinc</cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell></row>
+           
+               <row><cell>15 Vert Veronèse</cell> <cell><space dim="horizontal" unit="chars" quantity="3"/> </cell><cell>doubles tubes</cell></row>
+            
+              <row> <cell>10 Jaune de Chrôme <hi rend="sc">citron</hi></cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell><cell><hi rend="sc">id</hi><c type="kp">.</c></cell></row>
+           
+               <row><cell>10 Jaune de Chrôme (N<hi rend="super">o</hi> deux)</cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell> <cell><hi rend="sc">id</hi><c type="kp">.</c></cell></row>
+            
+               <row><cell>3 Vermillon</cell> <cell><space dim="horizontal" unit="chars" quantity="3"/> </cell><cell>id<c type="kp">.</c></cell></row>
+           
+               <row><cell> 3 Jaune de Chrôme N<hi rend="super">o</hi> trois<ptr target="#note-t-2"/></cell> <cell><space dim="horizontal" unit="chars" quantity="3"/> </cell><cell>id<c type="kp">.</c></cell></row>
+               <lb type="editorial"/>
+          <row><cell>6 Laque géranium petits tubes 
+                <lb type="editorial"/>
+           12<space dim="horizontal" unit="chars" quantity="3"/>,,<space dim="horizontal" unit="chars" quantity="2"/>ordinaire<space dim="horizontal" unit="chars" quantity="3"/>,,<space dim="horizontal" unit="chars" quantity="2"/>,, 
+                <lb type="editorial"/>
+            2 Carmin<space dim="horizontal" unit="chars" quantity="11"/>,,<space dim="horizontal" unit="chars" quantity="2"/>,,</cell> <cell><hi rend="rowheight">}</hi></cell>
+
+         <cell> nouvellement broyés<c type="kk">,</c>
+               s’ils sont graissés je les <lb type="transcriptional" n="40c" xml:id="l-40c"/>renverrais<c type="kp">.</c></cell></row>
+           
+               <row><cell> 4 Bleu de Prusse</cell><cell><space dim="horizontal" unit="chars" quantity="3"/></cell> <cell>petit tubes</cell></row>
+               <row><cell>4 cinabre VERT très clair</cell><cell><space dim="horizontal" unit="chars" quantity="3"/></cell> <cell>petit tube</cell></row>
+               <row><cell>2 Mine orange</cell><cell><space dim="horizontal" unit="chars" quantity="3"/></cell> <cell>petit tube</cell></row>
+               <row><cell>6 Vert emeraude</cell><cell><space dim="horizontal" unit="chars" quantity="3"/></cell> <cell>petit tube</cell></row></table>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+            <lb type="transcriptional" n="47" xml:id="l-47"/>
+            <p xml:id="p.orig.20" n="20">Cette commande est assez grave, <lb type="transcriptional" n="48" xml:id="l-48"/>cependant sans compter la <lb type="transcriptional" n="49" xml:id="l-49"/>différence entre la remise que j’ose <lb type="transcriptional" n="50" xml:id="l-50"/>espérer et les frais de transport, <lb type="transcriptional" n="51" xml:id="l-51"/>
+               <hi rend="italics">nous y gagnerons encore ce que</hi>
+               <lb type="transcriptional" n="52" xml:id="l-52"/>
+               <hi rend="italics">je payerais en plus pour frais de</hi>
+               <lb type="transcriptional" n="53" xml:id="l-53"/>
+               <hi rend="italics">transport</hi><c type="kk">,</c>
+               <hi rend="italics"> sans compter que je n’ai</hi>
+               <lb type="transcriptional" n="54" xml:id="l-54"/>
+               <hi rend="italics">ici aucune remise</hi>.–</p>
+            <lb type="transcriptional" n="55" xml:id="l-55"/>
+            <p rend="indent" xml:id="p.orig.21" n="21">Ci joint pour que cela ne te presse <lb type="transcriptional" n="56" xml:id="l-56"/>pas outre mesure une commande plus petite et <lb type="transcriptional" n="57" xml:id="l-57"/>
+               <hi rend="italics">à déduire</hi> de la première<c type="kk">,</c> laquelle <lb type="transcriptional" n="58" xml:id="l-58"/>dernière nommée n’est pressée qu’en <lb type="transcriptional" n="59" xml:id="l-59"/>tant que quant à la réduction<ptr target="#note-t-a"/> ci <lb type="transcriptional" n="60" xml:id="l-60"/>dessous mentionnée<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="61" xml:id="l-61"/>
+            <p xml:id="p.orig.22" n="22">
+               <hi rend="italics">Pressé</hi>
+            </p>
+            <lb type="transcriptional" n="62" xml:id="l-62"/>
+            <p xml:id="p.orig.23" n="23">10 Blanc d’argent <hi rend="italics">gros</hi> tubes</p>
+            <lb type="transcriptional" n="63" xml:id="l-63"/>
+            <p xml:id="p.orig.24" n="24">6 Vert Veronèse <hi rend="italics">doubles tubes</hi>
+            </p>
+            <lb type="transcriptional" n="64" xml:id="l-64"/>
+            <table xml:id="table.orig.2" n="2">
+               
+               <row><cell>3 Jaune de chrome citron 
+<lb type="editorial"/>
+            3<space dim="horizontal" unit="chars" quantity="2"/>,,<space dim="horizontal" unit="chars" quantity="3"/>,,<space dim="horizontal" unit="chars" quantity="4"/>,,<space dim="horizontal" unit="chars" quantity="2"/>N<hi rend="super">o</hi> 2 
+               <lb type="editorial"/>
+            1<space dim="horizontal" unit="chars" quantity="2"/>,,<space dim="horizontal" unit="chars" quantity="3"/>,,<space dim="horizontal" unit="chars" quantity="4"/>,,<space dim="horizontal" unit="chars" quantity="2"/> N<hi rend="super">o</hi> 3</cell>
+               <cell><hi rend="rowheight">}</hi></cell>
+               <cell>doubles tubes</cell></row>
+            </table>
+            <lb type="transcriptional" n="67" xml:id="l-67"/>
+            <p xml:id="p.orig.28" n="28">1 Vermillon double tubes</p>
+            <lb type="transcriptional" n="68" xml:id="l-68"/>
+            <p xml:id="p.orig.29" n="29">3 Laques géranium petits tubes</p>
+            <lb type="transcriptional" n="69" xml:id="l-69"/>
+            <p xml:id="p.orig.30" n="30">6 Laque ordinaire<space dim="horizontal" unit="chars" quantity="3"/> ,,<space dim="horizontal" unit="chars" quantity="3"/> ,,</p>
+            <lb type="transcriptional" n="70" xml:id="l-70"/>
+            <p xml:id="p.orig.31" n="31">2 Bleu de prusse<space dim="horizontal" unit="chars" quantity="4"/>,,<space dim="horizontal" unit="chars" quantity="3"/>,,</p>
+            <lb type="transcriptional" n="71" xml:id="l-71"/>
+            <p xml:id="p.orig.32" n="32">4 Vert émeraude<space dim="horizontal" unit="chars" quantity="4"/>,,<space dim="horizontal" unit="chars" quantity="3"/>,,</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <pb f="1r" n="4" xml:id="pb-orig-1r-4" facs="#zone-pb-1r-4"/>
+            <lb type="transcriptional" n="72" xml:id="l-72"/>
+            <p xml:id="p.orig.33" n="33">Puis – aussitôt que possible – le prix <lb type="transcriptional" n="73" xml:id="l-73"/>définitif, pour moi, de la toile absorbante<c type="kk">,</c>
+               <lb type="transcriptional" n="74" xml:id="l-74"/>10 mètres s.v.p.–</p>
+            <lb type="transcriptional" n="75" xml:id="l-75"/>
+            <p rend="indent" xml:id="p.orig.34" n="34">Le marchand de couleurs d’ici<ptr target="#note-t-3"/> me <lb type="transcriptional" n="76" xml:id="l-76"/>faisait de la toile absorbante mais <lb type="transcriptional" n="77" xml:id="l-77"/>il est tellement parresseux à la faire <lb type="transcriptional" n="78" xml:id="l-78"/>que je suis décidé de faire venir tout <lb type="transcriptional" n="79" xml:id="l-79"/>de Paris ou de Marseille et que <lb type="transcriptional" n="80" xml:id="l-80"/>j’y renonce – à bout de patience – de <lb type="transcriptional" n="81" xml:id="l-81"/>lui en faire faire.– (<hi rend="italics">En attendant une toile de 30</hi>
+               <lb type="transcriptional" n="81a" xml:id="l-81a"/>
+               <hi rend="italics">absorbante j’en ai peintes deux sur toile non absorbante</hi><c type="kp">.</c>)<ptr target="#note-t-4"/>
+            </p>
+            <lb type="transcriptional" n="82" xml:id="l-82"/>
+            <p rend="indent" xml:id="p.orig.35" n="35">Il va sans dire que si tu achètes <lb type="transcriptional" n="83" xml:id="l-83"/>des couleurs pour moi mes dépenses <lb type="transcriptional" n="84" xml:id="l-84"/>ici diminueront de plus que 50%<c type="kp">.</c>
+               <lb type="transcriptional" n="85" xml:id="l-85"/>Jusqu’à présent j’ai dépensé plus <lb type="transcriptional" n="86" xml:id="l-86"/>pour mes couleurs<c type="kk">,</c> toiles &amp;c<c type="kp">.</c> que pour <lb type="transcriptional" n="87" xml:id="l-87"/>moi<c type="kp">.</c>– J’ai encore un nouveau <lb type="transcriptional" n="88" xml:id="l-88"/>verger pour toi – mais au <lb type="transcriptional" n="89" xml:id="l-89"/>nom de dieu fais moi parvenir <lb type="transcriptional" n="90" xml:id="l-90"/>la couleur sans retard<c type="kp">.</c>– La saison des vergers <lb type="transcriptional" n="91" xml:id="l-91"/>en fleurs est si passagère et tu <lb type="transcriptional" n="92" xml:id="l-92"/>sais que ces motifs sont de ceux qui <lb type="transcriptional" n="93" xml:id="l-93"/>égaient tout le monde.– Aussitôt <lb type="transcriptional" n="94" xml:id="l-94"/>que je pourrai payer caisses et affranchissement <lb type="transcriptional" n="95" xml:id="l-95"/>(le dernier sans doute meilleur marché ici à <lb type="transcriptional" n="96" xml:id="l-96"/>la petite station que le resultat Gare de Lyon)<ptr target="#note-t-5"/> je <lb type="transcriptional" n="97" xml:id="l-97"/>t’expedie les études.– Suis sans le sou pour <lb type="transcriptional" n="98" xml:id="l-98"/>le moment comme déjà je te le disais<c type="kp">.</c>–<ptr target="#note-t-6"/> Fais <lb type="transcriptional" n="99" xml:id="l-99"/>comme tu peux mais en tout cas gagnons <lb type="transcriptional" n="100" xml:id="l-100"/>la remise sur les couleurs si toutefois <lb type="transcriptional" n="101" xml:id="l-101"/>tu juges qu’il soit à notre avantage de <lb type="transcriptional" n="102" xml:id="l-102"/>travailler comme quatre<c type="kp">.</c>–</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="103" xml:id="l-103"/>
+            <p xml:id="p.orig.36" n="36">t. à. t. </p>
+            <lb type="transcriptional" n="104" xml:id="l-104"/>
+            <p xml:id="p.orig.37" n="37">Vincent </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="105" xml:id="l-105"/>
+            <p xml:id="p.orig.38" n="38">Ci inclus une commande <lb type="transcriptional" n="106" xml:id="l-106"/>pour Tasset &amp; l’Hôte directement<c type="kp">.</c>–</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="45" xml:id="l-45"/>
+            <p xml:id="p.orig.39" n="39">Je suis assez curieux de savoir ce que tu diras de mon premier <lb type="transcriptional" n="46" xml:id="l-46"/>envoi qui contiendra certes au moins 10 toiles.–<ptr target="#note-t-7"/>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear Theo,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Am obliged to write to you as I’m sending you an order for colours which, if you place it with <rs type="person" ref="bio.xml#vg_784">Tasset &amp; Lhote</rs>, rue Fontaine,<ptr target="#note-t-1"/> you’ll do well — since they know me — to tell them that I expect a discount at least equivalent to the cost of carriage, which I’ll be glad to pay myself — they don’t have to cover carriage, we’ll pay it, <hi rend="italics">but in that case the discount should be 20%.</hi> If they’re willing to give you it — as I’m inclined to believe — they can supply me until further notice, and so this is a big order for them. 
+</p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">You’ll ask —  please — <hi rend="italics">père</hi> Tasset or <hi rend="italics">père</hi> Lhote the lowest price for <hi rend="italics">10 metres</hi> of his primed or absorbent canvas — and you’ll let me know the outcome of the discussion you’ll probably have with that gentleman for delivery of the merchandise described above. Here’s the order:</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <table xml:id="table.en.1" n="1">
+               <row><cell>20 Silver white, large tubes</cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell></row>
+               <row> <cell>10 ditto zinc white</cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell></row>
+               <row> <cell>15 Veronese Green</cell> <cell><space dim="horizontal" unit="chars" quantity="3"/> </cell><cell>double tubes</cell></row>
+               <row><cell>10 <hi rend="sc">lemon</hi> Chrome Yellow</cell> <cell><space dim="horizontal" unit="chars" quantity="3"/> </cell><cell><hi rend="sc">ditto</hi></cell></row>
+               <row><cell> 10 (No. two) Chrome Yellow</cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell> <cell><hi rend="sc">ditto</hi></cell></row>
+               <row> <cell>3 Vermilion</cell><cell><space dim="horizontal" unit="chars" quantity="3"/></cell> <cell>ditto</cell></row>
+               <row> <cell>3 No. three Chrome Yellow</cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell><cell><ptr target="#note-t-2"/> ditto</cell></row>
+               <row><cell>6 Geranium lake small tubes<space dim="horizontal" unit="chars" quantity="9"/> <lb type="editorial"/>    
+            12 ordinary<space dim="horizontal" unit="chars" quantity="3"/>,,<space dim="horizontal" unit="chars" quantity="3"/>,,<space dim="horizontal" unit="chars" quantity="3"/> ,,
+              <lb type="editorial"/>
+              2 Carmine<space dim="horizontal" unit="chars" quantity="6"/>,,<space dim="horizontal" unit="chars" quantity="3"/>,,</cell><cell><hi rend="rowheight">}</hi></cell>
+            <cell>freshly ground, if they’re greasy I’ll send them back.</cell></row>
+               <row><cell>4 Prussian Blue</cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell> <cell>small tubes</cell></row>
+               <row><cell>4 very light cinnabar GREEN</cell><cell><space dim="horizontal" unit="chars" quantity="3"/> </cell> <cell>small tubes</cell></row>
+               <row><cell>2 orange lead</cell> <cell><space dim="horizontal" unit="chars" quantity="3"/> </cell><cell>small tubes</cell></row>
+               <row> <cell>6 Emerald green</cell> <cell><space dim="horizontal" unit="chars" quantity="3"/> </cell><cell>small tubes</cell></row>
+</table>           
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.19" corresp="p.orig.19" n="19">
+               </p><pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/>
+            <p xml:id="p.trans.20" corresp="p.orig.20" n="20">This is quite a sizeable order; however, without counting the difference between the discount I dare hope for and the cost of carriage, <hi rend="italics">we’ll still earn what I pay in addition for carriage, without taking into account that I don’t get any discount here.</hi>
+            </p>
+            <p rend="indent" xml:id="p.trans.21" corresp="p.orig.21" n="21">Attached, so that it won’t put too much of a burden on you, a smaller order <hi rend="italics">to be</hi>
+               <hi rend="italics">deducted</hi> from the first one, which latter is only urgent in respect of the part mentioned below.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.22" corresp="p.orig.22" n="22">
+               <hi rend="italics">Urgent</hi>
+            </p>
+            <p xml:id="p.trans.23" corresp="p.orig.23" n="23">10 Silver white, <hi rend="italics">large</hi> tubes</p>
+            <p xml:id="p.trans.24" corresp="p.orig.24" n="24">6 Veronese Green, <hi rend="italics">double tubes</hi>
+            </p>
+            <table xml:id="table.en.2" n="2"><row>
+                  <cell>3 Lemon chrome yellow
+                  <lb type="editorial"/>
+            3 No. 2<space dim="horizontal" unit="chars" quantity="4"/>,,<space dim="horizontal" unit="chars" quantity="4"/>,,
+               <lb type="editorial"/>
+            1 No. 3<space dim="horizontal" unit="chars" quantity="4"/>,,<space dim="horizontal" unit="chars" quantity="4"/>,,</cell>
+               <cell><hi rend="rowheight">}</hi></cell>
+               <cell>
+                  <space dim="horizontal" unit="chars" quantity="3"/>
+                  <lb type="editorial"/>
+                  double tubes
+               <lb type="editorial"/>
+                  <space dim="horizontal" unit="chars" quantity="3"/>  
+               </cell></row>
+            </table>
+            <p xml:id="p.trans.28" corresp="p.orig.28" n="28">1 Vermilion, double tube</p>
+            <p xml:id="p.trans.29" corresp="p.orig.29" n="29">3 Geranium lake, small tubes</p>
+            <p xml:id="p.trans.30" corresp="p.orig.30" n="30">6 Ordinary lake<space dim="horizontal" unit="chars" quantity="4"/>,,<space dim="horizontal" unit="chars" quantity="3"/>,,</p>
+            <p xml:id="p.trans.31" corresp="p.orig.31" n="31">2 Prussian blue<space dim="horizontal" unit="chars" quantity="4"/>,,<space dim="horizontal" unit="chars" quantity="3"/>,,</p>
+            <p xml:id="p.trans.32" corresp="p.orig.32" n="32">4 Emerald green<space dim="horizontal" unit="chars" quantity="3"/>,,<space dim="horizontal" unit="chars" quantity="3"/>,,</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <pb f="1r" n="4" xml:id="pb-trans-1r-4" facs="#zone-pb-1r-4"/>
+            <p xml:id="p.trans.33" corresp="p.orig.33" n="33">And — as soon as possible — the final price, to me, of absorbent canvas, 10 metres, please.</p>
+            <p rend="indent" xml:id="p.trans.34" corresp="p.orig.34" n="34">The <rs type="person" ref="bio.xml#vg_3">colourman</rs> here<ptr target="#note-t-3"/> made absorbent canvas for me, but he’s so lazy about doing it that I’ve decided to have everything sent from Paris or Marseille, and give up — having lost all patience — the idea of getting him to do it. (<hi rend="italics">While waiting for a no. 30 absorbent canvas I painted two on non-absorbent canvas.</hi>)<ptr target="#note-t-4"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.35" corresp="p.orig.35" n="35">It goes without saying that if you buy colours for me my expenses here will be reduced by over 50%. Up to now I’ve spent more on my colours, canvases, &amp;c. than on myself. I have another new orchard for you — but for Christ’s sake get the paint to me without delay. The season of orchards in blossom is so short, and you know these subjects are among the ones that cheer everyone up. As soon as I can pay for crates and postage (which is probably cheaper at the little station here than it would be at the Gare de Lyon)<ptr target="#note-t-5"/> I’ll send you the studies. Am without a sou for the moment, as I was telling you before.<ptr target="#note-t-6"/> Do what you can, but in any case let’s get the discount on the colours if, that is, you think it’s to our advantage to work like beavers.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.36" corresp="p.orig.36" n="36">Ever yours,</p>
+            <p xml:id="p.trans.37" corresp="p.orig.37" n="37">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.38" corresp="p.orig.38" n="38">Herewith an order direct to <rs type="person" ref="bio.xml#vg_784">Tasset &amp; Lhote</rs>.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.39" corresp="p.orig.39" n="39">I’m quite curious to know what you’ll say about my first consignment, which will definitely contain at least 10 canvases.<ptr target="#note-t-7"/>
+            </p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Vincent has meanwhile spent the 50 francs for which he thanked Theo on or about 1 April (<ref target="let591.xml">letter 591</ref>) on paint and canvas (see <ref target="let592.xml">letter 592</ref>); now he says he is broke. In the next letter (<ref target="let594.xml">594</ref>, of 9 April) he thanks Theo for sending 100 francs. He has finished another orchard since he wrote the previous letter (<ref target="let592.xml">592</ref>). The present letter must have been written some time between these two letters; we have therefore dated it on or about Thursday, 5 April 1888.</p>
+         </note>
+         <note xml:id="n_remarks" type="remarks">
+            <p>The paint order for the paint suppliers Tasset &amp; Lhote (see <ref target="#p.orig.38">here</ref>) was enclosed.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>The artists’ supplies shop run by <rs type="person" ref="bio.xml#vg_785">Guillaume Charles Tasset</rs> and his (unidentified) partner Lhote, 31 rue Fontaine-Saint-Georges in Paris. </p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>‘Chrome yellow 1, 2 and 3’ refer to ‘lemon’, ‘yellow’ and ‘orange’ respectively.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>Van Gogh probably bought his paint from the grocer and chemist <rs type="person" ref="bio.xml#vg_3">Jules Armand</rs>; <ref target="let583.xml#note-t-8">see letter 583, n. 8.</ref>
+            </p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>See for this absorbent size 30 canvas: <ref target="let594.xml#note-t-2">letter 594, n. 2.</ref> One of the two works on non-absorbent canvas was the ‘new orchard’ that Van Gogh mentions a little later in the letter (the sentence ‘while waiting ... non-absorbent canvas’ (en attendant ... non absorbante) (see <ref target="#p.orig.34">here</ref>) was added later). We do not know which work this was; all the orchards that are now known have already been mentioned or are referred to later in the correspondence. The other work cannot be identified either. It was probably another orchard (Van Gogh’s use of the words ‘<hi rend="italics">a</hi> new orchard’ would not seem to indicate this, but orchards were his only subject during this period) and has been lost. In <ref target="let606.xml">letter 606</ref> Van Gogh says he has destroyed works; these two may have been among them.</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>The station in Paris from which trains for the south depart.</p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>Van Gogh had written this in <ref target="let592.xml">letter 592</ref>.</p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>Van Gogh sent Theo the first batch of paintings from Arles on 7 May; <ref target="let606.xml#note-t-4">see letter 606, n. 4</ref>.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>Read: ‘partie’. </p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

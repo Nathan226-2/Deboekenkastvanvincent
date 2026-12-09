@@ -1,0 +1,6572 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh XML to another format.
+            The processed document came from file:/Users/feniam/Library/CloudStorage/OneDrive-KNAW/Documents/Van%20Gogh/tei/about/concordance.xml 
+            It is work in progress. 
+            The conversion was done at 2026-02-05T14:45:27.058689+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="about"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+            <teiHeader>
+                <fileDesc>
+                    <titleStmt>
+                        <title>Vincent van Gogh: The Letters. Concordance of letter numbers</title>
+      </titleStmt>
+                    
+
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+            <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+            <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p></licence></availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+                    <sourceDesc>
+                        <p>Original document</p>
+                    </sourceDesc>
+                </fileDesc> 
+            </teiHeader>
+            
+            <text>
+    <body divRole="doc-translations">
+        <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            
+            <head xml:id="head.en.0">Concordance of letter numbers</head>
+
+            
+                
+
+
+    
+
+            <p xml:id="p.3" n="3">For the changes in the order of the composition of the letters in the present edition compared to previous editions, see ‘Altered composition of the letters’. Details of the various editions may be found in ‘<ref target="introIV.xml#div.orig.en.0">Publication history</ref>’.</p>
+    
+
+<p xml:id="p.4" n="4">This concordance contains</p>
+        <list type="bulleted" xml:id="list.1" n="1"> 
+            <item>the numbering in <hi rend="italics">Verzamelde brieven</hi> 1952-1954 (and <hi rend="italics">Complete letters</hi> 1958)</item>
+            <item>the numbering in the present edition</item>
+            <item>the numbering in <hi rend="italics">De brieven</hi> 1990</item>
+        </list>
+    
+
+<table>
+<row role="label">
+<cell>Number in edition 1952-1954</cell>
+<cell>Number in this edition (2009)</cell>
+<cell>Number in edition 1990</cell>
+<cell>Date</cell>
+<cell>Language</cell>
+</row>
+<row>
+<cell>001</cell>
+<cell><ref target="let001.xml">001</ref></cell>
+<cell>001</cell>
+<cell>Sunday, 29 September 1872</cell>
+<cell>Dutch</cell>
+</row>
+    <row>
+        <cell>-</cell>
+        <cell><ref target="let001a.xml">01a</ref></cell>
+        <cell>-</cell>
+        <cell>Saturday, 26 October 1872</cell>
+        <cell>Dutch</cell>
+    </row>
+<row>
+<cell>002</cell>
+<cell><ref target="let002.xml">002</ref></cell>
+<cell>002</cell>
+<cell>Friday, 13 December 1872</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>003</cell>
+<cell><ref target="let003.xml">003</ref></cell>
+<cell>003</cell>
+<cell>mid-January 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>004</cell>
+<cell><ref target="let004.xml">004</ref></cell>
+<cell>004</cell>
+<cell>Tuesday, 28 January 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>005</cell>
+<cell><ref target="let005.xml">005</ref></cell>
+<cell>005</cell>
+<cell>Monday, 17 March 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>006</cell>
+<cell><ref target="let006.xml">006</ref></cell>
+<cell>006</cell>
+<cell>Monday, 24 March 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>007</cell>
+<cell><ref target="let007.xml">007</ref></cell>
+<cell>007</cell>
+<cell>Monday, 5 May 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>008</cell>
+<cell><ref target="let008.xml">008</ref></cell>
+<cell>008</cell>
+<cell>Friday, 9 May 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>009</cell>
+<cell><ref target="let009.xml">009</ref></cell>
+<cell>009</cell>
+<cell>Friday, 13 June 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>009a</cell>
+<cell><ref target="let010.xml">010</ref></cell>
+<cell>010</cell>
+<cell>Wednesday, 2 July 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>010</cell>
+<cell><ref target="let011.xml">011</ref></cell>
+<cell>011</cell>
+<cell>Sunday, 20 July 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>010a</cell>
+<cell><ref target="let012.xml">012</ref></cell>
+<cell>012</cell>
+<cell>Thursday, 7 August 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>011</cell>
+<cell><ref target="let013.xml">013</ref></cell>
+<cell>013</cell>
+<cell>Saturday, 13 September 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>011a</cell>
+<cell><ref target="let014.xml">014</ref></cell>
+<cell>014</cell>
+<cell>between about Thursday, 16 October and Friday, 31 October 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>012</cell>
+<cell><ref target="let015.xml">015</ref></cell>
+<cell>015</cell>
+<cell>Wednesday, 19 November 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>012a</cell>
+<cell><ref target="let016.xml">016</ref></cell>
+<cell>016</cell>
+<cell>Thursday, 20 November 1873</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>013</cell>
+<cell><ref target="let017.xml">017</ref></cell>
+<cell>017</cell>
+<cell>beginning of January 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>013a</cell>
+<cell><ref target="let018.xml">018</ref></cell>
+<cell>018</cell>
+<cell>Monday, 9 February 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>014</cell>
+<cell><ref target="let019.xml">019</ref></cell>
+<cell>019</cell>
+<cell>Friday, 20 February 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>014a</cell>
+<cell><ref target="let020.xml">020</ref></cell>
+<cell>020</cell>
+<cell>Tuesday, 3 March 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>015</cell>
+<cell><ref target="let021.xml">021</ref></cell>
+<cell>021</cell>
+<cell>Monday, 30 March 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>016</cell>
+<cell><ref target="let022.xml">022</ref></cell>
+<cell>022</cell>
+<cell>Thursday, 30 April 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>017</cell>
+<cell><ref target="let023.xml">023</ref></cell>
+<cell>023</cell>
+<cell>Tuesday, 16 June 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let024.xml">024</ref></cell>
+<cell>024</cell>
+<cell>Tuesday, 7 July 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>018</cell>
+<cell><ref target="let025.xml">025</ref></cell>
+<cell>025</cell>
+<cell>Friday, 10 July 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>019</cell>
+<cell><ref target="let026.xml">026</ref></cell>
+<cell>026</cell>
+<cell>Tuesday, 21 July 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>020</cell>
+<cell><ref target="let027.xml">027</ref></cell>
+<cell>027</cell>
+<cell>Friday, 31 July 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>021</cell>
+<cell><ref target="let028.xml">028</ref></cell>
+<cell>028</cell>
+<cell>Monday, 10 August 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>022</cell>
+<cell><ref target="let029.xml">029</ref></cell>
+<cell>029</cell>
+<cell>between Monday, 4 January and Friday, 5 March 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>023</cell>
+<cell><ref target="let030.xml">030</ref></cell>
+<cell>030</cell>
+<cell>Saturday, 6 March 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>024</cell>
+<cell><ref target="let031.xml">031</ref></cell>
+<cell>031</cell>
+<cell>Tuesday, 6 April 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>025</cell>
+<cell><ref target="let032.xml">032</ref></cell>
+<cell>032</cell>
+<cell>between Tuesday, 13 and Sunday, 18 April 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>026</cell>
+<cell><ref target="let033.xml">033</ref></cell>
+<cell>033</cell>
+<cell>Saturday, 8 May 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>027</cell>
+<cell><ref target="let034.xml">034</ref></cell>
+<cell>034</cell>
+<cell>Monday, 31 May 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>028</cell>
+<cell><ref target="let035.xml">035</ref></cell>
+<cell>035</cell>
+<cell>Saturday, 19 June 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>029</cell>
+<cell><ref target="let036.xml">036</ref></cell>
+<cell>036</cell>
+<cell>Tuesday, 29 June 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>030</cell>
+<cell><ref target="let037.xml">037</ref></cell>
+<cell>037</cell>
+<cell>Tuesday, 6 July 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>031</cell>
+<cell><ref target="let038.xml">038</ref></cell>
+<cell>038</cell>
+<cell>Thursday, 15 July 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>032</cell>
+<cell><ref target="let039.xml">039</ref></cell>
+<cell>039</cell>
+<cell>Saturday, 24 July 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>033</cell>
+<cell><ref target="let040.xml">040</ref></cell>
+<cell>040</cell>
+<cell>Friday, 13 August 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>034</cell>
+<cell><ref target="let041.xml">041</ref></cell>
+<cell>041</cell>
+<cell>between Monday, 16 August and Wednesday, 1 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>035</cell>
+<cell><ref target="let042.xml">042</ref></cell>
+<cell>042</cell>
+<cell>Thursday, 2 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let043.xml">043</ref></cell>
+<cell>043</cell>
+<cell>Thursday, 2 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>036</cell>
+<cell><ref target="let044.xml">044</ref></cell>
+<cell>044</cell>
+<cell>Saturday, 4 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>036a</cell>
+<cell><ref target="let045.xml">045</ref></cell>
+<cell>045</cell>
+<cell>Tuesday, 7 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>036a</cell>
+<cell><ref target="let046.xml">046</ref></cell>
+<cell>045</cell>
+<cell>on or about Thursday, 9 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>037</cell>
+<cell><ref target="let047.xml">047</ref></cell>
+<cell>046</cell>
+<cell>Sunday, 12 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>037a</cell>
+<cell><ref target="let048.xml">048</ref></cell>
+<cell>047</cell>
+<cell>Monday, 13 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>038</cell>
+<cell><ref target="let049.xml">049</ref></cell>
+<cell>048</cell>
+<cell>Friday, 17 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>039</cell>
+<cell><ref target="let050.xml">050</ref></cell>
+<cell>049</cell>
+<cell>Saturday, 25 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>039b</cell>
+<cell><ref target="let051.xml">051</ref></cell>
+<cell>050</cell>
+<cell>Monday, 27 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>039a</cell>
+<cell><ref target="let052.xml">052</ref></cell>
+<cell>051</cell>
+<cell>Wednesday, 29 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>040</cell>
+<cell><ref target="let053.xml">053</ref></cell>
+<cell>052</cell>
+<cell>Thursday, 30 September 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>041</cell>
+<cell><ref target="let054.xml">054</ref></cell>
+<cell>053</cell>
+<cell>Wednesday, 6 October 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>042</cell>
+<cell><ref target="let055.xml">055</ref></cell>
+<cell>054</cell>
+<cell>Monday, 11 October 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>043</cell>
+<cell><ref target="let056.xml">056</ref></cell>
+<cell>055</cell>
+<cell>Thursday, 14 October 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>044</cell>
+<cell><ref target="let057.xml">057</ref></cell>
+<cell>056</cell>
+<cell>Tuesday, 9 November 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>045</cell>
+<cell><ref target="let058.xml">058</ref></cell>
+<cell>057</cell>
+<cell>Monday, 15 November 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>046</cell>
+<cell><ref target="let059.xml">059</ref></cell>
+<cell>058</cell>
+<cell>Saturday, 4 December 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>047</cell>
+<cell><ref target="let060.xml">060</ref></cell>
+<cell>059</cell>
+<cell>Thursday, 9 December 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>048</cell>
+<cell><ref target="let061.xml">061</ref></cell>
+<cell>060</cell>
+<cell>Friday, 10 December 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>049</cell>
+<cell><ref target="let062.xml">062</ref></cell>
+<cell>061</cell>
+<cell>Monday, 13 December 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let063.xml">063</ref></cell>
+<cell>062</cell>
+<cell>Sunday, 19 December 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let064.xml">064</ref></cell>
+<cell>063</cell>
+<cell>Thursday, 30 December 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>050</cell>
+<cell><ref target="let065.xml">065</ref></cell>
+<cell>064</cell>
+<cell>Monday, 10 January 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>051</cell>
+<cell><ref target="let066.xml">066</ref></cell>
+<cell>065</cell>
+<cell>on or about Monday, 17 January 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>052</cell>
+<cell><ref target="let067.xml">067</ref></cell>
+<cell>066</cell>
+<cell>on or about Monday, 24 January 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>053</cell>
+<cell><ref target="let068.xml">068</ref></cell>
+<cell>067</cell>
+<cell>Wednesday, 2 February 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>054</cell>
+<cell><ref target="let069.xml">069</ref></cell>
+<cell>068</cell>
+<cell>Monday, 7 February 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>055</cell>
+<cell><ref target="let070.xml">070</ref></cell>
+<cell>069</cell>
+<cell>Saturday, 19 February 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>056</cell>
+<cell><ref target="let071.xml">071</ref></cell>
+<cell>070</cell>
+<cell>Wednesday, 15 March 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>057</cell>
+<cell><ref target="let072.xml">072</ref></cell>
+<cell>071</cell>
+<cell>Thursday, 23 March 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>058</cell>
+<cell><ref target="let073.xml">073</ref></cell>
+<cell>072</cell>
+<cell>Tuesday, 28 March 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>059</cell>
+<cell><ref target="let074.xml">074</ref></cell>
+<cell>073</cell>
+<cell>Tuesday, 4 April 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let075.xml">075</ref></cell>
+<cell>-</cell>
+<cell>Monday, 17 April 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>060</cell>
+<cell><ref target="let076.xml">076</ref></cell>
+<cell>074</cell>
+<cell>Monday, 17 April 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>061</cell>
+<cell><ref target="let077.xml">077</ref></cell>
+<cell>075</cell>
+<cell>Monday, 17 April 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>062</cell>
+<cell><ref target="let078.xml">078</ref></cell>
+<cell>076</cell>
+<cell>Friday, 21 April 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>063</cell>
+<cell><ref target="let079.xml">079</ref></cell>
+<cell>077</cell>
+<cell>Friday, 28 April 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>064</cell>
+<cell><ref target="let080.xml">080</ref></cell>
+<cell>078</cell>
+<cell>Monday, 1 May 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>065</cell>
+<cell><ref target="let081.xml">081</ref></cell>
+<cell>079</cell>
+<cell>Saturday, 6 May 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>066</cell>
+<cell><ref target="let082.xml">082</ref></cell>
+<cell>080</cell>
+<cell>Friday, 12 May 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>067</cell>
+<cell><ref target="let083.xml">083</ref></cell>
+<cell>081</cell>
+<cell>Wednesday, 31 May 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>069</cell>
+<cell><ref target="let084.xml">084</ref></cell>
+<cell>082</cell>
+<cell>Saturday, 17 June 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>070</cell>
+<cell><ref target="let085.xml">085</ref></cell>
+<cell>083</cell>
+<cell>Monday, 3 or Tuesday, 4 July 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>071</cell>
+<cell><ref target="let086.xml">086</ref></cell>
+<cell>084</cell>
+<cell>Saturday, 8 July 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>072</cell>
+<cell><ref target="let087.xml">087</ref></cell>
+<cell>085</cell>
+<cell>Wednesday, 2 August 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>073</cell>
+<cell><ref target="let088.xml">088</ref></cell>
+<cell>087</cell>
+<cell>Friday, 18 August 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>074 / 082a-2 / 082a-1</cell>
+<cell><ref target="let089.xml">089</ref></cell>
+<cell>088 / 089 / 090</cell>
+<cell>Saturday, 26 August 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>082a-1</cell>
+<cell><ref target="let090.xml">090</ref></cell>
+<cell>090</cell>
+<cell>between about Saturday, 2 and Friday, 8 September 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>068</cell>
+<cell><ref target="let091.xml">091</ref></cell>
+<cell>086</cell>
+<cell>between Saturday, 16 and Friday, 22 September 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>075</cell>
+<cell><ref target="let092.xml">092</ref></cell>
+<cell>091</cell>
+<cell>Tuesday, 3 October 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>076</cell>
+<cell><ref target="let093.xml">093</ref></cell>
+<cell>092</cell>
+<cell>Saturday, 7 and Sunday, 8 October 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>077</cell>
+<cell><ref target="let094.xml">094</ref></cell>
+<cell>093</cell>
+<cell>Friday, 13 October 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>078</cell>
+<cell><ref target="let095.xml">095</ref></cell>
+<cell>094</cell>
+<cell>between Monday, 23 and on or about Wednesday, 25 October 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>079 / -</cell>
+<cell><ref target="let096.xml">096</ref></cell>
+<cell>095 / 096</cell>
+<cell>Friday, 3 November 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>080</cell>
+<cell><ref target="let097.xml">097</ref></cell>
+<cell>097</cell>
+<cell>Friday, 10 November 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>081</cell>
+<cell><ref target="let098.xml">098</ref></cell>
+<cell>098</cell>
+<cell>Friday, 17 and Saturday, 18 November 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>082</cell>
+<cell><ref target="let099.xml">099</ref></cell>
+<cell>099</cell>
+<cell>Saturday, 25 November 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>083</cell>
+<cell><ref target="let100.xml">100</ref></cell>
+<cell>100</cell>
+<cell>Sunday, 31 December 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>084</cell>
+<cell><ref target="let101.xml">101</ref></cell>
+<cell>101</cell>
+<cell>Sunday, 21 January 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>085</cell>
+<cell><ref target="let102.xml">102</ref></cell>
+<cell>102</cell>
+<cell>Wednesday, 7 and Thursday, 8 February 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>086</cell>
+<cell><ref target="let103.xml">103</ref></cell>
+<cell>103</cell>
+<cell>Monday, 26 February 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>087</cell>
+<cell><ref target="let104.xml">104</ref></cell>
+<cell>104</cell>
+<cell>Wednesday, 28 February 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let105.xml">105</ref></cell>
+<cell>105</cell>
+<cell>on or about Tuesday, 6 March 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>092</cell>
+<cell><ref target="let106.xml">106</ref></cell>
+<cell>106</cell>
+<cell>Thursday, 8 March 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>087a</cell>
+<cell><ref target="let107.xml">107</ref></cell>
+<cell>107</cell>
+<cell>Thursday, 8 March 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>088</cell>
+<cell><ref target="let108.xml">108</ref></cell>
+<cell>108</cell>
+<cell>Friday, 16 March 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>089</cell>
+<cell><ref target="let109.xml">109</ref></cell>
+<cell>109</cell>
+<cell>Friday, 23 March 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>091-91a</cell>
+<cell><ref target="let110.xml">110</ref></cell>
+<cell>111</cell>
+<cell>Sunday, 8 April 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>090</cell>
+<cell><ref target="let111.xml">111</ref></cell>
+<cell>110</cell>
+<cell>Sunday, 15 April 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>093</cell>
+<cell><ref target="let112.xml">112</ref></cell>
+<cell>112</cell>
+<cell>Sunday, 22 and Monday, 23 April 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>094</cell>
+<cell><ref target="let113.xml">113</ref></cell>
+<cell>113</cell>
+<cell>Monday, 30 April 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>095</cell>
+<cell><ref target="let114.xml">114</ref></cell>
+<cell>114</cell>
+<cell>Saturday, 19 May 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>096</cell>
+<cell><ref target="let115.xml">115</ref></cell>
+<cell>115</cell>
+<cell>Monday, 21 and Tuesday, 22 May 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>097</cell>
+<cell><ref target="let116.xml">116</ref></cell>
+<cell>116</cell>
+<cell>Monday, 28 May 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>098</cell>
+<cell><ref target="let117.xml">117</ref></cell>
+<cell>117</cell>
+<cell>Wednesday, 30 May 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>099</cell>
+<cell><ref target="let118.xml">118</ref></cell>
+<cell>118</cell>
+<cell>Thursday, 31 May 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>100</cell>
+<cell><ref target="let119.xml">119</ref></cell>
+<cell>119</cell>
+<cell>Monday, 4 and Tuesday, 5 June 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>101</cell>
+<cell><ref target="let120.xml">120</ref></cell>
+<cell>120</cell>
+<cell>Tuesday, 12 June 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>101a</cell>
+<cell><ref target="let121.xml">121</ref></cell>
+<cell>121</cell>
+<cell>Monday, 9 July 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>102</cell>
+<cell><ref target="let122.xml">122</ref></cell>
+<cell>122</cell>
+<cell>Sunday, 15 July 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>103</cell>
+<cell><ref target="let123.xml">123</ref></cell>
+<cell>123</cell>
+<cell>Friday, 27 July 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let124.xml">124</ref></cell>
+<cell>-</cell>
+<cell>Friday, 3 August 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>104</cell>
+<cell><ref target="let125.xml">125</ref></cell>
+<cell>124</cell>
+<cell>Friday, 3 August 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>105</cell>
+<cell><ref target="let126.xml">126</ref></cell>
+<cell>125</cell>
+<cell>Sunday, 5 August 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>106</cell>
+<cell><ref target="let127.xml">127</ref></cell>
+<cell>126</cell>
+<cell>Saturday, 18 August 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>107</cell>
+<cell><ref target="let128.xml">128</ref></cell>
+<cell>127</cell>
+<cell>Monday, 27 August 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>108</cell>
+<cell><ref target="let129.xml">129</ref></cell>
+<cell>128</cell>
+<cell>Tuesday, 4 September 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>109</cell>
+<cell><ref target="let130.xml">130</ref></cell>
+<cell>129</cell>
+<cell>Friday, 7 September 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>110</cell>
+<cell><ref target="let131.xml">131</ref></cell>
+<cell>130</cell>
+<cell>Tuesday, 18 September 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>111</cell>
+<cell><ref target="let132.xml">132</ref></cell>
+<cell>131</cell>
+<cell>Sunday, 21 October 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>112</cell>
+<cell><ref target="let133.xml">133</ref></cell>
+<cell>132</cell>
+<cell>Tuesday, 30 October 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>113</cell>
+<cell><ref target="let134.xml">134</ref></cell>
+<cell>133</cell>
+<cell>Monday, 19 November 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>114</cell>
+<cell><ref target="let135.xml">135</ref></cell>
+<cell>134</cell>
+<cell>Saturday, 24 and Sunday, 25 November 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>115</cell>
+<cell><ref target="let136.xml">136</ref></cell>
+<cell>135</cell>
+<cell>Monday, 3 and Tuesday, 4 December 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>116</cell>
+<cell><ref target="let137.xml">137</ref></cell>
+<cell>136</cell>
+<cell>Sunday, 9 December 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>116a</cell>
+<cell><ref target="let138.xml">138</ref></cell>
+<cell>137</cell>
+<cell>Sunday, 30 December 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>117</cell>
+<cell><ref target="let139.xml">139</ref></cell>
+<cell>138</cell>
+<cell>Wednesday, 9 and Thursday, 10 January 1878</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>118</cell>
+<cell><ref target="let140.xml">140</ref></cell>
+<cell>139</cell>
+<cell>Sunday, 10 February 1878</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>119</cell>
+<cell><ref target="let141.xml">141</ref></cell>
+<cell>140</cell>
+<cell>Monday, 18 and Tuesday, 19 February 1878</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>120</cell>
+<cell><ref target="let142.xml">142</ref></cell>
+<cell>141</cell>
+<cell>Sunday, 3 March 1878</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>121</cell>
+<cell><ref target="let143.xml">143</ref></cell>
+<cell>142</cell>
+<cell>Wednesday, 3 April 1878</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>122</cell>
+<cell><ref target="let144.xml">144</ref></cell>
+<cell>143</cell>
+<cell>Monday, 13 May 1878</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>123</cell>
+<cell><ref target="let145.xml">145</ref></cell>
+<cell>144</cell>
+<cell>Monday, 22 July 1878</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>124</cell>
+<cell><ref target="let146.xml">146</ref></cell>
+<cell>145</cell>
+<cell>Monday, 5 August 1878</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>125</cell>
+<cell><ref target="let147.xml">147</ref></cell>
+<cell>146</cell>
+<cell>Thursday, 15 August 1878</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>126</cell>
+<cell><ref target="let148.xml">148</ref></cell>
+<cell>147</cell>
+<cell>on or about Wednesday, 13 and Friday, 15 or Saturday, 16 November 1878</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>127</cell>
+<cell><ref target="let149.xml">149</ref></cell>
+<cell>148</cell>
+<cell>Thursday, 26 December 1878</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>128</cell>
+<cell><ref target="let150.xml">150</ref></cell>
+<cell>149</cell>
+<cell>between Tuesday, 4 and Monday, 31 March 1879</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>129</cell>
+<cell><ref target="let151.xml">151</ref></cell>
+<cell>150</cell>
+<cell>between Tuesday, 1 and Wednesday, 16 April 1879</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>130</cell>
+<cell><ref target="let152.xml">152</ref></cell>
+<cell>151</cell>
+<cell>on or about Thursday, 19 June 1879</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>131</cell>
+<cell><ref target="let153.xml">153</ref></cell>
+<cell>152</cell>
+<cell>Tuesday, 5 August 1879</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>132</cell>
+<cell><ref target="let154.xml">154</ref></cell>
+<cell>153</cell>
+<cell>between about Monday, 11 and Thursday, 14 August 1879</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>133</cell>
+<cell><ref target="let155.xml">155</ref></cell>
+<cell>154</cell>
+<cell>between about Tuesday, 22 and Thursday, 24 June 1880</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>134</cell>
+<cell><ref target="let156.xml">156</ref></cell>
+<cell>155</cell>
+<cell>Friday, 20 August 1880</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>135</cell>
+<cell><ref target="let157.xml">157</ref></cell>
+<cell>156</cell>
+<cell>Tuesday, 7 September 1880</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>136</cell>
+<cell><ref target="let158.xml">158</ref></cell>
+<cell>157</cell>
+<cell>Friday, 24 September 1880</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>137</cell>
+<cell><ref target="let159.xml">159</ref></cell>
+<cell>158</cell>
+<cell>Friday, 15 October 1880</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>138</cell>
+<cell><ref target="let160.xml">160</ref></cell>
+<cell>159</cell>
+<cell>Monday, 1 November 1880</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>139</cell>
+<cell><ref target="let161.xml">161</ref></cell>
+<cell>160</cell>
+<cell>c. end of December 1880 - beginning of January 1881</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>140</cell>
+<cell><ref target="let162.xml">162</ref></cell>
+<cell>161</cell>
+<cell>January 1881</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>141</cell>
+<cell><ref target="let163.xml">163</ref></cell>
+<cell>162</cell>
+<cell>Wednesday, 16 February 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>142</cell>
+<cell><ref target="let164.xml">164</ref></cell>
+<cell>163</cell>
+<cell>Saturday, 2 April 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>143</cell>
+<cell><ref target="let165.xml">165</ref></cell>
+<cell>164</cell>
+<cell>Tuesday, 12 April 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>144</cell>
+<cell><ref target="let166.xml">166</ref></cell>
+<cell>165</cell>
+<cell>on or about Saturday, 30 April or Sunday, 1 May 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>145</cell>
+<cell><ref target="let167.xml">167</ref></cell>
+<cell>166</cell>
+<cell>second half of May 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>146</cell>
+<cell><ref target="let168.xml">168</ref></cell>
+<cell>167</cell>
+<cell>end of June 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>147</cell>
+<cell><ref target="let169.xml">169</ref></cell>
+<cell>168</cell>
+<cell>between about Friday, 15 and on or about Wednesday, 20 July 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>148</cell>
+<cell><ref target="let170.xml">170</ref></cell>
+<cell>169</cell>
+<cell>Friday, 5 August 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>149</cell>
+<cell><ref target="let171.xml">171</ref></cell>
+<cell>170</cell>
+<cell>Friday, 26 August 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>150</cell>
+<cell><ref target="let172.xml">172</ref></cell>
+<cell>171</cell>
+<cell>mid-September 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>151</cell>
+<cell><ref target="let173.xml">173</ref></cell>
+<cell>173</cell>
+<cell>c. the beginning of October 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R01</cell>
+<cell><ref target="let174.xml">174</ref></cell>
+<cell>172</cell>
+<cell>Wednesday, 12 October 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>152</cell>
+<cell><ref target="let175.xml">175</ref></cell>
+<cell>174</cell>
+<cell>between Wednesday, 12 and Saturday, 15 October 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R02</cell>
+<cell><ref target="let176.xml">176</ref></cell>
+<cell>175</cell>
+<cell>Saturday, 15 October 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>165</cell>
+<cell><ref target="let177.xml">177</ref></cell>
+<cell>192</cell>
+<cell>on or about Monday, 17 October 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R03</cell>
+<cell><ref target="let178.xml">178</ref></cell>
+<cell>176</cell>
+<cell>Wednesday, 2 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>153</cell>
+<cell><ref target="let179.xml">179</ref></cell>
+<cell>177</cell>
+<cell>Thursday, 3 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>154</cell>
+<cell><ref target="let180.xml">180</ref></cell>
+<cell>178</cell>
+<cell>Monday, 7 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>155</cell>
+<cell><ref target="let181.xml">181</ref></cell>
+<cell>179</cell>
+<cell>Tuesday, 8 or Wednesday, 9 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>156</cell>
+<cell><ref target="let182.xml">182</ref></cell>
+<cell>180</cell>
+<cell>Thursday, 10 or Friday, 11 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>157</cell>
+<cell><ref target="let183.xml">183</ref></cell>
+<cell>181</cell>
+<cell>Saturday, 12 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R04</cell>
+<cell><ref target="let184.xml">184</ref></cell>
+<cell>182</cell>
+<cell>Saturday, 12 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>158</cell>
+<cell><ref target="let185.xml">185</ref></cell>
+<cell>183</cell>
+<cell>Friday, 18 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>159</cell>
+<cell><ref target="let186.xml">186</ref></cell>
+<cell>184</cell>
+<cell>Friday, 18 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>160</cell>
+<cell><ref target="let187.xml">187</ref></cell>
+<cell>185</cell>
+<cell>Saturday, 19 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R05</cell>
+<cell><ref target="let188.xml">188</ref></cell>
+<cell>186</cell>
+<cell>Monday, 21 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>161</cell>
+<cell><ref target="let189.xml">189</ref></cell>
+<cell>187</cell>
+<cell>Wednesday, 23 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R06</cell>
+<cell><ref target="let190.xml">190</ref></cell>
+<cell>188</cell>
+<cell>Wednesday, 23 November 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>162</cell>
+<cell><ref target="let191.xml">191</ref></cell>
+<cell>189</cell>
+<cell>between Thursday, 1 and Saturday, 3 December 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>163</cell>
+<cell><ref target="let192.xml">192</ref></cell>
+<cell>190</cell>
+<cell>on or about Sunday, 18 December 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>164</cell>
+<cell><ref target="let193.xml">193</ref></cell>
+<cell>191</cell>
+<cell>on or about Friday, 23 December 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>166</cell>
+<cell><ref target="let194.xml">194</ref></cell>
+<cell>194</cell>
+<cell>Thursday, 29 December 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R07</cell>
+<cell><ref target="let195.xml">195</ref></cell>
+<cell>195</cell>
+<cell>Friday, 30 December 1881</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>167</cell>
+<cell><ref target="let196.xml">196</ref></cell>
+<cell>196</cell>
+<cell>on or about Tuesday, 3 January 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>169</cell>
+<cell><ref target="let197.xml">197</ref></cell>
+<cell>198</cell>
+<cell>Thursday, 5 January 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>168</cell>
+<cell><ref target="let198.xml">198</ref></cell>
+<cell>197</cell>
+<cell>Thursday, 5 or Friday, 6 January 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>169</cell>
+<cell><ref target="let199.xml">199</ref></cell>
+<cell>198</cell>
+<cell>Sunday, 8 or Monday, 9 January 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>170</cell>
+<cell><ref target="let200.xml">200</ref></cell>
+<cell>199</cell>
+<cell>on or about Saturday, 14 January 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>171</cell>
+<cell><ref target="let201.xml">201</ref></cell>
+<cell>200</cell>
+<cell>Saturday, 21 January 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>172</cell>
+<cell><ref target="let202.xml">202</ref></cell>
+<cell>201</cell>
+<cell>Sunday, 22 January 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>173</cell>
+<cell><ref target="let203.xml">203</ref></cell>
+<cell>202</cell>
+<cell>Thursday, 26 January 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>174</cell>
+<cell><ref target="let204.xml">204</ref></cell>
+<cell>203</cell>
+<cell>Monday, 13 February 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>176</cell>
+<cell><ref target="let205.xml">205</ref></cell>
+<cell>205</cell>
+<cell>Saturday, 18 February 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>177</cell>
+<cell><ref target="let206.xml">206</ref></cell>
+<cell>206</cell>
+<cell>Saturday, 25 February 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>178</cell>
+<cell><ref target="let207.xml">207</ref></cell>
+<cell>207</cell>
+<cell>Friday, 3 March 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>179</cell>
+<cell><ref target="let208.xml">208</ref></cell>
+<cell>208</cell>
+<cell>between about Monday, 6 and on or about Thursday, 9 March 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>175</cell>
+<cell><ref target="let209.xml">209</ref></cell>
+<cell>204</cell>
+<cell>between about Monday, 6 and on or about Thursday, 9 March 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>180</cell>
+<cell><ref target="let210.xml">210</ref></cell>
+<cell>209</cell>
+<cell>Saturday, 11 March 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>181</cell>
+<cell><ref target="let211.xml">211</ref></cell>
+<cell>210</cell>
+<cell>Saturday, 11 March 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>182</cell>
+<cell><ref target="let212.xml">212</ref></cell>
+<cell>211</cell>
+<cell>between about Thursday, 16 and on or about Monday, 20 March 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>183</cell>
+<cell><ref target="let213.xml">213</ref></cell>
+<cell>212</cell>
+<cell>Friday, 24 March 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>184</cell>
+<cell><ref target="let214.xml">214</ref></cell>
+<cell>213</cell>
+<cell>on or about Sunday, 2 April 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>185</cell>
+<cell><ref target="let215.xml">215</ref></cell>
+<cell>214</cell>
+<cell>on or about Thursday, 6 April 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>186</cell>
+<cell><ref target="let216.xml">216</ref></cell>
+<cell>215</cell>
+<cell>on or about Monday, 10 April 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>187</cell>
+<cell><ref target="let217.xml">217</ref></cell>
+<cell>216</cell>
+<cell>on or about Friday, 14 April 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>188</cell>
+<cell><ref target="let218.xml">218</ref></cell>
+<cell>217</cell>
+<cell>Tuesday, 18 or Wednesday, 19 April 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>189</cell>
+<cell><ref target="let219.xml">219</ref></cell>
+<cell>218</cell>
+<cell>on or about Friday, 21 April 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>190</cell>
+<cell><ref target="let220.xml">220</ref></cell>
+<cell>219</cell>
+<cell>on or about Sunday, 23 April 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>191</cell>
+<cell><ref target="let221.xml">221</ref></cell>
+<cell>220</cell>
+<cell>or about Wednesday, 26 April 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>195</cell>
+<cell><ref target="let222.xml">222</ref></cell>
+<cell>221</cell>
+<cell>Monday, 1 May 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>196</cell>
+<cell><ref target="let223.xml">223</ref></cell>
+<cell>222</cell>
+<cell>Tuesday, 2 May 1882</cell>
+<cell>English</cell>
+</row>
+<row>
+<cell>192</cell>
+<cell><ref target="let224.xml">224</ref></cell>
+<cell>223</cell>
+<cell>on or about Sunday, 7 May 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>194</cell>
+<cell><ref target="let225.xml">225</ref></cell>
+<cell>224</cell>
+<cell>on or about Wednesday, 10 May 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>197</cell>
+<cell><ref target="let226.xml">226</ref></cell>
+<cell>225</cell>
+<cell>Friday, 12 or Saturday, 13 May 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>198</cell>
+<cell><ref target="let227.xml">227</ref></cell>
+<cell>226</cell>
+<cell>Sunday, 14 or Monday, 15 May 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>193</cell>
+<cell><ref target="let228.xml">228</ref></cell>
+<cell>227</cell>
+<cell>on or about Tuesday, 16 May 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>199</cell>
+<cell><ref target="let229.xml">229</ref></cell>
+<cell>228</cell>
+<cell>on or about Thursday, 18 May 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>200</cell>
+<cell><ref target="let230.xml">230</ref></cell>
+<cell>229</cell>
+<cell>on or about Tuesday, 23 May 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>202</cell>
+<cell><ref target="let231.xml">231</ref></cell>
+<cell>230</cell>
+<cell>Saturday, 27 May 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R08</cell>
+<cell><ref target="let232.xml">232</ref></cell>
+<cell>231</cell>
+<cell>Sunday, 28 May 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>203</cell>
+<cell><ref target="let233.xml">233</ref></cell>
+<cell>232</cell>
+<cell>Tuesday, 30 May 1882</cell>
+<cell>English</cell>
+</row>
+<row>
+<cell>204 / 201</cell>
+<cell><ref target="let234.xml">234</ref></cell>
+<cell>233 / 234</cell>
+<cell>Thursday, 1 and Friday, 2 June 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>205</cell>
+<cell><ref target="let235.xml">235</ref></cell>
+<cell>235</cell>
+<cell>Saturday, 3 June 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R09</cell>
+<cell><ref target="let236.xml">236</ref></cell>
+<cell>236</cell>
+<cell>Tuesday, 6 June 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>206</cell>
+<cell><ref target="let237.xml">237</ref></cell>
+<cell>237</cell>
+<cell>on or about Thursday, 8 June 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>207</cell>
+<cell><ref target="let238.xml">238</ref></cell>
+<cell>238</cell>
+<cell>Friday, 9 June 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>208</cell>
+<cell><ref target="let239.xml">239</ref></cell>
+<cell>239</cell>
+<cell>Thursday, 22 June 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R10</cell>
+<cell><ref target="let240.xml">240</ref></cell>
+<cell>240</cell>
+<cell>Saturday, 24 June 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>209</cell>
+<cell><ref target="let241.xml">241</ref></cell>
+<cell>241</cell>
+<cell>Saturday, 1 July 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>210</cell>
+<cell><ref target="let242.xml">242</ref></cell>
+<cell>242</cell>
+<cell>Sunday, 2 July 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>211</cell>
+<cell><ref target="let243.xml">243</ref></cell>
+<cell>243</cell>
+<cell>Tuesday, 4 July 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>212</cell>
+<cell><ref target="let244.xml">244</ref></cell>
+<cell>244</cell>
+<cell>Thursday, 6 July 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>213 / 214</cell>
+<cell><ref target="let245.xml">245</ref></cell>
+<cell>245 / 246</cell>
+<cell>Thursday, 6 and Friday, 7 July 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>215</cell>
+<cell><ref target="let246.xml">246</ref></cell>
+<cell>247</cell>
+<cell>Saturday, 15 and Sunday, 16 July 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>216</cell>
+<cell><ref target="let247.xml">247</ref></cell>
+<cell>248</cell>
+<cell>Tuesday, 18 July 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>217</cell>
+<cell><ref target="let248.xml">248</ref></cell>
+<cell>249</cell>
+<cell>Wednesday, 19 July 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>218</cell>
+<cell><ref target="let249.xml">249</ref></cell>
+<cell>250</cell>
+<cell>on or about Friday, 21 July 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>219</cell>
+<cell><ref target="let250.xml">250</ref></cell>
+<cell>251</cell>
+<cell>Sunday, 23 July 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>220</cell>
+<cell><ref target="let251.xml">251</ref></cell>
+<cell>252</cell>
+<cell>Wednesday, 26 July 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>221</cell>
+<cell><ref target="let252.xml">252</ref></cell>
+<cell>253</cell>
+<cell>Monday, 31 July 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>222</cell>
+<cell><ref target="let253.xml">253</ref></cell>
+<cell>254</cell>
+<cell>Saturday, 5 August 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>223</cell>
+<cell><ref target="let254.xml">254</ref></cell>
+<cell>255</cell>
+<cell>Saturday, 5 or Sunday, 6 August 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>224</cell>
+<cell><ref target="let255.xml">255</ref></cell>
+<cell>256</cell>
+<cell>Thursday, 10 and Friday, 11 August 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R11</cell>
+<cell><ref target="let256.xml">256</ref></cell>
+<cell>257</cell>
+<cell>Sunday, 13 August 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>225</cell>
+<cell><ref target="let257.xml">257</ref></cell>
+<cell>258</cell>
+<cell>Monday, 14 August 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>227</cell>
+<cell><ref target="let258.xml">258</ref></cell>
+<cell>260</cell>
+<cell>Sunday, 20 August 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>226</cell>
+<cell><ref target="let259.xml">259</ref></cell>
+<cell>259</cell>
+<cell>Saturday, 26 August 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>228</cell>
+<cell><ref target="let260.xml">260</ref></cell>
+<cell>261</cell>
+<cell>Sunday, 3 September 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>229</cell>
+<cell><ref target="let261.xml">261</ref></cell>
+<cell>262</cell>
+<cell>Saturday, 9 September 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>230</cell>
+<cell><ref target="let262.xml">262</ref></cell>
+<cell>263</cell>
+<cell>Monday, 11 September 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R12</cell>
+<cell><ref target="let263.xml">263</ref></cell>
+<cell>264</cell>
+<cell>between about Tuesday, 12 and Sunday, 17 September 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>231</cell>
+<cell><ref target="let264.xml">264</ref></cell>
+<cell>265</cell>
+<cell>Sunday, 17 September 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>232 / 231</cell>
+<cell><ref target="let265.xml">265</ref></cell>
+<cell>266 / 265</cell>
+<cell>Sunday, 17 or Monday, 18 September 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>233</cell>
+<cell><ref target="let266.xml">266</ref></cell>
+<cell>268</cell>
+<cell>Monday, 18 September 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R13</cell>
+<cell><ref target="let267.xml">267</ref></cell>
+<cell>267</cell>
+<cell>on or about Tuesday, 19 September 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R14</cell>
+<cell><ref target="let268.xml">268</ref></cell>
+<cell>269</cell>
+<cell>on or about Saturday, 23 September 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>234</cell>
+<cell><ref target="let269.xml">269</ref></cell>
+<cell>270</cell>
+<cell>Monday, 25 September 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>235</cell>
+<cell><ref target="let270.xml">270</ref></cell>
+<cell>271</cell>
+<cell>on or about Sunday, 1 October 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>236</cell>
+<cell><ref target="let271.xml">271</ref></cell>
+<cell>272</cell>
+<cell>Sunday, 8 October 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>238</cell>
+<cell><ref target="let272.xml">272</ref></cell>
+<cell>273</cell>
+<cell>Sunday, 15 October 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R15</cell>
+<cell><ref target="let273.xml">273</ref></cell>
+<cell>277</cell>
+<cell>on or about Sunday, 22 October 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>237</cell>
+<cell><ref target="let274.xml">274</ref></cell>
+<cell>274</cell>
+<cell>Sunday, 22 October 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R28</cell>
+<cell><ref target="let275.xml">275</ref></cell>
+<cell>275</cell>
+<cell>between about Tuesday, 24 and about Friday, 27 October 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R16</cell>
+<cell><ref target="let276.xml">276</ref></cell>
+<cell>278</cell>
+<cell>on or about Sunday, 29 October 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>239</cell>
+<cell><ref target="let277.xml">277</ref></cell>
+<cell>276</cell>
+<cell>Sunday, 29 October 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>240</cell>
+<cell><ref target="let278.xml">278</ref></cell>
+<cell>279</cell>
+<cell>Wednesday, 1 November 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R17</cell>
+<cell><ref target="let279.xml">279</ref></cell>
+<cell>280</cell>
+<cell>Wednesday, 1 November 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>241</cell>
+<cell><ref target="let280.xml">280</ref></cell>
+<cell>281</cell>
+<cell>Sunday, 5 November 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>243</cell>
+<cell><ref target="let281.xml">281</ref></cell>
+<cell>283</cell>
+<cell>on or about Tuesday, 7 November 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>244</cell>
+<cell><ref target="let282.xml">282</ref></cell>
+<cell>284</cell>
+<cell>Tuesday, 14 November 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>245</cell>
+<cell><ref target="let283.xml">283</ref></cell>
+<cell>286</cell>
+<cell>Thursday, 16 or Friday, 17 November 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R19</cell>
+<cell><ref target="let284.xml">284</ref></cell>
+<cell>285</cell>
+<cell>Friday, 17 or Saturday, 18 November 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>246</cell>
+<cell><ref target="let285.xml">285</ref></cell>
+<cell>287</cell>
+<cell>Wednesday, 22 November 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>247</cell>
+<cell><ref target="let286.xml">286</ref></cell>
+<cell>288</cell>
+<cell>Friday, 24 November 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R18</cell>
+<cell><ref target="let287.xml">287</ref></cell>
+<cell>289</cell>
+<cell>Friday, 24 November 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>248</cell>
+<cell><ref target="let288.xml">288</ref></cell>
+<cell>290</cell>
+<cell>Sunday, 26 and Monday, 27 November 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>249</cell>
+<cell><ref target="let289.xml">289</ref></cell>
+<cell>291</cell>
+<cell>Friday, 1 December 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>250</cell>
+<cell><ref target="let290.xml">290</ref></cell>
+<cell>292</cell>
+<cell>on or about Sunday, 3 December 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>251</cell>
+<cell><ref target="let291.xml">291</ref></cell>
+<cell>293</cell>
+<cell>between Monday, 4 and Saturday, 9 December 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>242</cell>
+<cell><ref target="let292.xml">292</ref></cell>
+<cell>282</cell>
+<cell>Sunday, 10 December 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>252</cell>
+<cell><ref target="let293.xml">293</ref></cell>
+<cell>294</cell>
+<cell>on or about Monday, 11 December 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>253</cell>
+<cell><ref target="let294.xml">294</ref></cell>
+<cell>295</cell>
+<cell>between about Wednesday, 13 and about Monday, 18 December 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>254</cell>
+<cell><ref target="let295.xml">295</ref></cell>
+<cell>296</cell>
+<cell>on or about Friday, 22 December 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>255</cell>
+<cell><ref target="let296.xml">296</ref></cell>
+<cell>297</cell>
+<cell>on or about Wednesday, 27 December 1882</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>256</cell>
+<cell><ref target="let297.xml">297</ref></cell>
+<cell>298</cell>
+<cell>Sunday, 31 December 1882 and Tuesday, 2 January 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>257</cell>
+<cell><ref target="let298.xml">298</ref></cell>
+<cell>299</cell>
+<cell>Wednesday, 3 January 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>258</cell>
+<cell><ref target="let299.xml">299</ref></cell>
+<cell>300</cell>
+<cell>Friday, 5 or Saturday, 6 January 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>259</cell>
+<cell><ref target="let300.xml">300</ref></cell>
+<cell>301</cell>
+<cell>on or about Wednesday, 10 January 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>260 / 261</cell>
+<cell><ref target="let301.xml">301</ref></cell>
+<cell>302 / 305</cell>
+<cell>on or about Saturday, 13 January 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R22</cell>
+<cell><ref target="let302.xml">302</ref></cell>
+<cell>303</cell>
+<cell>The Hague, on or about Thursday, 18 January 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R23</cell>
+<cell><ref target="let303.xml">303</ref></cell>
+<cell>304</cell>
+<cell>on or about Saturday, 20 January 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R24</cell>
+<cell><ref target="let304.xml">304</ref></cell>
+<cell>306</cell>
+<cell>on or about Thursday, 25 January 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>262</cell>
+<cell><ref target="let305.xml">305</ref></cell>
+<cell>307</cell>
+<cell>Friday, 26 or Saturday, 27 January 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>263</cell>
+<cell><ref target="let306.xml">306</ref></cell>
+<cell>308</cell>
+<cell>Saturday, 3 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R20</cell>
+<cell><ref target="let307.xml">307</ref></cell>
+<cell>309</cell>
+<cell>on or about Sunday, 4 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>264</cell>
+<cell><ref target="let308.xml">308</ref></cell>
+<cell>310</cell>
+<cell>Monday, 5 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R21</cell>
+<cell><ref target="let309.xml">309</ref></cell>
+<cell>311</cell>
+<cell>on or about Thursday, 8 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>265</cell>
+<cell><ref target="let310.xml">310</ref></cell>
+<cell>312</cell>
+<cell>Thursday, 8 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R25</cell>
+<cell><ref target="let311.xml">311</ref></cell>
+<cell>313</cell>
+<cell>on or about Saturday, 10 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>266</cell>
+<cell><ref target="let312.xml">312</ref></cell>
+<cell>314</cell>
+<cell>Sunday, 11 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>268a</cell>
+<cell><ref target="let313.xml">313</ref></cell>
+<cell>315</cell>
+<cell>Monday, 12 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R26</cell>
+<cell><ref target="let314.xml">314</ref></cell>
+<cell>316</cell>
+<cell>on or about Tuesday, 13 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let315.xml">315</ref></cell>
+<cell>317</cell>
+<cell>Tuesday, 13 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>267</cell>
+<cell><ref target="let316.xml">316</ref></cell>
+<cell>318</cell>
+<cell>on or about Thursday, 15 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R27</cell>
+<cell><ref target="let317.xml">317</ref></cell>
+<cell>319</cell>
+<cell>on or about Tuesday, 20 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>268</cell>
+<cell><ref target="let318.xml">318</ref></cell>
+<cell>320</cell>
+<cell>Tuesday, 20 or Wednesday, 21 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>269</cell>
+<cell><ref target="let319.xml">319</ref></cell>
+<cell>322</cell>
+<cell>on or about Friday, 23 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let320.xml">320</ref></cell>
+<cell>321</cell>
+<cell>Friday, 23 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R29</cell>
+<cell><ref target="let321.xml">321</ref></cell>
+<cell>323</cell>
+<cell>between about Friday, 23 and Monday, 26 February 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>270</cell>
+<cell><ref target="let322.xml">322</ref></cell>
+<cell>324</cell>
+<cell>on or about Friday, 2 March 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>271</cell>
+<cell><ref target="let323.xml">323</ref></cell>
+<cell>325</cell>
+<cell>on or about Saturday, 3 March 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>272</cell>
+<cell><ref target="let324.xml">324</ref></cell>
+<cell>326</cell>
+<cell>on or about Sunday, 4 March 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R30</cell>
+<cell><ref target="let325.xml">325</ref></cell>
+<cell>327</cell>
+<cell>on or about Monday, 5 March 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>273</cell>
+<cell><ref target="let326.xml">326</ref></cell>
+<cell>328</cell>
+<cell>on or about Tuesday, 6 March 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>274</cell>
+<cell><ref target="let327.xml">327</ref></cell>
+<cell>329</cell>
+<cell>Sunday, 11 March 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let328.xml">328</ref></cell>
+<cell>331</cell>
+<cell>Wednesday, 14 March 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R31</cell>
+<cell><ref target="let329.xml">329</ref></cell>
+<cell>330</cell>
+<cell>Thursday, 15 or Friday, 16 March 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>276</cell>
+<cell><ref target="let330.xml">330</ref></cell>
+<cell>334</cell>
+<cell>Sunday, 18 March 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>275</cell>
+<cell><ref target="let331.xml">331</ref></cell>
+<cell>332</cell>
+<cell>on or about Wednesday, 21 March 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R32 / R43</cell>
+<cell><ref target="let332.xml">332</ref></cell>
+<cell>333 / 440</cell>
+<cell>on or about Wednesday, 21 March 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>277</cell>
+<cell><ref target="let333.xml">333</ref></cell>
+<cell>335</cell>
+<cell>on or about Thursday, 29 March and Sunday, 1 April 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>278</cell>
+<cell><ref target="let334.xml">334</ref></cell>
+<cell>336</cell>
+<cell>on or about Monday, 2 April 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R33</cell>
+<cell><ref target="let335.xml">335</ref></cell>
+<cell>337</cell>
+<cell>on or about Tuesday, 3 April 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>279</cell>
+<cell><ref target="let336.xml">336</ref></cell>
+<cell>338</cell>
+<cell>on or about Wednesday, 11 April 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>280</cell>
+<cell><ref target="let337.xml">337</ref></cell>
+<cell>339</cell>
+<cell>on or about Saturday, 21 April 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>281</cell>
+<cell><ref target="let338.xml">338</ref></cell>
+<cell>340</cell>
+<cell>Monday, 30 April 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>283</cell>
+<cell><ref target="let339.xml">339</ref></cell>
+<cell>342</cell>
+<cell>on or about Monday, 7 May 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>282</cell>
+<cell><ref target="let340.xml">340</ref></cell>
+<cell>341</cell>
+<cell>Wednesday, 2 or Thursday, 3 May 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R34</cell>
+<cell><ref target="let341.xml">341</ref></cell>
+<cell>343</cell>
+<cell>on or about Wednesday, 9 May 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>284</cell>
+<cell><ref target="let342.xml">342</ref></cell>
+<cell>344</cell>
+<cell>on or about Thursday, 10 May 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>285</cell>
+<cell><ref target="let343.xml">343</ref></cell>
+<cell>345</cell>
+<cell>on or about Sunday, 20 May 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>286</cell>
+<cell><ref target="let344.xml">344</ref></cell>
+<cell>346</cell>
+<cell>on or about Monday, 21 May 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R35 / R34</cell>
+<cell><ref target="let345.xml">345</ref></cell>
+<cell>347 / 343</cell>
+<cell>on or about Monday, 21 May 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R36</cell>
+<cell><ref target="let346.xml">346</ref></cell>
+<cell>348</cell>
+<cell>on or about Friday, 25 May 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>287</cell>
+<cell><ref target="let347.xml">347</ref></cell>
+<cell>349</cell>
+<cell>on or about Wednesday, 30 May 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>288</cell>
+<cell><ref target="let348.xml">348</ref></cell>
+<cell>350</cell>
+<cell>Sunday, 3 June 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>290</cell>
+<cell><ref target="let349.xml">349</ref></cell>
+<cell>351</cell>
+<cell>Sunday, 3 June 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>289</cell>
+<cell><ref target="let350.xml">350</ref></cell>
+<cell>352</cell>
+<cell>on or about Tuesday, 5 June 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>291</cell>
+<cell><ref target="let351.xml">351</ref></cell>
+<cell>353</cell>
+<cell>on or about Thursday, 7 June 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>292</cell>
+<cell><ref target="let352.xml">352</ref></cell>
+<cell>354</cell>
+<cell>on or about Monday, 11 June 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>293</cell>
+<cell><ref target="let353.xml">353</ref></cell>
+<cell>355</cell>
+<cell>on or about Friday, 15 June 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R37</cell>
+<cell><ref target="let354.xml">354</ref></cell>
+<cell>356</cell>
+<cell>on or about Friday, 15 June 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>294</cell>
+<cell><ref target="let355.xml">355</ref></cell>
+<cell>357</cell>
+<cell>on or about Saturday, 16 June 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>295</cell>
+<cell><ref target="let356.xml">356</ref></cell>
+<cell>358</cell>
+<cell>Friday, 22 June 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>296</cell>
+<cell><ref target="let357.xml">357</ref></cell>
+<cell>359</cell>
+<cell>on or about Wednesday, 27 June 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>297</cell>
+<cell><ref target="let358.xml">358</ref></cell>
+<cell>360</cell>
+<cell>Monday, 2 July 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R38</cell>
+<cell><ref target="let359.xml">359</ref></cell>
+<cell>361</cell>
+<cell>on or about Tuesday, 3 July 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>298</cell>
+<cell><ref target="let360.xml">360</ref></cell>
+<cell>362</cell>
+<cell>on or about Saturday, 7 July 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>299</cell>
+<cell><ref target="let361.xml">361</ref></cell>
+<cell>363</cell>
+<cell>on or about Wednesday, 11 July 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>300 / -</cell>
+<cell><ref target="let362.xml">362</ref></cell>
+<cell>365 / 364</cell>
+<cell>on or about Friday, 13 July 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>301</cell>
+<cell><ref target="let363.xml">363</ref></cell>
+<cell>366</cell>
+<cell>Sunday, 22 July 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>302</cell>
+<cell><ref target="let364.xml">364</ref></cell>
+<cell>367</cell>
+<cell>Sunday, 22 July 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>303</cell>
+<cell><ref target="let365.xml">365</ref></cell>
+<cell>368</cell>
+<cell>Monday, 23 July 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>304</cell>
+<cell><ref target="let366.xml">366</ref></cell>
+<cell>369</cell>
+<cell>on or about Tuesday, 24 July 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>305</cell>
+<cell><ref target="let367.xml">367</ref></cell>
+<cell>370</cell>
+<cell>on or about Wednesday, 25 July 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>306</cell>
+<cell><ref target="let368.xml">368</ref></cell>
+<cell>371</cell>
+<cell>on or about Friday, 27 July 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>307</cell>
+<cell><ref target="let369.xml">369</ref></cell>
+<cell>372</cell>
+<cell>Sunday, 29 and Monday, 30 July 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>308</cell>
+<cell><ref target="let370.xml">370</ref></cell>
+<cell>373</cell>
+<cell>on or about Friday, 3 August 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>309</cell>
+<cell><ref target="let371.xml">371</ref></cell>
+<cell>374</cell>
+<cell>on or about Tuesday, 7 August 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>310</cell>
+<cell><ref target="let372.xml">372</ref></cell>
+<cell>375</cell>
+<cell>Sunday, 12 or Monday, 13 August 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>311</cell>
+<cell><ref target="let373.xml">373</ref></cell>
+<cell>376</cell>
+<cell>Tuesday, 14 August 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>313</cell>
+<cell><ref target="let374.xml">374</ref></cell>
+<cell>378</cell>
+<cell>Friday, 17 August 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>312</cell>
+<cell><ref target="let375.xml">375</ref></cell>
+<cell>377</cell>
+<cell>Saturday, 18 August 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>314</cell>
+<cell><ref target="let376.xml">376</ref></cell>
+<cell>379</cell>
+<cell>Sunday, 19 August 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>315</cell>
+<cell><ref target="let377.xml">377</ref></cell>
+<cell>380</cell>
+<cell>Monday, 20 August 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>316</cell>
+<cell><ref target="let378.xml">378</ref></cell>
+<cell>381</cell>
+<cell>Tuesday, 21 August 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>317</cell>
+<cell><ref target="let379.xml">379</ref></cell>
+<cell>382</cell>
+<cell>between about Thursday, 23 and about Wednesday, 29 August 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>318</cell>
+<cell><ref target="let380.xml">380</ref></cell>
+<cell>383</cell>
+<cell>Sunday, 2 September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>319 / 320</cell>
+<cell><ref target="let381.xml">381</ref></cell>
+<cell>384 / 385</cell>
+<cell>on or about Wednesday, 5 September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>320</cell>
+<cell><ref target="let382.xml">382</ref></cell>
+<cell>385</cell>
+<cell>on or about Thursday, 6 September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>321</cell>
+<cell><ref target="let383.xml">383</ref></cell>
+<cell>386</cell>
+<cell>Friday, 7 or Saturday, 8 September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>322</cell>
+<cell><ref target="let384.xml">384</ref></cell>
+<cell>387</cell>
+<cell>Monday, 10 September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>323</cell>
+<cell><ref target="let385.xml">385</ref></cell>
+<cell>388</cell>
+<cell>Tuesday, 11 and Wednesday, 12 September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>324</cell>
+<cell><ref target="let386.xml">386</ref></cell>
+<cell>389</cell>
+<cell>on or about Friday, 14 September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>325</cell>
+<cell><ref target="let387.xml">387</ref></cell>
+<cell>390</cell>
+<cell>Sunday, 16 September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>326</cell>
+<cell><ref target="let388.xml">388</ref></cell>
+<cell>391</cell>
+<cell>on or about Friday, 21 September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>327</cell>
+<cell><ref target="let389.xml">389</ref></cell>
+<cell>392</cell>
+<cell>Monday, 24 September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>328</cell>
+<cell><ref target="let390.xml">390</ref></cell>
+<cell>393</cell>
+<cell>on or about Wednesday, 26 September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>329</cell>
+<cell><ref target="let391.xml">391</ref></cell>
+<cell>394</cell>
+<cell>Friday, 28 September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>330</cell>
+<cell><ref target="let392.xml">392</ref></cell>
+<cell>395</cell>
+<cell>on or about Wednesday, 3 October 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>331</cell>
+<cell><ref target="let393.xml">393</ref></cell>
+<cell>396</cell>
+<cell>on or about Sunday, 7 October 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>332</cell>
+<cell><ref target="let394.xml">394</ref></cell>
+<cell>397</cell>
+<cell>Friday, 12 October 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>332</cell>
+<cell><ref target="let395.xml">395</ref></cell>
+<cell>397</cell>
+<cell>Friday, 12 or Saturday, 13 October 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>339</cell>
+<cell><ref target="let396.xml">396</ref></cell>
+<cell>404</cell>
+<cell>on or about Monday, 15 October 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>333</cell>
+<cell><ref target="let397.xml">397</ref></cell>
+<cell>398</cell>
+<cell>on or about Tuesday, 16 October 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>335</cell>
+<cell><ref target="let398.xml">398</ref></cell>
+<cell>399</cell>
+<cell>on or about Monday, 22 October 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>334</cell>
+<cell><ref target="let399.xml">399</ref></cell>
+<cell>400</cell>
+<cell>on or about Friday, 26 October 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>336</cell>
+<cell><ref target="let400.xml">400</ref></cell>
+<cell>401</cell>
+<cell>Sunday, 28 October 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>337</cell>
+<cell><ref target="let401.xml">401</ref></cell>
+<cell>402</cell>
+<cell>on or about Wednesday, 31 October 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>340</cell>
+<cell><ref target="let402.xml">402</ref></cell>
+<cell>407</cell>
+<cell>Friday, 2 November 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>339a / 347</cell>
+<cell><ref target="let403.xml">403</ref></cell>
+<cell>405 / 416</cell>
+<cell>on or about Monday, 5 November 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>339b</cell>
+<cell><ref target="let404.xml">404</ref></cell>
+<cell>406</cell>
+<cell>on or about Thursday, 8 November 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>338</cell>
+<cell><ref target="let405.xml">405</ref></cell>
+<cell>403</cell>
+<cell>Sunday, 11 November 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>341</cell>
+<cell><ref target="let406.xml">406</ref></cell>
+<cell>408</cell>
+<cell>Monday, 12 or Tuesday, 13 November 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>342</cell>
+<cell><ref target="let407.xml">407</ref></cell>
+<cell>409</cell>
+<cell>Monday, 26 November 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>343</cell>
+<cell><ref target="let408.xml">408</ref></cell>
+<cell>410</cell>
+<cell>Saturday, 1 December 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>344</cell>
+<cell><ref target="let409.xml">409</ref></cell>
+<cell>411</cell>
+<cell>on or about Thursday, 6 December 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>345</cell>
+<cell><ref target="let410.xml">410</ref></cell>
+<cell>412</cell>
+<cell>on or about Friday, 7 December 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>345a</cell>
+<cell><ref target="let411.xml">411</ref></cell>
+<cell>413</cell>
+<cell>on or about Saturday, 8 December 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let412.xml">412</ref></cell>
+<cell>414</cell>
+<cell>Monday, 10 December 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>346 / 347</cell>
+<cell><ref target="let413.xml">413</ref></cell>
+<cell>415 / 416</cell>
+<cell>on or about Saturday, 15 December 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>347</cell>
+<cell><ref target="let414.xml">414</ref></cell>
+<cell>416</cell>
+<cell>on or about Sunday, 16 December 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>348</cell>
+<cell><ref target="let415.xml">415</ref></cell>
+<cell>417</cell>
+<cell>on or about Tuesday, 18 December 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>349</cell>
+<cell><ref target="let416.xml">416</ref></cell>
+<cell>418</cell>
+<cell>Friday, 21 December 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>350</cell>
+<cell><ref target="let417.xml">417</ref></cell>
+<cell>419</cell>
+<cell>on or about Wednesday, 26 December 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>350a / 193a</cell>
+<cell><ref target="let418.xml">418</ref></cell>
+<cell>420 / 421</cell>
+<cell>on or about Friday, 28 December 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>351</cell>
+<cell><ref target="let419.xml">419</ref></cell>
+<cell>422</cell>
+<cell>on or about Friday, 4 January 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>361</cell>
+<cell><ref target="let420.xml">420</ref></cell>
+<cell>437</cell>
+<cell>between about Sunday, 6 and about Sunday, 13 January 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>351a</cell>
+<cell><ref target="let421.xml">421</ref></cell>
+<cell>423</cell>
+<cell>between about Sunday, 6 and Friday, 18 January 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>360</cell>
+<cell><ref target="let422.xml">422</ref></cell>
+<cell>430</cell>
+<cell>on or about Tuesday, 15 January 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let423.xml">423</ref></cell>
+<cell>425</cell>
+<cell>Thursday, 17 January 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>352</cell>
+<cell><ref target="let424.xml">424</ref></cell>
+<cell>424</cell>
+<cell>Thursday, 17 January 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>353</cell>
+<cell><ref target="let425.xml">425</ref></cell>
+<cell>426</cell>
+<cell>Friday, 18 and Saturday, 19 January 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R39</cell>
+<cell><ref target="let426.xml">426</ref></cell>
+<cell>427</cell>
+<cell>on or about Sunday, 20 January 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>354</cell>
+<cell><ref target="let427.xml">427</ref></cell>
+<cell>428</cell>
+<cell>between about Monday, 21 and Thursday, 24 January 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>355</cell>
+<cell><ref target="let428.xml">428</ref></cell>
+<cell>429</cell>
+<cell>on or about Sunday, 3 February 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>356</cell>
+<cell><ref target="let429.xml">429</ref></cell>
+<cell>431</cell>
+<cell>Wednesday, 13 February 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>357</cell>
+<cell><ref target="let430.xml">430</ref></cell>
+<cell>432</cell>
+<cell>between Monday, 18 and Saturday, 23 February 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R40</cell>
+<cell><ref target="let431.xml">431</ref></cell>
+<cell>433</cell>
+<cell>Tuesday, 26 February 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>358</cell>
+<cell><ref target="let432.xml">432</ref></cell>
+<cell>434</cell>
+<cell>on or about Sunday, 2 March 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R41</cell>
+<cell><ref target="let433.xml">433</ref></cell>
+<cell>435</cell>
+<cell>on or about Sunday, 2 March 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>359 / 364a</cell>
+<cell><ref target="let434.xml">434</ref></cell>
+<cell>436 / 444</cell>
+<cell>between about Wednesday, 5 and about Sunday, 9 March 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R42</cell>
+<cell><ref target="let435.xml">435</ref></cell>
+<cell>439</cell>
+<cell>on or about Saturday, 8 March 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>362 / 380</cell>
+<cell><ref target="let436.xml">436</ref></cell>
+<cell>441 / 465</cell>
+<cell>Monday, 10 March 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R44 / R37</cell>
+<cell><ref target="let437.xml">437</ref></cell>
+<cell>438 / 356</cell>
+<cell>on or about Thursday, 13 March 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>363</cell>
+<cell><ref target="let438.xml">438</ref></cell>
+<cell>442</cell>
+<cell>between about Saturday, 15 and about Wednesday, 19 March 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R43</cell>
+<cell><ref target="let439.xml">439</ref></cell>
+<cell>440</cell>
+<cell>on or about Tuesday, 18 March 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>364 / 364a</cell>
+<cell><ref target="let440.xml">440</ref></cell>
+<cell>443 / 444</cell>
+<cell>on or about Thursday, 20 March 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R45</cell>
+<cell><ref target="let441.xml">441</ref></cell>
+<cell>445</cell>
+<cell>between about Friday, 21 and about Friday, 28 March 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>363a</cell>
+<cell><ref target="let442.xml">442</ref></cell>
+<cell>444</cell>
+<cell>on or about Monday, 24 March 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>365 / 380</cell>
+<cell><ref target="let443.xml">443</ref></cell>
+<cell>446 / 465</cell>
+<cell>on or about Friday, 28 March 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>366</cell>
+<cell><ref target="let444.xml">444</ref></cell>
+<cell>447</cell>
+<cell>early April 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>367</cell>
+<cell><ref target="let445.xml">445</ref></cell>
+<cell>448</cell>
+<cell>Wednesday, 30 April 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>368</cell>
+<cell><ref target="let446.xml">446</ref></cell>
+<cell>449</cell>
+<cell>between about Monday, 12 and about Thursday, 15 May 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>369</cell>
+<cell><ref target="let447.xml">447</ref></cell>
+<cell>450</cell>
+<cell>on or about Wednesday, 28 May 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R50</cell>
+<cell><ref target="let448.xml">448</ref></cell>
+<cell>451</cell>
+<cell>on or about Thursday, 29 May 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>370</cell>
+<cell><ref target="let449.xml">449</ref></cell>
+<cell>452</cell>
+<cell>on or about Friday, 6 June 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>371</cell>
+<cell><ref target="let450.xml">450</ref></cell>
+<cell>453</cell>
+<cell>mid June 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>372</cell>
+<cell><ref target="let451.xml">451</ref></cell>
+<cell>454</cell>
+<cell>on or about Wednesday, 2 July 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>373</cell>
+<cell><ref target="let452.xml">452</ref></cell>
+<cell>455</cell>
+<cell>on or about Sunday, 20 July 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>374</cell>
+<cell><ref target="let453.xml">453</ref></cell>
+<cell>456</cell>
+<cell>on or about Monday, 4 August 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R47</cell>
+<cell><ref target="let454.xml">454</ref></cell>
+<cell>457</cell>
+<cell>between mid August and early September 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>355b</cell>
+<cell><ref target="let455.xml">455</ref></cell>
+<cell>486</cell>
+<cell>on or about Saturday, 23 August 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>375</cell>
+<cell><ref target="let456.xml">456</ref></cell>
+<cell>458</cell>
+<cell>on or about Tuesday, 16 September 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>376</cell>
+<cell><ref target="let457.xml">457</ref></cell>
+<cell>459</cell>
+<cell>on or about Tuesday, 16 September 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>377</cell>
+<cell><ref target="let458.xml">458</ref></cell>
+<cell>462</cell>
+<cell>on or about Sunday, 21 September 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R48</cell>
+<cell><ref target="let459.xml">459</ref></cell>
+<cell>460</cell>
+<cell>Sunday, 21 September 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R46</cell>
+<cell><ref target="let460.xml">460</ref></cell>
+<cell>461</cell>
+<cell>Sunday, 21 September 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>379</cell>
+<cell><ref target="let461.xml">461</ref></cell>
+<cell>464</cell>
+<cell>between about Monday, 22 and about Sunday, 28 September 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R49</cell>
+<cell><ref target="let462.xml">462</ref></cell>
+<cell>463</cell>
+<cell>between about Wednesday, 24 and about Monday, 29 September 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>380</cell>
+<cell><ref target="let463.xml">463</ref></cell>
+<cell>465</cell>
+<cell>Tuesday, 30 September 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>378 / 379</cell>
+<cell><ref target="let464.xml">464</ref></cell>
+<cell>467 / 464</cell>
+<cell>Thursday, 2 October 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>381</cell>
+<cell><ref target="let465.xml">465</ref></cell>
+<cell>466</cell>
+<cell>Thursday, 9 October 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>382</cell>
+<cell><ref target="let466.xml">466</ref></cell>
+<cell>468</cell>
+<cell>Wednesday, 22 October 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>383</cell>
+<cell><ref target="let467.xml">467</ref></cell>
+<cell>469</cell>
+<cell>on or about Saturday, 25 October 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>384</cell>
+<cell><ref target="let468.xml">468</ref></cell>
+<cell>470</cell>
+<cell>on or about Sunday, 2 November 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>385</cell>
+<cell><ref target="let469.xml">469</ref></cell>
+<cell>471</cell>
+<cell>on or about Friday, 14 November 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>386</cell>
+<cell><ref target="let470.xml">470</ref></cell>
+<cell>472</cell>
+<cell>on or about Monday, 17 November 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>387</cell>
+<cell><ref target="let471.xml">471</ref></cell>
+<cell>473</cell>
+<cell>on or about Monday, 24 November 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>386b</cell>
+<cell><ref target="let472.xml">472</ref></cell>
+<cell>474</cell>
+<cell>on or about Friday, 28 November 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>388 / 378 / 386a / 355a</cell>
+<cell><ref target="let473.xml">473</ref></cell>
+<cell>475 / 467 / 476 / 480</cell>
+<cell>on or about Saturday, 6 December 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>386a / 388 / 358 / 355a</cell>
+<cell><ref target="let474.xml">474</ref></cell>
+<cell>476 / 475 / 434 / 480</cell>
+<cell>on or about Wednesday, 10 December 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>389</cell>
+<cell><ref target="let475.xml">475</ref></cell>
+<cell>477</cell>
+<cell>on or about Sunday, 14 December 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>390</cell>
+<cell><ref target="let476.xml">476</ref></cell>
+<cell>478</cell>
+<cell>on or about Tuesday, 16 December 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>391</cell>
+<cell><ref target="let477.xml">477</ref></cell>
+<cell>479</cell>
+<cell>Tuesday, 30 December 1884</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let478.xml">478</ref></cell>
+<cell>481</cell>
+<cell>between Thursday, 1 and about Thursday, 8 January 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>392</cell>
+<cell><ref target="let479.xml">479</ref></cell>
+<cell>482</cell>
+<cell>on or about Friday, 23 January 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>393</cell>
+<cell><ref target="let480.xml">480</ref></cell>
+<cell>483</cell>
+<cell>on or about Monday, 26 January 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>388a</cell>
+<cell><ref target="let481.xml">481</ref></cell>
+<cell>484</cell>
+<cell>on or about Friday, 30 January 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>388b</cell>
+<cell><ref target="let482.xml">482</ref></cell>
+<cell>485</cell>
+<cell>on or about Monday, 2 February 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>394</cell>
+<cell><ref target="let483.xml">483</ref></cell>
+<cell>487</cell>
+<cell>between about Thursday, 5 and about Thursday, 26 February 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>395</cell>
+<cell><ref target="let484.xml">484</ref></cell>
+<cell>488</cell>
+<cell>on or about Monday, 2 March 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>396</cell>
+<cell><ref target="let485.xml">485</ref></cell>
+<cell>489</cell>
+<cell>between about Monday, 9 March and about Monday, 23 March 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let486.xml">486</ref></cell>
+<cell>491</cell>
+<cell>Friday, 27 March 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let487.xml">487</ref></cell>
+<cell>490a</cell>
+<cell>Friday, 27 March 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let488.xml">488</ref></cell>
+<cell>490b</cell>
+<cell>Friday, 27 March 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>397</cell>
+<cell><ref target="let489.xml">489</ref></cell>
+<cell>492</cell>
+<cell>on or about Saturday, 4 April 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>398</cell>
+<cell><ref target="let490.xml">490</ref></cell>
+<cell>493</cell>
+<cell>Monday, 6 April 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>399a</cell>
+<cell><ref target="let491.xml">491</ref></cell>
+<cell>494</cell>
+<cell>Thursday, 9 April 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>399</cell>
+<cell><ref target="let492.xml">492</ref></cell>
+<cell>495</cell>
+<cell>Thursday, 9 April 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>400</cell>
+<cell><ref target="let493.xml">493</ref></cell>
+<cell>496</cell>
+<cell>Monday, 13 April 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>401</cell>
+<cell><ref target="let494.xml">494</ref></cell>
+<cell>497</cell>
+<cell>on or about Saturday, 18 April 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>402</cell>
+<cell><ref target="let495.xml">495</ref></cell>
+<cell>499</cell>
+<cell>Tuesday, 21 April 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>403</cell>
+<cell><ref target="let496.xml">496</ref></cell>
+<cell>500</cell>
+<cell>on or about Tuesday, 28 April 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>404</cell>
+<cell><ref target="let497.xml">497</ref></cell>
+<cell>501</cell>
+<cell>Thursday, 30 April 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let498.xml">498</ref></cell>
+<cell>498</cell>
+<cell>early May 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>405</cell>
+<cell><ref target="let499.xml">499</ref></cell>
+<cell>502</cell>
+<cell>on or about Saturday, 2 May 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>406</cell>
+<cell><ref target="let500.xml">500</ref></cell>
+<cell>503</cell>
+<cell>Monday, 4 and Tuesday, 5 May 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>407</cell>
+<cell><ref target="let501.xml">501</ref></cell>
+<cell>504</cell>
+<cell>Wednesday, 6 May 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>408</cell>
+<cell><ref target="let502.xml">502</ref></cell>
+<cell>505</cell>
+<cell>on or about Friday, 22 May 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R51a</cell>
+<cell><ref target="let503.xml">503</ref></cell>
+<cell>507</cell>
+<cell>Sunday 24 May 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R51</cell>
+<cell><ref target="let504.xml">504</ref></cell>
+<cell>508</cell>
+<cell>Monday, 25 May 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>409</cell>
+<cell><ref target="let505.xml">505</ref></cell>
+<cell>506</cell>
+<cell>on or about Thursday, 28 May 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>410 / 408</cell>
+<cell><ref target="let506.xml">506</ref></cell>
+<cell>509 / 505</cell>
+<cell>on or about Tuesday, 2 June 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>411</cell>
+<cell><ref target="let507.xml">507</ref></cell>
+<cell>510</cell>
+<cell>on or about Tuesday, 9 June 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>412</cell>
+<cell><ref target="let508.xml">508</ref></cell>
+<cell>511</cell>
+<cell>Monday, 15 June 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>413</cell>
+<cell><ref target="let509.xml">509</ref></cell>
+<cell>512</cell>
+<cell>on or about Monday, 22 June 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>414</cell>
+<cell><ref target="let510.xml">510</ref></cell>
+<cell>514</cell>
+<cell>Sunday, 28 June 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let511.xml">511</ref></cell>
+<cell>518</cell>
+<cell>Friday, 3 July 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>416</cell>
+<cell><ref target="let512.xml">512</ref></cell>
+<cell>519</cell>
+<cell>Monday, 6 July 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>417</cell>
+<cell><ref target="let513.xml">513</ref></cell>
+<cell>521</cell>
+<cell>on or about Sunday, 12 July 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R52</cell>
+<cell><ref target="let514.xml">514</ref></cell>
+<cell>513</cell>
+<cell>on or about Monday, 13 July 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>418</cell>
+<cell><ref target="let515.xml">515</ref></cell>
+<cell>522</cell>
+<cell>on or about Tuesday, 14 July 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R53</cell>
+<cell><ref target="let516.xml">516</ref></cell>
+<cell>515</cell>
+<cell>on or about Wednesday, 15 July 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R54</cell>
+<cell><ref target="let517.xml">517</ref></cell>
+<cell>516</cell>
+<cell>on or about Thursday, 16 July 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let518.xml">518</ref></cell>
+<cell>517</cell>
+<cell>on or about Thursday, 16 July 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>415</cell>
+<cell><ref target="let519.xml">519</ref></cell>
+<cell>528</cell>
+<cell>on or about Thursday, 16 July 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R56</cell>
+<cell><ref target="let520.xml">520</ref></cell>
+<cell>520</cell>
+<cell>between about Tuesday, 21 and Friday, 24 July 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R55</cell>
+<cell><ref target="let521.xml">521</ref></cell>
+<cell>523</cell>
+<cell>Monday, 27 July 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>419</cell>
+<cell><ref target="let522.xml">522</ref></cell>
+<cell>525</cell>
+<cell>Wednesday, 29 July 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>419a</cell>
+<cell><ref target="let523.xml">523</ref></cell>
+<cell>524</cell>
+<cell>Wednesday, 5 August 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>419b</cell>
+<cell><ref target="let524.xml">524</ref></cell>
+<cell>526</cell>
+<cell>Thursday, 6 August 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>165a</cell>
+<cell><ref target="let525.xml">525</ref></cell>
+<cell>193</cell>
+<cell>Thursday, 6 or Friday, 7 August 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R58</cell>
+<cell><ref target="let526.xml">526</ref></cell>
+<cell>533</cell>
+<cell>between about Saturday, 8 and about Saturday, 15 August 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>420</cell>
+<cell><ref target="let527.xml">527</ref></cell>
+<cell>527</cell>
+<cell>on or about Monday, 17 August 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>R57</cell>
+<cell><ref target="let528.xml">528</ref></cell>
+<cell>529</cell>
+<cell>on or about Tuesday, 18 August 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>421</cell>
+<cell><ref target="let529.xml">529</ref></cell>
+<cell>530</cell>
+<cell>Wednesday, 19 August 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>422 / -</cell>
+<cell><ref target="let530.xml">530</ref></cell>
+<cell>531 / 534</cell>
+<cell>between about Friday, 21 and about Wednesday, 26 August 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>423</cell>
+<cell><ref target="let531.xml">531</ref></cell>
+<cell>532</cell>
+<cell>on or about Wednesday, 2 September 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>424</cell>
+<cell><ref target="let532.xml">532</ref></cell>
+<cell>535</cell>
+<cell>between about Friday, 25 and about Tuesday, 29 September 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>425</cell>
+<cell><ref target="let533.xml">533</ref></cell>
+<cell>536</cell>
+<cell>Sunday, 4 October 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>426</cell>
+<cell><ref target="let534.xml">534</ref></cell>
+<cell>537</cell>
+<cell>on or about Saturday, 10 October 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>427</cell>
+<cell><ref target="let535.xml">535</ref></cell>
+<cell>538</cell>
+<cell>on or about Tuesday, 13 October 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>428</cell>
+<cell><ref target="let536.xml">536</ref></cell>
+<cell>539</cell>
+<cell>on or about Tuesday, 20 October 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>429</cell>
+<cell><ref target="let537.xml">537</ref></cell>
+<cell>540</cell>
+<cell>on or about Wednesday, 28 October 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>430</cell>
+<cell><ref target="let538.xml">538</ref></cell>
+<cell>541</cell>
+<cell>Tuesday, 3 or Wednesday, 4 November 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>431</cell>
+<cell><ref target="let539.xml">539</ref></cell>
+<cell>542</cell>
+<cell>on or about Saturday, 7 November 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>432</cell>
+<cell><ref target="let540.xml">540</ref></cell>
+<cell>543</cell>
+<cell>on or about Wednesday, 11 November 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>433</cell>
+<cell><ref target="let541.xml">541</ref></cell>
+<cell>544</cell>
+<cell>on or about Saturday, 14 November 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>434</cell>
+<cell><ref target="let542.xml">542</ref></cell>
+<cell>545</cell>
+<cell>on or about Tuesday, 17 November 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>435</cell>
+<cell><ref target="let543.xml">543</ref></cell>
+<cell>546</cell>
+<cell>on or about Friday, 20 November 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>436</cell>
+<cell><ref target="let544.xml">544</ref></cell>
+<cell>547</cell>
+<cell>Thursday, 26 November 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>437</cell>
+<cell><ref target="let545.xml">545</ref></cell>
+<cell>548</cell>
+<cell>Saturday, 28 November 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>438</cell>
+<cell><ref target="let546.xml">546</ref></cell>
+<cell>549</cell>
+<cell>on or about Sunday, 6 December 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>439</cell>
+<cell><ref target="let547.xml">547</ref></cell>
+<cell>550</cell>
+<cell>Monday, 14 December 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>440</cell>
+<cell><ref target="let548.xml">548</ref></cell>
+<cell>551</cell>
+<cell>on or about Thursday, 17 December 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>441</cell>
+<cell><ref target="let549.xml">549</ref></cell>
+<cell>552</cell>
+<cell>Saturday, 19 December 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>442</cell>
+<cell><ref target="let550.xml">550</ref></cell>
+<cell>553</cell>
+<cell>Monday, 28 December 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>443</cell>
+<cell><ref target="let551.xml">551</ref></cell>
+<cell>554</cell>
+<cell>on or about Saturday, 2 January 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>444</cell>
+<cell><ref target="let552.xml">552</ref></cell>
+<cell>555</cell>
+<cell>between Tuesday, 12 and Saturday, 16 January 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>445</cell>
+<cell><ref target="let553.xml">553</ref></cell>
+<cell>556</cell>
+<cell>Tuesday, 19 or Wednesday, 20 January 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>446</cell>
+<cell><ref target="let554.xml">554</ref></cell>
+<cell>557</cell>
+<cell>on or about Friday, 22 January 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>447</cell>
+<cell><ref target="let555.xml">555</ref></cell>
+<cell>558</cell>
+<cell>on or about Thursday, 28 January 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>454</cell>
+<cell><ref target="let556.xml">556</ref></cell>
+<cell>565</cell>
+<cell>on or about Friday, 29 January 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>448</cell>
+<cell><ref target="let557.xml">557</ref></cell>
+<cell>559</cell>
+<cell>on or about Tuesday, 2 February 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>449</cell>
+<cell><ref target="let558.xml">558</ref></cell>
+<cell>560</cell>
+<cell>on or about Thursday, 4 February 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>450</cell>
+<cell><ref target="let559.xml">559</ref></cell>
+<cell>561</cell>
+<cell>on or about Saturday, 6 February 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>451</cell>
+<cell><ref target="let560.xml">560</ref></cell>
+<cell>562</cell>
+<cell>on or about Tuesday, 9 February 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>452</cell>
+<cell><ref target="let561.xml">561</ref></cell>
+<cell>563</cell>
+<cell>on or about Thursday, 11 February 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>453</cell>
+<cell><ref target="let562.xml">562</ref></cell>
+<cell>564</cell>
+<cell>Sunday, 14 February 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>455</cell>
+<cell><ref target="let563.xml">563</ref></cell>
+<cell>566</cell>
+<cell>Tuesday, 16 or Wednesday, 17 February 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>456</cell>
+<cell><ref target="let564.xml">564</ref></cell>
+<cell>567</cell>
+<cell>Thursday, 18 February 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>457</cell>
+<cell><ref target="let565.xml">565</ref></cell>
+<cell>568</cell>
+<cell>on or about Monday, 22 February 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>458</cell>
+<cell><ref target="let566.xml">566</ref></cell>
+<cell>569</cell>
+<cell>on or about Wednesday, 24 February 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>459</cell>
+<cell><ref target="let567.xml">567</ref></cell>
+<cell>570</cell>
+<cell>on or about Sunday, 28 February 1886</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>460</cell>
+<cell><ref target="let568.xml">568</ref></cell>
+<cell>571</cell>
+<cell>on or about Wednesday, 18 August 1886</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>459a</cell>
+<cell><ref target="let569.xml">569</ref></cell>
+<cell>572</cell>
+<cell>September or October 1886</cell>
+<cell>English</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let570.xml">570</ref></cell>
+<cell>573</cell>
+<cell>Monday, 25 October 1886</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>461</cell>
+<cell><ref target="let571.xml">571</ref></cell>
+<cell>574</cell>
+<cell>between about Sunday, 17 and Tuesday, 19 July 1887</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>462</cell>
+<cell><ref target="let572.xml">572</ref></cell>
+<cell>575</cell>
+<cell>between about Saturday, 23 and about Monday, 25 July 1887</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let573.xml">573</ref></cell>
+<cell>577</cell>
+<cell>Thursday, 1 September 1887</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>W01</cell>
+<cell><ref target="let574.xml">574</ref></cell>
+<cell>576</cell>
+<cell>late October 1887</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>B01</cell>
+<cell><ref target="let575.xml">575</ref></cell>
+<cell>578</cell>
+<cell>about December 1887</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC24</cell>
+<cell><ref target="let576.xml">576</ref></cell>
+<cell>-</cell>
+<cell>December 1887</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>463</cell>
+<cell><ref target="let577.xml">577</ref></cell>
+<cell>579</cell>
+<cell>Tuesday, 21 February 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>464</cell>
+<cell><ref target="let578.xml">578</ref></cell>
+<cell>580</cell>
+<cell>on or about Friday, 24 February 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W02</cell>
+<cell><ref target="let579.xml">579</ref></cell>
+<cell>582</cell>
+<cell>on or about Friday, 24 February 1888</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>465</cell>
+<cell><ref target="let580.xml">580</ref></cell>
+<cell>581</cell>
+<cell>on or about Monday, 27 February 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC28</cell>
+<cell><ref target="let581.xml">581</ref></cell>
+<cell>583</cell>
+<cell>on or about Wednesday, 29 February 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>466</cell>
+<cell><ref target="let582.xml">582</ref></cell>
+<cell>584</cell>
+<cell>on or about Friday, 2 March 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>467</cell>
+<cell><ref target="let583.xml">583</ref></cell>
+<cell>585</cell>
+<cell>Friday, 9 March 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>468</cell>
+<cell><ref target="let584.xml">584</ref></cell>
+<cell>586</cell>
+<cell>Saturday, 10 March 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>469</cell>
+<cell><ref target="let585.xml">585</ref></cell>
+<cell>587</cell>
+<cell>on or about Friday, 16 March 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC29</cell>
+<cell><ref target="let586.xml">586</ref></cell>
+<cell>588</cell>
+<cell>between about Saturday, 17 and about Monday, 19 March 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B02</cell>
+<cell><ref target="let587.xml">587</ref></cell>
+<cell>590</cell>
+<cell>Sunday, 18 March 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>470</cell>
+<cell><ref target="let588.xml">588</ref></cell>
+<cell>589</cell>
+<cell>Wednesday, 21 or Thursday, 22 March 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>471</cell>
+<cell><ref target="let589.xml">589</ref></cell>
+<cell>591</cell>
+<cell>on or about Sunday, 25 March 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W03</cell>
+<cell><ref target="let590.xml">590</ref></cell>
+<cell>593</cell>
+<cell>on or about Friday, 30 March 1888</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>472</cell>
+<cell><ref target="let591.xml">591</ref></cell>
+<cell>592</cell>
+<cell>on or about Sunday, 1 April 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>473</cell>
+<cell><ref target="let592.xml">592</ref></cell>
+<cell>594</cell>
+<cell>on or about Tuesday, 3 April 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>475</cell>
+<cell><ref target="let593.xml">593</ref></cell>
+<cell>595</cell>
+<cell>on or about Thursday, 5 April 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>474</cell>
+<cell><ref target="let594.xml">594</ref></cell>
+<cell>596</cell>
+<cell>Monday, 9 April 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>476</cell>
+<cell><ref target="let595.xml">595</ref></cell>
+<cell>598</cell>
+<cell>on or about Wednesday, 11 April 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B03</cell>
+<cell><ref target="let596.xml">596</ref></cell>
+<cell>597</cell>
+<cell>on or about Thursday, 12 April 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>477</cell>
+<cell><ref target="let597.xml">597</ref></cell>
+<cell>599</cell>
+<cell>on or about Friday, 13 April 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>477a</cell>
+<cell><ref target="let598.xml">598</ref></cell>
+<cell>600</cell>
+<cell>Thursday, 19 April 1888</cell>
+<cell>English</cell>
+</row>
+<row>
+<cell>B04</cell>
+<cell><ref target="let599.xml">599</ref></cell>
+<cell>601</cell>
+<cell>Thursday, 19 April 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>478</cell>
+<cell><ref target="let600.xml">600</ref></cell>
+<cell>602</cell>
+<cell>on or about Friday, 20 April 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>479</cell>
+<cell><ref target="let601.xml">601</ref></cell>
+<cell>603</cell>
+<cell>on or about Wednesday, 25 April 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>480</cell>
+<cell><ref target="let602.xml">602</ref></cell>
+<cell>604</cell>
+<cell>Tuesday, 1 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>481</cell>
+<cell><ref target="let603.xml">603</ref></cell>
+<cell>605</cell>
+<cell>Friday, 4 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>482</cell>
+<cell><ref target="let604.xml">604</ref></cell>
+<cell>606</cell>
+<cell>Friday, 4 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>483</cell>
+<cell><ref target="let605.xml">605</ref></cell>
+<cell>607</cell>
+<cell>Monday, 7 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>484</cell>
+<cell><ref target="let606.xml">606</ref></cell>
+<cell>608</cell>
+<cell>Monday, 7 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>485</cell>
+<cell><ref target="let607.xml">607</ref></cell>
+<cell>609</cell>
+<cell>Thursday, 10 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>486</cell>
+<cell><ref target="let608.xml">608</ref></cell>
+<cell>610</cell>
+<cell>Thursday, 10 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>487</cell>
+<cell><ref target="let609.xml">609</ref></cell>
+<cell>611</cell>
+<cell>Saturday, 12 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>488</cell>
+<cell><ref target="let610.xml">610</ref></cell>
+<cell>612</cell>
+<cell>on or about Monday, 14 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>489</cell>
+<cell><ref target="let611.xml">611</ref></cell>
+<cell>613</cell>
+<cell>on or about Sunday, 20 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B05</cell>
+<cell><ref target="let612.xml">612</ref></cell>
+<cell>614</cell>
+<cell>on or about Tuesday, 22 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>490</cell>
+<cell><ref target="let613.xml">613</ref></cell>
+<cell>615</cell>
+<cell>Saturday, 26 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>491</cell>
+<cell><ref target="let614.xml">614</ref></cell>
+<cell>616</cell>
+<cell>Sunday, 27 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>492</cell>
+<cell><ref target="let615.xml">615</ref></cell>
+<cell>617</cell>
+<cell>Monday, 28 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>493 / 494a</cell>
+<cell><ref target="let616.xml">616</ref></cell>
+<cell>618 / 619</cell>
+<cell>Monday, 28 or Tuesday, 29 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>495</cell>
+<cell><ref target="let617.xml">617</ref></cell>
+<cell>620</cell>
+<cell>Tuesday, 29 or Wednesday, 30 May 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>498a</cell>
+<cell><ref target="let618.xml">618</ref></cell>
+<cell>621</cell>
+<cell>Tuesday, 29 or Wednesday, 30 May 1888</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>499</cell>
+<cell><ref target="let619.xml">619</ref></cell>
+<cell>622</cell>
+<cell>on or about Sunday, 3 or Monday, 4 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>500</cell>
+<cell><ref target="let620.xml">620</ref></cell>
+<cell>623</cell>
+<cell>on or about Tuesday, 5 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>494</cell>
+<cell><ref target="let621.xml">621</ref></cell>
+<cell>624</cell>
+<cell>Tuesday, 5 or Wednesday, 6 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B06</cell>
+<cell><ref target="let622.xml">622</ref></cell>
+<cell>625</cell>
+<cell>on or about Thursday, 7 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>496</cell>
+<cell><ref target="let623.xml">623</ref></cell>
+<cell>626</cell>
+<cell>Tuesday, 12 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>497</cell>
+<cell><ref target="let624.xml">624</ref></cell>
+<cell>627</cell>
+<cell>Tuesday, 12 or Wednesday, 13 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>498 / 535a</cell>
+<cell><ref target="let625.xml">625</ref></cell>
+<cell>628 / 632</cell>
+<cell>on or about Friday, 15 and Saturday, 16 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W04</cell>
+<cell><ref target="let626.xml">626</ref></cell>
+<cell>633</cell>
+<cell>between Saturday, 16 and Wednesday, 20 June 1888</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>501a</cell>
+<cell><ref target="let627.xml">627</ref></cell>
+<cell>629</cell>
+<cell>on or about Sunday, 17 June 1888.</cell>
+<cell>English</cell>
+</row>
+<row>
+<cell>B07</cell>
+<cell><ref target="let628.xml">628</ref></cell>
+<cell>630</cell>
+<cell>on or about Tuesday, 19 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>501</cell>
+<cell><ref target="let629.xml">629</ref></cell>
+<cell>631</cell>
+<cell>Thursday, 21 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>502</cell>
+<cell><ref target="let630.xml">630</ref></cell>
+<cell>634</cell>
+<cell>Saturday, 23 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>504</cell>
+<cell><ref target="let631.xml">631</ref></cell>
+<cell>640</cell>
+<cell>on or about Monday, 25 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B08</cell>
+<cell><ref target="let632.xml">632</ref></cell>
+<cell>635</cell>
+<cell>Tuesday, 26 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B09</cell>
+<cell><ref target="let633.xml">633</ref></cell>
+<cell>636</cell>
+<cell>Wednesday, 27 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>503</cell>
+<cell><ref target="let634.xml">634</ref></cell>
+<cell>637</cell>
+<cell>on or about Thursday, 28 June 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>507</cell>
+<cell><ref target="let635.xml">635</ref></cell>
+<cell>638</cell>
+<cell>on or about Sunday, 1 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>508</cell>
+<cell><ref target="let636.xml">636</ref></cell>
+<cell>639</cell>
+<cell>Thursday, 5 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>505</cell>
+<cell><ref target="let637.xml">637</ref></cell>
+<cell>641</cell>
+<cell>Sunday, 8 or Monday, 9 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>506</cell>
+<cell><ref target="let638.xml">638</ref></cell>
+<cell>642</cell>
+<cell>Monday, 9 or Tuesday, 10 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>509</cell>
+<cell><ref target="let639.xml">639</ref></cell>
+<cell>643</cell>
+<cell>on or about Friday, 13 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>510</cell>
+<cell><ref target="let640.xml">640</ref></cell>
+<cell>644</cell>
+<cell>Sunday, 15 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B10</cell>
+<cell><ref target="let641.xml">641</ref></cell>
+<cell>645</cell>
+<cell>Sunday, 15 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>511</cell>
+<cell><ref target="let642.xml">642</ref></cell>
+<cell>646</cell>
+<cell>Sunday, 15 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B11</cell>
+<cell><ref target="let643.xml">643</ref></cell>
+<cell>647</cell>
+<cell>between Tuesday, 17 and Friday, 20 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>512</cell>
+<cell><ref target="let644.xml">644</ref></cell>
+<cell>648</cell>
+<cell>between Tuesday, 17 and Friday, 20 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>513</cell>
+<cell><ref target="let645.xml">645</ref></cell>
+<cell>650</cell>
+<cell>on or about Sunday, 22 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC30</cell>
+<cell><ref target="let646.xml">646</ref></cell>
+<cell>654</cell>
+<cell>on or about Sunday, 22 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>501b</cell>
+<cell><ref target="let647.xml">647</ref></cell>
+<cell>649</cell>
+<cell>Sunday, 22 July 1888</cell>
+<cell>English</cell>
+</row>
+<row>
+<cell>515</cell>
+<cell><ref target="let648.xml">648</ref></cell>
+<cell>655</cell>
+<cell>Tuesday, 24 or Wednesday, 25 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B12</cell>
+<cell><ref target="let649.xml">649</ref></cell>
+<cell>651</cell>
+<cell>Sunday, 29 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>514</cell>
+<cell><ref target="let650.xml">650</ref></cell>
+<cell>652</cell>
+<cell>Sunday, 29 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B13</cell>
+<cell><ref target="let651.xml">651</ref></cell>
+<cell>653</cell>
+<cell>Monday, 30 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>516</cell>
+<cell><ref target="let652.xml">652</ref></cell>
+<cell>656</cell>
+<cell>Tuesday, 31 July 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W05</cell>
+<cell><ref target="let653.xml">653</ref></cell>
+<cell>657</cell>
+<cell>Tuesday, 31 July 1888</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>517</cell>
+<cell><ref target="let654.xml">654</ref></cell>
+<cell>658</cell>
+<cell>on or about Friday, 3 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B14</cell>
+<cell><ref target="let655.xml">655</ref></cell>
+<cell>659</cell>
+<cell>on or about Sunday, 5 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>518</cell>
+<cell><ref target="let656.xml">656</ref></cell>
+<cell>660</cell>
+<cell>Monday, 6 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>519</cell>
+<cell><ref target="let657.xml">657</ref></cell>
+<cell>661</cell>
+<cell>Wednesday, 8 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>521</cell>
+<cell><ref target="let658.xml">658</ref></cell>
+<cell>662</cell>
+<cell>Thursday, 9 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>522</cell>
+<cell><ref target="let659.xml">659</ref></cell>
+<cell>664</cell>
+<cell>on or about Sunday, 12 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>524</cell>
+<cell><ref target="let660.xml">660</ref></cell>
+<cell>665</cell>
+<cell>on or about Monday, 13 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>524a</cell>
+<cell><ref target="let661.xml">661</ref></cell>
+<cell>666</cell>
+<cell>Wednesday, 15 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>525</cell>
+<cell><ref target="let662.xml">662</ref></cell>
+<cell>667</cell>
+<cell>Wednesday, 15 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>520</cell>
+<cell><ref target="let663.xml">663</ref></cell>
+<cell>663</cell>
+<cell>Saturday, 18 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>523 / 522</cell>
+<cell><ref target="let664.xml">664</ref></cell>
+<cell>668 / 664</cell>
+<cell>Sunday, 19 or Monday, 20 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B15</cell>
+<cell><ref target="let665.xml">665</ref></cell>
+<cell>669</cell>
+<cell>on or about Tuesday, 21 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>526</cell>
+<cell><ref target="let666.xml">666</ref></cell>
+<cell>670</cell>
+<cell>Tuesday, 21 or Wednesday, 22 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W06</cell>
+<cell><ref target="let667.xml">667</ref></cell>
+<cell>671</cell>
+<cell>Tuesday, 21 or Wednesday, 22 August 1888</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>527</cell>
+<cell><ref target="let668.xml">668</ref></cell>
+<cell>672</cell>
+<cell>Thursday, 23 or Friday, 24 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>528</cell>
+<cell><ref target="let669.xml">669</ref></cell>
+<cell>673</cell>
+<cell>on or about Sunday, 26 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W08</cell>
+<cell><ref target="let670.xml">670</ref></cell>
+<cell>674</cell>
+<cell>on or about Sunday, 26 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>529</cell>
+<cell><ref target="let671.xml">671</ref></cell>
+<cell>675</cell>
+<cell>Wednesday, 29 or Thursday, 30 August 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>530</cell>
+<cell><ref target="let672.xml">672</ref></cell>
+<cell>676</cell>
+<cell>Saturday, 1 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>531</cell>
+<cell><ref target="let673.xml">673</ref></cell>
+<cell>677</cell>
+<cell>Monday, 3 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>532 / 540</cell>
+<cell><ref target="let674.xml">674</ref></cell>
+<cell>678 / 689</cell>
+<cell>Tuesday, 4 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC31</cell>
+<cell><ref target="let675.xml">675</ref></cell>
+<cell>682</cell>
+<cell>on or about Saturday, 8 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>533</cell>
+<cell><ref target="let676.xml">676</ref></cell>
+<cell>679</cell>
+<cell>8 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>534</cell>
+<cell><ref target="let677.xml">677</ref></cell>
+<cell>680</cell>
+<cell>9 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W07</cell>
+<cell><ref target="let678.xml">678</ref></cell>
+<cell>681</cell>
+<cell>Sunday, 9 and about Friday, 14 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>536</cell>
+<cell><ref target="let679.xml">679</ref></cell>
+<cell>683</cell>
+<cell>on or about Monday, 10 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>535</cell>
+<cell><ref target="let680.xml">680</ref></cell>
+<cell>684</cell>
+<cell>on or about Tuesday, 11 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>537</cell>
+<cell><ref target="let681.xml">681</ref></cell>
+<cell>685</cell>
+<cell>Sunday, 16 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>538</cell>
+<cell><ref target="let682.xml">682</ref></cell>
+<cell>686</cell>
+<cell>Tuesday, 18 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>539</cell>
+<cell><ref target="let683.xml">683</ref></cell>
+<cell>687</cell>
+<cell>Tuesday, 18 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B16</cell>
+<cell><ref target="let684.xml">684</ref></cell>
+<cell>688</cell>
+<cell>between Wednesday, 19 and Tuesday, 25 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>540</cell>
+<cell><ref target="let685.xml">685</ref></cell>
+<cell>689</cell>
+<cell>Friday, 21 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>542</cell>
+<cell><ref target="let686.xml">686</ref></cell>
+<cell>690</cell>
+<cell>Sunday, 23 or Monday, 24 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>541a / 543</cell>
+<cell><ref target="let687.xml">687</ref></cell>
+<cell>691 / 695</cell>
+<cell>Tuesday, 25 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC32</cell>
+<cell><ref target="let688.xml">688</ref></cell>
+<cell>694</cell>
+<cell>on or about Wednesday, 26 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>541</cell>
+<cell><ref target="let689.xml">689</ref></cell>
+<cell>692</cell>
+<cell>Wednesday, 26 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B17</cell>
+<cell><ref target="let690.xml">690</ref></cell>
+<cell>693</cell>
+<cell>between Thursday, 27 September and Monday, 1 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>543</cell>
+<cell><ref target="let691.xml">691</ref></cell>
+<cell>695</cell>
+<cell>on or about Saturday, 29 September 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC33</cell>
+<cell><ref target="let692.xml">692</ref></cell>
+<cell>697</cell>
+<cell>Monday, 1 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>553b</cell>
+<cell><ref target="let693.xml">693</ref></cell>
+<cell>696</cell>
+<cell>Tuesday, 2 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>544</cell>
+<cell><ref target="let694.xml">694</ref></cell>
+<cell>698</cell>
+<cell>Wednesday, 3 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>553a</cell>
+<cell><ref target="let695.xml">695</ref></cell>
+<cell>699</cell>
+<cell>Wednesday, 3 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B18</cell>
+<cell><ref target="let696.xml">696</ref></cell>
+<cell>700</cell>
+<cell>Wednesday, 3 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>545 / 544</cell>
+<cell><ref target="let697.xml">697</ref></cell>
+<cell>701 / 698</cell>
+<cell>Thursday, 4 or Friday, 5 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B19</cell>
+<cell><ref target="let698.xml">698</ref></cell>
+<cell>702</cell>
+<cell>on or about Friday, 5 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>547 / 546</cell>
+<cell><ref target="let699.xml">699</ref></cell>
+<cell>704 / 703</cell>
+<cell>Monday, 8 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>548</cell>
+<cell><ref target="let700.xml">700</ref></cell>
+<cell>705</cell>
+<cell>Tuesday, 9 or Wednesday, 10 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>549</cell>
+<cell><ref target="let701.xml">701</ref></cell>
+<cell>706</cell>
+<cell>Wednesday, 10 or Thursday, 11 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>550 / 542</cell>
+<cell><ref target="let702.xml">702</ref></cell>
+<cell>707 / 690</cell>
+<cell>Wednesday, 10 or Thursday, 11 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>552</cell>
+<cell><ref target="let703.xml">703</ref></cell>
+<cell>708</cell>
+<cell>Saturday, 13 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>553</cell>
+<cell><ref target="let704.xml">704</ref></cell>
+<cell>709</cell>
+<cell>Monday, 15 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>554</cell>
+<cell><ref target="let705.xml">705</ref></cell>
+<cell>710</cell>
+<cell>Tuesday, 16 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B22</cell>
+<cell><ref target="let706.xml">706</ref></cell>
+<cell>711</cell>
+<cell>Wednesday, 17 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>555</cell>
+<cell><ref target="let707.xml">707</ref></cell>
+<cell>712</cell>
+<cell>Wednesday, 17 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T01</cell>
+<cell><ref target="let708.xml">708</ref></cell>
+<cell>713</cell>
+<cell>Friday, 19 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>556</cell>
+<cell><ref target="let709.xml">709</ref></cell>
+<cell>714</cell>
+<cell>Sunday, 21 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>551</cell>
+<cell><ref target="let710.xml">710</ref></cell>
+<cell>715</cell>
+<cell>Monday, 22 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T02</cell>
+<cell><ref target="let711.xml">711</ref></cell>
+<cell>716</cell>
+<cell>Tuesday, 23 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>557</cell>
+<cell><ref target="let712.xml">712</ref></cell>
+<cell>717</cell>
+<cell>on or about Thursday, 25 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T03</cell>
+<cell><ref target="let713.xml">713</ref></cell>
+<cell>718</cell>
+<cell>Saturday, 27 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>558b</cell>
+<cell><ref target="let714.xml">714</ref></cell>
+<cell>719</cell>
+<cell>Saturday, 27 or Sunday, 28 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>558</cell>
+<cell><ref target="let715.xml">715</ref></cell>
+<cell>720</cell>
+<cell>on or about Monday, 29 October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B19a</cell>
+<cell><ref target="let716.xml">716</ref></cell>
+<cell>721</cell>
+<cell>Thursday, 1 or Friday, 2 November 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>559</cell>
+<cell><ref target="let717.xml">717</ref></cell>
+<cell>722</cell>
+<cell>on or about Saturday, 3 November 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>561</cell>
+<cell><ref target="let718.xml">718</ref></cell>
+<cell>723</cell>
+<cell>Saturday, 10 November 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>562</cell>
+<cell><ref target="let719.xml">719</ref></cell>
+<cell>724</cell>
+<cell>Sunday, 11 or Monday, 12 November 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W09</cell>
+<cell><ref target="let720.xml">720</ref></cell>
+<cell>725</cell>
+<cell>on or about Monday, 12 November 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>563</cell>
+<cell><ref target="let721.xml">721</ref></cell>
+<cell>726</cell>
+<cell>on or about Monday, 19 November 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>558a</cell>
+<cell><ref target="let722.xml">722</ref></cell>
+<cell>727</cell>
+<cell>on or about Wednesday, 21 November 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>560</cell>
+<cell><ref target="let723.xml">723</ref></cell>
+<cell>728</cell>
+<cell>on or about Saturday, 1 December 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>565</cell>
+<cell><ref target="let724.xml">724</ref></cell>
+<cell>731</cell>
+<cell>on or about Tuesday, 11 December 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>590c</cell>
+<cell><ref target="let725.xml">725</ref></cell>
+<cell>729</cell>
+<cell>Tuesday, 11 December 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>564</cell>
+<cell><ref target="let726.xml">726</ref></cell>
+<cell>730</cell>
+<cell>Monday, 17 or Tuesday, 18 December 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let727.xml">727</ref></cell>
+<cell>732</cell>
+<cell>Monday, 31 December 1888</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>567</cell>
+<cell><ref target="let728.xml">728</ref></cell>
+<cell>733</cell>
+<cell>Wednesday, 2 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>566</cell>
+<cell><ref target="let729.xml">729</ref></cell>
+<cell>734</cell>
+<cell>Friday, 4 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>566</cell>
+<cell><ref target="let730.xml">730</ref></cell>
+<cell>734</cell>
+<cell>Friday, 4 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let731.xml">731</ref></cell>
+<cell>-</cell>
+<cell>on or about Sunday, 6 January 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>568 / 569</cell>
+<cell><ref target="let732.xml">732</ref></cell>
+<cell>735 / 737</cell>
+<cell>Monday, 7 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>569a</cell>
+<cell><ref target="let733.xml">733</ref></cell>
+<cell>736</cell>
+<cell>Monday, 7 January 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>GAC34</cell>
+<cell><ref target="let734.xml">734</ref></cell>
+<cell>739</cell>
+<cell>between Tuesday, 8 and Wednesday, 16 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>570</cell>
+<cell><ref target="let735.xml">735</ref></cell>
+<cell>738</cell>
+<cell>Wednesday, 9 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>571</cell>
+<cell><ref target="let736.xml">736</ref></cell>
+<cell>740</cell>
+<cell>Thursday, 17 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC35</cell>
+<cell><ref target="let737.xml">737</ref></cell>
+<cell>741</cell>
+<cell>Thursday, 17 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>572</cell>
+<cell><ref target="let738.xml">738</ref></cell>
+<cell>742</cell>
+<cell>Saturday, 19 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC VG/PG</cell>
+<cell><ref target="let739.xml">739</ref></cell>
+<cell>743</cell>
+<cell>Monday, 21 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>571a</cell>
+<cell><ref target="let740.xml">740</ref></cell>
+<cell>745</cell>
+<cell>on or about Tuesday, 22 January 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>573</cell>
+<cell><ref target="let741.xml">741</ref></cell>
+<cell>744</cell>
+<cell>Tuesday, 22 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let742.xml">742</ref></cell>
+<cell>746</cell>
+<cell>Friday, 25 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>574</cell>
+<cell><ref target="let743.xml">743</ref></cell>
+<cell>747</cell>
+<cell>Monday, 28 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>575</cell>
+<cell><ref target="let744.xml">744</ref></cell>
+<cell>748</cell>
+<cell>Wednesday, 30 January 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>576</cell>
+<cell><ref target="let745.xml">745</ref></cell>
+<cell>749</cell>
+<cell>Sunday, 3 February 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let746.xml">746</ref></cell>
+<cell>750</cell>
+<cell>Friday, 15 February 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>577</cell>
+<cell><ref target="let747.xml">747</ref></cell>
+<cell>751</cell>
+<cell>Monday, 18 February 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>578</cell>
+<cell><ref target="let748.xml">748</ref></cell>
+<cell>752</cell>
+<cell>on or about Monday, 25 February 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T04</cell>
+<cell><ref target="let749.xml">749</ref></cell>
+<cell>753</cell>
+<cell>Saturday, 16 March 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>579</cell>
+<cell><ref target="let750.xml">750</ref></cell>
+<cell>754</cell>
+<cell>Tuesday, 19 March 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>580</cell>
+<cell><ref target="let751.xml">751</ref></cell>
+<cell>755</cell>
+<cell>Friday, 22 March 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>581</cell>
+<cell><ref target="let752.xml">752</ref></cell>
+<cell>756</cell>
+<cell>Sunday, 24 March 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>582</cell>
+<cell><ref target="let753.xml">753</ref></cell>
+<cell>757</cell>
+<cell>Friday, 29 March 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>583</cell>
+<cell><ref target="let754.xml">754</ref></cell>
+<cell>758</cell>
+<cell>on or about Thursday, 4 April 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>583a</cell>
+<cell><ref target="let755.xml">755</ref></cell>
+<cell>759</cell>
+<cell>Monday, 8 April 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>583b</cell>
+<cell><ref target="let756.xml">756</ref></cell>
+<cell>760</cell>
+<cell>Wednesday, 10 April 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>584a</cell>
+<cell><ref target="let757.xml">757</ref></cell>
+<cell>761</cell>
+<cell>Friday, 12 April 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>584</cell>
+<cell><ref target="let758.xml">758</ref></cell>
+<cell>762</cell>
+<cell>between about Sunday, 14 and about Wednesday, 17 April 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let759.xml">759</ref></cell>
+<cell>-</cell>
+<cell>Thursday, 18 April 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>585</cell>
+<cell><ref target="let760.xml">760</ref></cell>
+<cell>763</cell>
+<cell>Sunday, 21 April 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>586</cell>
+<cell><ref target="let761.xml">761</ref></cell>
+<cell>765</cell>
+<cell>on or about Wednesday, 24 April 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T05</cell>
+<cell><ref target="let762.xml">762</ref></cell>
+<cell>764</cell>
+<cell>Wednesday, 24 April 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>587</cell>
+<cell><ref target="let763.xml">763</ref></cell>
+<cell>766</cell>
+<cell>Sunday, 28 April 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W11</cell>
+<cell><ref target="let764.xml">764</ref></cell>
+<cell>768</cell>
+<cell>between about Sunday, 28 April and Thursday, 2 May 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>588</cell>
+<cell><ref target="let765.xml">765</ref></cell>
+<cell>767</cell>
+<cell>Tuesday, 30 April 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T06</cell>
+<cell><ref target="let766.xml">766</ref></cell>
+<cell>769</cell>
+<cell>Thursday, 2 May 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>589</cell>
+<cell><ref target="let767.xml">767</ref></cell>
+<cell>770</cell>
+<cell>Thursday, 2 May 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>590</cell>
+<cell><ref target="let768.xml">768</ref></cell>
+<cell>771</cell>
+<cell>Friday, 3 May 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let769.xml">769</ref></cell>
+<cell>772</cell>
+<cell>Sunday, 5 May 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T07</cell>
+<cell><ref target="let770.xml">770</ref></cell>
+<cell>773</cell>
+<cell>Wednesday, 8 May 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T08</cell>
+<cell><ref target="let771.xml">771</ref></cell>
+<cell>774</cell>
+<cell>Wednesday, 8 May 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>591</cell>
+<cell><ref target="let772.xml">772</ref></cell>
+<cell>775</cell>
+<cell>Thursday, 9 May 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let773.xml">773</ref></cell>
+<cell>776</cell>
+<cell>Monday, 13 May 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T09</cell>
+<cell><ref target="let774.xml">774</ref></cell>
+<cell>777</cell>
+<cell>Tuesday, 21 May 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let775.xml">775</ref></cell>
+<cell>779</cell>
+<cell>Wednesday, 22 May 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>592</cell>
+<cell><ref target="let776.xml">776</ref></cell>
+<cell>778</cell>
+<cell>on or about Thursday, 23 May 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>593</cell>
+<cell><ref target="let777.xml">777</ref></cell>
+<cell>780</cell>
+<cell>between about Friday, 31 May and about Thursday, 6 June 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let778.xml">778</ref></cell>
+<cell>-</cell>
+<cell>Friday, 31 May 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>594</cell>
+<cell><ref target="let779.xml">779</ref></cell>
+<cell>781</cell>
+<cell>Sunday, 9 June 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W12</cell>
+<cell><ref target="let780.xml">780</ref></cell>
+<cell>782</cell>
+<cell>Sunday, 16 June 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T10</cell>
+<cell><ref target="let781.xml">781</ref></cell>
+<cell>783</cell>
+<cell>Sunday, 16 June 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>595</cell>
+<cell><ref target="let782.xml">782</ref></cell>
+<cell>784</cell>
+<cell>on or about Tuesday, 18 June 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>596</cell>
+<cell><ref target="let783.xml">783</ref></cell>
+<cell>785</cell>
+<cell>Tuesday, 25 June 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>597</cell>
+<cell><ref target="let784.xml">784</ref></cell>
+<cell>786</cell>
+<cell>Tuesday, 2 July 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W13</cell>
+<cell><ref target="let785.xml">785</ref></cell>
+<cell>788</cell>
+<cell>Tuesday, 2 July 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T11</cell>
+<cell><ref target="let786.xml">786</ref></cell>
+<cell>789</cell>
+<cell>Friday, 5 July 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>599</cell>
+<cell><ref target="let787.xml">787</ref></cell>
+<cell>790</cell>
+<cell>Saturday, 6 July 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>598</cell>
+<cell><ref target="let788.xml">788</ref></cell>
+<cell>787</cell>
+<cell>between about Monday, 8 July and about Friday, 12 July 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>600</cell>
+<cell><ref target="let789.xml">789</ref></cell>
+<cell>792</cell>
+<cell>Sunday, 14 or Monday, 15 July 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>603</cell>
+<cell><ref target="let790.xml">790</ref></cell>
+<cell>791</cell>
+<cell>Sunday, 14 or Monday, 15 July 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let791.xml">791</ref></cell>
+<cell>-</cell>
+<cell>Tuesday, 16 July 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T12</cell>
+<cell><ref target="let792.xml">792</ref></cell>
+<cell>793</cell>
+<cell>Tuesday, 16 July 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T13</cell>
+<cell><ref target="let793.xml">793</ref></cell>
+<cell>794</cell>
+<cell>Monday, 29 July 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T14</cell>
+<cell><ref target="let794.xml">794</ref></cell>
+<cell>795</cell>
+<cell>Sunday, 4 August 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>T15</cell>
+<cell><ref target="let795.xml">795</ref></cell>
+<cell>796</cell>
+<cell>Friday, 16 August 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let796.xml">796</ref></cell>
+<cell>797</cell>
+<cell>Monday, 19 August 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>601</cell>
+<cell><ref target="let797.xml">797</ref></cell>
+<cell>798</cell>
+<cell>Thursday, 22 August 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>602 / 602a</cell>
+<cell><ref target="let798.xml">798</ref></cell>
+<cell>799</cell>
+<cell>on or about Monday, 2 September 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T16</cell>
+<cell><ref target="let799.xml">799</ref></cell>
+<cell>800</cell>
+<cell>Thursday, 5 September 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>604</cell>
+<cell><ref target="let800.xml">800</ref></cell>
+<cell>801</cell>
+<cell>Thursday, 5 and Friday, 6 September 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>605</cell>
+<cell><ref target="let801.xml">801</ref></cell>
+<cell>802</cell>
+<cell>Tuesday, 10 September 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T17</cell>
+<cell><ref target="let802.xml">802</ref></cell>
+<cell>803</cell>
+<cell>Wednesday, 18 September 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>606</cell>
+<cell><ref target="let803.xml">803</ref></cell>
+<cell>804</cell>
+<cell>Thursday, 19 September 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>W14</cell>
+<cell><ref target="let804.xml">804</ref></cell>
+<cell>805</cell>
+<cell>Thursday, 19 September 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>607</cell>
+<cell><ref target="let805.xml">805</ref></cell>
+<cell>806</cell>
+<cell>on or about Friday, 20 September 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>608</cell>
+<cell><ref target="let806.xml">806</ref></cell>
+<cell>807</cell>
+<cell>Saturday, 28 September 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T18</cell>
+<cell><ref target="let807.xml">807</ref></cell>
+<cell>808</cell>
+<cell>Friday, 4 October 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>609</cell>
+<cell><ref target="let808.xml">808</ref></cell>
+<cell>809</cell>
+<cell>Saturday, 5 October 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B20</cell>
+<cell><ref target="let809.xml">809</ref></cell>
+<cell>811</cell>
+<cell>on or about Tuesday, 8 October 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>610</cell>
+<cell><ref target="let810.xml">810</ref></cell>
+<cell>810</cell>
+<cell>on or about Tuesday, 8 October 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>612</cell>
+<cell><ref target="let811.xml">811</ref></cell>
+<cell>813</cell>
+<cell>on or about Monday, 21 October 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>W15</cell>
+<cell><ref target="let812.xml">812</ref></cell>
+<cell>814</cell>
+<cell>on or about Monday, 21 October 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T19</cell>
+<cell><ref target="let813.xml">813</ref></cell>
+<cell>815</cell>
+<cell>Tuesday, 22 October 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let814.xml">814</ref></cell>
+<cell>816</cell>
+<cell>Thursday, 24 October 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>611</cell>
+<cell><ref target="let815.xml">815</ref></cell>
+<cell>817</cell>
+<cell>on or about Friday, 25 October 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>613</cell>
+<cell><ref target="let816.xml">816</ref></cell>
+<cell>818</cell>
+<cell>on or about Sunday, 3 November 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC37</cell>
+<cell><ref target="let817.xml">817</ref></cell>
+<cell>819</cell>
+<cell>between about Sunday, 10 and Wednesday, 13 November 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let818.xml">818</ref></cell>
+<cell>820</cell>
+<cell>Friday, 15 November 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T20</cell>
+<cell><ref target="let819.xml">819</ref></cell>
+<cell>821</cell>
+<cell>Saturday, 16 November 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>614</cell>
+<cell><ref target="let820.xml">820</ref></cell>
+<cell>822</cell>
+<cell>on or about Tuesday, 19 November 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>614b</cell>
+<cell><ref target="let821.xml">821</ref></cell>
+<cell>823</cell>
+<cell>Wednesday, 20 November 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>B21</cell>
+<cell><ref target="let822.xml">822</ref></cell>
+<cell>824</cell>
+<cell>on or about Tuesday, 26 November 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>615</cell>
+<cell><ref target="let823.xml">823</ref></cell>
+<cell>825</cell>
+<cell>Tuesday, 26 November 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>618</cell>
+<cell><ref target="let824.xml">824</ref></cell>
+<cell>826</cell>
+<cell>Saturday, 7 December 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T21</cell>
+<cell><ref target="let825.xml">825</ref></cell>
+<cell>827</cell>
+<cell>Sunday, 8 December 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>616</cell>
+<cell><ref target="let826.xml">826</ref></cell>
+<cell>828</cell>
+<cell>Monday, 9 or Tuesday, 10 December 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>W16</cell>
+<cell><ref target="let827.xml">827</ref></cell>
+<cell>829</cell>
+<cell>Monday, 9 or Tuesday, 10 December 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC36</cell>
+<cell><ref target="let828.xml">828</ref></cell>
+<cell>812</cell>
+<cell>on or about Friday, 13 December 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>617</cell>
+<cell><ref target="let829.xml">829</ref></cell>
+<cell>830</cell>
+<cell>on or about Thursday, 19 December 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T22</cell>
+<cell><ref target="let830.xml">830</ref></cell>
+<cell>833</cell>
+<cell>Sunday, 22 December 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>619</cell>
+<cell><ref target="let831.xml">831</ref></cell>
+<cell>831</cell>
+<cell>on or about Monday, 23 December 1889</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>W18</cell>
+<cell><ref target="let832.xml">832</ref></cell>
+<cell>832</cell>
+<cell>on or about Monday, 23 December 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>620</cell>
+<cell><ref target="let833.xml">833</ref></cell>
+<cell>835</cell>
+<cell>Tuesday, 31 December 1889 or Wednesday, 1 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>621</cell>
+<cell><ref target="let834.xml">834</ref></cell>
+<cell>836</cell>
+<cell>Friday, 3 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T23</cell>
+<cell><ref target="let835.xml">835</ref></cell>
+<cell>837</cell>
+<cell>Friday, 3 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>622</cell>
+<cell><ref target="let836.xml">836</ref></cell>
+<cell>838</cell>
+<cell>Saturday, 4 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W17</cell>
+<cell><ref target="let837.xml">837</ref></cell>
+<cell>839</cell>
+<cell>Saturday, 4 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T24</cell>
+<cell><ref target="let838.xml">838</ref></cell>
+<cell>840</cell>
+<cell>Wednesday, 8 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>623</cell>
+<cell><ref target="let839.xml">839</ref></cell>
+<cell>841</cell>
+<cell>on or about Monday, 13 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC38</cell>
+<cell><ref target="let840.xml">840</ref></cell>
+<cell>842</cell>
+<cell>on or about Friday, 17 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W19</cell>
+<cell><ref target="let841.xml">841</ref></cell>
+<cell>843</cell>
+<cell>Monday, 20 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>622a</cell>
+<cell><ref target="let842.xml">842</ref></cell>
+<cell>834</cell>
+<cell>Monday, 20 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T25</cell>
+<cell><ref target="let843.xml">843</ref></cell>
+<cell>844</cell>
+<cell>Wednesday, 22 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC39</cell>
+<cell><ref target="let844.xml">844</ref></cell>
+<cell>845</cell>
+<cell>Wednesday, 22 or Thursday, 23 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T26</cell>
+<cell><ref target="let845.xml">845</ref></cell>
+<cell>846</cell>
+<cell>Wednesday, 29 January 1890</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>624</cell>
+<cell><ref target="let846.xml">846</ref></cell>
+<cell>847</cell>
+<cell>Friday, 31 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T27</cell>
+<cell><ref target="let847.xml">847</ref></cell>
+<cell>848</cell>
+<cell>Friday, 31 January 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let848.xml">848</ref></cell>
+<cell>849</cell>
+<cell>Friday, 31 January 1890</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>623a</cell>
+<cell><ref target="let849.xml">849</ref></cell>
+<cell>850</cell>
+<cell>Saturday, 1 February 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>625</cell>
+<cell><ref target="let850.xml">850</ref></cell>
+<cell>851</cell>
+<cell>Saturday, 1 February 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>626b</cell>
+<cell><ref target="let851.xml">851</ref></cell>
+<cell>852</cell>
+<cell>on or about Sunday, 2 February 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T28</cell>
+<cell><ref target="let852.xml">852</ref></cell>
+<cell>853</cell>
+<cell>Sunday, 9 February 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>626a</cell>
+<cell><ref target="let853.xml">853</ref></cell>
+<cell>854</cell>
+<cell>Sunday, 9 or Monday, 10 February 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>626</cell>
+<cell><ref target="let854.xml">854</ref></cell>
+<cell>855</cell>
+<cell>Wednesday, 12 February 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>627</cell>
+<cell><ref target="let855.xml">855</ref></cell>
+<cell>856</cell>
+<cell>Wednesday, 19 February 1890</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>W20</cell>
+<cell><ref target="let856.xml">856</ref></cell>
+<cell>857</cell>
+<cell>Wednesday, 19 February 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>628</cell>
+<cell><ref target="let857.xml">857</ref></cell>
+<cell>863</cell>
+<cell>on or about Monday, 17 March 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T29</cell>
+<cell><ref target="let858.xml">858</ref></cell>
+<cell>858</cell>
+<cell>Wednesday, 19 March 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC40</cell>
+<cell><ref target="let859.xml">859</ref></cell>
+<cell>859</cell>
+<cell>on or about Thursday, 20 March 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T31</cell>
+<cell><ref target="let860.xml">860</ref></cell>
+<cell>861</cell>
+<cell>Saturday, 29 March 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T30</cell>
+<cell><ref target="let861.xml">861</ref></cell>
+<cell>860</cell>
+<cell>Saturday, 29 March 1890</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>T32</cell>
+<cell><ref target="let862.xml">862</ref></cell>
+<cell>862</cell>
+<cell>Wednesday, 23 April 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>629</cell>
+<cell><ref target="let863.xml">863</ref></cell>
+<cell>864</cell>
+<cell>Tuesday, 29 April 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>629a</cell>
+<cell><ref target="let864.xml">864</ref></cell>
+<cell>865</cell>
+<cell>Tuesday, 29 April 1890</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>630</cell>
+<cell><ref target="let865.xml">865</ref></cell>
+<cell>866</cell>
+<cell>on or about Thursday, 1 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>632</cell>
+<cell><ref target="let866.xml">866</ref></cell>
+<cell>867</cell>
+<cell>on or about Friday, 2 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T33</cell>
+<cell><ref target="let867.xml">867</ref></cell>
+<cell>868</cell>
+<cell>Saturday, 3 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>631</cell>
+<cell><ref target="let868.xml">868</ref></cell>
+<cell>869</cell>
+<cell>Sunday, 4 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T34</cell>
+<cell><ref target="let869.xml">869</ref></cell>
+<cell>870</cell>
+<cell>Saturday, 10 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>633</cell>
+<cell><ref target="let870.xml">870</ref></cell>
+<cell>871</cell>
+<cell>Sunday, 11 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>634a</cell>
+<cell><ref target="let871.xml">871</ref></cell>
+<cell>872</cell>
+<cell>on or about Monday, 12 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>634</cell>
+<cell><ref target="let872.xml">872</ref></cell>
+<cell>873</cell>
+<cell>Tuesday, 13 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>635</cell>
+<cell><ref target="let873.xml">873</ref></cell>
+<cell>874</cell>
+<cell>Tuesday, 20 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>636</cell>
+<cell><ref target="let874.xml">874</ref></cell>
+<cell>876</cell>
+<cell>on or about Wednesday, 21 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>637</cell>
+<cell><ref target="let875.xml">875</ref></cell>
+<cell>879</cell>
+<cell>Sunday, 25 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T35</cell>
+<cell><ref target="let876.xml">876</ref></cell>
+<cell>880</cell>
+<cell>Monday, 2 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>638</cell>
+<cell><ref target="let877.xml">877</ref></cell>
+<cell>881</cell>
+<cell>Tuesday, 3 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>639</cell>
+<cell><ref target="let878.xml">878</ref></cell>
+<cell>882</cell>
+<cell>Thursday, 5 June 1890</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>W22</cell>
+<cell><ref target="let879.xml">879</ref></cell>
+<cell>883</cell>
+<cell>Thursday, 5 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T36</cell>
+<cell><ref target="let880.xml">880</ref></cell>
+<cell>884</cell>
+<cell>Thursday, 5 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>640</cell>
+<cell><ref target="let881.xml">881</ref></cell>
+<cell>885</cell>
+<cell>Tuesday, 10 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let882.xml">882</ref></cell>
+<cell>886</cell>
+<cell>Tuesday, 10 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>640a</cell>
+<cell><ref target="let883.xml">883</ref></cell>
+<cell>887</cell>
+<cell>Wednesday, 11 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC41</cell>
+<cell><ref target="let884.xml">884</ref></cell>
+<cell>890</cell>
+<cell>on or about Friday, 13 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>641a</cell>
+<cell><ref target="let885.xml">885</ref></cell>
+<cell>888</cell>
+<cell>Friday, 13 June 1890</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>W23</cell>
+<cell><ref target="let886.xml">886</ref></cell>
+<cell>889</cell>
+<cell>Friday, 13 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>641</cell>
+<cell><ref target="let887.xml">887</ref></cell>
+<cell>891</cell>
+<cell>Saturday, 14 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T37</cell>
+<cell><ref target="let888.xml">888</ref></cell>
+<cell>892</cell>
+<cell>Sunday, 15 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>642</cell>
+<cell><ref target="let889.xml">889</ref></cell>
+<cell>894</cell>
+<cell>Tuesday, 17 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T38</cell>
+<cell><ref target="let890.xml">890</ref></cell>
+<cell>895</cell>
+<cell>Monday, 23 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>644</cell>
+<cell><ref target="let891.xml">891</ref></cell>
+<cell>896</cell>
+<cell>Tuesday, 24 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>GAC42</cell>
+<cell><ref target="let892.xml">892</ref></cell>
+<cell>897</cell>
+<cell>on or about Saturday, 28 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>645</cell>
+<cell><ref target="let893.xml">893</ref></cell>
+<cell>898</cell>
+<cell>Saturday, 28 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T39</cell>
+<cell><ref target="let894.xml">894</ref></cell>
+<cell>899</cell>
+<cell>Monday, 30 June and Tuesday, 1 July 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="let895.xml">895</ref></cell>
+<cell>-</cell>
+<cell>Tuesday, 1 July 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>646</cell>
+<cell><ref target="let896.xml">896</ref></cell>
+<cell>900</cell>
+<cell>Wednesday, 2 July 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T40</cell>
+<cell><ref target="let897.xml">897</ref></cell>
+<cell>901</cell>
+<cell>Saturday, 5 July 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>649</cell>
+<cell><ref target="let898.xml">898</ref></cell>
+<cell>903</cell>
+<cell>on or about Thursday, 10 July 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>650</cell>
+<cell><ref target="let899.xml">899</ref></cell>
+<cell>904</cell>
+<cell>between about Thursday, 10 and Monday, 14 July 1890</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>T41</cell>
+<cell><ref target="let900.xml">900</ref></cell>
+<cell>905</cell>
+<cell>Monday, 14 July 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>T-</cell>
+<cell><ref target="let901.xml">901</ref></cell>
+<cell>906</cell>
+<cell>Tuesday, 22 July 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>651</cell>
+<cell><ref target="let902.xml">902</ref></cell>
+<cell>908</cell>
+<cell>Wednesday, 23 July 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM01.xml">RM01</ref></cell>
+<cell>-</cell>
+<cell>about July 1873 - May 1874</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM02.xml">RM02</ref></cell>
+<cell>-</cell>
+<cell>probably between 1874 and December 1876</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM03.xml">RM03</ref></cell>
+<cell>028</cell>
+<cell>probably between December 1874 and March 1876</cell>
+<cell>English</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM04.xml">RM04</ref></cell>
+<cell>-</cell>
+<cell>probably written in the period 1875-1878</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM05.xml">RM05</ref></cell>
+<cell>-</cell>
+<cell>between May and July 1875</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>038</cell>
+<cell><ref target="RM06.xml">RM06</ref></cell>
+<cell>048</cell>
+<cell>probably September or October 1875</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM07.xml">RM07</ref></cell>
+<cell>-</cell>
+<cell>April-May 1876</cell>
+<cell>English</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM08.xml">RM08</ref></cell>
+<cell>088</cell>
+<cell>between about July and November 1876</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM09.xml">RM09</ref></cell>
+<cell>104</cell>
+<cell>about September 1876</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM10.xml">RM10</ref></cell>
+<cell>-</cell>
+<cell>probably February-March 1877</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM11.xml">RM11</ref></cell>
+<cell>-</cell>
+<cell>probably May 1877</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM12.xml">RM12</ref></cell>
+<cell>-</cell>
+<cell>second half of 1881</cell>
+<cell>English</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM13.xml">RM13</ref></cell>
+<cell>-</cell>
+<cell>September 1883</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM14.xml">RM14</ref></cell>
+<cell>-</cell>
+<cell>about January-February 1885</cell>
+<cell>Dutch</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM15.xml">RM15</ref></cell>
+<cell>629</cell>
+<cell>on or about Sunday 17, June 1888</cell>
+<cell>English</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM16.xml">RM16</ref></cell>
+<cell>-</cell>
+<cell>probably September or October 1888</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM17.xml">RM17</ref></cell>
+<cell>-</cell>
+<cell>after Sunday, 21 April 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>623</cell>
+<cell><ref target="RM18.xml">RM18</ref></cell>
+<cell>841</cell>
+<cell>about November-December 1889</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>W21</cell>
+<cell><ref target="RM19.xml">RM19</ref></cell>
+<cell>875</cell>
+<cell>on or about Wednesday, 21 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>648</cell>
+<cell><ref target="RM20.xml">RM20</ref></cell>
+<cell>877</cell>
+<cell>Saturday, 24 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>614a</cell>
+<cell><ref target="RM21.xml">RM21</ref></cell>
+<cell>878</cell>
+<cell>Sunday, 25 May 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>-</cell>
+<cell><ref target="RM22.xml">RM22</ref></cell>
+<cell>-</cell>
+<cell>probably June-July 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>643</cell>
+<cell><ref target="RM23.xml">RM23</ref></cell>
+<cell>893</cell>
+<cell>on or about Tuesday, 17 June 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>647</cell>
+<cell><ref target="RM24.xml">RM24</ref></cell>
+<cell>902</cell>
+<cell>Monday, 7 July 1890</cell>
+<cell>French</cell>
+</row>
+<row>
+<cell>652</cell>
+<cell><ref target="RM25.xml">RM25</ref></cell>
+<cell>907</cell>
+<cell>Wednesday, 23 July 1890</cell>
+<cell>French</cell>
+</row>
+</table>
+
+                
+        </div>
+    </body>
+</text>
+            
+            <standOff>
+                <listAnnotation xml:lang="en" type="notes">
+                    
+                </listAnnotation>
+            </standOff>
+
+        </TEI>

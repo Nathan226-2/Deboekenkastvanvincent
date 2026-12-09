@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh XML to another format.
+            The processed document came from file:/Users/feniam/Library/CloudStorage/OneDrive-KNAW/Documents/Van%20Gogh/tei/about/alteredcomposition.xml 
+            It is work in progress. 
+            The conversion was done at 2026-02-05T14:46:25.979393+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="about"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+            <teiHeader>
+                <fileDesc>
+                    <titleStmt>
+                        <title>Vincent van Gogh: The Letters. Altered composition of the letters</title>
+      </titleStmt>
+                    
+
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+            <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+            <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p></licence></availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+                    <sourceDesc>
+                        <p>Original document</p>
+                    </sourceDesc>
+                </fileDesc> 
+            </teiHeader>
+            
+            <text>
+    <body divRole="doc-translations">
+        <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            
+            <head xml:id="head.en.0">Altered composition of the letters</head>
+
+            
+                   
+
+    
+
+            <p xml:id="p.3" n="3">The composition of a number of Van Gogh’s letters has been altered over the course of time. In this edition, passages that were omitted in previous editions have now been added to the corpus, and others that were inserted in the wrong place have been repositioned. In addition, some sheets that originally belonged together but had become separated have been recombined, while some letters in previous editions no longer exist as separate entities because the sheet or sheets have been moved to one or more other letters. Listed below are the changes with respect to <hi rend="italics">De brieven</hi> (1990), which was the most complete edition until now. Of course, the altered composition also applies to <hi rend="italics">Verzamelde brieven</hi> (1952-1954), as well as to <hi rend="italics">Complete letters</hi> (1958), which was based on that edition. Details of these editions may be found in ‘<ref target="introIV.xml#div.orig.en.0">Publication history</ref>’. The <ref target="concordance.xml#div.orig.en.0">Concordance</ref> allows the numbering used in previous editions to be compared.</p>
+    
+
+<p rend="indent" xml:id="p.4" n="4">The letter numbers given below in bold type refer to the present edition. Combinations of numbers cited thereafter, e.g. ‘Letter 875 [W21]’, refer to <hi rend="italics">De brieven</hi> 1990 and <hi rend="italics">Verzamelde brieven</hi> 1952-1954 (<hi rend="italics">Complete letters</hi> 1958; numbers given in square brackets).</p>
+
+<div xml:id="altered.1">
+    <head n="1" xml:id="head.1"><hi rend="bold">Reordered or previously unpublished letters</hi></head>
+    
+
+<p xml:id="p.5" n="5">The following letters are published for the first time as separate entities in the present edition:</p>
+
+<list rend="plain" xml:id="list.2" n="2" type="unlabeled">
+    <item><hi rend="bold"><ref target="let001a.xml">1a</ref></hi><lb type="editorial"/>The Hague, Saturday 26 October 1872<lb type="editorial"/>
+        To Hendrik Verzijl.<lb type="editorial"/> 
+    </item> <item><hi rend="bold"><ref target="let075.xml">75</ref></hi><lb type="editorial"/>Ramsgate, Monday, 17 April 1876<lb type="editorial"/>
+    To Theodorus van Gogh and Anna van Gogh-Carbentus.<lb type="editorial"/> Transcript of a telegram.
+</item>
+    <item><hi rend="bold"><ref target="let124.xml">124</ref></hi><lb type="editorial"/>Amsterdam, Friday, 3 August 1877<lb type="editorial"/> 
+To Hermanus Gijsbertus Tersteeg.
+</item>
+    <item><hi rend="bold"><ref target="let395.xml">395</ref></hi><lb type="editorial"/>Nieuw-Amsterdam, Friday, 12 or Saturday, 13 October 1883<lb type="editorial"/>
+        To Theo van Gogh.<lb type="editorial"/> Formerly considered part of letter <hi rend="bold"><ref target="let394.xml">394</ref></hi>.
+    </item>
+    <item><hi rend="bold"><ref target="let576.xml">576</ref></hi><lb type="editorial"/>Paris, December 1887<lb type="editorial"/>
+    Paul Gauguin to Vincent van Gogh.
+</item>
+    <item><hi rend="bold"><ref target="let730.xml">730</ref></hi><lb type="editorial"/>Arles, Friday, 4 January 1889<lb type="editorial"/>
+        To Paul Gauguin.<lb type="editorial"/> Formerly considered part of letter <hi rend="bold"><ref target="let729.xml">729</ref></hi>.
+    </item>
+    <item><hi rend="bold"><ref target="let731.xml">731</ref></hi><lb type="editorial"/>Paris/Amsterdam, on or about Sunday, 6 January 1889<lb type="editorial"/>
+        Jo Bonger and Theo van Gogh to Vincent van Gogh.<lb type="editorial"/> Original announcement of their engagement.
+</item>
+    <item><hi rend="bold"><ref target="let759.xml">759</ref></hi><lb type="editorial"/>Amsterdam/Breda/Paris, Thursday, 18 April 1889<lb type="editorial"/>
+        Hendrik Christiaan Bonger, Hermine Louise Bonger-Weissman and Anna van Gogh-Carbentus  to Vincent van Gogh.<lb type="editorial"/> Original announcement of Jo and Theo’s marriage.</item>
+
+    <item><hi rend="bold"><ref target="let778.xml">778</ref></hi><lb type="editorial"/>Arles, Friday, 31 May 1889<lb type="editorial"/>
+    Joseph Ginoux to Vincent van Gogh.
+</item>
+    <item><hi rend="bold"><ref target="let791.xml">791</ref></hi><lb type="editorial"/>Arles, Tuesday, 16 July 1889<lb type="editorial"/>
+Henriette Lamblot-Gaudin to Vincent van Gogh.
+</item>
+    <item><hi rend="bold"><ref target="let895.xml">895</ref></hi><lb type="editorial"/>Saint-Rémy, Tuesday, 1 July 1890<lb type="editorial"/>
+    Théophile Peyron to Vincent van Gogh.
+</item>
+</list>
+</div>
+    
+    <div xml:id="altered.2">
+        <head n="2" xml:id="head.2"><hi rend="bold">The related manuscripts (RM)</hi></head>
+
+        
+
+<p xml:id="p.6" n="6">The section entitled ‘Related manuscripts’ gathers together those manuscripts and fragments of text that probably belonged to Van Gogh’s correspondence but whose precise status is difficult to gauge. Some of these are published for the first time in the present edition. They include texts that were clearly written to a correspondent, as well as poems and prose passages that were copied out. Separate fragments of letters that were crossed out or dropped from the main corpus for some other reason are also reproduced here. </p>
+
+    <list rend="plain" xml:id="list.3" n="3" type="unlabeled">
+        <item><hi rend="bold"><ref target="RM01.xml">RM1</ref></hi><lb type="editorial"/>London, about July 1873 - May 1874<lb type="editorial"/>
+    Drawing with explanatory text.<lb type="editorial"/> Possibly enclosed in a letter to Anna van Gogh.</item>
+
+        <item><hi rend="bold"><ref target="RM02.xml">RM2</ref></hi><lb type="editorial"/>Probably between 1874 and December 1876<lb type="editorial"/>
+        Copy of the poem ‘Soirée d’hiver’ by André Lemoyne.<lb type="editorial"/> Probably sent to Theo van Gogh.</item>
+
+        <item><hi rend="bold"><ref target="RM03.xml">RM3</ref></hi><lb type="editorial"/>Probably between December 1874 and March 1876<lb type="editorial"/>
+        Copied poems: H.W. Longfellow, ‘Afternoon in February’, and Dante Gabriel Rossetti, ‘Three kings’ daughters fair’.<lb type="editorial"/> Formerly considered part of letter <hi rend="bold"><ref target="let028.xml">28</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="RM04.xml">RM4</ref></hi><lb type="editorial"/>Probably between 1875 and 1878<lb type="editorial"/>
+    Note to Theo van Gogh.</item>
+
+        <item><hi rend="bold"><ref target="RM05.xml">RM5</ref></hi><lb type="editorial"/>Between May and June 1875<lb type="editorial"/>
+        Pages sent to Theo with a story addressed to several writers and sundry quotations.</item>
+
+        <item><hi rend="bold"><ref target="RM06.xml">RM6</ref></hi><lb type="editorial"/>Paris, probably September or October 1875<lb type="editorial"/> 
+        Note to Theo van Gogh.<lb type="editorial"/>Formerly considered part of letter <hi rend="bold"><ref target="let049.xml">49</ref></hi>. </item>
+
+        <item><hi rend="bold"><ref target="RM07.xml">RM7</ref></hi><lb type="editorial"/>Ramsgate, April-May 1876<lb type="editorial"/>
+    To Theo van Gogh.</item>
+
+        <item><hi rend="bold"><ref target="RM08.xml">RM8</ref></hi><lb type="editorial"/>Ramsgate or Isleworth, between about July and November 1876<lb type="editorial"/>
+        Prose passage copied from Hendrik Conscience’s <hi rend="italics">Le conscrit</hi>.<lb type="editorial"/>Formerly considered part of letter <hi rend="bold"><ref target="let089.xml">89</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="RM09.xml">RM9</ref></hi><lb type="editorial"/>Probably Isleworth, about September 1876<lb type="editorial"/>
+        Copies of poems.<lb type="editorial"/> Formerly considered part of letter <hi rend="bold"><ref target="let104.xml">104</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="RM10.xml">RM10</ref></hi><lb type="editorial"/>Dordrecht, probably February-March 1877<lb type="editorial"/>
+    Passages copied from the Bible.</item>
+
+        <item><hi rend="bold"><ref target="RM11.xml">RM11</ref></hi><lb type="editorial"/>Probably May 1877<lb type="editorial"/>
+        Prose passage copied from ‘Scheveningen’ by Henri Alphonse Esquiros.<lb type="editorial"/> Cf.  <hi rend="italics">De brieven</hi> 1990, Vol. 1, p. 231, letter 118 [99], n. 1.</item>
+
+        <item><hi rend="bold"><ref target="RM12.xml">RM12</ref></hi><lb type="editorial"/>Probably Etten, second half of 1881<lb type="editorial"/>
+        Copy of the poem ‘St Jerome’s love’ by Thomas Moore.<lb type="editorial"/> Possibly sent to Anna van Gogh.</item>
+
+        <item><hi rend="bold"><ref target="RM13.xml">RM13</ref></hi><lb type="editorial"/>Hoogeveen, September 1883<lb type="editorial"/>
+        To Hendrik Jan Furnée, crossed-out fragment of an order for paint; the sheet was used for letter <ref target="let388.xml">388</ref> to Theo (second sheet).</item>
+
+        <item><hi rend="bold"><ref target="RM14.xml">RM14</ref></hi><lb type="editorial"/>Nuenen, about January-February 1885<lb type="editorial"/>
+        Fragment of text on the back of the sketch <hi rend="italics">Head of a woman</hi> (F - / JH 628).</item>
+
+        <item><hi rend="bold"><ref target="RM15.xml">RM15</ref></hi><lb type="editorial"/>Arles, on or about Sunday, 17 June 1888<lb type="editorial"/>
+        Fragment of a letter on the back of the sketch <hi rend="italics">Head of a girl</hi> (F 1507a / JH 1466).<lb type="editorial"/> 
+        To John Peter Russell.<lb type="editorial"/> Formerly considered part of letter <hi rend="bold"><ref target="let627.xml">627</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="RM16.xml">RM16</ref></hi><lb type="editorial"/>Arles, probably September or October 1888<lb type="editorial"/>
+    Crossed-out, unsent fragment of a letter to Paul Gauguin.</item>
+
+        <item><hi rend="bold"><ref target="RM17.xml">RM17</ref></hi><lb type="editorial"/>After Sunday, 21 April 1889<lb type="editorial"/>
+Envelope addressed to Theo van Gogh.</item>
+
+        <item><hi rend="bold"><ref target="RM18.xml">RM18</ref></hi><lb type="editorial"/>Saint-Rémy-de-Provence, about November-December 1889<lb type="editorial"/>
+            Fragment of a letter to Theo van Gogh containing a copy of the poem ‘St Jerome’s love’ by Thomas Moore.<lb type="editorial"/> Formerly considered  part of letter <hi rend="bold"><ref target="let839.xml">839</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="RM19.xml">RM19</ref></hi><lb type="editorial"/>Auvers-sur-Oise, on or about Wednesday, 21 May 1890<lb type="editorial"/>
+        To Willemien van Gogh.<lb type="editorial"/>Letter 875 [W21].</item>
+
+        <item><hi rend="bold"><ref target="RM20.xml">RM20</ref></hi><lb type="editorial"/>Auvers-sur-Oise, Saturday, 24 May 1890<lb type="editorial"/>
+        To Theo van Gogh and Jo van Gogh-Bonger.<lb type="editorial"/> Letter 877 [648].</item>
+ 
+        <item><hi rend="bold"><ref target="RM21.xml">RM21</ref></hi><lb type="editorial"/>Auvers-sur-Oise, Sunday, 25 May 1890<lb type="editorial"/>
+        To Joseph Jacob Isaäcson.<lb type="editorial"/> Letter 878 [614a].</item>
+
+        <item><hi rend="bold"><ref target="RM22.xml">RM22</ref></hi><lb type="editorial"/>Auvers-sur-Oise, Monday, probably June-July 1890<lb type="editorial"/>
+Paul Gachet to Vincent van Gogh.</item>
+
+        <item><hi rend="bold"><ref target="RM23.xml">RM23</ref></hi><lb type="editorial"/>Auvers-sur-Oise, on or about Tuesday, 17 June 1890<lb type="editorial"/>
+        To Paul Gauguin.<lb type="editorial"/> Letter 893 [643].</item>
+
+        <item><hi rend="bold"><ref target="RM24.xml">RM24</ref></hi><lb type="editorial"/>Auvers-sur-Oise, Monday, 7 July 1890<lb type="editorial"/>
+To Theo van Gogh and Jo van Gogh-Bonger. Letter 902 [647].</item>
+
+        <item><hi rend="bold"><ref target="RM25.xml">RM25</ref></hi><lb type="editorial"/>Auvers-sur-Oise, Wednesday, 23 July 1890<lb type="editorial"/>
+        To Theo van Gogh.<lb type="editorial"/> Letter 907 [652].</item>
+
+</list></div>
+
+    <div xml:id="altered.3">
+    
+        <head n="3" xml:id="head.3"><hi rend="bold">Summary of the changes in the composition of the letters</hi></head>
+
+        
+
+        <p xml:id="p.7" n="7">The following is a summary of the changes in the composition of the letters with respect to <hi rend="italics">De brieven</hi> 1990. The relocation of complete letters that has resulted from redating is indicated in the Concordance. More details are given in the Metadata panel with the respective letters, under the heading ‘Additional’. </p>
+
+
+    <list rend="plain" xml:id="list.4" n="4" type="unlabeled">
+        <item><hi rend="bold"> <ref target="let011.xml">11</ref></hi><lb type="editorial"/>We have added a copy of Jan van Beers’s poem ‘The evening hour’ (not included in earlier editions).</item>
+
+        <item><hi rend="bold"><ref target="let028.xml">28</ref></hi><lb type="editorial"/>The copied poems, H.W. Longfellow, ‘Afternoon in February’, and Dante Gabriel Rossetti, ‘Three kings’ daughters fair’, have been removed. Now <hi rend="bold"><ref target="RM03.xml">RM3</ref></hi>.</item>
+        
+        <item><hi rend="bold"><ref target="let049.xml">49</ref></hi><lb type="editorial"/>A second sheet, previously thought to be part of this letter,  is now <ref target="RM06.xml"><hi rend="bold">RM6</hi></ref>.</item>
+
+        <item><hi rend="bold"><ref target="let089.xml">89</ref></hi><lb type="editorial"/>This letter consists of sheets that were previously thought to be parts of three different letters: 88 [-], 89 [82a-2], 90 [82a-1]. A copied prose passage, previously thought to be part of letter 88 [-], is now <hi rend="bold"><ref target="RM08.xml">RM8</ref></hi>. </item>
+
+        <item><hi rend="bold"><ref target="let094.xml">94</ref></hi><lb type="editorial"/>A sheet (FR b1470) has been added at the end.</item>
+
+        <item><hi rend="bold"><ref target="let096.xml">96</ref></hi><lb type="editorial"/>The enclosed sermon is part of the letter; in earlier editions it was published separately (letters 95 [79] and 96 [-] ).</item>
+
+        <item><hi rend="bold"><ref target="let104.xml">104</ref></hi><lb type="editorial"/>The appendix that was added to this letter in  <hi rend="italics">De brieven</hi> 1990 (now <ref target="RM09.xml"><hi rend="bold">RM9</hi></ref>), has been replaced with a prayer by Van Gogh (FR b1463).</item>
+
+        <item><hi rend="bold"><ref target="let210.xml">210</ref></hi><lb type="editorial"/>Pages 5 and 6 have changed places with respect to <hi rend="italics">De brieven</hi> 1990.</item>
+
+        <item><hi rend="bold"><ref target="let234.xml">234</ref></hi><lb type="editorial"/>This letter is a combination of letters 233 [204] and 234 [201].</item>
+
+        <item><hi rend="bold"><ref target="let245.xml">245</ref></hi><lb type="editorial"/>This letter is a combination of letters 245 [213] and 246 [214].</item>
+        
+        <item><hi rend="bold"><ref target="let264.xml">264</ref></hi><lb type="editorial"/>One sheet that was formerly published with this letter has been moved to  letter <hi rend="bold"><ref target="let266.xml">266</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let265.xml">265</ref> </hi><lb type="editorial"/>One sheet that was formerly published with letter <hi rend="bold"><ref target="let264.xml">264</ref></hi> has been added here.</item>
+
+        <item><hi rend="bold"><ref target="let301.xml">301</ref></hi><lb type="editorial"/>This letter is a combination of letters 302 [260] and 305 [261].</item>
+
+        <item><hi rend="bold"><ref target="let332.xml">332</ref></hi><lb type="editorial"/>One sheet that was formerly published with letter <hi rend="bold"><ref target="let439.xml">439</ref></hi> has been added here.</item>
+
+        <item><hi rend="bold"><ref target="let341.xml">341</ref></hi><lb type="editorial"/>The postscript that was formerly published with this letter has been moved to letter <hi rend="bold"><ref target="let345.xml">345</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let345.xml">345</ref></hi><lb type="editorial"/>The postscript was formerly published with letter <hi rend="bold"><ref target="let341.xml">341</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let354.xml">354</ref></hi><lb type="editorial"/>One sheet that was formerly published with this letter has been moved to letter <hi rend="bold"><ref target="let437.xml">437</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let362.xml">362</ref></hi><lb type="editorial"/>The postscript of this letter was formerly published as a separate letter (364 [-]).</item>
+
+        <item><hi rend="bold"><ref target="let364.xml">364</ref></hi><lb type="editorial"/>Pages 5 and 6 have changed order with respect to <hi rend="italics">De brieven</hi> 1990.</item>
+
+        <item><hi rend="bold"><ref target="let375.xml">375</ref></hi><lb type="editorial"/>The arrangement of this letter is different from the version in <hi rend="italics">De brieven</hi> 1990.</item>
+
+        <item><hi rend="bold"><ref target="let381.xml">381</ref></hi><lb type="editorial"/>One sheet that was formerly published with letter <hi rend="bold"><ref target="let382.xml">382</ref></hi> has been added here.</item>
+
+        <item><hi rend="bold"><ref target="let382.xml">382</ref></hi><lb type="editorial"/>One sheet that was formerly published with this letter has been moved to letter <hi rend="bold"><ref target="let381.xml">381</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let394.xml">394</ref></hi><lb type="editorial"/>One sheet that was formerly published with this letter is now letter <ref target="let395.xml"><hi rend="bold">395</hi></ref>.</item>
+        
+        <item><hi rend="bold"><ref target="let395.xml">395</ref></hi> <lb type="editorial"/>This letter was formerly published as a part of letter <ref target="let394.xml"><hi rend="bold">394</hi></ref>.</item>
+
+        <item><hi rend="bold"><ref target="let403.xml">403</ref></hi><lb type="editorial"/>One sheet that was formerly published with letter <hi rend="bold"><ref target="let414.xml">414</ref></hi> has been added here.</item>
+
+        <item><hi rend="bold"><ref target="let413.xml">413</ref></hi><lb type="editorial"/>One sheet that was formerly published with letter <hi rend="bold"><ref target="let414.xml">414</ref></hi> has been added here.</item>
+        
+        <item><hi rend="bold"><ref target="let414.xml">414</ref></hi><lb type="editorial"/>One sheet that was formerly published as part of this letter has been moved to letter <hi rend="bold"><ref target="let403.xml">403</ref></hi>, and another to letter <hi rend="bold"><ref target="let413.xml">413</ref></hi>.</item>
+           
+        <item><hi rend="bold"><ref target="let415.xml">415</ref></hi><lb type="editorial"/>The position of the second sheet has been altered with respect to <hi rend="italics">De brieven</hi> 1990.</item>
+
+        <item><hi rend="bold"><ref target="let418.xml">418</ref></hi><lb type="editorial"/>The sequence of the sheets differs from that in <hi rend="italics">De brieven</hi> 1990; also, what is now the second sheet of this letter was considered to be an incomplete, separate letter (letter 421 [193a]).</item>
+
+        <item><hi rend="bold"><ref target="let430.xml">430</ref></hi><lb type="editorial"/>One sheet with five poems by François Coppée has been added (FR b1471).</item>
+
+        <item><hi rend="bold"><ref target="let432.xml">432</ref></hi><lb type="editorial"/>One sheet that was formerly published with this letter is now added to letter <hi rend="bold"><ref target="let474.xml">474</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let434.xml">434</ref></hi><lb type="editorial"/>One sheet from letter <hi rend="bold"><ref target="let442.xml">442</ref></hi> has been added.</item>
+        
+        <item><hi rend="bold"><ref target="let435.xml">435</ref></hi><lb type="editorial"/>The sequence of the sheets differs from that in <hi rend="italics">De brieven</hi> 1990.</item>
+
+        <item><hi rend="bold"><ref target="let436.xml">436</ref></hi><lb type="editorial"/>One sheet from letter <hi rend="bold"><ref target="let463.xml">463</ref></hi> has been added.</item>
+
+        <item><hi rend="bold"><ref target="let437.xml">437</ref></hi><lb type="editorial"/>One sheet that was formerly published with letter <hi rend="bold"><ref target="let354.xml">354</ref></hi> has been added here.</item>
+
+        <item><hi rend="bold"><ref target="let439.xml">439</ref></hi><lb type="editorial"/>One sheet that was formerly published with this letter has been moved to letter <hi rend="bold"><ref target="let332.xml">332</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let440.xml">440</ref></hi><lb type="editorial"/>One sheet from letter <hi rend="bold"><ref target="let442.xml">442</ref></hi> has been added.</item>
+
+        <item><hi rend="bold"><ref target="let442.xml">442</ref></hi><lb type="editorial"/>One sheet has been moved to letter <hi rend="bold"><ref target="let434.xml">434</ref></hi>, and another to letter <hi rend="bold"><ref target="let440.xml">440</ref></hi>. Sheets 2 and 3 have changed places with respect to <hi rend="italics">De brieven</hi> 1990.</item>
+
+        <item><hi rend="bold"><ref target="let443.xml">443</ref></hi><lb type="editorial"/>One sheet from letter <hi rend="bold"><ref target="let463.xml">463</ref></hi> has been added.</item>
+
+        <item><hi rend="bold"><ref target="let461.xml">461</ref></hi><lb type="editorial"/>One sheet has been moved to letter <hi rend="bold"><ref target="let464.xml">464</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let463.xml">463</ref></hi><lb type="editorial"/>One sheet has been moved to letter <hi rend="bold"><ref target="let463.xml">463</ref></hi>, and another to letter <hi rend="bold"><ref target="let443.xml">443</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let464.xml">464</ref></hi><lb type="editorial"/>One sheet has been moved to letter <hi rend="bold"><ref target="let473.xml">473</ref></hi>, and one sheet from letter <hi rend="bold"><ref target="let461.xml">461</ref></hi> has been added.</item>
+
+        <item><hi rend="bold"><ref target="let473.xml">473</ref></hi><lb type="editorial"/>One sheet has been moved to letter <hi rend="bold"><ref target="let474.xml">474</ref></hi>, and one sheet from letter <hi rend="bold"><ref target="let464.xml">464</ref></hi> and one sheet that was part of a supposed separate letter (letter 480 [355a]) has been added.</item>
+
+        <item><hi rend="bold"><ref target="let474.xml">474</ref></hi><lb type="editorial"/>Three sheets have been added: one sheet each from letters <hi rend="bold"><ref target="let432.xml">432</ref></hi> and <hi rend="bold"><ref target="let473.xml">473</ref></hi>, and a sheet that was part of a supposed separate letter (letter 480 [355a]).</item>
+
+        <item><hi rend="bold"><ref target="let502.xml">502</ref></hi><lb type="editorial"/>One sheet has been moved to letter <hi rend="bold"><ref target="let506.xml">506</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let506.xml">506</ref></hi><lb type="editorial"/>One sheet from letter <hi rend="bold"><ref target="let502.xml">502</ref></hi> has been added.</item>
+
+        <item><hi rend="bold"><ref target="let530.xml">530</ref></hi><lb type="editorial"/>One sheet that was published as a separate fragment of a letter (letter 534 [-]) has been added.</item>
+
+        <item><hi rend="bold"><ref target="let543.xml">543</ref></hi><lb type="editorial"/>One sheet with a sonnet by Jules Breton has been added (FR b1469).</item>
+
+        <item><hi rend="bold"><ref target="let616.xml">616</ref></hi><lb type="editorial"/>A draft letter to Gauguin is added as an appendix to this letter. It was formerly published as a separate letter (letter 619 [494a]).</item>
+
+        <item><hi rend="bold"><ref target="let625.xml">625</ref></hi><lb type="editorial"/>One sheet that was published as a separate letter (letter 632 [535a]) has been added.</item>
+
+        <item><hi rend="bold"><ref target="let627.xml"><ref target="let627.xml">627</ref></ref></hi><lb type="editorial"/>In <hi rend="italics">De brieven</hi> 1990 this letter ended with a fragment that was written on the back of the enclosed sketch. The fragment has been removed and is now <hi rend="bold"><ref target="RM15.xml">RM15</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let659.xml">659</ref></hi><lb type="editorial"/>One sheet has been moved to letter <hi rend="bold"><ref target="let664.xml">664</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let664.xml">664</ref></hi><lb type="editorial"/>One sheet from letter <hi rend="bold"><ref target="let659.xml">659</ref></hi> has been added.</item>
+
+        <item><hi rend="bold"><ref target="let674.xml">674</ref></hi><lb type="editorial"/>One sheet with an order for paint from letter <hi rend="bold"><ref target="let685.xml">685</ref></hi> has been added.</item>
+
+        <item><hi rend="bold"><ref target="let685.xml">685</ref></hi><lb type="editorial"/>One sheet with an order for paint has been moved to letter <hi rend="bold"><ref target="let674.xml">674</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let686.xml">686</ref></hi><lb type="editorial"/>The postscript has been moved to letter <hi rend="bold"><ref target="let702.xml">702</ref></hi>.</item>
+        
+        <item><hi rend="bold"><ref target="let687.xml">687</ref></hi><lb type="editorial"/>The second sheet from letter <hi rend="bold"><ref target="let691.xml">691</ref></hi> has been added.</item>
+
+        <item><hi rend="bold"><ref target="let691.xml">691</ref></hi><lb type="editorial"/>The second sheet has been moved to letter <hi rend="bold"><ref target="let687.xml">687</ref></hi>. The letter now ends with the recently discovered text on the back of the sketch of the Yellow House.</item>
+
+        <item><hi rend="bold"><ref target="let694.xml">694</ref></hi><lb type="editorial"/>One sheet has been moved to letter <hi rend="bold"><ref target="let697.xml">697</ref></hi>.</item>
+
+        <item><hi rend="bold"><ref target="let697.xml">697</ref></hi><lb type="editorial"/>A sheet from letter <hi rend="bold"><ref target="let694.xml">694</ref></hi> has been added. </item>
+
+        <item><hi rend="bold"><ref target="let699.xml">699</ref></hi><lb type="editorial"/>One sheet that was published as a separate letter (letter 703 [564]) has been added.</item>
+
+        <item><hi rend="bold"><ref target="let702.xml">702</ref></hi><lb type="editorial"/>The postscript from letter <hi rend="bold"><ref target="let686.xml">686</ref></hi> has been added.</item>
+
+        <item><hi rend="bold"><ref target="let729.xml">729</ref></hi><lb type="editorial"/>This letter to Theo was published together with letter <hi rend="bold"><ref target="let730.xml">730</ref></hi> to Gauguin (letter 734 [566]). They have been separated.</item>
+
+        <item><hi rend="bold"><ref target="let730.xml">730</ref></hi><lb type="editorial"/>This letter to Gauguin was published together with letter <hi rend="bold"><ref target="let729.xml">729</ref></hi> to Theo (letter 734 [566]). They have been separated.</item>
+
+        <item><hi rend="bold"><ref target="let732.xml">732</ref></hi><lb type="editorial"/>One sheet that was published as a separate letter (letter 737 [569]) has been added.</item>
+
+        <item><hi rend="bold"><ref target="let839.xml">839</ref></hi><lb type="editorial"/>The last sheet has been removed; it is now <ref target="RM18.xml">RM18</ref>.</item>
+
+    </list>
+        
+        
+
+<p xml:id="p.8" n="8">The following letters (as previously numbered) no longer exist as separate entities because the sheet or sheets have been moved to one or more other letters: 89 [82a-2], 96 [-], 234 [201], 246 [214], 305 [261],  364 [-], 421 [193a], 480 [355a], 534 [-], 619 [494a], 632 [535a], 703 [546], 737 [569].</p>
+        
+    
+    </div>
+    
+                
+        </div>
+    </body>
+</text>
+            
+            <standOff>
+                <listAnnotation xml:lang="en" type="notes">
+                    
+                </listAnnotation>
+            </standOff>
+
+        </TEI>

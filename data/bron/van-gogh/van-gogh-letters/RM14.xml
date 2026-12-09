@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Fragment of text on the back of the sketch ‘Peasant woman, head’ (F - / JH 628). Nuenen, about January-February 1885.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/RM14"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>d0309V1970</idno>
+                  <altIdentifier type="jlb">
+                     <idno>RM14</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>RM14</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno/>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>-</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="5.8"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="8.8"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1885-01">about January-February 1885</date>
+               <placeName>Nuenen</placeName>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="d0309V1970r" xml:id="surf-pb-1r">
+         <graphic url="VGM001001666_02_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+      <surface n="d0309V1970v" xml:id="surf-pb-1v">
+         <graphic url="VGM001001666_01_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      
+         <zone xml:id="zone-figure-a" ulx="004.08" uly="002.56" lrx="091.04" lry="092.33"/></surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">eel pleizier en wou</p>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">id voor had –</p>
+            <lb type="transcriptional" n="3" xml:id="l-3"/>
+            <p xml:id="p.orig.3" n="3">ken zoo als ik ’t voel –</p>
+            <lb type="transcriptional" n="4" xml:id="l-4"/>
+            <p xml:id="p.orig.4" n="4">e van Havermann b.v.</p>
+            <lb type="transcriptional" n="5" xml:id="l-5"/>
+            <p xml:id="p.orig.5" n="5">r me in – iets jongs en</p>
+            <lb type="transcriptional" n="6" xml:id="l-6"/>
+            <p xml:id="p.orig.6" n="6">é – niet dat vind wat</p>
+            <lb type="transcriptional" n="7" xml:id="l-7"/>
+            <p xml:id="p.orig.7" n="7">grijpt – ik wou</p>
+            <lb type="transcriptional" n="8" xml:id="l-8"/>
+            <p xml:id="p.orig.8" n="8">edheid – genie –</p>
+            <lb type="transcriptional" n="9" xml:id="l-9"/>
+            <p xml:id="p.orig.9" n="9">een vrouwenfiguur –</p>
+            <lb type="transcriptional" n="10" xml:id="l-10"/>
+            <p xml:id="p.orig.10" n="10">orden brengen –</p>
+            <lb type="transcriptional" n="11" xml:id="l-11"/>
+            <p xml:id="p.orig.11" n="11">ou de la bonté est l’a</p>
+            <lb type="transcriptional" n="12" xml:id="l-12"/>
+            <p xml:id="p.orig.12" n="12">e – geloof ik zoo</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <figure xml:id="figure.orig.a" n="A" facs="#zone-figure-a">
+               <head>
+                  <hi rend="italics">Head of a woman</hi> (<rs type="artwork" ref="artwork.xml#sketch_239">F - / JH 628</rs>), letter
+                                            sketch
+                                    </head>
+            </figure>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">pleasure and would</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">for had – as I feel it –</p>
+            <p xml:id="p.trans.3" corresp="p.orig.3" n="3">by <rs type="person" ref="bio.xml#vg_1072">Haverman</rs>, for example.</p>
+            <p xml:id="p.trans.4" corresp="p.orig.4" n="4">me in – something young and</p>
+            <p xml:id="p.trans.5" corresp="p.orig.5" n="5">do not find what</p>
+            <p xml:id="p.trans.6" corresp="p.orig.6" n="6">– I would</p>
+            <p xml:id="p.trans.7" corresp="p.orig.7" n="7">genius – a figure of a woman</p>
+            <p xml:id="p.trans.8" corresp="p.orig.8" n="8">bring – where some goodness is I do believe</p>
+            <pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p xml:id="p.trans.9" corresp="p.orig.9" n="9">
+               <figure xml:id="figure.trans.a" n="A" facs="#zone-figure-a">
+                  <head>
+                     <hi rend="italics">Head of a woman</hi> (<rs type="artwork" ref="artwork.xml#sketch_239">F - / JH 628</rs>), letter
+                                            sketch
+                                    </head>
+               </figure>
+            </p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Probably about January-February 1885 (see <hi rend="italics">Additional</hi>).</p>
+         </note>
+         <note xml:id="n_remarks" type="remarks">
+            <p>This text appears on the back of the sketch <hi rend="italics">Head of a woman</hi> (<rs type="artwork" ref="artwork.xml#sketch_239">F - / JH 628</rs>), which must therefore have been a letter sketch. It is not known to whom the original letter was addressed; the name [Hendrik Johannes] ‘Havermann’ occurs in the 1884-1885 correspondence in letters written both to Theo and to Van Rappard. The sketch was made after the painting <hi rend="italics">Head of a woman</hi> (<rs type="artwork" ref="artwork.xml#ill_931">F 65 / JH 627</rs>); <ref target="bibliolist.xml#Hulsker1996">Hulsker 1996</ref> assigns it to the period ‘Nuenen, January-February 1885’. The damage suffered by the sheet has obscured the meaning of the text, making it impossible to link it to a letter.</p>
+            <p rend="indent">In <ref target="bibliolist.xml#Verzameldebrieven1973"><hi rend="italics">Verzamelde brieven</hi> 1973</ref>, the sketch was included as an illustration accompanying <ref target="let480.xml">letter 480</ref>; <hi rend="italics">De brieven</hi> 1990 did not include it.</p>
+            <p rend="indent">Only whole words have been translated.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+                    
+                </listAnnotation>
+   </standOff>
+</TEI>

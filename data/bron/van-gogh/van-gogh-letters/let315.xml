@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>To Michiel Antonie de Zwart. The Hague, Tuesday, 13 February 1883.</title>
+        <editor>Leo Jansen</editor>
+        <editor>Hans Luijten</editor>
+        <editor>Nienke Bakker</editor>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>
+          <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+        </publisher>
+        <publisher>Van Gogh Museum</publisher>
+        <pubPlace>Amsterdam</pubPlace>
+        <date type="first" when="2009">2009</date>
+        <availability status="restricted">
+          <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+            <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+          </licence>
+        </availability>
+        <ptr target="http://vangoghletters.org/orig/let315"/>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <institution>Unknown</institution>
+            <altIdentifier type="jlb">
+              <idno>315</idno>
+            </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>315</idno>
+                  </altIdentifier>
+            <altIdentifier type="collectedletters">
+              <idno>-</idno>
+            </altIdentifier>
+            <altIdentifier type="brieven1990">
+              <idno>317</idno>
+            </altIdentifier>
+          </msIdentifier>
+        
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/2" commodity="size-hor" unit="cm" quantity="0"/>
+                            <measure n="1/2" commodity="size-ver" unit="cm" quantity="0"/>
+                            <measure n="2/2" commodity="size-hor" unit="cm" quantity="0"/>
+                            <measure n="2/2" commodity="size-ver" unit="cm" quantity="0"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <correspDesc>
+        <correspAction type="sent">
+          <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+          <date when="1883-02-13">Tuesday, 13 February 1883</date>
+          <placeName>The Hague</placeName>
+        </correspAction>
+        <correspAction type="received">
+          <rs ref="bio.xml#vg_812" type="person">Michiel de Zwart</rs>
+        </correspAction>
+      </correspDesc>
+    </profileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface n="present whereabouts unknown (1r)" xml:id="surf-pb-1r">
+      <graphic url="315_1r.jpg"/>
+      <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+    </surface>
+    <surface n="present whereabouts unknown (2r)" xml:id="surf-pb-2r">
+      <graphic url="315_2r.jpg"/>
+      <zone xml:id="surf-pb-2r-3" ulx="50" uly="0" lrx="100" lry="100"/>
+    </surface>
+    <surface n="present whereabouts unknown (2v)" xml:id="surf-pb-2v">
+      <graphic url="315_2v.jpg"/>
+      <zone xml:id="surf-pb-2v-4" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+    </surface>
+  </facsimile>
+  <text>
+    <body divRole="original-translation">
+      <div xml:lang="nl" type="original">
+        <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+        <lb type="transcriptional" n="1" xml:id="l-1"/>
+        <p xml:id="p.orig.1" n="1">Dinsdag middag</p>
+        <space unit="lines" quantity="1" dim="vertical"/>
+        <lb type="transcriptional" n="2" xml:id="l-2"/>
+        <p xml:id="p.orig.2" n="2">Geachte Heer de Zwart,<ptr target="#note-t-1"/>
+            </p>
+        <lb type="transcriptional" n="3" xml:id="l-3"/>
+        <p xml:id="p.orig.3" n="3">Het doet mij leed U gisteren bij <lb type="transcriptional" n="4" xml:id="l-4"/>mij zijt geweest zonder mij t’huis <lb type="transcriptional" n="5" xml:id="l-5"/>te treffen – ik wist niet U dien dag <lb type="transcriptional" n="6" xml:id="l-6"/>komen zoudt.</p>
+        <lb type="transcriptional" n="7" xml:id="l-7"/>
+        <p rend="indent" xml:id="p.orig.4" n="4">Nu hoor ik van Giesenberg<ptr target="#note-t-2"/> dat <lb type="transcriptional" n="8" xml:id="l-8"/>U morgen (Woensdag) naar alle <lb type="transcriptional" n="9" xml:id="l-9"/>gedachten weder hier op den Schenkweg <lb type="transcriptional" n="10" xml:id="l-10"/>komt. Daarom zal ik morgen <lb type="transcriptional" n="11" xml:id="l-11"/>zeker te huis blijven, daar <lb type="transcriptional" n="12" xml:id="l-12"/>ik U over een &amp; ander <lb type="transcriptional" n="13" xml:id="l-13"/>betreffende eene kleine vertimmering &amp;c<c type="kp">.</c>
+               <lb type="transcriptional" n="14" xml:id="l-14"/>gaarne spreken wilde.</p>
+        <lb type="transcriptional" n="15" xml:id="l-15"/>
+        <p rend="indent" xml:id="p.orig.5" n="5">Met de meeste achting<c type="kp">.</c>
+            </p>
+        <space unit="lines" quantity="1" dim="vertical"/>
+        <lb type="transcriptional" n="16" xml:id="l-16"/>
+        <p xml:id="p.orig.6" n="6">Uw dr<c type="kp">.</c>
+            </p>
+        <lb type="transcriptional" n="17" xml:id="l-17"/>
+        <p xml:id="p.orig.7" n="7">Vincent van Gogh<ptr target="#note-t-3"/>
+            </p>
+        <space unit="lines" quantity="1" dim="vertical"/>
+        <p xml:id="p.orig.8" n="8">
+               </p>
+        <pb f="2r" n="3" xml:id="pb-orig-2r-3" facs="#surf-pb-2r-3"/>
+        <p xml:id="p.orig.9" n="9">
+               </p>
+        <pb f="2v" n="4" xml:id="pb-orig-2v-4" facs="#surf-pb-2v-4"/>
+      </div>
+      <div type="translation" xml:lang="en">
+        <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+        <p xml:id="p.trans.1" corresp="p.orig.1" n="1">Tuesday afternoon</p>
+        <space unit="lines" quantity="1" dim="vertical"/>
+        <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Dear <rs type="person" ref="bio.xml#vg_812 bio.xml#vg_813">Mr de Zwart</rs>,<ptr target="#note-t-1"/>
+            </p>
+        <p xml:id="p.trans.3" corresp="p.orig.3" n="3">I am sorry that you came to see me yesterday and did not find me at home — I did not know you intended to come that day. </p>
+        <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">Now I hear from <rs type="person" ref="bio.xml#vg_472">Giesenberg</rs>
+               <ptr target="#note-t-2"/> that in all likelihood you will be coming to Schenkweg again tomorrow (Wednesday). I shall certainly stay at home tomorrow, because I should like to speak to you about one thing and another to do with some minor alterations. </p>
+        <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">Yours respectfully.</p>
+        <space unit="lines" quantity="1" dim="vertical"/>
+        <p xml:id="p.trans.6" corresp="p.orig.6" n="6">Your servant</p>
+        <p xml:id="p.trans.7" corresp="p.orig.7" n="7">Vincent van Gogh<ptr target="#note-t-3"/>
+            </p>
+        <pb f="2r" n="3" xml:id="pb-trans-2r-3" facs="#surf-pb-2r-3"/>
+        <p xml:id="p.trans.8" corresp="p.orig.8" n="8">
+               </p>
+        <pb f="2v" n="4" xml:id="pb-trans-2v-4" facs="#surf-pb-2v-4"/>
+      </div>
+    </body>
+  </text>
+  <standOff>
+    <listAnnotation xml:lang="en" type="typednotes">
+      <note xml:id="n_transcrSource" type="transcrSource">
+        <p>Reproduction </p>
+      </note>
+      <note xml:id="n_dating" type="dating">
+        <p>Date of postmark: Tuesday, 13 February 1883; this tallies with the words at the top of the letter: ‘Tuesday afternoon’.</p>
+      </note>
+      <note xml:id="n_remarks" type="remarks">
+        <p>Below the signature are the words ‘WelEd. Heer G. de Zwart. / Architekt / <hi rend="italics">Voorburg.</hi>’ These lines must have been written after Van Gogh had folded the letter over twice. We regard them as an address, not as part of the letter.</p>
+        <p rend="indent">The envelope belonging with this letter has been preserved. It is postmarked ‘’S GRAVENHAGE 4-5 N, 13 FEB 83’ on the front, and ‘VOORBURG 13 FEB 83 6-7 N’ on the back. On the 5 cent stamp is the numbering stamp 44 (for The Hague). It is addressed to ‘WelEd. Heer G. de Zwart/ Architect./ Kleine Laan./ <hi rend="italics">Voorburg.</hi>’</p>
+        <p>Ben Moritz, ‘Two unknown letters’, <hi rend="italics">Bulletin Van Gogh</hi> 4-2 (1973), p. 27.</p>
+      </note>
+    </listAnnotation>
+    <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+    <listAnnotation xml:lang="en" type="notes">
+      <note n="1" xml:id="note-t-1">
+        <p>We cannot say for sure whether the landlord at this time was <rs type="person" ref="bio.xml#vg_813">Pieter Willem de Zwart</rs>, or his son <rs type="person" ref="bio.xml#vg_812">Michiel Antonie de Zwart</rs>. We assume that it was the latter: a few letters addressed to him have survived.</p>
+      </note>
+      <note n="2" xml:id="note-t-2">
+        <p>Here Van Gogh spells the name ‘Giesenberg’, but in <ref target="let412.xml">letter 412</ref> it is ‘Kiezenberg’. The person in question is <rs type="person" ref="bio.xml#vg_472">Willem Kiesenberg</rs>. He lived at Schenkweg 134 (later Schenkstraat 15), very close to Van Gogh. See <ref target="bibliolist.xml#Visser1973">Visser 1973</ref>, pp. 23-30.</p>
+      </note>
+      <note n="3" xml:id="note-t-3">
+        <p>Vincent added ‘van Gogh’ later.</p>
+      </note>
+    </listAnnotation>
+  </standOff>
+</TEI>

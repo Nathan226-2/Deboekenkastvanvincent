@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. Nuenen, between about Monday, 12 and about Thursday, 15 May 1884.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let446"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0402V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>446</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>446</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>368</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>449</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="26.7"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="21.1"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1884-05-12">between about Monday, 12 and about Thursday, 15 May 1884</date>
+               <placeName>Nuenen</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0402V1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000530_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-1r-4" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="b0402V1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000530_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Waarde Theo,</p>
+            <lb type="transcriptional" n="1*" xml:id="l-1s"/>
+            <p xml:id="p.orig.2" n="2">Reeds te lang heb ik gewacht met het <lb type="transcriptional" n="2" xml:id="l-2"/>beantwoorden van Uw laatsten brief – &amp; ge zult zien <lb type="transcriptional" n="3" xml:id="l-3"/>hoe het kwam<c type="kp">.</c>– Laat ik beginnen met te zeg<c type="shy">-</c>
+               <lb type="transcriptional" n="4" xml:id="l-4"/>gen dat ik U dank voor Uw schrijven en <lb type="transcriptional" n="5" xml:id="l-5"/>voor ingesloten f<hi rend="super">rs</hi> 200.- En dan zal ik <lb type="transcriptional" n="6" xml:id="l-6"/>U mededeelen dat ik van daag net zoo wat <lb type="transcriptional" n="7" xml:id="l-7"/>klaar ben met het in orde brengen van een <lb type="transcriptional" n="8" xml:id="l-8"/>ruim<c type="kk">,</c> nieuw atelier dat ik gehuurd heb. <lb type="transcriptional" n="9" xml:id="l-9"/>Twee kamers – een groote en een kleine – en suite<c type="kp">.</c>
+               <ptr target="#note-t-1"/>
+               <lb type="transcriptional" n="10" xml:id="l-10"/>Hierdoor zat ik nog al in de drukte deze <lb type="transcriptional" n="11" xml:id="l-11"/>laatste 14 dagen. Ik geloof ik er heel <lb type="transcriptional" n="12" xml:id="l-12"/>wat prettiger zal werken kunnen dan in ’t vertrekje <lb type="transcriptional" n="13" xml:id="l-13"/>t’huis<c type="kp">.</c>– En heb wel hoop gij als ge ’t zien zult <lb type="transcriptional" n="14" xml:id="l-14"/>den maatregel goed zult keuren dien ik ge<c type="shy">-</c>
+               <lb type="transcriptional" n="15" xml:id="l-15"/>nomen heb<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="16" xml:id="l-16"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Ik heb overigens in den laatsten tijd druk door<c type="shy">-</c>
+               <lb type="transcriptional" n="17" xml:id="l-17"/>geschilderd aan den grooten Wever<ptr target="#note-t-2"/> – waarover <lb type="transcriptional" n="18" xml:id="l-18"/>ik U laatst sprak – en ook een doek aangezet <lb type="transcriptional" n="19" xml:id="l-19"/>van het torentje dat ge kent<c type="kp">.</c>
+               <ptr target="#note-t-3"/>
+            </p>
+            <lb type="transcriptional" n="20" xml:id="l-20"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Wat ge over den Salon<ptr target="#note-t-4"/> schrijft vind ik zeer <lb type="transcriptional" n="21" xml:id="l-21"/>belangrijk<c type="kp">.</c> Wat ge over <hi rend="italics">Puvis de Chavannes</hi>
+               <ptr target="#note-t-5"/> zegt <lb type="transcriptional" n="22" xml:id="l-22"/>doet me <hi rend="italics">heel veel</hi> pleizier gij zijn werk zòò ziet<c type="kk">,</c>
+               <lb type="transcriptional" n="23" xml:id="l-23"/>en in ’t apprecieeren van zijn talent ben ik het <lb type="transcriptional" n="24" xml:id="l-24"/>volkomen met U eens.</p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="25" xml:id="l-25"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">En wat de coloristen aangaat – het is met mij <lb type="transcriptional" n="26" xml:id="l-26"/>après tout zoo als met U – ik kan in een Puvis de <lb type="transcriptional" n="27" xml:id="l-27"/>Chavannes me verdiepen en toch neemt dat niet <lb type="transcriptional" n="28" xml:id="l-28"/>weg ik voor het landschap met koeijen van Mauve <lb type="transcriptional" n="29" xml:id="l-29"/>en de schij<hi rend="super">en</hi> van Israels<c type="kk">,</c> het zelfde zou voelen wat <lb type="transcriptional" n="30" xml:id="l-30"/>gij er voor voelt<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="31" xml:id="l-31"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Wat mijn eigen kleur aangaat<c type="kk">,</c> ge zult in mijn <lb type="transcriptional" n="32" xml:id="l-32"/>werk van hier <hi rend="italics">niet</hi> het zilverachtige vinden <lb type="transcriptional" n="33" xml:id="l-33"/>maar veeleer bruine toonen (Bitume<ptr target="#note-t-6"/> b.v. en Bistre)<ptr target="#note-t-7"/> – die ik niet <lb type="transcriptional" n="34" xml:id="l-34"/>twijfel of sommigen zouden me kwalijk nemen<c type="kp">.</c>
+               <lb type="transcriptional" n="35" xml:id="l-35"/>Maar ge zult wel zelf zien als ge komt<c type="kk">,</c> wat er van is<c type="kp">.</c>– <lb type="transcriptional" n="36" xml:id="l-36"/>Ik heb zoo druk geschilderd dat in den laatsten tijd <lb type="transcriptional" n="37" xml:id="l-37"/>ik geen enkele teekening er tusschen door gemaakt <lb type="transcriptional" n="38" xml:id="l-38"/>heb<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="39" xml:id="l-39"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">Van Rappard heb ik berigt dat hij einde van deze <lb type="transcriptional" n="40" xml:id="l-40"/>week komt<c type="kk">,</c> wat me veel pleizier doet<c type="kp">.</c>– <lb type="transcriptional" n="41" xml:id="l-41"/>Ik heb wel idee hij dit jaar nog eens voor <lb type="transcriptional" n="42" xml:id="l-42"/>iets langer terug zal komen bovendien<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="43" xml:id="l-43"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">Hij brengt een aantal teekeningen mee van mij<ptr target="#note-t-8"/> die ik U <lb type="transcriptional" n="44" xml:id="l-44"/>dan direkt zal toe zenden.</p>
+            <lb type="transcriptional" n="45" xml:id="l-45"/>
+            <p rend="indent" xml:id="p.orig.9" n="9">Misschien zal – <hi rend="italics">over een tijdje</hi> – ik zelf ’t met <lb type="transcriptional" n="46" xml:id="l-46"/>U eens zijn dat door de verandering van verl. jaar<ptr target="#note-t-9"/>
+               <lb type="transcriptional" n="47" xml:id="l-47"/>mijn positie is verbeterd en die verandering goed <lb type="transcriptional" n="48" xml:id="l-48"/>was<c type="kp">.</c>–</p>
+            <pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+            <lb type="transcriptional" n="49" xml:id="l-49"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">Iets weemoedigs zal het echter mij altijd blijven <lb type="transcriptional" n="50" xml:id="l-50"/>dat ik toen iets heb moeten opgeven wat ik <lb type="transcriptional" n="51" xml:id="l-51"/>toen nog wel verder had willen <lb type="transcriptional" n="52" xml:id="l-52"/>doorvoeren<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="53" xml:id="l-53"/>
+            <p rend="indent" xml:id="p.orig.11" n="11">Het gaat m.i. met Moe heel goed – zij is <lb type="transcriptional" n="54" xml:id="l-54"/>gisteren in mijn nieuw atelier <lb type="transcriptional" n="55" xml:id="l-55"/>geweest in haar wagentje<c type="kp">.</c> Het loopen komt <lb type="transcriptional" n="56" xml:id="l-56"/>bij<ptr target="#note-t-a"/> doch den ouden dag contrarieert aanmerkelijk <lb type="transcriptional" n="57" xml:id="l-57"/>de vorderingen er in<c type="kk">,</c> die nu wel geregeld <lb type="transcriptional" n="58" xml:id="l-58"/>voortgaan doch evenwel niet zoo spoedig als men wel <lb type="transcriptional" n="59" xml:id="l-59"/>zou denken ’t geval kon zijn.</p>
+            <lb type="transcriptional" n="60" xml:id="l-60"/>
+            <p rend="indent" xml:id="p.orig.12" n="12">Ik heb het in den laatsten tijd hier gezelliger <lb type="transcriptional" n="61" xml:id="l-61"/>gehad met de menschen hier dan in het begin<c type="kk">,</c>
+               <lb type="transcriptional" n="62" xml:id="l-62"/>wat mij veel waard is want men heeft er <lb type="transcriptional" n="63" xml:id="l-63"/>zoo bepaald behoefte aan zich eens wat <lb type="transcriptional" n="64" xml:id="l-64"/>afleiding te kunnen geven<c type="kk">,</c> en waar men <lb type="transcriptional" n="65" xml:id="l-65"/>te zeer eenzaam zich voelt lijdt het werk <lb type="transcriptional" n="66" xml:id="l-66"/>er altijd door<c type="kp">.</c>– Men moet er zich echter misschien <lb type="transcriptional" n="67" xml:id="l-67"/>op prepareeren die dingen niet altijd blijven<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="68" xml:id="l-68"/>
+            <p rend="indent" xml:id="p.orig.13" n="13">Maar ik heb er toch goeden moed in – het komt mij <lb type="transcriptional" n="69" xml:id="l-69"/>voor dat de menschen te Nunen in ’t algemeen beter zijn dan die te <lb type="transcriptional" n="70" xml:id="l-70"/>Etten of Helvoirt – er is meer sinceriteit hier – <lb type="transcriptional" n="71" xml:id="l-71"/>althans dat is mijn impressie nu ik er een tijd ben geweest. 
+<pb f="1r" n="4" xml:id="pb-orig-1r-4" facs="#zone-pb-1r-4"/>
+               <lb type="transcriptional" n="72" xml:id="l-72"/>De lui gaan wel uit van een dominésstandpunt in hun <lb type="transcriptional" n="73" xml:id="l-73"/>doen en laten – dat wel – maar zóó dat ik voor mij <lb type="transcriptional" n="74" xml:id="l-74"/>geen scrupule heb mij daarnaar een beetje te schikken<c type="kp">.</c>
+               <lb type="transcriptional" n="75" xml:id="l-75"/>En het Brabant dat men <hi rend="italics">gedroomd</hi> heeft<c type="kk">,</c> daar <lb type="transcriptional" n="76" xml:id="l-76"/>komt de werkelijkheid soms al heel digt bij.</p>
+            <lb type="transcriptional" n="77" xml:id="l-77"/>
+            <p rend="indent" xml:id="p.orig.14" n="14">Mijn oorspronkelijk plan van in Brabant me te <lb type="transcriptional" n="78" xml:id="l-78"/>vestigen – dat in duigen viel – ik moet bekennen <lb type="transcriptional" n="79" xml:id="l-79"/>dat het mij weer op nieuw sterk aantrekt<c type="kp">.</c>
+               <lb type="transcriptional" n="80" xml:id="l-80"/>Doch wetende hoe zoo iets ineen kan storten<c type="kk">,</c>
+               <lb type="transcriptional" n="81" xml:id="l-81"/>moeten we zien of het al dan niet illusie <lb type="transcriptional" n="82" xml:id="l-82"/>zou zijn. Enfin voorloopig heb ik genoeg <lb type="transcriptional" n="83" xml:id="l-83"/>te doen. Ik heb nu weer de ruimte om <lb type="transcriptional" n="84" xml:id="l-84"/>met model te kunnen werken.</p>
+            <lb type="transcriptional" n="85" xml:id="l-85"/>
+            <p rend="indent" xml:id="p.orig.15" n="15">En betreffende hoe lang het duren zal<c type="kk">,</c> er <lb type="transcriptional" n="86" xml:id="l-86"/>is geen peil op te trekken.</p>
+            <lb type="transcriptional" n="87" xml:id="l-87"/>
+            <p rend="indent" xml:id="p.orig.16" n="16">Nu gegroet – de salon zal U zeker wel <lb type="transcriptional" n="88" xml:id="l-88"/>veel te doen geven maar tevens toch ook <lb type="transcriptional" n="89" xml:id="l-89"/>een interessanten tijd zijn.</p>
+            <lb type="transcriptional" n="90" xml:id="l-90"/>
+            <p rend="indent" xml:id="p.orig.17" n="17">Nogmaals dank voor het gezondene dat <lb type="transcriptional" n="91" xml:id="l-91"/>trouwens door deze verandering mij ook wel noodig <lb type="transcriptional" n="92" xml:id="l-92"/>was. Ik hoop dat gij er U mee zult kunnen <lb type="transcriptional" n="93" xml:id="l-93"/>vereenigen als ge ziet hoe ik het heb ingerigt<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="94" xml:id="l-94"/>
+            <p rend="indent" xml:id="p.orig.18" n="18">à dieu<c type="kk">,</c> met een handdruk<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="95" xml:id="l-95"/>
+            <p xml:id="p.orig.19" n="19">b<c type="kp">.</c> à t<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="96" xml:id="l-96"/>
+            <p xml:id="p.orig.20" n="20">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="97" xml:id="l-97"/>
+            <p xml:id="p.orig.21" n="21">Groeten van allen t’huis en <lb type="transcriptional" n="98" xml:id="l-98"/>zij vragen of ge hun niet eens schrijft<c type="kp">.</c>
+               <lb type="transcriptional" n="99" xml:id="l-99"/>Pa is te Breda geweest<c type="kk">,</c> met Tante Bertha ging het goed <lb type="transcriptional" n="100" xml:id="l-100"/>en ’t verband was er afgenomen.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear Theo,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">I’ve already left it too long before answering your last letter — and you’ll see how it came about. Let me start by saying that I thank you for your letter and for the enclosed 200 francs. And then I’ll tell you that today I’ve just about finished arranging a spacious new studio I’ve rented. Two rooms — one large and one small — en suite.<ptr target="#note-t-1"/> I’ve been rather busy because of it this last fortnight. I believe I’ll be able to work a good deal more pleasantly there than in the little room at home. And hope that you’ll approve the step I’ve taken when you’ve seen it.</p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">By the way, of late I’ve continued working hard on the large Weaver<ptr target="#note-t-2"/> — which I mentioned to you recently — and also started a canvas of the little tower you know.<ptr target="#note-t-3"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">I think what you write about the Salon<ptr target="#note-t-4"/> is very important. What you say about <hi rend="italics"><rs type="person" ref="bio.xml#vg_1286">Puvis de Chavannes</rs></hi>
+               <ptr target="#note-t-5"/> gives me <hi rend="italics">very great</hi> pleasure that you see his work thus, and I’m in complete agreement with you in appreciating his talent. 
+</p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">And as regards the colourists — it’s after all the same with me as with you — I can immerse myself in a <rs type="person" ref="bio.xml#vg_1286">Puvis de Chavannes</rs>, and yet that doesn’t alter the fact that I should feel the same for <rs type="person" ref="bio.xml#vg_323">Mauve</rs>’s landscape with cows and Israëls’s paintings as you feel for them.</p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">As regards my own colour, in the work I’m doing here you’ll find <hi rend="italics">not</hi> silvery but rather brown tones (Bitumen,<ptr target="#note-t-6"/> for instance, and Bistre)<ptr target="#note-t-7"/> — which I don’t doubt some people would take amiss of me. But you’ll see for yourself what it’s like when you come. I’ve been so busy painting that recently I haven’t made a single drawing between times.</p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">I’ve heard from <rs type="person" ref="bio.xml#vg_1306">Rappard</rs> that he’s coming at the end of this week, which pleases me greatly. What’s more, I have the idea that this year he’ll come back again for a little longer.</p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">He’s bringing a number of drawings of mine,<ptr target="#note-t-8"/> which I’ll then send you right away.</p>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">Perhaps — <hi rend="italics">in a while</hi> — I’ll agree with you that my position has improved because of the change last year,<ptr target="#note-t-9"/> and that that change was good. 
+</p><pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/>
+            <p rend="indent" xml:id="p.trans.10" corresp="p.orig.10" n="10">It will always be a sadness to me, though, that I had to give something up then that I’d have liked to pursue further at the time.</p>
+            <p rend="indent" xml:id="p.trans.11" corresp="p.orig.11" n="11">
+               <rs type="person" ref="bio.xml#vg_524">Ma</rs> is doing very well, in my view — yesterday she came to my new studio in her bath chair. Walking is getting better, although old age considerably frustrates her progress, which continues regularly now, although not as fast as one might think could be the case.</p>
+            <p rend="indent" xml:id="p.trans.12" corresp="p.orig.12" n="12">I’ve recently been getting on better with the people here than at the outset, which is worth a great deal to me, for one has a definite need to be able to give oneself a little distraction, and when one feels too lonely the work always suffers in consequence. One must, however, perhaps prepare oneself that these things won’t last for ever.</p>
+            <p rend="indent" xml:id="p.trans.13" corresp="p.orig.13" n="13">But I’m in good heart — it seems to me that the people in Nuenen are generally better than those in Etten or Helvoirt — there’s more sincerity here — at least that’s my impression now that I’ve been here a while. 
+<pb f="1r" n="4" xml:id="pb-trans-1r-4" facs="#zone-pb-1r-4"/> People do take a sanctimonious position in what they do — that’s true — but in such a way that for my part I have no scruples about going along with it a bit. And reality sometimes comes very close to the Brabant that one has <hi rend="italics">dreamt</hi>.</p>
+            <p rend="indent" xml:id="p.trans.14" corresp="p.orig.14" n="14">My original plan of settling in Brabant — which fell to pieces — I must confess is attracting me strongly again. Yet knowing how something like that can collapse, we have to see whether or not it would be an illusion. Anyway, I have enough to do for the time being. I now have the space again to be able to work with a model.</p>
+            <p rend="indent" xml:id="p.trans.15" corresp="p.orig.15" n="15">And as to how long it will last, there’s no telling.</p>
+            <p rend="indent" xml:id="p.trans.16" corresp="p.orig.16" n="16">Well, regards — the Salon will certainly give you plenty to do, but at the same time also be an interesting time.</p>
+            <p rend="indent" xml:id="p.trans.17" corresp="p.orig.17" n="17">Thanks again for what you sent, which I really needed because of this change, by the way. I hope you’ll be able to agree with it when you see how I’ve fitted it out.</p>
+            <p rend="indent" xml:id="p.trans.18" corresp="p.orig.18" n="18">Adieu, with a handshake.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.19" corresp="p.orig.19" n="19">Yours truly,</p>
+            <p xml:id="p.trans.20" corresp="p.orig.20" n="20">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.21" corresp="p.orig.21" n="21">Regards from everyone at home, and they ask whether you won’t write to them sometime. <rs type="person" ref="bio.xml#vg_526">Pa</rs> has been to Breda; <rs type="person" ref="bio.xml#vg_502">Aunt Bertha</rs> was doing well and the dressing had been taken off.</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_dating" type="dating">
+            <p>The letter must have been written in May, since Theo had written about the Salon, which opened on 1 May (cf. <ref target="#p.orig.16">here</ref>). Vincent says that he had delayed thanking Theo for his letter and the enclosed money, which he must have received at the beginning of the month. As he explains that he had been busy ‘this last fortnight’ arranging a new studio, and the previous letter was written on 30 April 1884, the present one must date from mid-May. Van Rappard is expected ‘at the end of this week’ (see <ref target="#p.orig.7">here</ref>); he actually arrived on or about 17 May. We have therefore dated the letter between about Monday, 12 and about Thursday, 15 May 1884. </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Invitation to Van Rappard to come to Nuenen <ref target="let441.xml">(441)</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="ogt_2">
+            <p>Mrs van Gogh’s broken leg <ref target="let423.xml">(423)</ref>
+            </p>
+         </note>
+         <note n="3" xml:id="ogt_3">
+            <p>Aunt Bertha Pompe-Van Gogh had been operated on for breast cancer <ref target="let444.xml">(444)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>Van Gogh had been given the mangle room in a small shed behind the house to use as a studio. He complained about the inadequacy of this space in <ref target="let440.xml">letter 440</ref>. He rented his new studio from the Catholic sacristan <rs type="person" ref="bio.xml#vg_667">Johannes Schafrat</rs> and his wife <rs type="person" ref="bio.xml#vg_668">Adriana Schafrat-Van Eerd</rs> in their house at Heieind (district F, no. 540), next door to St Clement’s Church. A year later Van Gogh went to live there (<ref target="let501.xml">see letter 501</ref>). The rent was 75 guilders a year. <rs type="person" ref="bio.xml#vg_475">Anton Kerssemakers</rs> drew a floor plan of this studio in 1914 (FR b1423). <rs type="artwork" ref="artwork.xml#ill_2121">Ill. 2121</rs>. Schafrat’s widow can be seen in a photograph of the corner of the attic in the sacristan’s house where Van Gogh slept. See <ref target="bibliolist.xml#Stokvis1926">Stokvis 1926</ref>, p. 17. It has been suggested that Van Gogh had meanwhile had another studio behind the parsonage, but nothing has been found that might substantiate this. See <ref target="bibliolist.xml#DeBrouwer1984">De Brouwer 1984</ref>, pp. 38-41 and <ref target="bibliolist.xml#Cat.Amsterdam1997">cat. Amsterdam 1997</ref>, pp. 13-18.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>Probably <hi rend="italics">Weaver</hi> (<rs type="artwork" ref="artwork.xml#ill_2467">F 30 / JH 479</rs>), which Van Gogh had referred to in <ref target="let445.xml">letter 445</ref> and was later to have photographed; <ref target="let463.xml">see letters 463</ref> and <ref target="let465.xml">465</ref>.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>The version of the Nuenen tower Van Gogh refers to here must have been a smaller study than the one about which he wrote in <ref target="let452.xml">letter 452</ref>: ‘have also been working again on the old tower in the fields in the evening; I’ve made a larger study of it than my previous ones — with the wheatfields around it’ (see <ref target="let452.xml#p.orig.3">here</ref>). The one in the present letter was therefore probably <hi rend="italics">The old tower at dusk</hi>, which has wheatfields (<rs type="artwork" ref="artwork.xml#ill_2477">F 40 / JH 507</rs>) and measures 35 x 47 cm. The ‘larger study’ must be <hi rend="italics">The old tower</hi> (<rs type="artwork" ref="artwork.xml#ill_2471">F 88 / JH 490</rs>), which measures 47.5 x 55 cm.</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>The Paris Salon, which opened on 1 May.</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1286">Pierre Puvis de Chavannes</rs> exhibited <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_323">Le bois sacré</rs></hi> (The sacred grove): <ref target="let483.xml#note-t-2">see letter 483, n. 2.</ref>
+            </p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>A dark brown pigment prepared from asphalt, resin and linseed oil.</p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>A brown pigment prepared from common soot.</p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>See for the twelve drawings by Van Gogh that <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> had at this time: <ref target="let441.xml#note-t-6">letter 441, n. 6.</ref>
+            </p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>This remark must refer to Van Gogh’s departure from The Hague and the parting of the ways with <rs type="person" ref="bio.xml#vg_463">Sien</rs>.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>Means: ‘wordt beter’ (coming along, getting better).</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

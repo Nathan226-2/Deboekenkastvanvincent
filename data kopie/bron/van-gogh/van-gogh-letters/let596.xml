@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Emile Bernard. Arles, on or about Thursday, 12 April 1888.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let596"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>New York</settlement>
+                  <institution>The Morgan Library &amp; Museum</institution>
+                  <collection>Thaw Collection</collection><altIdentifier type="jlb">
+                     <idno>596</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>596</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>B3</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>597</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="26.6"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="20.7"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1888-04-12">on or about Thursday, 12 April 1888</date>
+               <placeName>Arles</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_831" type="person">Emile Bernard</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="New York, The Morgan Library (1r)" xml:id="surf-pb-1r">
+         <graphic url="596_1r.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+         <zone xml:id="zone-pb-1r-4" ulx="0" uly="0" lrx="50" lry="100"/>
+      </surface>
+      <surface n="New York, The Morgan Library (1v)" xml:id="surf-pb-1v">
+         <graphic url="596_1v.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      
+         <zone xml:id="zone-figure-a" ulx="049.74" uly="001.33" lrx="098.87" lry="099.03"/></surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="fr" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Mon cher copain Bernard</p>
+            <lb type="transcriptional" n="1*" xml:id="l-1s"/>
+            <p xml:id="p.orig.2" n="2">merci <lb type="transcriptional" n="2" xml:id="l-2"/>de ta bonne lettre et des croquis <lb type="transcriptional" n="3" xml:id="l-3"/>y-inclus de ta décoration que je trouve <lb type="transcriptional" n="4" xml:id="l-4"/>bien drôle<c type="kp">.</c>–<ptr target="#note-t-1"/> Je regrette parfois de <lb type="transcriptional" n="5" xml:id="l-5"/>ne pas pouvoir me résoudre à travailler <lb type="transcriptional" n="6" xml:id="l-6"/>davantage chez moi et de fantaisie<c type="kp">.</c>
+               <lb type="transcriptional" n="7" xml:id="l-7"/>Certainement – l’imagination est <lb type="transcriptional" n="8" xml:id="l-8"/>une capacité qu’il faut developper <lb type="transcriptional" n="9" xml:id="l-9"/>et elle seule peut nous faire arriver <lb type="transcriptional" n="10" xml:id="l-10"/>à créer une nature plus exaltante <lb type="transcriptional" n="11" xml:id="l-11"/>&amp; plus consolatrice que ce que <lb type="transcriptional" n="12" xml:id="l-12"/>le clin d’oeil seul sur la realité (que <lb type="transcriptional" n="13" xml:id="l-13"/>nous apercevons changeante<c type="kk">,</c> passant <lb type="transcriptional" n="14" xml:id="l-14"/>vite comme l’éclair) nous fasse <lb type="transcriptional" n="15" xml:id="l-15"/>apercevoir<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="16" xml:id="l-16"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Un ciel étoilé par exemple<c type="kk">,</c> tiens – <lb type="transcriptional" n="17" xml:id="l-17"/>c’est une chôse que je voudrais essayer <lb type="transcriptional" n="18" xml:id="l-18"/>à faire de même que le jour <lb type="transcriptional" n="19" xml:id="l-19"/>j’essayerai à peindre une verte <lb type="transcriptional" n="20" xml:id="l-20"/>prairie etoilée de pissenlits<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="21" xml:id="l-21"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Comment pourtant y arriver à <lb type="transcriptional" n="22" xml:id="l-22"/>moins de me résoudre à travailler <lb type="transcriptional" n="23" xml:id="l-23"/>chez moi et d’imagination<c type="kp">.</c>– Ceci <lb type="transcriptional" n="24" xml:id="l-24"/>donc à ma critique et à ta louange.</p>
+            <lb type="transcriptional" n="25" xml:id="l-25"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Actuellement je suis pris par les <lb type="transcriptional" n="26" xml:id="l-26"/>arbres fruitiers en fleur<c type="kk">,</c> pêchers <lb type="transcriptional" n="27" xml:id="l-27"/>roses<c type="kk">,</c> poiriers blancs-jaunes<c type="kp">.</c>
+               <ptr target="#note-t-2"/>
+            </p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="28" xml:id="l-28"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Ne suis aucun système de touche<c type="kk">,</c>
+               <lb type="transcriptional" n="29" xml:id="l-29"/>je tape sur la toile à coups <lb type="transcriptional" n="30" xml:id="l-30"/>irréguliers que je laisse tels quels<c type="kk">,</c>
+               <lb type="transcriptional" n="31" xml:id="l-31"/>des empâtements<c type="kk">,</c> des endroits de <lb type="transcriptional" n="32" xml:id="l-32"/>toile pas couvertes – par ci par là <lb type="transcriptional" n="33" xml:id="l-33"/>des coins laissés fatalement inachevés – <lb type="transcriptional" n="34" xml:id="l-34"/>des reprises<c type="kk">,</c> des brutalités<c type="kk">,</c> enfin <lb type="transcriptional" n="35" xml:id="l-35"/>le résultat est<c type="kk">,</c> je suis porté à le <lb type="transcriptional" n="36" xml:id="l-36"/>croire<c type="kk">,</c> assez inquietant et agaçant <lb type="transcriptional" n="37" xml:id="l-37"/>pour que ca ne fasse pas le bonheur <lb type="transcriptional" n="38" xml:id="l-38"/>des gens à idées arrêtées d’avance <lb type="transcriptional" n="39" xml:id="l-39"/>sur la technique<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="40" xml:id="l-40"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">Voici d’ailleurs un croquis<c type="kk">,</c> l’entrée <lb type="transcriptional" n="41" xml:id="l-41"/>d’un verger de Provence avec ses <lb type="transcriptional" n="42" xml:id="l-42"/>clotures jaunes de roseaux<c type="kk">,</c> avec <lb type="transcriptional" n="43" xml:id="l-43"/>son abri (contre le mistral)<c type="kk">,</c> des <lb type="transcriptional" n="44" xml:id="l-44"/>cypres noirs<c type="kk">,</c> avec ses legumes <lb type="transcriptional" n="45" xml:id="l-45"/>caracteristiques de verts variés<c type="kk">,</c>
+               <lb type="transcriptional" n="46" xml:id="l-46"/>salades jaunes<c type="kk">,</c> oignons &amp; ail &amp; poireaux <lb type="transcriptional" n="47" xml:id="l-47"/>émeraudes.<ptr target="#note-t-3"/>
+            </p>
+            <lb type="transcriptional" n="48" xml:id="l-48"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">Tout en travaillant toujours <lb type="transcriptional" n="49" xml:id="l-49"/>directement sur place je cherche à <lb type="transcriptional" n="50" xml:id="l-50"/>saisir dans le dessin ce qui est <lb type="transcriptional" n="51" xml:id="l-51"/>essentiel – puis les espaces <lb type="transcriptional" n="52" xml:id="l-52"/>limitées par des contours (exprimés <lb type="transcriptional" n="53" xml:id="l-53"/>ou non) mais sentis dans tous les <lb type="transcriptional" n="54" xml:id="l-54"/>cas<c type="kk">,</c> je les remplis des tons simplifiés <lb type="transcriptional" n="55" xml:id="l-55"/>egalement<c type="kk">,</c> dans ce sens que tout 
+<pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+               <figure xml:id="figure.orig.a" n="A" facs="#zone-figure-a">
+                  <head>
+                     <hi rend="italics">Orchard bordered by cypresses</hi> (<rs type="artwork" ref="artwork.xml#sketch_157">F - / JH 1390</rs>), letter sketch. Colour notations: at top left: ‘ciel gros bleu’ (Big blue sky); in the left-hand tree: ‘pecher rose’ (pink peach-tree); in the centre background, twice beside the treetops and once in the group of trees at the same height as the word ‘blanc’ (white): ‘cypres’ (cypress); in the right-hand tree: ‘poirier blanc’ (white pear-tree); in the trees in the centre: ‘verger en fleur’ (orchard in blossom); on the ground under the trees: ‘lilas’ (lilac), three times; on the path under the trees: ‘vert jaune’ (green yellow); on the fences at left and right, and on the roof on the right: ‘jaune’, three times; on the path: ‘chemin jaune’ (yellow path) and ‘jaune’; by the upper strip beside the path: ‘ail vert emeraude’ (emerald-green garlic); by the lower strip: ‘emeraude’; on the strip in the foreground, beside the path: ‘rigole d’eau bleu vert’ (ditch with blue green water); on the patch of land in the left foreground: ‘lilas’; and on the patch in the foreground: ‘vert jaune’ (green-yellow).</head>
+               </figure>
+            </p>
+            <pb f="1r" n="4" xml:id="pb-orig-1r-4" facs="#zone-pb-1r-4"/>
+            <lb type="transcriptional" n="56" xml:id="l-56"/>
+            <p xml:id="p.orig.9" n="9">ce qui sera terrain participera <lb type="transcriptional" n="57" xml:id="l-57"/>d’un même ton violacé<c type="kk">,</c> que tout <lb type="transcriptional" n="58" xml:id="l-58"/>le ciel aura une tonalité bleue<c type="kk">,</c>
+               <lb type="transcriptional" n="59" xml:id="l-59"/>que les verdures seront ou bien <lb type="transcriptional" n="60" xml:id="l-60"/>des verts bleus ou bien des verts jaunes<c type="kk">,</c>
+               <lb type="transcriptional" n="61" xml:id="l-61"/>exagérant à dessein les qualites jaunes <lb type="transcriptional" n="62" xml:id="l-62"/>ou bleues dans ce cas.<ptr target="#note-t-4"/> Enfin mon cher <lb type="transcriptional" n="63" xml:id="l-63"/>copain – pas du trompe l’oeil en <lb type="transcriptional" n="64" xml:id="l-64"/>tout cas<c type="kp">.</c>– Pour ce qui est d’aller <lb type="transcriptional" n="65" xml:id="l-65"/>visiter Aix<c type="kk">,</c> Marseille<c type="kk">,</c> Tanger, pas <lb type="transcriptional" n="66" xml:id="l-66"/>de danger, si c’est que pourtant j’y aille<ptr target="#note-t-a"/>
+               <lb type="transcriptional" n="67" xml:id="l-67"/>ce serait en quête de logement à meilleur <lb type="transcriptional" n="68" xml:id="l-68"/>compte &amp;c<c type="kp">.</c> Sans cela<c type="kk">,</c> je suis persuadé <lb type="transcriptional" n="69" xml:id="l-69"/>que travaillant toute ma vie pourrais <lb type="transcriptional" n="70" xml:id="l-70"/>pas à moitié près faire tout ce qui est <lb type="transcriptional" n="71" xml:id="l-71"/>caractéristique de cette ville seule<c type="kp">.</c>–</p>
+            <lb type="transcriptional" n="72" xml:id="l-72"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">à propos ai vu des combats de taureaux <lb type="transcriptional" n="73" xml:id="l-73"/>dans les arênes ou plutôt des simulacres de combats <lb type="transcriptional" n="74" xml:id="l-74"/>vu que les taureaux étaient nombreux mais que <lb type="transcriptional" n="75" xml:id="l-75"/>personne ne les combattait<c type="kp">.</c>– Seulement <lb type="transcriptional" n="76" xml:id="l-76"/>la foule etait magnifique<c type="kk">,</c> les grandes foules <lb type="transcriptional" n="77" xml:id="l-77"/>bariolées<c type="kp">.</c> Superposées à 2, 3 étages <lb type="transcriptional" n="78" xml:id="l-78"/>de gradins avec l’effet de soleil et <lb type="transcriptional" n="79" xml:id="l-79"/>d’ombre et d’ombre portée de l’immense <lb type="transcriptional" n="80" xml:id="l-80"/>cercle<c type="kp">.</c>– Te souhaite <lb type="transcriptional" n="81" xml:id="l-81"/>bon voyage<ptr target="#note-t-5"/> – poignee de main <lb type="transcriptional" n="82" xml:id="l-82"/>en pensée<c type="kk">,</c> ton ami</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="83" xml:id="l-83"/>
+            <p xml:id="p.orig.11" n="11">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear old <rs type="person" ref="bio.xml#vg_831">Bernard</rs>,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Thanks for your kind letter and the croquis of your decoration included with it, which I find really amusing.<ptr target="#note-t-1"/> I sometimes regret that I can’t decide to work more at home and from the imagination. Certainly — imagination is a capacity that must be developed, and only that enables us to create a more exalting and consoling nature than what just a glance at reality (which we perceive changing, passing quickly like lightning) allows us to perceive.</p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">A starry sky, for example, well — it’s a thing that I’d like to try to do, just as in the daytime I’ll try to paint a green meadow studded with dandelions.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">But how to arrive at that unless I decide to work at home and from the imagination? This, then, to criticize myself and to praise you.</p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">At present I’m busy with the fruit trees in blossom: pink peach trees, yellow-white pear trees.<ptr target="#note-t-2"/>
+               </p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">I follow no system of brushwork at all; I hit the canvas with irregular strokes which I leave as they are, impastos, uncovered spots of canvas — corners here and there left inevitably unfinished — reworkings, roughnesses; well, I’m inclined to think that the result is sufficiently worrying and annoying not to please people with preconceived ideas about technique.</p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">Here’s a croquis, by the way, the entrance to a Provençal orchard with its yellow reed fences, with its shelter (against the mistral), black cypresses, with its typical vegetables of various greens, yellow lettuces, onions and garlic and emerald leeks.<ptr target="#note-t-3"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">While always working directly on the spot, I try to capture the essence in the drawing — then I fill the spaces demarcated by the outlines (expressed or not) but felt in every case, likewise with simplified tints, in the sense that everything 
+</p><pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.9" corresp="p.orig.9" n="9">
+               <figure xml:id="figure.trans.a" n="A" facs="#zone-figure-a">
+                  <head>
+                     <hi rend="italics">Orchard bordered by cypresses</hi> (<rs type="artwork" ref="artwork.xml#sketch_157">F - / JH 1390</rs>), letter sketch. Colour notations: at top left: ‘ciel gros bleu’ (Big blue sky); in the left-hand tree: ‘pecher rose’ (pink peach-tree); in the centre background, twice beside the treetops and once in the group of trees at the same height as the word ‘blanc’ (white): ‘cypres’ (cypress); in the right-hand tree: ‘poirier blanc’ (white pear-tree); in the trees in the centre: ‘verger en fleur’ (orchard in blossom); on the ground under the trees: ‘lilas’ (lilac), three times; on the path under the trees: ‘vert jaune’ (green yellow); on the fences at left and right, and on the roof on the right: ‘jaune’, three times; on the path: ‘chemin jaune’ (yellow path) and ‘jaune’; by the upper strip beside the path: ‘ail vert emeraude’ (emerald-green garlic); by the lower strip: ‘emeraude’; on the strip in the foreground, beside the path: ‘rigole d’eau bleu vert’ (ditch with blue green water); on the patch of land in the left foreground: ‘lilas’; and on the patch in the foreground: ‘vert jaune’ (green-yellow).</head>
+               </figure>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.10" corresp="p.orig.10" n="10">
+               </p><pb f="1r" n="4" xml:id="pb-trans-1r-4" facs="#zone-pb-1r-4"/>
+            <p xml:id="p.trans.11" corresp="p.orig.11" n="11">that will be earth will share the same purplish tint, that the whole sky will have a blue tonality, that the greenery will either be blue greens or yellow greens, deliberately exaggerating the yellow or blue values in that case.<ptr target="#note-t-4"/> Anyway, my dear pal, no <hi rend="italics">trompe l’oeil</hi> in any case. As for going to visit Aix, Marseille, Tangier, no fear; if I were to go there, though, it would be in search of cheaper lodgings, &amp;c. Otherwise, I’m convinced that if I worked my whole life, couldn’t do as much as half of all that is characteristic of this town alone.</p>
+            <p rend="indent" xml:id="p.trans.12" corresp="p.orig.12" n="12">By the way, have seen bullfights in the arenas, or rather, simulated fights, seeing that the bulls were numerous but nobody was fighting them. But the crowd was magnificent, great multicoloured crowds. One on top of the other on 2, 3 tiers, with the effect of sun and shade and the shadow cast by the immense circle. Wish you bon voyage<ptr target="#note-t-5"/> — handshake in thought, your friend</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.13" corresp="p.orig.13" n="13">Vincent</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>See for our dating of on or about Thursday, 12 April 1888: <ref target="let595.xml">letter 595</ref>, <hi rend="italics">Date</hi>.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>No such sketches are known. They would have been for the decoration of the wooden studio that had been built for <rs type="person" ref="bio.xml#vg_831">Bernard</rs> in his <rs type="person" ref="bio.xml#vg_15 bio.xml#vg_16">parents</rs>’ garden in Asnières. There may be a connection with the paintings of ‘flowers ... trees ... fields’ mentioned by Van Gogh in <ref target="let696.xml">letter 696</ref>. With thanks to Fred Leeman.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>Van Gogh was working on two paintings of a peach and pear orchard: <hi rend="italics">Orchard bordered by cypresses</hi> (<rs type="artwork" ref="artwork.xml#ill_2587">F 513 / JH 1389</rs>) and <hi rend="italics">Orchard with peach trees in blossom</hi> (<rs type="artwork" ref="artwork.xml#ill_2591">F 551 / JH 1396</rs>). <ref target="let597.xml">See letter 597</ref>.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>The altered ductus at this point on the page indicates that Van Gogh first made the sketch, <hi rend="italics">Orchard bordered by cypresses</hi> (<rs type="artwork" ref="artwork.xml#noill_674">F - / JH 1390</rs>), on the facing page before returning to the letter. He made two paintings of the subject: <hi rend="italics">Orchard bordered by cypresses</hi> (<rs type="artwork" ref="artwork.xml#ill_2586">F 554 / JH 1388</rs>) and <hi rend="italics">Orchard surrounded by cypresses</hi> (<rs type="artwork" ref="artwork.xml#ill_2587">F 513 / JH 1389</rs>), the first, smaller work probably preceding the second. Judging by the composition and the colour notations on the sketch, the latter was probably made after the first painting.</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>Van Gogh is suggesting that his style is in line with the Cloisonnism of <rs type="person" ref="bio.xml#vg_831">Bernard</rs> and <rs type="person" ref="bio.xml#vg_328">Anquetin</rs>. The object of this tactical remark was to stress that they were all following the same path, whereas in fact he worked differently in several important respects; out of doors, and employing a coarse, visible brushstroke. Bernard painted in the studio and avoided impasto. See for Cloisonnism: <ref target="let575.xml#note-t-7">letter 575, n. 7</ref> and <ref target="let620.xml#note-t-11">letter 620, nn. 11</ref> and <ref target="let620.xml#note-t-12">12.</ref>
+            </p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>
+               <rs type="person" ref="bio.xml#vg_831">Bernard</rs> had spent the summers of 1886 and 1887 in Brittany, mainly in Saint-Briac, and was now preparing to go there again. He left for Saint-Briac on 23 April 1888. See <ref target="bibliolist.xml#Harscoët-Maire1997">Harscoët-Maire 1997</ref>, p. 162.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>Read: ‘si j’y vais tout de même’.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

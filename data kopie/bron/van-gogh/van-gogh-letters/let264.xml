@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. The Hague, Sunday, 17 September 1882.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let264"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0253aV1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>264</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>264</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>231</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>265</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="13.2"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="20.9"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1882-09-17">Sunday, 17 September 1882</date>
+               <placeName>The Hague</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0253aV1962r" xml:id="surf-pb-1r">
+         <graphic url="VGM001000310_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+      <surface n="b0253aV1962v" xml:id="surf-pb-1v">
+         <graphic url="VGM001000310_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Waarde Theo,</p>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">De weken gaan snel om – en wij hebben alweer Zondag<c type="kp">.</c>
+               <lb type="transcriptional" n="3" xml:id="l-3"/>Was nog al eens op Schevening dezer dagen en <lb type="transcriptional" n="4" xml:id="l-4"/>trof op een avond heel aardig het aankomen van een <lb type="transcriptional" n="5" xml:id="l-5"/>pink. Bij het monument<ptr target="#note-t-1"/> staat een planken huisje waar <lb type="transcriptional" n="6" xml:id="l-6"/>een kerel op den uitkijk zit<c type="kp">.</c> Zoodra de pink duidelijk zigtbaar <lb type="transcriptional" n="7" xml:id="l-7"/>naderde kwam de kerel te voorschijn met een groote blaauwe <lb type="transcriptional" n="8" xml:id="l-8"/>vlag &amp; gevolgd door eene bende klein grut van kinderen <lb type="transcriptional" n="9" xml:id="l-9"/>die hem niet tot de knieën reikten. Het was blijkbaar een <lb type="transcriptional" n="10" xml:id="l-10"/>groot pleizier voor hun om bij den man met de vlag te staan <lb type="transcriptional" n="11" xml:id="l-11"/>en zeker in hun verbeelding zoodoende mee te helpen om <lb type="transcriptional" n="12" xml:id="l-12"/>de pink te doen arriveeren. Een paar minuten nadat <lb type="transcriptional" n="13" xml:id="l-13"/>de man gewaaid had met zijn vlag kwam een kerel op <lb type="transcriptional" n="14" xml:id="l-14"/>een oud paard er bij die ’t anker moest gaan halen. <lb type="transcriptional" n="15" xml:id="l-15"/>Daarna voegden zich bij de groep verschillende mannen <lb type="transcriptional" n="16" xml:id="l-16"/>en vrouwen – ook moeders met kinderen – om de equipage <lb type="transcriptional" n="17" xml:id="l-17"/>te ontvangen.</p>
+            <lb type="transcriptional" n="18" xml:id="l-18"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Toen de pink digt genoeg bij was ging de kerel te paard <lb type="transcriptional" n="19" xml:id="l-19"/>in zee en kwam terug met het anker.</p>
+            <lb type="transcriptional" n="20" xml:id="l-20"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Daarna werden de mannen op den rug van kerels met hooge <lb type="transcriptional" n="21" xml:id="l-21"/>waterlaarzen aan ’t strand gebragt en was ’t een heel lawaai <lb type="transcriptional" n="22" xml:id="l-22"/>van verwelkoming bij iederen aankomeling.</p>
+            <lb type="transcriptional" n="23" xml:id="l-23"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Toen ze er allen waren marcheerde de kudde naar <lb type="transcriptional" n="24" xml:id="l-24"/>huis als een troep schapen of een karavaan <lb type="transcriptional" n="25" xml:id="l-25"/>met de kerel op den kameel<c type="kk">,</c> ik bedoel op het paard<c type="kk">,</c>
+               <lb type="transcriptional" n="26" xml:id="l-26"/>er als een hooge schim boven uitstekende.</p>
+            <lb type="transcriptional" n="27" xml:id="l-27"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Natuurlijk heb ik met al mijn attentie de verschillende <lb type="transcriptional" n="28" xml:id="l-28"/>incidenten trachten te schetsen.</p>
+            <lb type="transcriptional" n="29" xml:id="l-29"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">Heb er ook iets van geschilderd<c type="kk">,</c> namelijk het groepje <lb type="transcriptional" n="30" xml:id="l-30"/>dat ik hierbij heb gekrabbeld.<ptr target="#note-t-2"/>
+            </p>
+            <lb type="transcriptional" n="31" xml:id="l-31"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">Dan schilderde ik nog een studie van eene marine<c type="kk">,</c>
+               <lb type="transcriptional" n="32" xml:id="l-32"/>niets dan een stukje zand<c type="kk">,</c> zee<c type="kk">,</c> lucht<c type="kk">,</c> grijs en eenzaam<c type="kp">.</c>
+               <ptr target="#note-t-3"/>
+               <lb type="transcriptional" n="33" xml:id="l-33"/>ik heb wel eens behoefte aan die stilte – waar niets <lb type="transcriptional" n="34" xml:id="l-34"/>is als de grijze zee – met een enkele zeevogel. <lb type="transcriptional" n="35" xml:id="l-35"/>maar anders<c type="kk">,</c> geen andere stem is als het <lb type="transcriptional" n="36" xml:id="l-36"/>ruischen van de golven. Het is om mij eens op te frisschen <lb type="transcriptional" n="37" xml:id="l-37"/>van het lawaai van de Geest of de aardappelmarkt. <lb type="transcriptional" n="38" xml:id="l-38"/>Verder heb ik deze week meest gewerkt aan schetsen van <lb type="transcriptional" n="39" xml:id="l-39"/>aquarellen. De groote van de bank<ptr target="#note-t-4"/> heb ik ook een eind <lb type="transcriptional" n="40" xml:id="l-40"/>verder gebragt en dan verder er bij eene schets van <lb type="transcriptional" n="41" xml:id="l-41"/>vrouwen in den tuin van ’t gasthuis<ptr target="#note-t-5"/> en een stuk van de Geest.<ptr target="#note-t-6"/>
+               <lb type="transcriptional" n="42" xml:id="l-42"/>Ge ziet aan bijgaande krabbeling<ptr target="#note-t-7"/> wat mijn zoeken is<c type="kp">.</c>
+               <lb type="transcriptional" n="43" xml:id="l-43"/>Van die groepen volk die ’t een of ander doen<c type="kp">.</c>
+            </p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="44" xml:id="l-44"/>
+            <p rend="indent" xml:id="p.orig.9" n="9">Maar wat is het moeielijk daar leven en beweging in <lb type="transcriptional" n="45" xml:id="l-45"/>te krijgen en de figuren op hun plaats en van elkaar af <lb type="transcriptional" n="46" xml:id="l-46"/>te krijgen. Het is dat groote vraagstuk – <hi rend="italics">moutonner</hi><c type="kk">,</c>
+               <ptr target="#note-t-8"/>
+               <lb type="transcriptional" n="47" xml:id="l-47"/>groepen figuren die<c type="kk">,</c> ofschoon een geheel vormende<c type="kk">,</c>
+               <lb type="transcriptional" n="48" xml:id="l-48"/>van boven met de koppen of schouders den een over den ander <lb type="transcriptional" n="49" xml:id="l-49"/>heen komen kijken terwijl op den voorgrond de beenen <lb type="transcriptional" n="50" xml:id="l-50"/>der eerste figuren zich krachtig afteekenen en hooger op <lb type="transcriptional" n="51" xml:id="l-51"/>de rokken en broekspijpen weer een <lb type="transcriptional" n="52" xml:id="l-52"/>soort warreboel vormen waar toch nog teekening in zit. <lb type="transcriptional" n="53" xml:id="l-53"/>Dan regts en links<c type="kk">,</c> naarmate de plaats van het <lb type="transcriptional" n="54" xml:id="l-54"/>oogpunt<c type="kk">,</c> de meerdere uitbreiding of verkorting van <lb type="transcriptional" n="55" xml:id="l-55"/>de kanten. Qua compositie baseeren zich alle mogelijke <lb type="transcriptional" n="56" xml:id="l-56"/>scenes met figuren<c type="kk">,</c> ’t zij eene markt<c type="kk">,</c> ’t zij ’t aankomen van een schuit<c type="kk">,</c>
+               <lb type="transcriptional" n="57" xml:id="l-57"/>’t zij een troep volk bij de gaarkeuken – in de wachtkamer<c type="kk">,</c> het gasthuis<c type="kk">,</c> de bank van leening<c type="kk">,</c> de groepen op straat<c type="kk">,</c>
+               <lb type="transcriptional" n="58" xml:id="l-58"/>pratend of wandelend<c type="kk">,</c> zich op dat zelfde principe van de <lb type="transcriptional" n="59" xml:id="l-59"/>kudde schapen waar zeker het woord moutonner van daan komt – en komt het alles neer op dezelfde kwesties <lb type="transcriptional" n="60" xml:id="l-60"/>van licht en bruin en perspectief. Het effekt van de kastanjeboomen <lb type="transcriptional" n="61" xml:id="l-61"/>dat gij in Uw laatsten brief beschrijft, is hier ook, zoo als ge aan de teekening <lb type="transcriptional" n="62" xml:id="l-62"/>van het bankje zult bemerkt hebben – alleen hier ziet men maar heel weinig <lb type="transcriptional" n="63" xml:id="l-63"/>van die nieuwe groene blaadjes meer ofschoon eenigen tijd geleden ik ’t ook <lb type="transcriptional" n="64" xml:id="l-64"/>opmerkte – doch hier zijn ze door ’t menigvuldige stormweer verlept. <lb type="transcriptional" n="65" xml:id="l-65"/>We zullen hier spoedig reeds misschien het eigentlijke algemeene vallen van <lb type="transcriptional" n="66" xml:id="l-66"/>de blaren krijgen, het is dan vooral dat ik nog veel studies van het <lb type="transcriptional" n="67" xml:id="l-67"/>bosch hoop te schilderen. En van het strand niet minder, <lb type="transcriptional" n="68" xml:id="l-68"/>want ofschoon daar geen effekten van herfstbladeren zijn zoo <lb type="transcriptional" n="69" xml:id="l-69"/>doet wel het eigenaardige licht van herfstavonden zijne werking <lb type="transcriptional" n="70" xml:id="l-70"/>en is het er als overal in dezen tijd dubbel mooi<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="71" xml:id="l-71"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">
+               <hi rend="italics">Ik zit er een beetje in met de verf</hi> en met een en <lb type="transcriptional" n="72" xml:id="l-72"/>ander – maar ge weet er alles van – ik kan op verschillende <lb type="transcriptional" n="73" xml:id="l-73"/>manier mijn werk varieeren en er is en blijft zoo eeuwig <lb type="transcriptional" n="74" xml:id="l-74"/>veel te teekenen. Want – dat groepje volk van bijgaand <lb type="transcriptional" n="75" xml:id="l-75"/>krabbeltje varieert tot in ’t oneindige en vereischt ontelbare <lb type="transcriptional" n="76" xml:id="l-76"/>aparte studies en krabbels van afzonderlijke figuurtjes die <lb type="transcriptional" n="77" xml:id="l-77"/>men als in de vlugt op straat moet opvangen. Op die <lb type="transcriptional" n="78" xml:id="l-78"/>wijs moet er langzamerhand karakter en beteekenis in <lb type="transcriptional" n="79" xml:id="l-79"/>komen. Zoo heb ik onlangs een studie geteekend van <lb type="transcriptional" n="80" xml:id="l-80"/>heeren en dames op het strand<ptr target="#note-t-9"/> – een gescharrel van <lb type="transcriptional" n="81" xml:id="l-81"/>wandelaars. Ik zou het altijd aardig vinden als ik vroeger <lb type="transcriptional" n="82" xml:id="l-82"/>of later na nog meer of nog minder moeite teekeningen <lb type="transcriptional" n="83" xml:id="l-83"/>voor illustratie kon leveren. Welligt vloeit het een uit het <lb type="transcriptional" n="84" xml:id="l-84"/>ander voort. Voortwerken is de kwestie<c type="kp">.</c> Van harte hoop <lb type="transcriptional" n="85" xml:id="l-85"/>ik het U goed gaat en zeer recomandeer ik mij voor alle nieuws <lb type="transcriptional" n="86" xml:id="l-86"/>omtrent U zelf en de dingen die U zoo in de omgeving <lb type="transcriptional" n="87" xml:id="l-87"/>waarin ge zijt<c type="kk">,</c> treffen. à dieu<c type="kk">,</c> met een hartelijken <lb type="transcriptional" n="88" xml:id="l-88"/>handdruk<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="88*" xml:id="l-88s"/>
+            <p xml:id="p.orig.11" n="11">t. à t.</p>
+            <lb type="transcriptional" n="89" xml:id="l-89"/>
+            <p xml:id="p.orig.12" n="12">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="90" xml:id="l-90"/>
+            <p xml:id="p.orig.13" n="13">Ik ben zoo bezorgd dat gij zelf <lb type="transcriptional" n="91" xml:id="l-91"/>door ’t geen waarover ge schreeft erg <lb type="transcriptional" n="92" xml:id="l-92"/>in ongelegenheid zijt misschien en hoo<supplied>p</supplied>
+               <lb type="transcriptional" n="93" xml:id="l-93"/>zoo het zich schikken zal.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear Theo,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">The weeks pass quickly — and we’re at Sunday again. Have been to Scheveningen quite often lately, and one evening, very interestingly, happened to see a pink arriving. There’s a wooden shed near the monument<ptr target="#note-t-1"/> where a fellow keeps a look-out. As soon as the pink could clearly be seen approaching, the fellow emerged with a big blue flag, followed by a gang of children no higher than his knees. It was evidently a great pleasure for them to stand next to the man with the flag, and no doubt in their imagination to help bring the pink in. A few minutes after the man had waved his flag, a fellow rode up on an old horse – he was to get the anchor. The group was then joined by several men and women – including mothers with children — who were to receive the crew. </p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">When the pink was close enough, the fellow on the horse went into the sea and returned with the anchor.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">Then the men were carried onto the beach on the backs of fellows in high waders, and there was a noisy welcome for each arrival. </p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">When they were all ashore, the crowd trooped off home like a flock of sheep or a caravan, with the fellow on the camel, I mean the horse, rising above them like a tall wraith.</p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">Naturally, I tried to sketch the various events with my full attention. </p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">I also painted something of it, namely the small group in the enclosed scratch.<ptr target="#note-t-2"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">Then I also painted a study of a seascape, nothing but a bit of sand, sea, sky, grey and lonely<ptr target="#note-t-3"/> — sometime I feel a need for that silence — where there’s nothing but the grey sea — with an occasional seabird. But otherwise, no other voice than the murmur of the waves. It’s in order to refresh me after the din of the Geest district or the potato market. Apart from that, this week I’ve worked mostly on sketches in watercolours. I’ve also come a long way with the large one of the bench,<ptr target="#note-t-4"/> and in addition done a sketch of women in the hospital garden,<ptr target="#note-t-5"/> and a bit of the Geest district.<ptr target="#note-t-6"/> You’ll see from the accompanying scratch<ptr target="#note-t-7"/> what I’m searching for. Groups of people doing something or other. 
+</p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">But how hard it is to get life and movement into it, and to get the figures in place and separate from each other. It’s that great problem — <hi rend="italics">moutonner</hi>,<ptr target="#note-t-8"/> groups of figures who, though forming a whole, gather to look with the heads and shoulders one above the other at the top, while in the foreground the legs of the first figures stand out clearly, and higher up the skirts and trouser-legs again form a sort of confused tangle in which there is nevertheless some detail. Then to right and left, depending on the viewpoint, the extension or shortening of the sides. As to composition, all possible scenes with figures, be it a market or the arrival of a boat, or a crowd of people at the soup kitchen — in the waiting room, the hospital, the pawnshop, the groups on the street, talking or strolling, are based on that same principle of the flock of sheep from which the word moutonner certainly derives — and everything comes down to the same questions of light and shade and perspective. The effect of the chestnut trees that you describe in your last letter is here too, as you’ll have seen from the drawing of the bench — it’s just that here one sees very little left of the new green leaves, although some time ago I noticed it too. But here they’ve been withered by the frequent gales. Perhaps we may soon have the true falling of the leaves here — that’s when, above all, I hope to paint many more studies of the woods. And no fewer of the beach for, though there are no effects of autumn leaves there, the peculiar light of autumn evenings does its work and it’s doubly beautiful there, as everywhere, at this time. </p>
+            <p rend="indent" xml:id="p.trans.10" corresp="p.orig.10" n="10">
+               <hi rend="italics">I’m a little concerned about paint</hi> and a few other things, but you know all about it, I can vary my work in several ways, and there is and will continue to be an endless amount of things to draw. Because the group of folk in the accompanying scratch has endless variations and requires countless separate studies and scratches of individual figures which one must catch on the street as if on the wing. Character and meaning must gradually come into it in that way. For instance, I recently drew a study of gentlemen and ladies on the beach<ptr target="#note-t-9"/> — a flurry of strollers. I would be really pleased if sooner or later, after even more or even less effort, I could supply drawings for illustrated magazines. One might follow from the other. The point is to keep on working. I sincerely hope that you’re well, and would greatly welcome any news about yourself and what strikes you in your surroundings. Adieu, with a hearty handshake.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.11" corresp="p.orig.11" n="11">Ever yours,</p>
+            <p xml:id="p.trans.12" corresp="p.orig.12" n="12">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.13" corresp="p.orig.13" n="13">I’m so concerned that you yourself might perhaps be in serious difficulties as a result of what you wrote to me about, and do hope that it will be settled. </p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Van Gogh writes: ‘The weeks pass quickly — and we’re at Sunday again’ (see <ref target="#p.orig.2">here</ref>). Because he keeps Theo precisely informed about his recent activities during this period of intensive drawing, watercolouring and painting, and given that the previous letter dates from 11 September, the Sunday on which the present letter was written must be 17 September 1882.</p>
+         </note>
+         <note xml:id="n_remarks" type="remarks">
+            <p>A second sheet with a letter sketch (<rs type="artwork" ref="artwork.xml#sketch_66">F - / JH 205</rs>) and thirteen lines of text was previously placed with this letter, probably on account of ll. 29-30. But because Van Gogh writes in the sheet in question that he has spoken in a <hi rend="italics">previous letter</hi> about the grouping of figures around the arrival of the pink (letter 265, <ref target="let265.xml#p.orig.18">here</ref>), and thus refers to the present letter, the sheet must have belonged to <ref target="let265.xml">letter 265</ref>. </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Theo had not been repaid for a loan <ref target="let262.xml">(262)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>On the so-called Zeekant, on the south side of the coast at Scheveningen, the ‘Obelisk in memory of 1813’ had been unveiled in 1865. It was designed by J.M. van der Made and commemorated the return of the Prince of Orange (later King William <hi rend="sc">i</hi>), who had gone into exile in England after the French invasion of the Netherlands in 1795. See Jeroen van Zanten, ‘Het strand van Scheveningen. De aankomst van koning Willem <hi rend="sc">i</hi> op 30 november 1813’, <hi rend="italics">Plaatsen van herinnering. Nederland in de negentiende eeuw</hi>. Ed. Jan Bank and Marita Mathijsen. Amsterdam 2006, pp. 60-71.</p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>Neither the scratch nor the painting of this group of figures on the beach is known; cf. also <hi rend="italics">Additional</hi>.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>This painted ‘seascape’ study is not known.</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>
+               <hi rend="italics">Four people and a baby on a bench</hi> (<rs type="artwork" ref="artwork.xml#ill_2395">F 951 / JH 197</rs>). Vincent had sent Theo the smaller watercolour <hi rend="italics">Four people on a bench</hi> (<rs type="artwork" ref="artwork.xml#sketch_63">F - / JH 195</rs>): <ref target="let262.xml">see letter 262</ref>.</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>This watercolour of women in the garden of the hospital is not known. </p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>This watercolour of the Geest district is not known.</p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>This is the ‘scratch’ mentioned <ref target="#p.orig.2">here</ref>.</p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>‘Moutonner’ means ‘Grouping in the correct way and distinctly figures who stand together like a flock of sheep (moutons),’ as Van Gogh himself explains.</p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>It is unclear which study of ladies and gentlemen on the beach is meant. It may have been the pen drawing <hi rend="italics">People strolling on the beach</hi> (<rs type="artwork" ref="artwork.xml#noill_367">F 980 / JH 204</rs>) – cf. in this connection the watercolour <hi rend="italics">People strolling on the beach</hi> (<rs type="artwork" ref="artwork.xml#noill_368">F 1038 / JH 228</rs>).</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

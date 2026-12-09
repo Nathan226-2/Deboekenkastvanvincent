@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh XML to another format.
+            The processed document came from file:/Users/feniam/Library/CloudStorage/OneDrive-KNAW/Documents/Van%20Gogh/tei/about/abbreviations_bible.xml 
+            It is work in progress. 
+            The conversion was done at 2026-02-05T14:47:30.024522+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-about.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="about"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+            <teiHeader>
+                <fileDesc>
+                    <titleStmt>
+                <title>Vincent van Gogh: The Letters. Abbreviations of the books of the Bible
+                </title>
+            </titleStmt>
+                    
+
+         <publicationStmt>
+            <publisher>
+               <name ref="https://huygens.knaw.nl/en">Huygens Institute for the History and Culture of the Netherlands (KNAW)</name>
+               <name ref="https://www.vangoghmuseum.nl/en">Van Gogh Museum Amsterdam</name>
+            </publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date when="2009">2009</date>
+            <availability status="restricted">
+            <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+            <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p></licence></availability>
+            <ptr type="webedition" target="https://xxx.yyy.nep/aaa/001"/>
+         </publicationStmt>
+                    <sourceDesc>
+                        <p>Original document</p>
+                    </sourceDesc>
+                </fileDesc> 
+            </teiHeader>
+            
+            <text>
+    <body divRole="doc-translations">
+        <div xml:lang="en" xml:id="div.orig.en.0" type="about">
+            
+            <head xml:id="head.en.0"> Abbreviations of the books of the Bible</head>
+
+            
+                  
+                
+                
+
+<p xml:id="p.3" n="3">The references to the books of the Bible from which Van Gogh quotes or to which he refers appear in the annotations in the following standard abbreviated form.</p>
+                <list type="gloss" xml:id="list.1" n="1">
+                    <head xml:id="head.2"><hi rend="bold">The Old Testament</hi></head>
+                    <label>1 Chron.</label>
+                    <item>1 Chronicles</item>
+                    <label>2 Chron.</label>
+                    <item>2 Chronicles</item>
+                    <label>Dan.</label>
+                    <item>Daniel</item>
+                    <label>Deut.</label>
+                    <item>Deuteronomy</item>
+                    <label>Eccl.</label>
+                    <item>Ecclesiastes</item>
+                    <label>Exod.</label>
+                    <item>Exodus</item>
+                    <label>Ezek.</label>
+                    <item>Ezekiel</item>
+                    <label>Ezra</label>
+                    <item>Ezra</item>
+                    <label>Gen.</label>
+                    <item>Genesis</item>
+                    <label>Hab.</label>
+                    <item>Habakkuk</item>
+                    <label>Haggai</label>
+                    <item>Haggai</item>
+                    <label>Hos.</label>
+                    <item>Hosea</item>
+                    <label>Isa.</label>
+                    <item>Isaiah</item>
+                    <label>Jer.</label>
+                    <item>Jeremiah</item>
+                    <label>Job</label>
+                    <item>Job</item>
+                    <label>Josh.</label>
+                    <item>Joshua</item>
+                    <label>Judg.</label>
+                    <item>Judges</item>
+                    <label>1 Kings</label>
+                    <item>1 Kings</item>
+                    <label>2 Kings</label>
+                    <item>2 Kings</item>
+                    <label>Lam.</label>
+                    <item>Lamentations</item>
+                    <label>Lev.</label>
+                    <item>Leviticus</item>
+                    <label>Micah</label>
+                    <item>Micah</item>
+                    <label>Num.</label>
+                    <item>Numbers</item>
+                    <label>Prov.</label>
+                    <item>Proverbs</item>
+                    <label>Ps.</label>
+                    <item>Psalms</item>
+                    <label>Ruth</label>
+                    <item>Ruth</item>
+                    <label>1 Sam.</label>
+                    <item>1 Samuel</item>
+                    <label>2 Sam.</label>
+                    <item>2 Samuel</item>
+                    <label>Song of Sol. </label>
+                    <item>Song of Solomon (= Song of Songs)</item>
+                    <label>Zech.</label>
+                    <item>Zechariah</item>
+                  </list>
+                <list type="gloss" xml:id="list.2" n="2">
+                    <head xml:id="head.3"><hi rend="bold">The Apocrypha</hi></head>
+                    <label>Ecclus.</label>
+                    <item>Sirach (= Ecclesiasticus)</item>
+                     </list>
+                <list type="gloss" xml:id="list.3" n="3">
+                    <head xml:id="head.4"><hi rend="bold">The New Testament</hi></head>
+                    <label>Acts</label>
+                    <item>Acts of the Apostles</item>
+                    <label>Col.</label>
+                    <item>Colossians</item>
+                    <label>1 Cor.</label>
+                    <item>1 Corinthians</item>
+                    <label>2 Cor.</label>
+                    <item>2 Corinthians</item>
+                    <label>Eph. </label>
+                    <item>Ephesians</item>
+                    <label>Gal.</label>
+                    <item>Galatians</item>
+                    <label>Heb.</label>
+                    <item> Hebrews</item>
+                    <label>Jas.</label>
+                    <item>James</item>
+                    <label>John</label>
+                    <item>John (Gospel)</item>
+                    <label>1 John</label>
+                    <item>1 John (Epistle)</item>
+                    <label>Luke</label>
+                    <item>Luke</item>
+                    <label>Mark</label>
+                    <item>Mark</item>
+                    <label>Matt.</label>
+                    <item>Matthew</item>
+                    <label>1 Pet.</label>
+                    <item>1 Peter</item>
+                    <label>2 Pet.</label>
+                    <item>2 Peter</item>
+                    <label>Phil.</label>
+                    <item>Philippians</item>
+                    <label>Rev.</label>
+                    <item>Revelation (= Apocalypse)</item>
+                    <label>Rom.</label>
+                    <item>Romans</item>
+                    <label>1 Thess.</label>
+                    <item>1 Thessalonians</item>
+                    <label>2 Thess.</label>
+                    <item>2 Thessalonians</item>
+                    <label>1 Tim.</label>
+                    <item>1 Timothy</item>
+                    <label>2 Tim.</label>
+                    <item>2 Timothy</item>
+                    <label>Tit.</label>
+                    <item>Titus</item>
+                </list>
+                
+        </div>
+    </body>
+</text>
+            
+            <standOff>
+                <listAnnotation xml:lang="en" type="notes">
+                    
+                </listAnnotation>
+            </standOff>
+
+        </TEI>

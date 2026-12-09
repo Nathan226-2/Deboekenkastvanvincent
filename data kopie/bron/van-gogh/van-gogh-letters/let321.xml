@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Anthon van Rappard. The Hague, between about Friday, 23 and Monday, 26 February 1883.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let321"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b8362V2006</idno>
+                  <altIdentifier type="jlb">
+                     <idno>321</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>321</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>R29</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>323</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="26.9"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="20.5"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1883-02-23">between about Friday, 23 and Monday, 26 February 1883</date>
+               <placeName>The Hague</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_1306" type="person">Anthon van Rappard</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b8362V2006 (r)" xml:id="surf-pb-1r">
+         <graphic url="VGM001001612_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b8362V2006 (v)" xml:id="surf-pb-1v">
+         <graphic url="VGM001001612_02_n.jpg"/>
+         <zone xml:id="zone-pb-1v-2" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1v-3" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Amice Rappard,</p>
+            <lb type="transcriptional" n="1*" xml:id="l-1s"/>
+            <p xml:id="p.orig.2" n="2">Dank voor Uw schrijven waarnaar ik reeds <lb type="transcriptional" n="2" xml:id="l-2"/>had uitgezien. Dat ge de onlangs gezonden bladen<ptr target="#note-t-1"/> mooi <lb type="transcriptional" n="3" xml:id="l-3"/>vondt verwondert me trouwens niet. Ik voor mij kan me <lb type="transcriptional" n="4" xml:id="l-4"/>moeielijk iets mooiers denken in houtsnee dan Harbour of <lb type="transcriptional" n="5" xml:id="l-5"/>refuge<ptr target="#note-t-2"/> of low lodging house.<ptr target="#note-t-3"/>
+            </p>
+            <lb type="transcriptional" n="6" xml:id="l-6"/>
+            <p rend="indent" xml:id="p.orig.3" n="3">Kom maar eens spoedig het restje halen.</p>
+            <lb type="transcriptional" n="7" xml:id="l-7"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">Ik weet geen beter wijze om uit te vinden welke dubbelen <lb type="transcriptional" n="8" xml:id="l-8"/>gij hebt dan dat ge ze maar eens zelf uitzoekt <lb type="transcriptional" n="9" xml:id="l-9"/>op het oog want opgaaf der titels zou te lastig <lb type="transcriptional" n="10" xml:id="l-10"/>zijn. Doch als gij van meening zijt vooreerst <lb type="transcriptional" n="11" xml:id="l-11"/>van Uw bezoek nog niet komen kan en <lb type="transcriptional" n="12" xml:id="l-12"/>is het gij er naar verlangt zoo kan ik ook <lb type="transcriptional" n="13" xml:id="l-13"/>een pak maken van al wat ik dubbel heb<c type="kk">,</c> U dat zenden <lb type="transcriptional" n="14" xml:id="l-14"/>&amp; waaruit gij dan behouden kunt wat ge nog <lb type="transcriptional" n="15" xml:id="l-15"/>niet hebt &amp; de rest retourneeren.</p>
+            <lb type="transcriptional" n="16" xml:id="l-16"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Weet dat als ge zulks prefereeren mogt ik <lb type="transcriptional" n="17" xml:id="l-17"/>het met alle pleizier doen wil.</p>
+            <lb type="transcriptional" n="18" xml:id="l-18"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Ik heb een verzoek aan U<c type="kk">,</c> namelijk mij <lb type="transcriptional" n="19" xml:id="l-19"/>te geven den <hi rend="italics">slechtsten</hi> druk van ’t oude <lb type="transcriptional" n="20" xml:id="l-20"/>vrouwenhuis van Herkomer (uit die fransche illustr.) <lb type="transcriptional" n="21" xml:id="l-21"/>dat ge reeds hadt.<ptr target="#note-t-4"/> Ik heb het zelf natuurlijk doch <lb type="transcriptional" n="22" xml:id="l-22"/>ik heb hier iemand voor wien ik een begin <lb type="transcriptional" n="23" xml:id="l-23"/>eener collectie wil maken, n<c type="kp">.</c>l. voor den <lb type="transcriptional" n="24" xml:id="l-24"/>schilder V.d. Weele<c type="kk">,</c> leeraar in ’t teekenen aan de <lb type="transcriptional" n="25" xml:id="l-25"/>H.B<c type="kp">.</c> school alhier<c type="kp">.</c>
+               <ptr target="#note-t-5"/> Hij heeft zelf een stuk of <lb type="transcriptional" n="26" xml:id="l-26"/>10 etsen gemaakt – wat mager maar toch <lb type="transcriptional" n="27" xml:id="l-27"/>goed – en ik zag op zijn atelier eene uitnemende <lb type="transcriptional" n="28" xml:id="l-28"/>schets van een ploegveld bij avond<ptr target="#note-t-6"/> en een <lb type="transcriptional" n="29" xml:id="l-29"/>uitmuntend klein plankje van hooiopladen <lb type="transcriptional" n="30" xml:id="l-30"/>’t welk hij ook geetst heeft.<ptr target="#note-t-7"/> Hij is iemand die <lb type="transcriptional" n="31" xml:id="l-31"/>er hart voor zal krijgen hoop ik en <lb type="transcriptional" n="32" xml:id="l-32"/>misschien er door aangespoord worden het <lb type="transcriptional" n="33" xml:id="l-33"/>werk in Black &amp; White<c type="kk">,</c> zij het lith. of ets of <lb type="transcriptional" n="34" xml:id="l-34"/>teekeningen<c type="kk">,</c> krachtig door te zetten.</p>
+            <lb type="transcriptional" n="35" xml:id="l-35"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">Met het oog op hem zou ik U ook wel andere <lb type="transcriptional" n="36" xml:id="l-36"/>bladen die gij dubbel disponible mogt hebben<c type="kk">,</c>
+               <lb type="transcriptional" n="37" xml:id="l-37"/>willen verzoeken – ’k geloof ge nog <lb type="transcriptional" n="38" xml:id="l-38"/>hebt de Zigeuners van Regamey<ptr target="#note-t-8"/> b.v.</p>
+            <lb type="transcriptional" n="39" xml:id="l-39"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">Ik hoop gij hem eens zult ontmoeten bij <lb type="transcriptional" n="40" xml:id="l-40"/>gelegenheid<c type="kk">,</c> ’t is een flinke kerel<c type="kp">.</c>
+            </p>
+            <pb f="1v" n="2" xml:id="pb-orig-1v-2" facs="#zone-pb-1v-2"/>
+            <lb type="transcriptional" n="41" xml:id="l-41"/>
+            <p rend="indent" xml:id="p.orig.9" n="9">Om nu zeker te zijn ik aan hem geen bladen <lb type="transcriptional" n="42" xml:id="l-42"/>geef die gij mogelijk nog niet hebt<c type="kk">,</c> volgt hier <lb type="transcriptional" n="43" xml:id="l-43"/>een lijstje van wat ik voor hem staan heb:</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="44" xml:id="l-44"/>
+            <list type="gloss" xml:id="list.orig.1" n="1"><label>Herkomer</label> <item>at deaths door<ptr target="#note-t-9"/></item>
+            <lb type="transcriptional" n="45" xml:id="l-45"/>
+            <label>Menzel</label>  <item>Siesta<ptr target="#note-t-10"/></item>
+            <lb type="transcriptional" n="46" xml:id="l-46"/>
+               <label><space dim="horizontal" unit="chars" quantity="2"/>–</label>         <item>Hunting field<ptr target="#note-t-11"/></item>
+            <lb type="transcriptional" n="47" xml:id="l-47"/>
+           <label>Renouard</label> <item>Enfants assistés<ptr target="#note-t-12"/></item>
+            <lb type="transcriptional" n="48" xml:id="l-48"/>
+               <label><space dim="horizontal" unit="chars" quantity="2"/>,,</label>  <item>Régates<ptr target="#note-t-13"/></item>
+            <lb type="transcriptional" n="49" xml:id="l-49"/>
+            <label>Frère</label>  <item>Snowballing<ptr target="#note-t-14"/></item>
+            <lb type="transcriptional" n="50" xml:id="l-50"/>
+           <label>Heilbuth</label> <item>Au bord de l’eau<ptr target="#note-t-15"/></item>
+            </list>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="51" xml:id="l-51"/>
+            <p xml:id="p.orig.17" n="17">Deze week kocht ik eenige gedeelten van jaarg. illustr.<c type="kk">,</c>
+               <lb type="transcriptional" n="52" xml:id="l-52"/>Monde ill. en univers ill.<ptr target="#note-t-16"/>
+            </p>
+            <lb type="transcriptional" n="53" xml:id="l-53"/>
+            <p rend="indent" xml:id="p.orig.18" n="18">Nu heb ik al de zes bladen enfants assistés van <lb type="transcriptional" n="54" xml:id="l-54"/>Renouard dubbel en om zeker te zijn gij er geen <lb type="transcriptional" n="55" xml:id="l-55"/>van mist geef ik ze nog eens op.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="56" xml:id="l-56"/>
+            <list type="gloss" xml:id="list.orig.2" n="2">
+               <label>1</label> <item>l’abandon</item>    
+            <lb type="transcriptional" n="57" xml:id="l-57"/>
+          <label>2</label> <item>la crèche</item>    
+            <lb type="transcriptional" n="58" xml:id="l-58"/>
+            <label>3</label> <item>le change</item>    
+               <label>4</label> <item>le N<hi rend="super">o</hi> 68.762<ptr target="#note-t-17"/></item>
+               <label>5 </label><item>Passe au réfectoire &amp; Heure d.l. bouillie</item>
+               <label>6</label> <item>blad croquis rachitique<c type="kk">,</c> scrofuleux &amp;c.</item>
+            </list>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="59" xml:id="l-59"/>
+            <p xml:id="p.orig.22" n="22">Mankeert ge er hier van<c type="kk">,</c> ik kan ze U zenden. <lb type="transcriptional" n="60" xml:id="l-60"/>’k hoop nog voor U te krijgen een exemplaar <lb type="transcriptional" n="61" xml:id="l-61"/>van <hi rend="italics">Fildes</hi><c type="kk">,</c>
+               <hi rend="italics">Ch. Dickens’ Empty chair</hi><c type="kp">.</c>
+               <ptr target="#note-t-18"/>
+               <lb type="transcriptional" n="62" xml:id="l-62"/>’t Is me beloofd.–</p>
+            <lb type="transcriptional" n="63" xml:id="l-63"/>
+            <p rend="indent" xml:id="p.orig.23" n="23">Hierbij een staaltje van het bewuste <lb type="transcriptional" n="64" xml:id="l-64"/>papier voor de lithographie. ik heb er wat op gekrabbeld met <lb type="transcriptional" n="65" xml:id="l-65"/>lith<c type="kp">.</c> krijt &amp; autogr. inkt en grattoir<c type="kk">,</c> meer om te <lb type="transcriptional" n="66" xml:id="l-66"/>trachten die diverse manieren op een zelfde staaltje te <lb type="transcriptional" n="67" xml:id="l-67"/>combineeren dan wel om U te raden in een gewoon <lb type="transcriptional" n="68" xml:id="l-68"/>geval een teek<c type="kp">.</c> zóó te fatigueeren<ptr target="#note-t-a"/> natuurlijk.</p>
+            <lb type="transcriptional" n="69" xml:id="l-69"/>
+            <p rend="indent" xml:id="p.orig.24" n="24">Ik krabbelde dit op een snippertje dat ik nog had en heb <lb type="transcriptional" n="70" xml:id="l-70"/>geen tijd een beter te maken.<ptr target="#note-t-19"/>
+            </p>
+            <lb type="transcriptional" n="71" xml:id="l-71"/>
+            <p rend="indent" xml:id="p.orig.25" n="25">Wat ge er uit zien kunt? 1<hi rend="super">o</hi> wat voor papier het is<c type="kk">,</c>
+               <lb type="transcriptional" n="72" xml:id="l-72"/> 2<hi rend="super">o</hi> op welken kant er van ge teekenen moet<c type="kk">,</c> 3<hi rend="super">o</hi> dat men van <lb type="transcriptional" n="73" xml:id="l-73"/>allerlei er op doen kan – doch de autographische <lb type="transcriptional" n="74" xml:id="l-74"/>inkt is niet te vertrouwen<c type="kk">,</c> soms gaat het heel goed met <lb type="transcriptional" n="75" xml:id="l-75"/>overdrukken<c type="kk">,</c> soms vloeit ze (want de teek<c type="kp">.</c> wordt nat <lb type="transcriptional" n="76" xml:id="l-76"/>gemaakt als zij voorover op den gegreinden steen gelegd <lb type="transcriptional" n="77" xml:id="l-77"/>wordt en dan door de pers gehaald tot zij overgedrukt is)<c type="kp">.</c>
+               <lb type="transcriptional" n="78" xml:id="l-78"/>De inkt <hi rend="italics">kan</hi> dus soms weer gaan vloeien en ge krijgt in dat <lb type="transcriptional" n="79" xml:id="l-79"/>geval één zwarten koek in plaats van uw teekening.</p>
+            <pb f="1v" n="3" xml:id="pb-orig-1v-3" facs="#zone-pb-1v-3"/>
+            <lb type="transcriptional" n="80" xml:id="l-80"/>
+            <p rend="indent" xml:id="p.orig.26" n="26">Toch<c type="kk">,</c> het is te doen – en vooral<c type="kk">,</c> ge kunt op <lb type="transcriptional" n="81" xml:id="l-81"/>den steen zelf retoucheeren met inkt.</p>
+            <lb type="transcriptional" n="82" xml:id="l-82"/>
+            <p rend="indent" xml:id="p.orig.27" n="27">Te gelijk stuur ik U 2 staaltjes van grof papier <lb type="transcriptional" n="83" xml:id="l-83"/>dat mijns inziens zeer goed is om te dienen <lb type="transcriptional" n="84" xml:id="l-84"/>voor opzet van de houtsneden.</p>
+            <lb type="transcriptional" n="85" xml:id="l-85"/>
+            <p rend="indent" xml:id="p.orig.28" n="28">Juist omdat het zoo ruw is komen ze er goed op uit <lb type="transcriptional" n="86" xml:id="l-86"/>en ’t heeft eene zeer mooie kleur<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="87" xml:id="l-87"/>
+            <p rend="indent" xml:id="p.orig.29" n="29">De verandering op mijn atelier is best <lb type="transcriptional" n="88" xml:id="l-88"/>uitgevallen<c type="kk">,</c> ’t licht is nu heerlijk<c type="kk">,</c>
+               <lb type="transcriptional" n="89" xml:id="l-89"/>ben er erg blij mede.</p>
+            <lb type="transcriptional" n="90" xml:id="l-90"/>
+            <p rend="indent" xml:id="p.orig.30" n="30">Met opzetten en uitknippen van de <lb type="transcriptional" n="91" xml:id="l-91"/>Graphic houtsneden ben ik klaar<c type="kp">.</c>
+               <lb type="transcriptional" n="92" xml:id="l-92"/>Nu ze wat in orde gerangschikt zijn <lb type="transcriptional" n="93" xml:id="l-93"/>doen ze nog veel beter<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="94" xml:id="l-94"/>
+            <p rend="indent" xml:id="p.orig.31" n="31">Kent gij <hi rend="italics">Daziel</hi> als teekenaar<c type="kp">.</c>
+               <lb type="transcriptional" n="95" xml:id="l-95"/>’k heb een public house van hem<ptr target="#note-t-20"/> – zoo iets <lb type="transcriptional" n="96" xml:id="l-96"/>als dat van Green<ptr target="#note-t-21"/> – erg mooi.</p>
+            <lb type="transcriptional" n="97" xml:id="l-97"/>
+            <p rend="indent" xml:id="p.orig.32" n="32">Nu amice<c type="kk">,</c> spoedig schrijf ik <lb type="transcriptional" n="98" xml:id="l-98"/>misschien meer. Wilde U ’t staaltje <lb type="transcriptional" n="99" xml:id="l-99"/>lith. papier zenden zonder uitstellen, <lb type="transcriptional" n="100" xml:id="l-100"/>doch zit in drukte. Dus gegroet<c type="kk">,</c>
+               <lb type="transcriptional" n="101" xml:id="l-101"/>schrijf weer eens binnenkort, <lb type="transcriptional" n="102" xml:id="l-102"/>en geloof me</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="103" xml:id="l-103"/>
+            <p xml:id="p.orig.33" n="33">t. à t<c type="kp">.</c>
+            </p>
+            <lb type="transcriptional" n="104" xml:id="l-104"/>
+            <p xml:id="p.orig.34" n="34">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="105" xml:id="l-105"/>
+            <p xml:id="p.orig.35" n="35">Heb een prachtige <hi rend="italics">Giacomelli</hi><c type="kk">,</c> een <lb type="transcriptional" n="106" xml:id="l-106"/>groot blad voorstellende eene vlugt kraaien<c type="kp">.</c>
+               <ptr target="#note-t-22"/>
+               <lb type="transcriptional" n="107" xml:id="l-107"/>Uw mooie Bodmer<c type="kk">,</c>
+               <hi rend="italics">Grands Ducs</hi>
+               <ptr target="#note-t-23"/> ken <lb type="transcriptional" n="108" xml:id="l-108"/>ik zeer wel doch heb ze niet. Er zal veel <lb type="transcriptional" n="109" xml:id="l-109"/>moois staan in die oude jaarg. illustr.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">My dear friend <rs type="person" ref="bio.xml#vg_1306">Rappard</rs>,</p>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">Thank you for your letter, which I had already been looking forward to. I’m not surprised, by the way, that you thought the sheets sent recently<ptr target="#note-t-1"/> beautiful. I for one can hardly imagine anything more beautiful in woodcut than Harbour of refuge<ptr target="#note-t-2"/> or Low lodging house.<ptr target="#note-t-3"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.3" corresp="p.orig.3" n="3">Come soon and collect the remainder.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">I know of no better way of determining which duplicates you have than for you to sort through them yourself, for listing the titles would be too laborious. But if you think you won’t be able to visit for the time being, and if you long to have them, I can make up a package with everything that I have in duplicate. I could send it to you and then you could keep what you don’t yet have and return the rest. </p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">Be assured that if you would prefer that I’ll be only too pleased to do it. </p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">I have a request for you, namely to give me the <hi rend="italics">worst</hi> impression of the old women’s house by <rs type="person" ref="bio.xml#vg_1080">Herkomer</rs> (from the French illustrated magazine) that you already have.<ptr target="#note-t-4"/> I have it myself, of course, but I have someone here for whom I want to make the beginnings of a collection, namely for the painter <rs type="person" ref="bio.xml#vg_1440">Van der Weele</rs>, the drawing teacher at the high school here.<ptr target="#note-t-5"/> He’s made some 10 etchings himself — a little thin but still good — and at his studio I saw an excellent sketch of a ploughed field by evening<ptr target="#note-t-6"/> and an outstanding small panel of hay-stacking which he has also etched.<ptr target="#note-t-7"/> He’s someone who’ll become enthusiastic, I hope, and it may encourage him to press ahead vigorously with work in Black and White, whether in lithograph or etching or drawings. </p>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">With him in mind, I’d also like to ask you for other prints that you may have available in duplicate — I believe you still have the Gypsies by <rs type="person" ref="bio.xml#vg_1301 bio.xml#vg_1302">Régamey</rs>,<ptr target="#note-t-8"/> for example.</p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">I hope you’ll meet him when there’s an opportunity. He’s a fine chap. 
+</p><pb f="1v" n="2" xml:id="pb-trans-1v-2" facs="#zone-pb-1v-2"/>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">To make sure that I don’t give him prints that you don’t yet have, here’s a list of what I have ready for him:</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            
+            <list type="gloss" xml:id="list.en.1" n="1"><label><rs type="person" ref="bio.xml#vg_1080">Herkomer</rs></label>  <item> At death’s door<ptr target="#note-t-9"/></item>
+           
+                  <label><rs type="person" ref="bio.xml#vg_1214">Menzel</rs></label>   <item>Siesta<ptr target="#note-t-10"/></item>
+               <label><space dim="horizontal" unit="chars" quantity="2"/>—</label>    <item>Hunting field<ptr target="#note-t-11"/></item>
+           
+               <label><rs type="person" ref="bio.xml#vg_1292">Renouard</rs></label>   <item>The orphanage<ptr target="#note-t-12"/></item>
+               <label><space dim="horizontal" unit="chars" quantity="2"/>,,</label>    <item>Regattas<ptr target="#note-t-13"/></item>
+           
+               <label><rs type="person" ref="bio.xml#vg_1023">Frère</rs></label>    <item>Snowballing<ptr target="#note-t-14"/></item>
+           
+               <label><rs type="person" ref="bio.xml#vg_1087">Heilbuth</rs></label>   <item>By the water’s edge<ptr target="#note-t-15"/></item>
+            </list>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.17" corresp="p.orig.17" n="17">This week I bought some parts of vol. of Illustr., Monde Ill. and Univers Ill.<ptr target="#note-t-16"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.18" corresp="p.orig.18" n="18">I now have all six prints of The orphanage by <rs type="person" ref="bio.xml#vg_1292">Renouard</rs> in duplicate, and I list them here to make sure that you’re not missing any.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <list type="gloss" xml:id="list.eng.2" n="2"> 
+              <label>1</label> <item>Abandonment</item> 
+           <label>2</label> <item>The crèche</item>  
+           <label>3</label> <item>The change</item> 
+           <label>4</label> <item>Number 68.762<ptr target="#note-t-17"/></item>
+           <label>5</label> <item>Going to the dining room and Time for porridge</item>
+           <label>6</label> <item>Sheet with croquis of a rachitic child, a scrofulous child &amp;c.</item> </list>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.22" corresp="p.orig.22" n="22">If you don’t have any of these, I can send them to you. I hope to get a copy of <hi rend="italics">
+                  <rs type="person" ref="bio.xml#vg_1026">Fildes</rs>, C. <rs type="person" ref="bio.xml#vg_580">Dickens</rs>’ Empty chair</hi> for you.<ptr target="#note-t-18"/> I’ve been promised it.</p>
+            <p rend="indent" xml:id="p.trans.23" corresp="p.orig.23" n="23">Herewith a sample of that paper for lithography. I’ve scribbled on it a little with lithographic crayon and autographic ink and scraper in an attempt to combine the different modes on one sample, not of course to suggest that you should normally overwork a drawing like this.<ptr target="#note-t-19"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.24" corresp="p.orig.24" n="24">I scribbled this on a slip I had left and have no time to make a better one. </p>
+            <p rend="indent" xml:id="p.trans.25" corresp="p.orig.25" n="25">What can you see from this? First what kind of paper it is, second on which side you should draw, third that you can use all kinds of things on it — but the autographic ink isn’t to be trusted, sometimes it works very well in transferring, sometimes it runs (for the drawing is wetted when it’s laid face down on the grained stone and then pulled through the press until it’s transferred). So the ink <hi rend="italics">can</hi> sometimes start to run again, and in that case you get a black cake instead of your drawing. 
+</p><pb f="1v" n="3" xml:id="pb-trans-1v-3" facs="#zone-pb-1v-3"/>
+            <p rend="indent" xml:id="p.trans.26" corresp="p.orig.26" n="26">Still, it can be done — and, above all, you can retouch in ink on the stone itself. </p>
+            <p rend="indent" xml:id="p.trans.27" corresp="p.orig.27" n="27">At the same time I’m sending you 2 samples of coarse paper that I believe is very good for mounting the woodcuts. </p>
+            <p rend="indent" xml:id="p.trans.28" corresp="p.orig.28" n="28">It sets them off well precisely because it’s so rough, and it has a most beautiful colour. </p>
+            <p rend="indent" xml:id="p.trans.29" corresp="p.orig.29" n="29">The changes to my studio have worked out very well. The light is now wonderful, am very happy with it. </p>
+            <p rend="indent" xml:id="p.trans.30" corresp="p.orig.30" n="30">I’ve finished mounting and cutting out The Graphic woodcuts. They look much better now that they’re arranged in order. </p>
+            <p rend="indent" xml:id="p.trans.31" corresp="p.orig.31" n="31">Do you know <hi rend="italics"><rs type="person" ref="bio.xml#vg_974">Dalziel</rs></hi> as a draughtsman? I have a public house by him<ptr target="#note-t-20"/> — something like the one by <rs type="person" ref="bio.xml#vg_1058">Green</rs>
+               <ptr target="#note-t-21"/> — very beautiful.</p>
+            <p rend="indent" xml:id="p.trans.32" corresp="p.orig.32" n="32">Well, my dear friend, perhaps I’ll write more soon. Wanted to send you the sample of lithographic paper without delay, but am busy. So regards, write again soon, and believe me</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.33" corresp="p.orig.33" n="33">Ever yours,</p>
+            <p xml:id="p.trans.34" corresp="p.orig.34" n="34">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.35" corresp="p.orig.35" n="35">Have a splendid <hi rend="italics"><rs type="person" ref="bio.xml#vg_1045">Giacomelli</rs></hi>, a large print of a flight of crows.<ptr target="#note-t-22"/> I know your fine <rs type="person" ref="bio.xml#vg_867">Bodmer</rs>, <hi rend="italics">Eagle owls,</hi>
+               <ptr target="#note-t-23"/> well, but haven’t got them. There must be a great deal that’s beautiful in those old volumes of illustrated magazines.<ptr target="#note-t-b"/>
+            </p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Van Gogh talks about the alterations to the studio (cf. <ref target="#p.orig.29">here</ref>), which were completed on or about 22 February. Given that Van Rappard replies to this letter on 27 February – this is apparent from <ref target="let325.xml">letter 325</ref>, which says that Van Rappard had responded to the transfer paper that Van Gogh had sent with the present letter – it cannot have been written later than 26 February 1883.</p>
+            <p> </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+         <note n="1" xml:id="ogt_1">
+            <p>Van Gogh’s purchase of 21 volumes of <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref>
+               <ref target="let302.xml">(302)</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="ogt_2">
+            <p>Alterations to the studio windows <ref target="let317.xml">(317)</ref>
+            </p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>In <ref target="let317.xml">letter 317</ref> of on or about 20 February Van Gogh told <rs type="person" ref="bio.xml#vg_1306">Van Rappard</rs> that he had sent a roll of wood engravings. </p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>For <rs type="person" ref="bio.xml#vg_1428">Walker</rs>, <rs type="artwork" ref="artwork.xml#ill_1414">
+                  <hi rend="italics">Harbour of refuge</hi>
+               </rs>, <ref target="let304.xml#note-t-16">see letter 304, n. 16.</ref>
+            </p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>For <rs type="person" ref="bio.xml#vg_1080">Hubert von Herkomer</rs>, <rs type="artwork" ref="artwork.xml#ill_2035">
+                  <hi rend="italics">Low lodging house St. Giles’s</hi>
+               </rs>, <ref target="let303.xml#note-t-10">see letter 303, n. 10.</ref>
+            </p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>It is not certain whether <rs type="person" ref="bio.xml#vg_1080">Herkomer</rs>’s <rs type="artwork" ref="artwork.xml#ill_2034">
+                  <hi rend="italics">Old age – A study at the Westminster Union</hi>
+               </rs> (<ref target="let303.xml#note-t-5">letter 303, n. 5</ref>) or <rs type="artwork" ref="artwork.xml#ill_2035">
+                  <hi rend="italics">Low lodging house St. Giles’s</hi>
+               </rs> is meant. The ‘French illustrated magazine’ could be various magazines, among them <ref target="bibliolist.xml#journal_MuseeUniversel"><hi rend="italics">Musée Universel</hi></ref>, <ref target="bibliolist.xml#journal_MondeIllustre"><hi rend="italics">Le Monde Illustré</hi></ref>, <ref target="bibliolist.xml#journal_UniversIllustre"><hi rend="italics">L’Univers Illustré</hi></ref> and<ref target="bibliolist.xml#journal_Illustration"><hi rend="italics"> L’Illustration</hi></ref>.</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>For <rs type="person" ref="bio.xml#vg_1440">Herman van der Weele</rs>’s teaching post, <ref target="let287.xml#note-t-8">see letter 287, n. 8.</ref>
+            </p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>For the subject of the ploughed field, cf. <ref target="let285.xml#note-t-4">letter 285, n. 4.</ref>
+            </p>
+         </note>
+         <note n="7" xml:id="note-t-7">
+            <p>It is not known which works by <rs type="person" ref="bio.xml#vg_1440">Van der Weele</rs> these are. </p>
+         </note>
+         <note n="8" xml:id="note-t-8">
+            <p>It is not clear which print Van Gogh means here. From the estate we know that in any event he had <rs type="person" ref="bio.xml#vg_1301">Guillaume Urbain Régamey</rs>, <hi rend="italics">Vagrants in the lime-kilns near Paris</hi>, engraved by <rs type="person" ref="bio.xml#vg_1561">Henry Linton</rs>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 65 (22 November 1874), p. 481. <rs type="artwork" ref="artwork.xml#ill_1252">Ill. 1252</rs> (t*302). But it is questionable whether by gypsies he also meant vagrants. Another possibility is that he means <rs type="person" ref="bio.xml#vg_1302">Félix Elie Régamey</rs>’s <hi rend="italics">En route pour la foire</hi> (Going to the fair) in <ref target="bibliolist.xml#journal_UniversIllustre"><hi rend="italics">L’Univers Illustré</hi></ref> 22 (3 May 1879), pp. 280-281. <rs type="artwork" ref="artwork.xml#ill_2074">Ill. 2074</rs>.</p>
+         </note>
+         <note n="9" xml:id="note-t-9">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1080">Hubert von Herkomer</rs>, <hi rend="italics">At Death’s door</hi>, in <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> 14 (26 August 1876), Supplement, between pp. 206 and 207. <rs type="artwork" ref="artwork.xml#ill_160">Ill. 160</rs>.</p>
+         </note>
+         <note n="10" xml:id="note-t-10">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1214">Adolf Menzel</rs>, <hi rend="italics">The ‘siesta’</hi>, in <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> 14 (9 September 1876), pp. 252-253. <rs type="artwork" ref="artwork.xml#ill_256">Ill. 256</rs>. A print had also appeared in <ref target="bibliolist.xml#journal_HarperSWeekly"><hi rend="italics">Harper’s Weekly</hi></ref> 20 (23 September 1876), pp. 786-787.</p>
+         </note>
+         <note n="11" xml:id="note-t-11">
+            <p>Van Gogh indicated by a dash that he did not know the name of the artist. He had the 1876 volume of <hi rend="italics">The</hi>
+               <hi rend="italics">Graphic</hi> in duplicate (as he writes in <ref target="let304.xml">letter 304</ref>), so he probably means two prints that appeared under the heading <hi rend="italics">In the hunting field – Home for the holidays</hi> in <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> 13 (22 January 1876), p. 92. The first had the legend ‘Trying his first hurdles’, and the second ‘Getting his first brush’. <rs type="artwork" ref="artwork.xml#ill_2075">Ill. 2075</rs>. The signature of the artist may read ‘SH’.</p>
+         </note>
+         <note n="12" xml:id="note-t-12">
+            <p>For <rs type="person" ref="bio.xml#vg_1292">Renouard</rs>’s series <rs type="artwork" ref="artwork.xml#ill_1956 artwork.xml#ill_1957 artwork.xml#ill_1970 artwork.xml#ill_1959 artwork.xml#ill_396 artwork.xml#ill_395 artwork.xml#ill_1978">
+                  <hi rend="italics">The orphanage</hi>
+               </rs>, which is listed in detail later in the letter, <ref target="let268.xml#note-t-6">see letter 268, n. 6.</ref>
+            </p>
+         </note>
+         <note n="13" xml:id="note-t-13">
+            <p>For <rs type="person" ref="bio.xml#vg_1292">Renouard</rs>’s <rs type="artwork" ref="artwork.xml#ill_398">
+                  <hi rend="italics">Autumn regatta</hi>
+               </rs>, <ref target="let275.xml#note-t-39">see letter 275, n. 39.</ref>
+            </p>
+         </note>
+         <note n="14" xml:id="note-t-14">
+            <p>For <rs type="person" ref="bio.xml#vg_1023">Edouard Frère</rs>, <rs type="artwork" ref="artwork.xml#ill_857">
+                  <hi rend="italics">Snowballing</hi>
+               </rs>, <ref target="let311.xml#note-t-10">see letter 311, n. 10.</ref>
+            </p>
+         </note>
+         <note n="15" xml:id="note-t-15">
+            <p>For <rs type="person" ref="bio.xml#vg_1087">Ferdinand Heilbuth</rs>, <rs type="artwork" ref="artwork.xml#ill_927">
+                  <hi rend="italics">By the water’s edge</hi>
+               </rs>, <ref target="let314.xml#note-t-7">see letter 314, n. 7.</ref>
+            </p>
+         </note>
+         <note n="16" xml:id="note-t-16">
+            <p>These are sheets from the magazines <ref target="bibliolist.xml#journal_Illustration"><hi rend="italics">L’Illustration</hi></ref>, <ref target="bibliolist.xml#journal_MondeIllustre"><hi rend="italics">Le Monde Illustré</hi></ref> and <ref target="bibliolist.xml#journal_UniversIllustre"><hi rend="italics">L’Univers Illustré</hi></ref>.</p>
+         </note>
+         <note n="17" xml:id="note-t-17">
+            <p>Van Gogh was mistaken about the number; it should be <hi rend="italics"><rs type="artwork" ref="artwork.xml#ill_395">Les enfants assistés – Le numéro 68.782</rs></hi>(The orphanage – Number 68.782).</p>
+         </note>
+         <note n="18" xml:id="note-t-18">
+            <p>For <rs type="person" ref="bio.xml#vg_1026">Luke Fildes</rs>’s <rs type="artwork" ref="artwork.xml#ill_1934">
+                  <hi rend="italics">The empty chair</hi>
+               </rs>, <ref target="let251.xml#note-t-11">see letter 251, n. 11.</ref>
+            </p>
+         </note>
+         <note n="19" xml:id="note-t-19">
+            <p>This sheet is not known.</p>
+         </note>
+         <note n="20" xml:id="note-t-20">
+            <p>
+               <rs type="person" ref="bio.xml#vg_974">Edward Gurden Dalziel</rs>, <hi rend="italics">London sketches – Sunday afternoon, 1 pm – Waiting for the public house to open</hi>, in <ref target="bibliolist.xml#journal_Graphic"><hi rend="italics">The Graphic</hi></ref> 9 (10 January 1874), p. 41. There is one copy in the estate. <rs type="artwork" ref="artwork.xml#ill_737">Ill. 737</rs> (t*146). Below it is written: ‘E.G. Dalziel’ (Van Gogh spells the name without an ‘l’). The pose of the woman crying was used by Van Gogh for his drawings <hi rend="italics">Woman sitting on a basket with her head in her hands</hi> (<rs type="artwork" ref="artwork.xml#noill_489">F 1060 / JH 326</rs>) and (<rs type="artwork" ref="artwork.xml#noill_490">F 1069 / JH 325</rs>).</p>
+         </note>
+         <note n="21" xml:id="note-t-21">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1058">Charles Green</rs>, <hi rend="italics">A Sunday afternoon in a gin palace</hi>, in <ref target="bibliolist.xml#journal_IllustratedLondonNews"><hi rend="italics">The Illustrated London News</hi></ref> 74 (8 February 1879), between pp. 134 and 135. There is one copy in the estate. <rs type="artwork" ref="artwork.xml#ill_893">Ill. 893</rs> (t*173).</p>
+         </note>
+         <note n="22" xml:id="note-t-22">
+            <p>
+               <rs type="person" ref="bio.xml#vg_1045">Hector Giacomelli</rs>, <hi rend="italics">L’hiver</hi> (Winter), engraved by <rs type="person" ref="bio.xml#vg_1569">Fortuné Louis Méaulle</rs>, in <ref target="bibliolist.xml#journal_MondeIllustre"><hi rend="italics">Le Monde Illustré</hi></ref> 23 (8 March 1879), pp. 152-153. <rs type="artwork" ref="artwork.xml#ill_871">Ill. 871</rs>.</p>
+         </note>
+         <note n="23" xml:id="note-t-23">
+            <p>
+               <rs type="person" ref="bio.xml#vg_867">Karl Bodmer</rs>, <hi rend="italics">Assemblee de grands-ducs</hi> (Assembly of eagle owls), ‘Série de vingt eau-fortes, no. 14’. <rs type="artwork" ref="artwork.xml#ill_601">Ill. 601</rs> (Paris, BNF, Cabinet des Estampes).</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="langnotes">
+         <note n="a" xml:id="note-t-a">
+            <p>Means: ‘doodwerken’ (overwork).</p>
+         </note>
+         <note n="a" xml:id="note-t-b">
+            <p>Since  Van Gogh abbreviated ‘jaarg. illustr.’ (‘vol. illustr.’) it is uncertain whether he meant this to be in the singular or the plural. It is possible that ‘illustr.’ refers to a specific magazine, in which case the translation should read ‘in that old volume of L’Illustration’.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>

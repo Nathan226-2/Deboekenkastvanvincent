@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+            This XML is the result of a conversion of the Van Gogh letter XML to another format. 
+            It is work in progress. 
+            The conversion was done at 2026-03-05T14:37:05.310862+01:00 
+--><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://xmlschema.huygens.knaw.nl/editem-letter.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?editem template="letter"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:ed="http://xmlschema.huygens.knaw.nl/ns/editem" xmlns:file="http://expath.org/ns/file" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:vg="http://www.vangoghletters.org/ns/">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>To Theo van Gogh. London, Tuesday, 21 July 1874.</title>
+            <editor>Leo Jansen</editor>
+            <editor>Hans Luijten</editor>
+            <editor>Nienke Bakker</editor>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>
+               <name>Huygens Instituut voor Nederlandse Geschiedenis (KNAW)</name>
+            </publisher>
+            <publisher>Van Gogh Museum</publisher>
+            <pubPlace>Amsterdam</pubPlace>
+            <date type="first" when="2009">2009</date>
+            <availability status="restricted">
+               <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">
+                  <p>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) </p>
+               </licence>
+            </availability>
+            <ptr target="http://vangoghletters.org/orig/let026"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Amsterdam</settlement>
+                  <institution>Van Gogh Museum</institution>
+                  <idno>b0019V1962</idno>
+                  <altIdentifier type="jlb">
+                     <idno>026</idno>
+                  </altIdentifier>
+                  <altIdentifier type="editem">
+                      <idno>026</idno>
+                  </altIdentifier>
+                  <altIdentifier type="collectedletters">
+                     <idno>19</idno>
+                  </altIdentifier>
+                  <altIdentifier type="brieven1990">
+                     <idno>026</idno>
+                  </altIdentifier>
+               </msIdentifier>
+            
+               <physDesc>
+                    <objectDesc>
+                        <supportDesc>
+                            <extent>
+                            <measure n="1/1" commodity="size-hor" unit="cm" quantity="25.3"/>
+                            <measure n="1/1" commodity="size-ver" unit="cm" quantity="20.1"/></extent></supportDesc></objectDesc></physDesc></msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <rs ref="bio.xml#vg_2000" type="person">Vincent van Gogh</rs>
+               <date when="1874-07-21">Tuesday, 21 July 1874</date>
+               <placeName>London</placeName>
+            </correspAction>
+            <correspAction type="received">
+               <rs ref="bio.xml#vg_421" type="person">Theo van Gogh</rs>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface n="b0019V1962 (r)" xml:id="surf-pb-1r">
+         <graphic url="VGM001000019_01_n.jpg"/>
+         <zone xml:id="zone-pb-1r-1" ulx="0" uly="0" lrx="50" lry="100"/>
+         <zone xml:id="zone-pb-1r-2" ulx="50" uly="0" lrx="100" lry="100"/>
+      </surface>
+      <surface n="b0019V1962 (v)" xml:id="surf-extra-1v">
+         <graphic url="VGM001000019_02_n.jpg"/>
+         <zone xml:id="zone-extra-1" ulx="0" uly="0" lrx="100" lry="100">
+</zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body divRole="original-translation">
+         <div xml:lang="nl" type="original">
+            <pb f="1r" n="1" xml:id="pb-orig-1r-1" facs="#zone-pb-1r-1"/>
+            <lb type="transcriptional" n="1" xml:id="l-1"/>
+            <p xml:id="p.orig.1" n="1">Londen 21 Juli 1874.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="2" xml:id="l-2"/>
+            <p xml:id="p.orig.2" n="2">Waarde Theo,</p>
+            <lb type="transcriptional" n="3" xml:id="l-3"/>
+            <p xml:id="p.orig.3" n="3">Gisteren is er een kist naar <lb type="transcriptional" n="4" xml:id="l-4"/>den Haag gegaan waarin ik <lb type="transcriptional" n="5" xml:id="l-5"/>eene phot<c type="kp">.</c> naar J. Maris gedaan <lb type="transcriptional" n="6" xml:id="l-6"/>heb &amp; ook de beloofde “Der Wirthin <lb type="transcriptional" n="7" xml:id="l-7"/>Tochterlein”,<ptr target="#note-t-1"/> die je, hoop ik, beiden <lb type="transcriptional" n="8" xml:id="l-8"/>op je kamer zult hangen.─</p>
+            <lb type="transcriptional" n="9" xml:id="l-9"/>
+            <p rend="indent" xml:id="p.orig.4" n="4">In dezelfde kist is eene phot<c type="kp">.</c>
+               <lb type="transcriptional" n="10" xml:id="l-10"/>naar Thijs Maris, voor den <lb type="transcriptional" n="11" xml:id="l-11"/>Heer Tersteeg.─<ptr target="#note-t-2"/>
+            </p>
+            <lb type="transcriptional" n="12" xml:id="l-12"/>
+            <p rend="indent" xml:id="p.orig.5" n="5">Schüller te Parijs<ptr target="#note-t-3"/> heeft mij <lb type="transcriptional" n="13" xml:id="l-13"/>van beiden 6 afdrukken gezon<c type="shy">-</c>
+               <lb type="transcriptional" n="14" xml:id="l-14"/>den, die ik noodig had om <lb type="transcriptional" n="15" xml:id="l-15"/>weg te geven.─ Van die naar <lb type="transcriptional" n="16" xml:id="l-16"/>Thijs Maris kan ik er geen <lb type="transcriptional" n="17" xml:id="l-17"/>meer missen.─</p>
+            <lb type="transcriptional" n="18" xml:id="l-18"/>
+            <p rend="indent" xml:id="p.orig.6" n="6">Anna &amp; ik zijn goed &amp; wel te <lb type="transcriptional" n="19" xml:id="l-19"/>Londen gearriveerd<ptr target="#note-t-4"/> &amp; zullen <lb type="transcriptional" n="20" xml:id="l-20"/>’t hier wel stellen.─</p>
+            <pb f="1r" n="2" xml:id="pb-orig-1r-2" facs="#zone-pb-1r-2"/>
+            <lb type="transcriptional" n="21" xml:id="l-21"/>
+            <p rend="indent" xml:id="p.orig.7" n="7">Ik zeg niet dat we spoedig <lb type="transcriptional" n="22" xml:id="l-22"/>iets zullen vinden, maar <lb type="transcriptional" n="23" xml:id="l-23"/>elken dag dat zij hier is, <lb type="transcriptional" n="24" xml:id="l-24"/>leert zij &amp; in elk geval geloof <lb type="transcriptional" n="25" xml:id="l-25"/>ik er meer <hi rend="italics">kans</hi> is hier iets <lb type="transcriptional" n="26" xml:id="l-26"/>voor haar te vinden dan <lb type="transcriptional" n="27" xml:id="l-27"/>in Holland.─</p>
+            <lb type="transcriptional" n="28" xml:id="l-28"/>
+            <p rend="indent" xml:id="p.orig.8" n="8">’t Is iets heerlijks voor mij <lb type="transcriptional" n="29" xml:id="l-29"/>s’avonds met haar hier <lb type="transcriptional" n="30" xml:id="l-30"/>door de straten te wandelen, <lb type="transcriptional" n="31" xml:id="l-31"/>ik vind dan alles hier weer <lb type="transcriptional" n="32" xml:id="l-32"/>even mooi als ik ’t vond <lb type="transcriptional" n="33" xml:id="l-33"/>toen ik pas hier was.─</p>
+            <lb type="transcriptional" n="34" xml:id="l-34"/>
+            <p rend="indent" xml:id="p.orig.9" n="9">Heb het goed, kerel, &amp; groet <lb type="transcriptional" n="35" xml:id="l-35"/>ze bij Roos, Haanebeek &amp; <lb type="transcriptional" n="36" xml:id="l-36"/>Carbentus<ptr target="#note-t-5"/> van mij als je <lb type="transcriptional" n="37" xml:id="l-37"/>iemand van hen ziet.─</p>
+            <lb type="transcriptional" n="38" xml:id="l-38"/>
+            <p rend="indent" xml:id="p.orig.10" n="10">Ik ben aan ’t zwemmen <lb type="transcriptional" n="39" xml:id="l-39"/>leeren.─</p>
+            <lb type="transcriptional" n="40" xml:id="l-40"/>
+            <p rend="indent" xml:id="p.orig.11" n="11">Schrijf mij eens of je al <lb type="transcriptional" n="41" xml:id="l-41"/>in Michelet<ptr target="#note-t-6"/> gelezen hebt &amp; <lb type="transcriptional" n="42" xml:id="l-42"/>wat je daarvan denkt.─ <lb type="transcriptional" n="43" xml:id="l-43"/>Voor mij was dat boek eene <lb type="transcriptional" n="44" xml:id="l-44"/>revelatie.─ Adieu<c type="kp">.</c>
+            </p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="45" xml:id="l-45"/>
+            <p xml:id="p.orig.12" n="12">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <lb type="transcriptional" n="45*" xml:id="l-45s"/>
+            <p xml:id="p.orig.13" n="13">Anna groet je.─</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+         </div>
+         <div type="translation" xml:lang="en">
+            <pb f="1r" n="1" xml:id="pb-trans-1r-1" facs="#zone-pb-1r-1"/>
+            <p xml:id="p.trans.1" corresp="p.orig.1" n="1">London, 21 July 1874.</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.2" corresp="p.orig.2" n="2">My dear Theo,</p>
+            <p xml:id="p.trans.3" corresp="p.orig.3" n="3">Yesterday a crate was sent to The Hague in which I put a photo of a <rs type="person" ref="bio.xml#vg_1203">J. Maris</rs> and also ‘<ref target="bibliolist.xml#_lit_9">The landlady’s daughter</ref>’ I promised,<ptr target="#note-t-1"/> both of which I hope you’ll hang up in your room.</p>
+            <p rend="indent" xml:id="p.trans.4" corresp="p.orig.4" n="4">There’s a photo in the same crate of a <rs type="person" ref="bio.xml#vg_1202">Thijs Maris</rs> for <rs type="person" ref="bio.xml#vg_787">Mr Tersteeg</rs>.<ptr target="#note-t-2"/>
+            </p>
+            <p rend="indent" xml:id="p.trans.5" corresp="p.orig.5" n="5">
+               <rs type="person" ref="bio.xml#vg_687">Schüller</rs> at Paris<ptr target="#note-t-3"/> sent me 6 copies of both, which I needed in order to give away. I can’t spare another of the Thijs Maris.</p>
+            <p rend="indent" xml:id="p.trans.6" corresp="p.orig.6" n="6">
+               <rs type="person" ref="bio.xml#vg_412">Anna</rs> and I arrived in London safe and sound,<ptr target="#note-t-4"/> and will manage here somehow. 
+</p><pb f="1r" n="2" xml:id="pb-trans-1r-2" facs="#zone-pb-1r-2"/>
+            <p rend="indent" xml:id="p.trans.7" corresp="p.orig.7" n="7">I’m not saying that we’ll find something quickly, but each day that she’s here she learns something, and in any case I believe there’s more <hi rend="italics">chance</hi> of her finding something here than in Holland.</p>
+            <p rend="indent" xml:id="p.trans.8" corresp="p.orig.8" n="8">It’s wonderful for me to walk with her through the streets in the evening; I then find everything here just as beautiful as I did when I first arrived.</p>
+            <p rend="indent" xml:id="p.trans.9" corresp="p.orig.9" n="9">I wish you well, old chap, and give my regards to <rs type="person" ref="bio.xml#vg_642 bio.xml#vg_643">the Rooses</rs>, <rs type="person" ref="bio.xml#vg_442 bio.xml#vg_443">Haanebeeks</rs> and <rs type="person" ref="bio.xml#vg_13 bio.xml#vg_41">Carbentuses</rs>
+               <ptr target="#note-t-5"/> if you see any of them.</p>
+            <p rend="indent" xml:id="p.trans.10" corresp="p.orig.10" n="10">I’m learning to swim.</p>
+            <p rend="indent" xml:id="p.trans.11" corresp="p.orig.11" n="11">Write to me whether you’ve begun reading <rs type="person" ref="bio.xml#vg_707">Michelet</rs>
+               <ptr target="#note-t-6"/> and what you think of it. That book was a revelation to me. Adieu,</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.12" corresp="p.orig.12" n="12">Vincent</p>
+            <space unit="lines" quantity="1" dim="vertical"/>
+            <p xml:id="p.trans.13" corresp="p.orig.13" n="13">Regards from Anna.</p>
+         </div>
+      </body>
+   </text>
+   <standOff>
+      <listAnnotation xml:lang="en" type="typednotes">
+         <note xml:id="n_transcrSource" type="transcrSource">
+            <p>Original manuscript</p>
+         </note>
+         <note xml:id="n_dating" type="dating">
+            <p>Letter headed: ‘Londen 21 Juli 1874’.</p>
+         </note>
+      </listAnnotation>
+      <listAnnotation xml:lang="en" type="ogtnotes">
+                    
+                </listAnnotation>
+      <listAnnotation xml:lang="en" type="notes">
+         <note n="1" xml:id="note-t-1">
+            <p>Regarding <ref target="bibliolist.xml#_lit_9">
+                  <hi rend="italics">Der Wirthin Töchterlein</hi>
+               </ref>, see 
+               <ref target="let014.xml#note-t-15">letter 14, n. 15.</ref>
+            </p>
+         </note>
+         <note n="2" xml:id="note-t-2">
+            <p>This was possibly a photograph after <rs type="person" ref="bio.xml#vg_1202">Matthijs Maris</rs>’s <rs type="artwork" ref="artwork.xml#noill_25">
+                  <hi rend="italics">Margaret</hi>
+               </rs>. <rs type="person" ref="bio.xml#vg_412">Anna</rs>, in fact, wrote about it to Theo on 30 July 1874: ‘I’ve already been to see Vincent in the office three times and saw very beautiful paintings there, also the Margaret by M. Maris, of which you have the photograph’ (FR 2712). This could have been any one of three Gretchen/Margaret depictions: <rs type="artwork" ref="artwork.xml#noill_26">
+                  <hi rend="italics">The bride (Church bride),</hi>
+               </rs> 1865-1869 (The Hague, The Mesdag Collection), <rs type="artwork" ref="artwork.xml#noill_27">
+                  <rs type="artwork" ref="artwork.xml#noill_28">
+                     <hi rend="italics">Girl at the pump</hi>
+                  </rs>
+               </rs>, 1872 (Groningen, Groninger Museum) or <hi rend="italics">The spinner</hi>, 1873 (Otterlo, Kröller-Müller Museum). Cf. H.E.M. Braakhuis and J. van der Vliet, ‘Bruiden, Gretchens, prinsessen en kastelen. Het werk’, <hi rend="italics">Kunstschrift</hi> 34-1 (1990), pp. 9-15.</p>
+         </note>
+         <note n="3" xml:id="note-t-3">
+            <p>
+               <rs type="person" ref="bio.xml#vg_687">Woutherus Stephanus Schüller</rs> was an employee of Goupil in Paris.</p>
+         </note>
+         <note n="4" xml:id="note-t-4">
+            <p>Vincent and <rs type="person" ref="bio.xml#vg_412">Anna</rs> arrived in London on Wednesday, 15 July. Theo had been informed immediately, his <rs type="person" ref="bio.xml#vg_524 bio.xml#vg_526">parents</rs> having forwarded the letter telling of Vincent and Anna’s arrival to him in The Hague (FR b2711, 18 July 1874).</p>
+         </note>
+         <note n="5" xml:id="note-t-5">
+            <p>The family of <rs type="person" ref="bio.xml#vg_41">Uncle Arie Carbentus</rs> and <rs type="person" ref="bio.xml#vg_13">Aunt Fie</rs>.</p>
+         </note>
+         <note n="6" xml:id="note-t-6">
+            <p>
+               <rs type="person" ref="bio.xml#vg_707">Jules Michelet</rs>, <ref target="bibliolist.xml#_lit_11">
+                  <hi rend="italics">L’amour</hi>
+               </ref>, 1858; cf. <ref target="let027.xml">letter 27</ref>.</p>
+         </note>
+      </listAnnotation>
+   </standOff>
+</TEI>
