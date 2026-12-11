@@ -1,7 +1,5 @@
 # De boekenkast van Vincent
 
-nathan is gay
-
 Een webapplicatie die alle boeken laat zien die Vincent van Gogh in zijn brieven noemt, als een boekenkast, met zoeken, filters en een detailpagina per boek. Het doel is verbanden te laten zien tussen wat hij las, wat hij erover schreef en wat hij maakte.
 
 Gemaakt in opdracht van het **Huygens Instituut** door vier studenten Information Design aan de Hogeschool van Amsterdam (HvA).
