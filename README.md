@@ -32,12 +32,15 @@ De periodegrenzen staan bovenin het script in de lijst `PERIODES`. Pas je die aa
 ## Mappenstructuur
 
 ```
-index.html                 de pagina
+index.html                 de pagina: kastweergave en boekweergave (ontwerp versie 8b)
 css/style.css              opmaak; kleuren en lettertypes als CSS-variabelen in :root
-js/data.js                 laadt alle JSON (één plek voor alle data) en de periodenamen
-js/kast.js                 tekent de boekenkast
-js/zoeken.js               zoekbalk en filters
-js/boek.js                 detailpaneel van één boek
+js/app.js                  de lijm: toestand (zoeken, filters, volgorde), tekent opnieuw, open boek via #_lit_…
+js/data.js                 laadt alle JSON (één plek voor alle data), periodenamen, en rekent per boek
+                           soort, werken, ontvangers en "staat vaak in dezelfde brief als" uit
+js/kast.js                 tekent de boekenkast (ruggen, kaften, liggende stapels)
+js/zoeken.js               zoekveld, filters en de routes ("Weet je niet waar je moet beginnen?")
+js/boek.js                 pagina van één boek
+js/teksten.js              onze redactionele keuzes: uitgelichte boeken, korte titels, inleidingen
 data/bron/van-gogh/        de TEI-XML van het Huygens; NOOIT aanpassen
 data/boeken.json           gegenereerd: boeken die in de brieven voorkomen
 data/brieven.json          gegenereerd: alle 928 brieven
