@@ -4,65 +4,96 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>De boekenkast van Vincent</title>
-  <meta name="description" content="Alle boeken die Vincent van Gogh in zijn brieven noemt, als boekenkast.">
+  <meta name="description" content="Alle boeken die Vincent van Gogh in zijn brieven noemt, als boekenkast met filters.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Public+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Public+Sans:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="kop">
-    <h1>De boekenkast van Vincent</h1>
-    <p class="intro">Alle boeken die Vincent van Gogh in zijn brieven noemt, geordend naar de periode waarin hij ze het vaakst noemde. Hoe dikker de rug, hoe meer brieven.</p>
-  </header>
+  <main class="pagina">
 
-  <main>
-    <section class="zoekvlak" aria-label="Zoeken en filteren">
-      <div class="zoekveld">
-        <label for="zoek">Zoek op titel of schrijver</label>
-        <input id="zoek" type="search" autocomplete="off" placeholder="bijv. Zola of La joie de vivre">
+    <!-- ========== KASTWEERGAVE ========== -->
+    <div id="kast-weergave" class="kast-weergave">
+
+      <header class="kop">
+        <h1>De boekenkast van Vincent</h1>
+        <p id="ondertitel" class="ondertitel">Boeken die in zijn brieven voorkomen</p>
+        <div class="zoekveld">
+          <label for="zoek" class="visueel-verborgen">Zoek op titel, schrijver of brief</label>
+          <input id="zoek" type="search" autocomplete="off" placeholder="Zoek op titel, schrijver of brief, bijv. Zola of brief 574">
+          <p class="tip">Tip: typ “brief 574” om alle boeken uit die brief te zien.</p>
+        </div>
+      </header>
+
+      <!-- Routes: gevuld door js/zoeken.js -->
+      <section class="routes" aria-labelledby="routes-kop">
+        <h2 id="routes-kop">Weet je niet waar je moet beginnen?</h2>
+        <div id="routes" class="routes-lijst"></div>
+      </section>
+
+      <div class="werkvlak">
+
+        <!-- Filters: gevuld door js/zoeken.js -->
+        <section id="filters" class="filters" aria-labelledby="filters-kop" hidden>
+          <div class="filters-kop">
+            <h2 id="filters-kop">Filters</h2>
+            <button id="wis-filters" class="tekstknop" type="button">Alles wissen</button>
+          </div>
+          <div id="filtergroepen"></div>
+        </section>
+
+        <div class="kastvlak">
+          <div class="knoppenbalk">
+            <button id="knop-filters" class="balkknop" type="button" aria-expanded="false" aria-controls="filters">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+              <span>Toon filters</span>
+            </button>
+
+            <div class="volgorde">
+              <button id="knop-volgorde" class="balkknop" type="button" aria-expanded="false" aria-controls="volgorde-lijst">
+                <span><span class="zacht">Volgorde:</span> <span id="volgorde-naam">tijd</span></span>
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <ul id="volgorde-lijst" class="volgorde-lijst" hidden></ul>
+            </div>
+
+            <button id="knop-legenda" class="balkknop" type="button" aria-expanded="false" aria-controls="legenda">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01" stroke-width="3"/></svg>
+              <span>Toon legenda</span>
+            </button>
+          </div>
+
+          <section id="legenda" class="legenda" aria-labelledby="legenda-kop" hidden>
+            <h2 id="legenda-kop">Legenda</h2>
+            <ul>
+              <li><span class="teken" aria-hidden="true"><span class="beeld" style="width:10px;height:28px"></span></span>Te zien op een werk</li>
+              <li><span class="teken" aria-hidden="true"><span class="bron" style="width:10px;height:28px"></span></span>In de bron gekoppeld aan een werk</li>
+              <li><span class="teken" aria-hidden="true"><span style="width:10px;height:28px"></span></span>Alleen in de brieven</li>
+              <li><span class="teken" aria-hidden="true"><span style="width:6px;height:14px"></span><span style="width:6px;height:28px"></span></span>Hoger: in meer brieven</li>
+              <li><span class="teken" aria-hidden="true"><span style="width:5px;height:26px"></span><span style="width:14px;height:26px"></span></span>Dikker: over meer jaren</li>
+              <li><span class="teken" aria-hidden="true"><span class="kaft" style="width:22px;height:28px"></span></span>Kaft naar voren: begin hier</li>
+              <li><span class="teken" aria-hidden="true"><span style="width:6px;height:24px"></span><span class="schuin" style="width:6px;height:24px"></span></span>Schuin of liggend: alleen in een los manuscript</li>
+            </ul>
+          </section>
+
+          <p id="leesregel" class="leesregel" aria-live="polite"><strong></strong><span></span></p>
+
+          <!-- De kast: gevuld door js/kast.js -->
+          <div id="kast" class="kast" role="group" aria-label="Boekenkast"></div>
+        </div>
       </div>
-      <!-- Filtervlak: hier komen de filters (taak zoeken.js). -->
-      <div id="filters" class="filters"></div>
-      <p id="status" class="status" role="status" aria-live="polite">Boeken laden…</p>
-    </section>
+    </div>
 
-    <!-- De kast: wordt gevuld door js/kast.js -->
-    <section id="kast" class="kast" aria-label="Boekenkast"></section>
+    <!-- ========== BOEKWEERGAVE: gevuld door js/boek.js ========== -->
+    <article id="boek-weergave" class="boek-weergave" aria-labelledby="boek-titel" hidden></article>
+
   </main>
-
-  <!-- Detailpaneel van één boek: wordt gevuld door js/boek.js -->
-  <dialog id="boek-paneel" class="boek-paneel" aria-labelledby="boek-titel"></dialog>
 
   <footer class="voet">
     <p>Data: <a href="https://vangoghletters.org">Vincent van Gogh: The Letters</a> (Van Gogh Museum en Huygens Instituut), licentie <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.nl">CC BY-NC-SA 4.0</a>.</p>
   </footer>
 
-  <script type="module">
-    // De lijm tussen de onderdelen: data laden, kast tekenen, zoeken en boekpaneel koppelen.
-    import { laadData } from './js/data.js';
-    import { tekenKast } from './js/kast.js';
-    import { koppelZoeken } from './js/zoeken.js';
-    import { toonBoek } from './js/boek.js';
-
-    const kast = document.getElementById('kast');
-    const status = document.getElementById('status');
-
-    try {
-      const data = await laadData();
-      const kies = (boek) => toonBoek(boek, data);
-
-      const teken = (boeken) => {
-        tekenKast(kast, boeken, { opKies: kies });
-        status.textContent = `${boeken.length} van de ${data.boeken.length} boeken`;
-      };
-
-      teken(data.boeken);
-      koppelZoeken(document.getElementById('zoek'), data.boeken, teken);
-    } catch (fout) {
-      console.error(fout);
-      status.textContent = 'De boeken konden niet worden geladen. Open de site via een lokale server (zie README).';
-    }
-  </script>
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>
