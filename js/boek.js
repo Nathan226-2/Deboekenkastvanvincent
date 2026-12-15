@@ -2,15 +2,37 @@
 // Links: titel, schrijver, soort, inleiding en de brieven. Rechts: de werken, boeken die
 // vaak in dezelfde brief staan en ons eigen onderzoek (verbanden.json).
 
-import { SOORTEN } from './data.js';
+import { SOORTEN, stadVan, PERIODES } from './data.js';
 import { INLEIDINGEN } from './teksten.js';
 import { schrijverVan, aantalBrieven, jarenVan } from './kast.js';
+import { UITLEG } from './ruglabels-iconen.js';
 
 function el(tag, tekst, klasse) {
   const e = document.createElement(tag);
   if (tekst != null) e.textContent = tekst;
   if (klasse) e.className = klasse;
   return e;
+}
+
+/** Figuur met de kaft van het boek en een link naar de bron (Open Library). */
+function maakKaft(boek) {
+  const figuur = el('figure', null, 'boek-kaft');
+  const img = el('img');
+  img.src = boek.kaft.bestand;
+  img.alt = `Kaft van een uitgave van ${boek.titel}`;
+  img.loading = 'lazy';
+  img.addEventListener('error', () => figuur.remove()); // kapot bestand: geen lege rand tonen
+  figuur.append(img);
+  if (boek.kaft.bron) {
+    const onderschrift = el('figcaption', 'Kaft: ');
+    const link = el('a', 'Open Library');
+    link.href = boek.kaft.bron;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    onderschrift.append(link);
+    figuur.append(onderschrift);
+  }
+  return figuur;
 }
 
 function pijlTerug() {
@@ -61,12 +83,18 @@ export function toonBoek(container, boek, data, { opKies, opTerug }) {
   titel.tabIndex = -1; // zodat we de focus erheen kunnen zetten
   const schrijver = boek.pseudoniem ? `${boek.pseudoniem} (${boek.schrijverNaam})` : schrijverVan(boek);
   kop.append(titel, el('p', schrijver, 'boek-schrijver'));
+  if (boek.kaft) {
+    // Kaft (uit images/kaften/, via data.js): naast de titel, met bronvermelding.
+    const tekstblok = el('div', null, 'boek-kop-tekst');
+    tekstblok.append(...kop.childNodes);
+    kop.classList.add('boek-kop-met-kaft');
+    kop.append(maakKaft(boek), tekstblok);
+  }
   links.append(kop);
 
   // Soort en feiten
   const soort = el('div', null, 'boek-soort');
-  const kleur = el('span', null, 'boek-soort-kleur');
-  kleur.dataset.soort = String(boek.soort);
+  const kleur = el('span', null, 'boek-soort-kleur'); // kleur volgt de periode (style.css)
   kleur.setAttribute('aria-hidden', 'true');
   const tekst = el('div');
   const n = boek.aantal;
@@ -74,6 +102,12 @@ export function toonBoek(container, boek, data, { opKies, opTerug }) {
     ? `Staat in ${aantalBrieven(n)}, ${jarenVan(boek)}.`
     : 'Komt alleen voor in een los manuscript, niet in een brief.';
   tekst.append(el('p', SOORTEN[boek.soort].naam, 'boek-soort-naam'), el('p', feiten, 'boek-feiten'));
+  const stad = stadVan(boek);
+  const periode = PERIODES.find((p) => p.id === boek.zwaartepunt);
+  if (stad || periode) {
+    const waar = [stad && `Vooral genoemd in ${stad.naam}`, periode && `periode ${periode.naam} (${periode.jaren})`];
+    tekst.append(el('p', waar.filter(Boolean).join(', ') + '.', 'boek-feiten'));
+  }
   soort.append(kleur, tekst);
   links.append(soort);
 
@@ -130,10 +164,13 @@ export function toonBoek(container, boek, data, { opKies, opTerug }) {
 
   // Ons eigen onderzoek (verbanden.json)
   const o = boek.onderzoek;
-  if (o && (o.soort || o.stickers?.length || o.opmerking)) {
+  if (o && (o.kop?.length || o.stickers?.length || o.opmerking)) {
     const b = blok('Ons onderzoek');
     b.classList.add('onderzoek');
-    if (o.soort) b.append(el('p', `Soort verband: ${o.soort}`));
+    for (const k of o.kop ?? []) {
+      const uitleg = `${UITLEG.kop[k.soort] ?? k.soort}, ${UITLEG.wie[k.wie] ?? k.wie}`;
+      b.append(el('p', `Verband met zijn werk: ${uitleg}${k.werk ? ` (${k.werk})` : ''}`));
+    }
     if (o.stickers?.length) b.append(el('p', `Wat hij schreef: ${o.stickers.join(', ')}`));
     if (o.opmerking) b.append(el('p', o.opmerking));
     rechts.append(b);

@@ -27,7 +27,18 @@ Alleen de Python-standaardbibliotheek is nodig; je hoeft niets te installeren. H
 
 De periodegrenzen staan bovenin het script in de lijst `PERIODES`. Pas je die aan, pas dan ook de namen in `js/data.js` aan.
 
-**Let op:** `data/verbanden.json` wordt niet door het script gemaakt. Daar houden we ons eigen onderzoek met de hand bij; uitleg over de velden staat in het `_uitleg`-veld bovenin het bestand.
+### Ruglabels uit de Google Sheet
+
+De kop en stickers op de ruggen komen uit onze Google Sheet (tabblad *Controleren*). Na een controleronde werk je de kast zo bij:
+
+```bash
+python3 scripts/sheet-naar-json.py            # haalt de sheet op
+python3 scripts/sheet-naar-json.py --lokaal   # zonder internet: gebruikt data/controle/ruglabels-controle.csv
+```
+
+Het script bewaart een kopie van de sheet in `data/controle/`, werkt in `data/verbanden.json` per boek `kop`, `stickers`, `controleren`, `gecontroleerd` en `opmerking` bij, en drukt een controle af. Rijen met een onbekende sticker, soort of wie blijven ongewijzigd en worden gemeld. Pas labels dus in de sheet aan, niet in de JSON.
+
+**Let op:** `data/verbanden.json` wordt niet door `xml-naar-json.py` gemaakt. Daar houden we ons eigen onderzoek met de hand bij; uitleg over de velden staat in het `_uitleg`-veld bovenin het bestand.
 
 ## Mappenstructuur
 
@@ -37,21 +48,25 @@ css/style.css              opmaak; kleuren en lettertypes als CSS-variabelen in 
 js/app.js                  de lijm: toestand (zoeken, filters, volgorde), tekent opnieuw, open boek via #_lit_…
 js/data.js                 laadt alle JSON (één plek voor alle data), periodenamen, en rekent per boek
                            soort, werken, ontvangers en "staat vaak in dezelfde brief als" uit
-js/kast.js                 tekent de boekenkast (ruggen, kaften, liggende stapels)
-js/zoeken.js               zoekveld, filters en de routes ("Weet je niet waar je moet beginnen?")
+js/kast.js                 tekent de boekenkast: planken per sticker, ruggen, liggende stapels, uitklap bij hover
+js/zoeken.js               zoekveld en filters (ook per stad)
+js/tafel.js                de boekentafel bij binnenkomst (vier uitgelichte boeken)
 js/boek.js                 pagina van één boek
-js/teksten.js              onze redactionele keuzes: uitgelichte boeken, korte titels, inleidingen
+js/teksten.js              onze redactionele keuzes: boeken op de tafel, korte titels, inleidingen
+js/ruglabels-iconen.js     ontwerp van kop en stickers op de ruggen (iconen, kleuren, legenda)
 data/bron/van-gogh/        de TEI-XML van het Huygens; NOOIT aanpassen
 data/boeken.json           gegenereerd: boeken die in de brieven voorkomen
 data/brieven.json          gegenereerd: alle 928 brieven
 data/werken.json           gegenereerd: kunstwerken die in de brieven voorkomen
 data/verbanden.json        handmatig: ons eigen onderzoek
 scripts/xml-naar-json.py   zet de XML om naar JSON
+scripts/sheet-naar-json.py haalt kop en stickers uit de Google Sheet naar verbanden.json
+data/controle/             kopie van de sheet bij de laatste keer bijwerken
 ```
 
 ### Wat staat er in de JSON?
 
-- **boeken.json** — per boek: `id` (bv. `_lit_408`), `titel`, `schrijver` (zoals in de bron), `schrijverNaam` en `pseudoniem` (bij bv. "Louis Marie Julien Viaud (Pierre Loti)"), `volledigeTekst`, `brieven`, `aantalBrieven`, `vermeldingen` (per brief: in de brieftekst of in een noot van de editeurs, met notenummer), `eersteJaar`, `laatsteJaar`, `perPeriode`, `zwaartepunt` (periode met de meeste brieven; bij gelijkspel de vroegste), `ontvangers` en `editeursverbanden` (een noot die zowel het boek als een werk van Van Gogh noemt).
+- **boeken.json** — per boek: `id` (bv. `_lit_408`), `titel`, `schrijver` (zoals in de bron), `schrijverNaam` en `pseudoniem` (bij bv. "Louis Marie Julien Viaud (Pierre Loti)"), `volledigeTekst`, `brieven`, `aantalBrieven`, `vermeldingen` (per brief: in de brieftekst of in een noot van de editeurs, met notenummer), `eersteJaar`, `laatsteJaar`, `perPeriode`, `zwaartepunt` (periode met de meeste brieven; bij gelijkspel de vroegste), `stad` (stad waar hij het in de meeste van zijn eigen brieven noemt; bepaalt de kleur van de rug, zie `PLAATS_NAAR_STAD` in het script en `STEDEN` in `js/data.js`), `ontvangers` en `editeursverbanden` (een noot die zowel het boek als een werk van Van Gogh noemt).
 - **brieven.json** — per brief: `id` (bv. `let574`), `afzender`, `ontvanger` (met bio-id's zoals `vg_407`), `plaats`, `datum` (originele tekst), `datumIso`, `jaar`, `maand`, `periode`, `url`, `iiifManifest`, en de `boeken` en `werken` die erin voorkomen.
 - **werken.json** — per werk: `id` (bv. `ill_2535`), `titel`, `f`- en `jh`-nummer, `jaar`, `datering` (originele tekst), `afbeelding` (bestandsnaam uit de bron), `vanVanGogh` en `brieven`.
 

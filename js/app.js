@@ -2,10 +2,11 @@
 // Houdt de toestand bij (zoektekst, filters, volgorde, open boek) en tekent opnieuw bij een wijziging.
 // Het open boek staat in het adres (#_lit_408), zodat de terugknop van de browser werkt.
 
-import { laadData, SOORTEN } from './data.js';
-import { tekenKast, VOLGORDES, schrijverVan, aantalBrieven, jarenVan } from './kast.js';
-import { LEGE_FILTERS, past, isActief, tekenFilters, tekenRoutes } from './zoeken.js';
+import { laadData, stadVan } from './data.js';
+import { tekenKast, tekenLabelLegenda, VOLGORDES, schrijverVan, aantalBrieven, jarenVan } from './kast.js';
+import { LEGE_FILTERS, past, isActief, tekenFilters } from './zoeken.js';
 import { toonBoek } from './boek.js';
+import { tekenTafel } from './tafel.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -13,6 +14,7 @@ const staat = {
   filters: { ...LEGE_FILTERS },
   volgorde: 'tijd',
   openGroepen: new Set(),
+  alleenOpen: false, // toont de onderste plank ("Alleen genoemd") alle boeken?
 };
 
 let data = null;
@@ -38,7 +40,8 @@ function leesregelStandaard(gevonden) {
 function leesregelBoek(boek) {
   const n = boek.aantal;
   const info = n ? `${aantalBrieven(n)}, ${jarenVan(boek)}` : 'alleen in een los manuscript';
-  zetLeesregel(boek.titel, ` · ${schrijverVan(boek)} · ${info} · ${SOORTEN[boek.soort].kort}`);
+  const stad = stadVan(boek);
+  zetLeesregel(boek.titel, ` · ${schrijverVan(boek)} · ${info}${stad ? ` · vooral in ${stad.naam}` : ''}`);
 }
 
 // ---------- Tekenen ----------
@@ -47,7 +50,10 @@ function tekenAlles() {
   const pastNu = (boek) => past(boek, staat.filters);
   const gevonden = tekenKast($('kast'), data.boeken, {
     past: pastNu,
+    filterActief: isActief(staat.filters),
     volgorde: staat.volgorde,
+    alleenOpen: staat.alleenOpen,
+    opWisselAlleen: () => { staat.alleenOpen = !staat.alleenOpen; tekenAlles(); },
     opKies: openBoek,
     opWijs: leesregelBoek,
   });
@@ -82,6 +88,9 @@ function toonVolgensAdres() {
 
   if (boek) {
     laatsteBoek = boek;
+    // Kleuren van de boekpagina volgen de periode waarin hij het boek het vaakst noemde.
+    if (boek.zwaartepunt) document.body.dataset.periode = boek.zwaartepunt;
+    else delete document.body.dataset.periode;
     $('kast-weergave').hidden = true;
     boekVlak.hidden = false;
     toonBoek(boekVlak, boek, data, {
@@ -92,6 +101,7 @@ function toonVolgensAdres() {
   } else {
     boekVlak.hidden = true;
     boekVlak.replaceChildren();
+    delete document.body.dataset.periode;
     $('kast-weergave').hidden = false;
     if (laatsteBoek) {
       document.querySelector(`#kast [data-id="${CSS.escape(laatsteBoek.id)}"]`)?.focus();
@@ -113,19 +123,13 @@ function koppelKnoppen() {
     tekenAlles();
   });
 
-  tekenRoutes($('routes'), (route) => {
-    if (route.verras) {
-      const metBrief = data.boeken.filter((b) => b.aantal > 0);
-      openBoek(metBrief[Math.floor(Math.random() * metBrief.length)]);
-      return;
-    }
-    staat.filters = { ...LEGE_FILTERS, ...route.filters };
-    if (route.volgorde) staat.volgorde = route.volgorde;
-    tekenAlles();
-    $('leesregel').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  // Verras me: een willekeurig boek met minstens één echte brief.
+  $('knop-verras').addEventListener('click', () => {
+    const metBrief = data.boeken.filter((b) => b.aantal > 0);
+    openBoek(metBrief[Math.floor(Math.random() * metBrief.length)]);
   });
 
-  // Filters en legenda tonen/verbergen
+  // Filters tonen/verbergen (de legenda staat altijd in beeld)
   const wissel = (knopId, vlakId, toon, verberg) => {
     const knop = $(knopId);
     knop.addEventListener('click', () => {
@@ -136,7 +140,6 @@ function koppelKnoppen() {
     });
   };
   wissel('knop-filters', 'filters', 'Toon filters', 'Verberg filters');
-  wissel('knop-legenda', 'legenda', 'Toon legenda', 'Verberg legenda');
 
   // Volgorde-menu
   const knop = $('knop-volgorde');
@@ -181,7 +184,10 @@ function koppelKnoppen() {
 try {
   data = await laadData();
   $('ondertitel').textContent = `${data.boeken.length} boeken die in zijn brieven voorkomen`;
+  $('aantal-boeken').textContent = String(data.boeken.length);
+  tekenTafel($('tafel'), data.boekPerId, { opKies: openBoek });
   koppelKnoppen();
+  tekenLabelLegenda($('legenda-labels'));
   tekenAlles();
   toonVolgensAdres();
   window.addEventListener('hashchange', toonVolgensAdres);

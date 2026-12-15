@@ -2,14 +2,29 @@
 // Dit is geen data uit de bron, maar wat wij kiezen om uit te lichten. Hier aanpassen,
 // niet in kast.js of boek.js.
 
-// Boeken die met de kaft naar voren in de kast staan ("begin hier").
-export const UITGELICHT = new Set([
-  '_lit_11', '_lit_12', '_lit_35', '_lit_48', '_lit_119', '_lit_157', '_lit_170',
-  '_lit_192', '_lit_194', '_lit_202', '_lit_222', '_lit_224', '_lit_238', '_lit_318',
-  '_lit_372', '_lit_382', '_lit_403', '_lit_407', '_lit_408', '_lit_413', '_lit_445',
-  '_lit_446', '_lit_449', '_lit_459', '_lit_460', '_lit_481', '_lit_512', '_lit_561',
-  '_lit_589',
-]);
+// De boekentafel bij binnenkomst: vier boeken, elk met zijn kaft en een eigen wit kaartje.
+// {aantal} en {jaren} worden ingevuld uit de data.
+// kaft = pad naar een afbeelding van de echte kaft (optioneel; zonder afbeelding tekenen we
+//        een kaft in de kleur van de stad). Let op de licentie van de scan.
+// taal = taal van de titel (voor afbreken op de kaft).
+export const TAFEL = [
+  {
+    id: '_lit_481', taal: 'fr', // Madame Chrysanthème
+    verband: 'Na dit boek over Japan schilderde hij La Mousmé, een Japans meisje zoals in het verhaal.',
+  },
+  {
+    id: '_lit_408', taal: 'fr', // La joie de vivre
+    verband: 'Hij schilderde het naast de Bijbel van zijn overleden vader: geloof tegenover de moderne roman.',
+  },
+  {
+    id: '_lit_11', taal: 'fr', // L’amour
+    verband: 'Het boek dat hij het vaakst noemt: in {aantal} brieven, jarenlang.',
+  },
+  {
+    id: '_lit_459', taal: 'fr', // Tartarin de Tarascon
+    verband: 'Een komische roman over het Zuiden. Hij noemt Tartarin als hij De diligence van Tarascon schildert.',
+  },
+];
 
 // Kortere titel op de kaft, als de echte titel te lang is.
 export const KORTE_TITELS = {

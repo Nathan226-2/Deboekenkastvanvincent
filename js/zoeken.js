@@ -1,7 +1,7 @@
-// zoeken.js — zoekveld, filters en de routes ("Weet je niet waar je moet beginnen?").
+// zoeken.js — zoekveld en filters.
 // Bevat geen toestand: app.js houdt de filters bij en geeft ze hier steeds mee.
 
-import { PERIODES, ONTVANGERS } from './data.js';
+import { PERIODES, ONTVANGERS, STEDEN, LANDEN } from './data.js';
 
 // Filters zonder keuze. `null` of 0 betekent: niet filteren.
 export const LEGE_FILTERS = {
@@ -11,6 +11,7 @@ export const LEGE_FILTERS = {
   ontvanger: null,  // id uit ONTVANGERS
   verband: null,    // 1 = met verband met zijn werk, 0 = zonder
   schrijver: null,  // schrijverNaam
+  stad: null,       // id uit STEDEN
 };
 
 // Hoofdletters en accenten negeren: "emile" vindt ook "Émile".
@@ -43,6 +44,7 @@ export function past(boek, f) {
   if (f.min && boek.aantal < f.min) return false;
   if (f.verband !== null && (boek.soort > 0 ? 1 : 0) !== f.verband) return false;
   if (f.schrijver !== null && boek.schrijverNaam !== f.schrijver) return false;
+  if (f.stad !== null && boek.stad !== f.stad) return false;
 
   // Periode, ontvanger en briefnummer moeten op dezelfde brief slaan.
   if (f.periode !== null || f.ontvanger !== null || brief) {
@@ -62,37 +64,7 @@ export function past(boek, f) {
 
 export function isActief(f) {
   return Boolean(f.q.trim()) || f.periode !== null || f.min > 0 ||
-    f.ontvanger !== null || f.verband !== null || f.schrijver !== null;
-}
-
-// ---------- Routes ----------
-
-export const ROUTES = [
-  { titel: 'Op zijn schilderijen', uitleg: 'Boeken die terugkomen in zijn werk', filters: { verband: 1 } },
-  { titel: 'Zijn favorieten', uitleg: 'Boeken die hij in 10 of meer brieven noemt', filters: { min: 10 }, volgorde: 'vaakst' },
-  { titel: 'Wat las hij in Arles?', uitleg: 'Lezen in het Zuiden, 1888–89', filters: { periode: 'arles' } },
-  { titel: 'Tips voor zijn zus', uitleg: 'Boeken in zijn brieven aan Willemien', filters: { ontvanger: 'wil' } },
-  { titel: 'Zijn eerste boeken', uitleg: 'Uit zijn tijd in de kunsthandel', filters: { periode: 'kunsthandel' } },
-  { titel: 'Verras me', uitleg: 'Een willekeurig boek uit de kast', verras: true },
-];
-
-/** Tekent de routeknoppen. opKies(route) wordt aangeroepen bij een klik. */
-export function tekenRoutes(container, opKies) {
-  container.replaceChildren();
-  for (const route of ROUTES) {
-    const knop = document.createElement('button');
-    knop.type = 'button';
-    knop.className = 'route';
-    const titel = document.createElement('span');
-    titel.className = 'route-titel';
-    titel.textContent = route.titel;
-    const uitleg = document.createElement('span');
-    uitleg.className = 'route-uitleg';
-    uitleg.textContent = route.uitleg;
-    knop.append(titel, uitleg);
-    knop.addEventListener('click', () => opKies(route));
-    container.append(knop);
-  }
+    f.ontvanger !== null || f.verband !== null || f.schrijver !== null || f.stad !== null;
 }
 
 // ---------- Filtergroepen ----------
@@ -108,6 +80,16 @@ function groepen(boeken) {
 
   return [
     { id: 'periode', naam: 'Periode', opties: PERIODES.map((p) => ({ waarde: p.id, label: p.naam })) },
+    {
+      // Steden gegroepeerd per land; bij een gekozen stad een korte uitleg.
+      id: 'stad', naam: 'Stad',
+      opties: LANDEN.flatMap((land) => STEDEN.filter((s) => s.land === land.id)
+        .map((s) => ({ waarde: s.id, label: s.naam, land: land.naam }))),
+      uitleg: (waarde) => {
+        const s = STEDEN.find((x) => x.id === waarde);
+        return s ? `${s.naam}, ${s.jaren}. ${s.uitleg}` : null;
+      },
+    },
     { id: 'min', naam: 'Hoe vaak genoemd', opties: [2, 5, 10].map((n) => ({ waarde: n, label: `${n}+` })) },
     { id: 'ontvanger', naam: 'Geschreven aan', opties: ONTVANGERS.map((o) => ({ waarde: o.id, label: o.naam })) },
     { id: 'verband', naam: 'Verband met zijn werk', opties: [{ waarde: 1, label: 'ja' }, { waarde: 0, label: 'nee' }] },
@@ -170,7 +152,13 @@ export function tekenFilters(container, { boeken, filters, open, opWijzig, opKla
       const chips = maak('div', 'chips');
       chips.setAttribute('role', 'group');
       chips.setAttribute('aria-label', groep.naam);
+      let vorigLand = null;
       for (const optie of groep.opties) {
+        // Tussenkopje per land (alleen bij opties met een land, zoals de steden).
+        if (optie.land && optie.land !== vorigLand) {
+          chips.append(maak('p', 'chips-land', optie.land));
+          vorigLand = optie.land;
+        }
         const chip = maak('button', 'chip');
         chip.type = 'button';
         chip.append(maak('span', null, optie.label));
@@ -193,6 +181,8 @@ export function tekenFilters(container, { boeken, filters, open, opWijzig, opKla
         chips.append(chip);
       }
       blok.append(chips);
+      const uitleg = groep.uitleg?.(filters[groep.id]);
+      if (uitleg) blok.append(maak('p', 'filter-uitleg', uitleg));
     }
     container.append(blok);
   }
