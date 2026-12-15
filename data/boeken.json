@@ -436,6 +436,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "etten",
   "ontvangers": [
    "Willem van Stockum en Caroline van Stockum-Haanebeek",
    "Theo van Gogh",
@@ -668,6 +669,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard",
@@ -905,6 +907,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Willem van Stockum en Caroline van Stockum-Haanebeek",
    "Theo van Gogh"
@@ -1109,6 +1112,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Emile Bernard",
@@ -1297,6 +1301,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh",
@@ -1476,6 +1481,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Emile Bernard",
@@ -1675,6 +1681,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard",
@@ -1907,6 +1914,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard",
    "Theo van Gogh",
@@ -2074,6 +2082,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh",
@@ -2253,6 +2262,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard",
@@ -2412,6 +2422,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -2575,6 +2586,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -2755,6 +2767,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -2899,6 +2912,7 @@
    "auvers": 3
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Theo van Gogh en Jo van Gogh-Bonger",
@@ -3049,6 +3063,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -3196,6 +3211,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -3337,6 +3353,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard",
@@ -3485,6 +3502,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard",
    "Theo van Gogh",
@@ -3620,6 +3638,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "borinage",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -3784,6 +3803,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard",
    "Theo van Gogh",
@@ -3914,6 +3934,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard",
@@ -4044,6 +4065,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard",
@@ -4154,6 +4176,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard",
@@ -4276,6 +4299,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard",
@@ -4391,6 +4415,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -4505,6 +4530,7 @@
    "auvers": 0
   },
   "zwaartepunt": "antwerpen",
+  "stad": "antwerpen",
   "ontvangers": [
    "Theo van Gogh",
    "Emile Bernard"
@@ -4600,6 +4626,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard",
@@ -4696,6 +4723,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -4791,6 +4819,7 @@
    "auvers": 1
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Vincent van Gogh",
    "Joseph Ginoux",
@@ -4922,6 +4951,7 @@
    "auvers": 1
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -5016,6 +5046,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -5103,6 +5134,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -5202,6 +5234,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -5326,6 +5359,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -5444,6 +5478,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -5531,6 +5566,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh",
@@ -5626,6 +5662,7 @@
    "auvers": 3
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Vincent van Gogh",
    "Theo van Gogh",
@@ -5715,6 +5752,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh",
    "Emile Bernard"
@@ -5796,6 +5834,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -5877,6 +5916,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard",
@@ -5990,6 +6030,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -6070,6 +6111,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -6151,6 +6193,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -6225,6 +6268,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Willem van Stockum en Caroline van Stockum-Haanebeek",
    "Theo van Gogh"
@@ -6311,6 +6355,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -6384,6 +6429,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -6458,6 +6504,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh",
    "Vincent van Gogh"
@@ -6532,6 +6579,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -6606,6 +6654,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -6685,6 +6734,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -6758,6 +6808,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -6831,6 +6882,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -6916,6 +6968,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -6989,6 +7042,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -7063,6 +7117,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -7144,6 +7199,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -7223,6 +7279,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -7297,6 +7354,7 @@
    "auvers": 1
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh",
@@ -7385,6 +7443,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh",
@@ -7460,6 +7519,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -7527,6 +7587,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -7606,6 +7667,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -7678,6 +7740,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -7745,6 +7808,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -7811,6 +7875,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -7883,6 +7948,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "borinage",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -7950,6 +8016,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Paul Gauguin",
@@ -8018,6 +8085,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -8084,6 +8152,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -8163,6 +8232,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -8236,6 +8306,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -8303,6 +8374,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -8369,6 +8441,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -8447,6 +8520,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -8513,6 +8587,7 @@
    "auvers": 0
   },
   "zwaartepunt": "antwerpen",
+  "stad": "antwerpen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -8579,6 +8654,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Emile Bernard",
@@ -8647,6 +8723,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -8713,6 +8790,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -8780,6 +8858,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Willemien van Gogh",
    "Theo van Gogh",
@@ -8866,6 +8945,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Emile Bernard",
    "Theo van Gogh",
@@ -8942,6 +9022,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Vincent van Gogh"
@@ -9015,6 +9096,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -9074,6 +9156,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -9134,6 +9217,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -9194,6 +9278,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Egbert Borchers",
    "Theo van Gogh",
@@ -9255,6 +9340,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -9320,6 +9406,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -9391,6 +9478,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -9450,6 +9538,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -9509,6 +9598,7 @@
    "auvers": 1
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh",
    "Vincent van Gogh"
@@ -9576,6 +9666,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh",
    "Hermanus Tersteeg"
@@ -9636,6 +9727,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -9701,6 +9793,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -9760,6 +9853,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -9820,6 +9914,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "borinage",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -9880,6 +9975,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "drenthe",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -9939,6 +10035,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Paul Gauguin"
@@ -9999,6 +10096,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -10065,6 +10163,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "drenthe",
   "ontvangers": [
    "Theo van Gogh",
    "Vincent van Gogh"
@@ -10125,6 +10224,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -10250,6 +10350,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -10317,6 +10418,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -10376,6 +10478,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Anthon van Rappard",
    "Theo van Gogh"
@@ -10442,6 +10545,7 @@
    "auvers": 0
   },
   "zwaartepunt": "parijs",
+  "stad": "parijs",
   "ontvangers": [
    "Willemien van Gogh",
    "Emile Bernard",
@@ -10503,6 +10607,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Willemien van Gogh",
    "Theo van Gogh"
@@ -10556,6 +10661,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Willem van Stockum en Caroline van Stockum-Haanebeek",
    "Theo van Gogh"
@@ -10615,6 +10721,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Willem van Stockum en Caroline van Stockum-Haanebeek",
    "Theo van Gogh",
@@ -10675,6 +10782,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Willem van Stockum en Caroline van Stockum-Haanebeek",
    "Theo van Gogh"
@@ -10728,6 +10836,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Caroline van Stockum-Haanebeek",
    "Theo van Gogh"
@@ -10781,6 +10890,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -10833,6 +10943,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -10885,6 +10996,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -10943,6 +11055,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -11002,6 +11115,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theodorus van Gogh en Anna van Gogh-Carbentus",
    "Theo van Gogh",
@@ -11056,6 +11170,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -11108,6 +11223,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -11160,6 +11276,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -11212,6 +11329,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -11270,6 +11388,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -11322,6 +11441,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -11375,6 +11495,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -11427,6 +11548,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -11480,6 +11602,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -11533,6 +11656,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "brussel",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -11592,6 +11716,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -11644,6 +11769,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -11696,6 +11822,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "drenthe",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -11748,6 +11875,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -11800,6 +11928,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -11853,6 +11982,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -11906,6 +12036,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -11958,6 +12089,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -12010,6 +12142,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -12062,6 +12195,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -12115,6 +12249,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -12179,6 +12314,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -12237,6 +12373,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -12296,6 +12433,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard",
    "Theo van Gogh"
@@ -12349,6 +12487,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard",
    "Theo van Gogh",
@@ -12403,6 +12542,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "drenthe",
   "ontvangers": [
    "Theo van Gogh",
    "Vincent van Gogh"
@@ -12456,6 +12596,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -12508,6 +12649,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -12561,6 +12703,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -12614,6 +12757,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -12674,6 +12818,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Emile Bernard"
@@ -12727,6 +12872,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -12779,6 +12925,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Willemien van Gogh",
    "Theo van Gogh",
@@ -12833,6 +12980,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Willemien van Gogh",
    "Theo van Gogh"
@@ -12892,6 +13040,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Willemien van Gogh",
    "Arnold Koning"
@@ -12945,6 +13094,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -12997,6 +13147,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Emile Bernard"
@@ -13050,6 +13201,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -13102,6 +13254,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -13154,6 +13307,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -13206,6 +13360,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Anna van Gogh",
    "Theo van Gogh",
@@ -13260,6 +13415,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Anna van Gogh",
    "Theo van Gogh",
@@ -13314,6 +13470,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard",
    "Theo van Gogh"
@@ -13367,6 +13524,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Vincent van Gogh",
    "Theo van Gogh"
@@ -13413,6 +13571,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Willem van Stockum en Caroline van Stockum-Haanebeek",
    "Theo van Gogh"
@@ -13459,6 +13618,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -13510,6 +13670,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -13555,6 +13716,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -13600,6 +13762,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -13645,6 +13808,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -13690,6 +13854,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -13735,6 +13900,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -13780,6 +13946,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -13825,6 +13992,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -13870,6 +14038,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -13915,6 +14084,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Willemien van Gogh",
    "Theo van Gogh"
@@ -13961,6 +14131,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14006,6 +14177,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14051,6 +14223,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14096,6 +14269,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -14141,6 +14315,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14192,6 +14367,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14237,6 +14413,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14288,6 +14465,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Anna van Gogh-Carbentus en Theo van Gogh",
    "Theo van Gogh"
@@ -14334,6 +14512,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Anna van Gogh-Carbentus en Theo van Gogh",
    "Theo van Gogh"
@@ -14380,6 +14559,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theodorus van Gogh en Anna van Gogh-Carbentus",
    "Theo van Gogh"
@@ -14426,6 +14606,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14471,6 +14652,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14516,6 +14698,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14561,6 +14744,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14606,6 +14790,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14669,6 +14854,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14714,6 +14900,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14759,6 +14946,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Emile Bernard"
@@ -14805,6 +14993,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -14851,6 +15040,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14896,6 +15086,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14947,6 +15138,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -14992,6 +15184,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -15038,6 +15231,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15083,6 +15277,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "borinage",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15128,6 +15323,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "borinage",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -15174,6 +15370,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "brussel",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15219,6 +15416,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15264,6 +15462,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15309,6 +15508,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15354,6 +15554,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh",
    "Emile Bernard"
@@ -15400,6 +15601,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15445,6 +15647,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh",
    "Emile Bernard"
@@ -15491,6 +15694,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Anthon van Rappard",
    "Theo van Gogh"
@@ -15537,6 +15741,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15582,6 +15787,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15627,6 +15833,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Anthon van Rappard",
    "Theo van Gogh"
@@ -15673,6 +15880,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15718,6 +15926,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15763,6 +15972,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -15809,6 +16019,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15854,6 +16065,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "borinage",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15899,6 +16111,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -15944,6 +16157,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -15990,6 +16204,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -16035,6 +16250,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -16080,6 +16296,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -16126,6 +16343,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -16171,6 +16389,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -16216,6 +16435,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Emile Bernard",
    "Theo van Gogh"
@@ -16262,6 +16482,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -16307,6 +16528,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -16352,6 +16574,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -16397,6 +16620,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -16443,6 +16667,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -16489,6 +16714,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -16540,6 +16766,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -16585,6 +16812,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -16631,6 +16859,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -16682,6 +16911,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard",
    "Theo van Gogh"
@@ -16728,6 +16958,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -16773,6 +17004,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -16819,6 +17051,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "borinage",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -16864,6 +17097,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -16910,6 +17144,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -16956,6 +17191,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -17002,6 +17238,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -17048,6 +17285,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -17094,6 +17332,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -17140,6 +17379,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -17186,6 +17426,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -17239,6 +17480,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -17285,6 +17527,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -17330,6 +17573,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anton Kerssemakers",
    "Anna van Gogh-Carbentus"
@@ -17376,6 +17620,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -17422,6 +17667,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -17467,6 +17713,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -17512,6 +17759,7 @@
    "auvers": 0
   },
   "zwaartepunt": "antwerpen",
+  "stad": "antwerpen",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -17558,6 +17806,7 @@
    "auvers": 0
   },
   "zwaartepunt": "antwerpen",
+  "stad": "antwerpen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -17603,6 +17852,7 @@
    "auvers": 0
   },
   "zwaartepunt": "antwerpen",
+  "stad": "antwerpen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -17654,6 +17904,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -17699,6 +17950,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -17745,6 +17997,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -17790,6 +18043,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Paul Gauguin"
@@ -17836,6 +18090,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Willemien van Gogh",
    "Theo van Gogh"
@@ -17882,6 +18137,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -17927,6 +18183,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -17972,6 +18229,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18017,6 +18275,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18062,6 +18321,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Paul Gauguin",
    "Theo van Gogh"
@@ -18108,6 +18368,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "brussel",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18178,6 +18439,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh",
    "Willemien van Gogh"
@@ -18224,6 +18486,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18269,6 +18532,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18314,6 +18578,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard",
    "Theo van Gogh"
@@ -18360,6 +18625,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18405,6 +18671,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh",
    "Anthon van Rappard"
@@ -18451,6 +18718,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18496,6 +18764,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18541,6 +18810,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Emile Bernard",
    "Theo van Gogh"
@@ -18587,6 +18857,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18632,6 +18903,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18677,6 +18949,7 @@
    "auvers": 0
   },
   "zwaartepunt": "antwerpen",
+  "stad": "antwerpen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18722,6 +18995,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18780,6 +19054,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18818,6 +19093,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18862,6 +19138,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -18906,6 +19183,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Willem van Stockum en Caroline van Stockum-Haanebeek"
   ],
@@ -18944,6 +19222,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Willem van Stockum en Caroline van Stockum-Haanebeek"
   ],
@@ -18982,6 +19261,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Willem van Stockum en Caroline van Stockum-Haanebeek"
   ],
@@ -19020,6 +19300,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19058,6 +19339,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19096,6 +19378,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19140,6 +19423,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19184,6 +19468,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19222,6 +19507,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19266,6 +19552,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19304,6 +19591,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19342,6 +19630,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19380,6 +19669,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19418,6 +19708,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19456,6 +19747,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19494,6 +19786,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19532,6 +19825,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19570,6 +19864,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19608,6 +19903,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19646,6 +19942,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19684,6 +19981,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19722,6 +20020,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19760,6 +20059,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19798,6 +20098,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19836,6 +20137,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19874,6 +20176,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19912,6 +20215,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19950,6 +20254,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -19988,6 +20293,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20026,6 +20332,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20064,6 +20371,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20102,6 +20410,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20140,6 +20449,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20178,6 +20488,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20216,6 +20527,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20254,6 +20566,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh en Jo van Gogh-Bonger"
   ],
@@ -20292,6 +20605,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20330,6 +20644,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20368,6 +20683,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20406,6 +20722,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20444,6 +20761,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20482,6 +20800,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Anna van Gogh-Carbentus en Theo van Gogh"
   ],
@@ -20520,6 +20839,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Anna van Gogh-Carbentus en Theo van Gogh"
   ],
@@ -20558,6 +20878,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20596,6 +20917,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20634,6 +20956,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20672,6 +20995,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20710,6 +21034,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20748,6 +21073,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20786,6 +21112,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20824,6 +21151,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20862,6 +21190,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20900,6 +21229,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20938,6 +21268,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -20976,6 +21307,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21014,6 +21346,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21052,6 +21385,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21090,6 +21424,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21128,6 +21463,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21166,6 +21502,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21204,6 +21541,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21242,6 +21580,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Hermanus Tersteeg"
   ],
@@ -21280,6 +21619,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21318,6 +21658,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21356,6 +21697,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21394,6 +21736,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21432,6 +21775,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21470,6 +21814,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21508,6 +21853,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21546,6 +21892,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21584,6 +21931,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21622,6 +21970,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21660,6 +22009,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21698,6 +22048,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21736,6 +22087,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21774,6 +22126,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21812,6 +22165,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21850,6 +22204,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21888,6 +22243,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21926,6 +22282,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -21964,6 +22321,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22002,6 +22360,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22040,6 +22399,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22078,6 +22438,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22116,6 +22477,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22154,6 +22516,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22192,6 +22555,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22230,6 +22594,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22268,6 +22633,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22306,6 +22672,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "borinage",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22344,6 +22711,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "borinage",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22382,6 +22750,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "borinage",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22420,6 +22789,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "borinage",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22458,6 +22828,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "borinage",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22496,6 +22867,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22534,6 +22906,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22572,6 +22945,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22610,6 +22984,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22648,6 +23023,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22686,6 +23062,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22724,6 +23101,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22762,6 +23140,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22800,6 +23179,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -22838,6 +23218,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22876,6 +23257,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22914,6 +23296,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22952,6 +23335,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -22996,6 +23380,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Emile Bernard"
   ],
@@ -23034,6 +23419,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23072,6 +23458,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23110,6 +23497,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23148,6 +23536,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23186,6 +23575,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -23224,6 +23614,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -23262,6 +23653,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -23300,6 +23692,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -23338,6 +23731,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -23376,6 +23770,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -23414,6 +23809,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23452,6 +23848,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23490,6 +23887,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23528,6 +23926,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23566,6 +23965,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23604,6 +24004,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23642,6 +24043,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23680,6 +24082,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23718,6 +24121,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23756,6 +24160,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23794,6 +24199,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23832,6 +24238,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23870,6 +24277,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23908,6 +24316,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23946,6 +24355,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -23984,6 +24394,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24022,6 +24433,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24060,6 +24472,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24098,6 +24511,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24136,6 +24550,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24174,6 +24589,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24212,6 +24628,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -24250,6 +24667,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -24288,6 +24706,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24326,6 +24745,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24364,6 +24784,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24402,6 +24823,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -24440,6 +24862,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24478,6 +24901,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24516,6 +24940,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -24554,6 +24979,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24592,6 +25018,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24630,6 +25057,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24668,6 +25096,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -24706,6 +25135,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24744,6 +25174,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24782,6 +25213,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24820,6 +25252,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24864,6 +25297,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24902,6 +25336,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24940,6 +25375,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -24978,6 +25414,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25016,6 +25453,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "drenthe",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25054,6 +25492,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "drenthe",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25092,6 +25531,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "drenthe",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25130,6 +25570,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -25168,6 +25609,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "drenthe",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25206,6 +25648,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "drenthe",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25244,6 +25687,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "drenthe",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25282,6 +25726,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "drenthe",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25320,6 +25765,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25358,6 +25804,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25396,6 +25843,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25434,6 +25882,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25472,6 +25921,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -25510,6 +25960,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -25548,6 +25999,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -25586,6 +26038,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -25624,6 +26077,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -25662,6 +26116,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -25700,6 +26155,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -25738,6 +26194,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -25776,6 +26233,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -25814,6 +26272,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -25852,6 +26311,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -25890,6 +26350,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -25928,6 +26389,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -25966,6 +26428,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -26004,6 +26467,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -26042,6 +26506,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -26080,6 +26545,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26118,6 +26584,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -26156,6 +26623,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh en Jo van Gogh-Bonger"
   ],
@@ -26194,6 +26662,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26232,6 +26701,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26270,6 +26740,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26308,6 +26779,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26346,6 +26818,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26384,6 +26857,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26422,6 +26896,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26460,6 +26935,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26498,6 +26974,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26536,6 +27013,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26574,6 +27052,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26612,6 +27091,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26650,6 +27130,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26688,6 +27169,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26726,6 +27208,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26764,6 +27247,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26802,6 +27286,7 @@
    "auvers": 0
   },
   "zwaartepunt": "antwerpen",
+  "stad": "antwerpen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26840,6 +27325,7 @@
    "auvers": 0
   },
   "zwaartepunt": "antwerpen",
+  "stad": "antwerpen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26878,6 +27364,7 @@
    "auvers": 0
   },
   "zwaartepunt": "antwerpen",
+  "stad": "antwerpen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26916,6 +27403,7 @@
    "auvers": 0
   },
   "zwaartepunt": "parijs",
+  "stad": "parijs",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -26954,6 +27442,7 @@
    "auvers": 0
   },
   "zwaartepunt": "parijs",
+  "stad": "parijs",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -26992,6 +27481,7 @@
    "auvers": 0
   },
   "zwaartepunt": "parijs",
+  "stad": "parijs",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -27030,6 +27520,7 @@
    "auvers": 0
   },
   "zwaartepunt": "parijs",
+  "stad": "parijs",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -27068,6 +27559,7 @@
    "auvers": 0
   },
   "zwaartepunt": "parijs",
+  "stad": "parijs",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -27106,6 +27598,7 @@
    "auvers": 0
   },
   "zwaartepunt": "parijs",
+  "stad": "parijs",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -27144,6 +27637,7 @@
    "auvers": 0
   },
   "zwaartepunt": "parijs",
+  "stad": "parijs",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -27182,6 +27676,7 @@
    "auvers": 0
   },
   "zwaartepunt": "parijs",
+  "stad": "parijs",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -27220,6 +27715,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27258,6 +27754,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27296,6 +27793,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27334,6 +27832,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": null,
   "ontvangers": [
    "Vincent van Gogh"
   ],
@@ -27372,6 +27871,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Emile Bernard"
   ],
@@ -27410,6 +27910,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Anna van Gogh-Carbentus"
   ],
@@ -27448,6 +27949,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "dordrecht",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27486,6 +27988,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27524,6 +28027,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27562,6 +28066,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27600,6 +28105,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Emile Bernard"
   ],
@@ -27638,6 +28144,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27676,6 +28183,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27714,6 +28222,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27752,6 +28261,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27790,6 +28300,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27828,6 +28339,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27866,6 +28378,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Emile Bernard"
   ],
@@ -27904,6 +28417,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Emile Bernard"
   ],
@@ -27942,6 +28456,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -27980,6 +28495,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28024,6 +28540,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28062,6 +28579,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28100,6 +28618,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -28138,6 +28657,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -28176,6 +28696,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28214,6 +28735,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28252,6 +28774,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28290,6 +28813,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Paul Gauguin"
   ],
@@ -28335,6 +28859,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28373,6 +28898,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh en Jo van Gogh-Bonger"
   ],
@@ -28411,6 +28937,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28449,6 +28976,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28487,6 +29015,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28525,6 +29054,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": null,
   "ontvangers": [
    "Vincent van Gogh"
   ],
@@ -28563,6 +29093,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28601,6 +29132,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Albert Aurier"
   ],
@@ -28639,6 +29171,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Willemien van Gogh"
   ],
@@ -28677,6 +29210,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": null,
   "ontvangers": [
    "Vincent van Gogh"
   ],
@@ -28715,6 +29249,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": null,
   "ontvangers": [
    "Vincent van Gogh"
   ],
@@ -28753,6 +29288,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28791,6 +29327,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28829,6 +29366,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28873,6 +29411,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": null,
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28911,6 +29450,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": null,
   "ontvangers": [
    "Vincent van Gogh"
   ],
@@ -28949,6 +29489,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -28987,6 +29528,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Emile Bernard"
   ],
@@ -29025,6 +29567,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29063,6 +29606,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": null,
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29101,6 +29645,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29139,6 +29684,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -29177,6 +29723,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29215,6 +29762,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29253,6 +29801,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29291,6 +29840,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29329,6 +29879,7 @@
    "auvers": 0
   },
   "zwaartepunt": "antwerpen",
+  "stad": "antwerpen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29367,6 +29918,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Emile Bernard"
   ],
@@ -29405,6 +29957,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "brussel",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29443,6 +29996,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "brussel",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29481,6 +30035,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "brussel",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29519,6 +30074,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29557,6 +30113,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29595,6 +30152,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29633,6 +30191,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29671,6 +30230,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29709,6 +30269,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -29747,6 +30308,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": null,
   "ontvangers": [
    "Vincent van Gogh"
   ],
@@ -29785,6 +30347,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": null,
   "ontvangers": [
    "Vincent van Gogh"
   ],
@@ -29823,6 +30386,7 @@
    "auvers": 0
   },
   "zwaartepunt": "saint-remy",
+  "stad": "saint-remy",
   "ontvangers": [
    "Anna van Gogh-Carbentus"
   ],
@@ -29861,6 +30425,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29899,6 +30464,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "amsterdam",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -29937,6 +30503,7 @@
    "auvers": 0
   },
   "zwaartepunt": "nuenen",
+  "stad": "nuenen",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -29975,6 +30542,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "londen",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -30013,6 +30581,7 @@
    "auvers": 0
   },
   "zwaartepunt": "denhaag-drenthe",
+  "stad": "den-haag",
   "ontvangers": [
    "Anthon van Rappard"
   ],
@@ -30051,6 +30620,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -30089,6 +30659,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Emile Bernard"
   ],
@@ -30127,6 +30698,7 @@
    "auvers": 0
   },
   "zwaartepunt": "arles",
+  "stad": "arles",
   "ontvangers": [
    "Emile Bernard"
   ],
@@ -30165,6 +30737,7 @@
    "auvers": 0
   },
   "zwaartepunt": "borinage-etten",
+  "stad": "etten",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -30203,6 +30776,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -30241,6 +30815,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -30279,6 +30854,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -30317,6 +30893,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -30355,6 +30932,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -30393,6 +30971,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -30431,6 +31010,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -30469,6 +31049,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -30507,6 +31088,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],
@@ -30545,6 +31127,7 @@
    "auvers": 0
   },
   "zwaartepunt": "kunsthandel",
+  "stad": "ramsgate-isleworth",
   "ontvangers": [
    "Theo van Gogh"
   ],

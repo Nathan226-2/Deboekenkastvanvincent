@@ -1,30 +1,4421 @@
 {
   "_uitleg": {
     "wat": "Ons eigen onderzoek: verbanden tussen een boek, wat Van Gogh erover schreef en wat hij maakte. Dit bestand wordt met de hand bijgehouden (NIET door scripts/xml-naar-json.py). Elke sleutel is een boek-id uit boeken.json (bv. _lit_408). js/data.js voegt dit samen met boeken.json; velden die met '_' beginnen worden overgeslagen.",
-    "soort": "Wat voor verband er is tussen boek en werk: \"in beeld\" (het boek staat zelf op het werk), \"onderwerp of titel\" (het werk ontleent onderwerp of titel aan het boek), \"techniek\" (het boek leerde hem iets over hoe hij werkte), of null als er (nog) geen verband met een werk is.",
+    "kop": "Verband met zijn werk, voor het rondje bovenaan de rug. Lijst van { \"soort\", \"wie\", \"werk\" } (0 of meer). soort: \"in beeld\" (het boek staat zelf op het werk), \"onderwerp of titel\" (het werk ontleent onderwerp of titel aan het boek) of \"techniek of voorbeeld\" (het boek leerde hem iets over hoe hij werkte). wie: \"vincent\" (hij legt het verband zelf in een brief) of \"editeurs\" (de editeurs leggen het in een noot). werk: titel(s) van het werk, of null. Lege lijst = geen kop.",
     "werken": "Lijst van werk-id's uit werken.json (bv. [\"ill_2535\"]). Lege lijst als er geen werk bij hoort.",
-    "wieLegtVerband": "Wie het verband legt: \"vincent\" (hij legt het zelf in een brief) of \"editeurs\" (de editeurs leggen het in een noot).",
-    "stickers": "Wat hij over het boek schreef, maximaal 2 uit: \"citeert\", \"raadt aan\", \"vergelijkt\", \"oordeelt\", \"noemt alleen\".",
+    "stickers": "Wat hij over het boek schreef, 0 tot 2 uit: \"citeert\", \"raadt aan\", \"vergelijkt\", \"oordeelt\", \"noemt alleen\". Lege lijst = geen sticker.",
     "bronnen": "Waar het verband op steunt: lijst van { \"brief\": brief-id, \"noot\": notenummer (getal of null als het in de brieftekst staat), \"citaat\": korte letterlijke tekst of \"\" }.",
     "opmerking": "Vrije tekst voor onze eigen toelichting, twijfels of vragen.",
+    "controleren": "true als de labels nog niet door een mens zijn nagekeken.",
+    "gecontroleerd": "Wie de labels heeft nagekeken (kolom \"Wie\" in de sheet).",
+    "bijwerken": "kop, stickers, controleren, gecontroleerd en opmerking komen uit onze Google Sheet (tabblad Controleren) via python3 scripts/sheet-naar-json.py. Pas ze in de sheet aan, niet hier. werken en bronnen blijven handwerk.",
     "_lege_template": {
-      "soort": null,
+      "kop": [],
       "werken": [],
-      "wieLegtVerband": "vincent",
       "stickers": [],
-      "bronnen": [{ "brief": "", "noot": null, "citaat": "" }],
+      "controleren": true,
+      "bronnen": [
+        {
+          "brief": "",
+          "noot": null,
+          "citaat": ""
+        }
+      ],
       "opmerking": ""
     }
   },
-
-  "_lit_408": {
-    "soort": "in beeld",
-    "werken": ["ill_2535"],
-    "wieLegtVerband": "editeurs",
-    "stickers": ["raadt aan"],
-    "bronnen": [
-      { "brief": "let574", "noot": 7, "citaat": "" }
+  "_lit_1": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
     ],
-    "opmerking": "Voorbeeld. La joie de vivre (Zola) ligt naast de bijbel op Stilleven met bijbel (F 117 / JH 946). In let574 raadt Vincent Willemien het boek aan; de editeurs leggen in noot 7 het verband met het schilderij."
+    "controleren": true
+  },
+  "_lit_2": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_3": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_4": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_5": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_6": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_7": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_8": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_9": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_10": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_11": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Citeert vaak (“her and no other”, “Love on”); raadt Theo het boek aan (brief 26). Link met tekeningen van Sien is interpretatie, geen concreet werk."
+  },
+  "_lit_12": {
+    "kop": [
+      {
+        "soort": "in beeld",
+        "wie": "vincent",
+        "werk": "Sorrow"
+      }
+    ],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Citeert (“Woman is a religion”, brief 246); noemt het “profound” (brief 316)."
+  },
+  "_lit_13": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_14": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_15": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_16": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_17": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_18": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_19": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_20": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_21": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_22": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_23": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_24": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_25": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_26": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_27": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_28": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_29": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_30": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_31": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_32": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_33": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_34": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_35": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_36": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_37": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_38": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_39": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_40": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_41": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_42": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_43": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_44": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_45": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_46": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_48": {
+    "kop": [
+      {
+        "soort": "techniek of voorbeeld",
+        "wie": "vincent",
+        "werk": "Sunflowers in a vase"
+      }
+    ],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Biedt het Theo aan en stuurt het op (brieven 459, 536). Past de kleurtheorie toe (brief 497); dat vangt de kop. Koppeling met Zonnebloemen is van de editeurs."
+  },
+  "_lit_49": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_50": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_51": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_52": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_53": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_54": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_55": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_56": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_57": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_58": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_59": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_60": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_61": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_62": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_63": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_64": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_65": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_66": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "noemt alleen"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Raadt Eliots boeken aan (brief 142). Geen brief gevonden waarin hij zijn wevers aan Silas Marner koppelt."
+  },
+  "_lit_67": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_68": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_69": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_70": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_71": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_72": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_73": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_74": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_75": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_76": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_77": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_78": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_79": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_80": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_81": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_82": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_83": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_84": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_85": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_87": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_88": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_89": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_90": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_91": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_92": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_93": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_94": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_95": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_96": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_97": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_98": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_99": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_100": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_101": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_102": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_103": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "“I love it with heart and soul” (brief 99); parafraseert de leeuw-passage (brief 117). Geen concreet werk."
+  },
+  "_lit_104": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_105": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_107": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_108": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_109": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_110": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_111": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_112": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_113": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_114": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_115": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_116": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_117": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_119": {
+    "kop": [
+      {
+        "soort": "in beeld",
+        "wie": "vincent",
+        "werk": "Marie Ginoux (L’Arlésienne)"
+      }
+    ],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "“so profound” (brief 754); citeert “Lord keep my memory green” (brieven 104, 141)."
+  },
+  "_lit_120": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_121": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_122": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_123": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_124": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_125": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_126": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_128": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_129": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_130": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_131": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_132": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_133": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_134": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_135": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_136": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_137": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_138": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_139": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_140": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_141": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_142": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_143": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_144": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_145": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_146": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_147": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_148": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_149": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_150": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_151": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_152": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_153": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_154": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_155": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_156": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_157": {
+    "kop": [
+      {
+        "soort": "techniek of voorbeeld",
+        "wie": "vincent",
+        "werk": "Penitentiary (after Gustave Doré)"
+      }
+    ],
+    "stickers": [
+      "oordeelt",
+      "vergelijkt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "“splendidly beautiful” (brief 267); “similar subjects in Doré’s book” (brief 129)."
+  },
+  "_lit_158": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_159": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_160": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_161": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_162": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_163": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_164": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_165": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_166": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_167": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_168": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_169": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_170": {
+    "kop": [
+      {
+        "soort": "techniek of voorbeeld",
+        "wie": "vincent",
+        "werk": "Daughter of Jacob Meyer (after Hans Holbein the Younger)"
+      }
+    ],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Werkt de tekencursus door; noemt de Holbein-voorbeelden “splendid” (brief 160)."
+  },
+  "_lit_171": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_172": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_174": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_175": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_176": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_177": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_178": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_179": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_180": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_181": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_182": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_183": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_184": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_185": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_186": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_187": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_188": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_189": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_190": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_191": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "editeurs",
+        "werk": "Pietà (after Eugène Delacroix), The raising of Lazarus (after Rembrandt), The Good Samaritan (after Eugène Delacroix)"
+      }
+    ],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Citeert bijbelteksten in deze vertaling (brief 149). Veel andere bijbelcitaten zijn niet aan dit register gekoppeld."
+  },
+  "_lit_192": {
+    "kop": [
+      {
+        "soort": "in beeld",
+        "wie": "vincent",
+        "werk": "Marie Ginoux (‘The Arlésienne’)"
+      }
+    ],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "“astonishingly beautiful book” (brief 152); “Have you yet read…” (brief 739)."
+  },
+  "_lit_193": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_194": {
+    "kop": [
+      {
+        "soort": "in beeld",
+        "wie": "vincent",
+        "werk": "Doctor Gachet"
+      }
+    ],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Haalt een passage aan (“what will remain…”) en zegt dat er “a grain of truth” in zat (brief 800)."
+  },
+  "_lit_195": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_196": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_197": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_198": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_199": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_200": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_201": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_202": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_203": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_204": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_205": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_206": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_207": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_208": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_209": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_210": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_211": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_212": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_213": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_214": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_215": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_216": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_217": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_218": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_219": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_220": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_221": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_222": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_223": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_224": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_225": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_226": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_227": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_228": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_229": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_230": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_231": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_232": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_233": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_234": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_235": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_236": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_237": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_238": {
+    "kop": [
+      {
+        "soort": "techniek of voorbeeld",
+        "wie": "vincent",
+        "werk": "The sower (after Jean-François Millet), Reaper (after Jean-François Millet)"
+      }
+    ],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Raadt het “warmly” aan (brief 232); citeert Sensier over Millet (brieven 257, 499)."
+  },
+  "_lit_239": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_240": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_241": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_242": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_243": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_244": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_245": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_246": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_247": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_248": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_249": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_250": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_251": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_252": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_253": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_254": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_255": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_257": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_258": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_259": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_260": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_261": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_262": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_263": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_264": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_265": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_266": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_267": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_268": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_269": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_270": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_271": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_272": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_273": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_274": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_275": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_276": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_277": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_278": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_279": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_280": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_281": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_282": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_283": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_284": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_285": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_286": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_287": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_288": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_289": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_290": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_292": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_293": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_295": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_296": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_297": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_298": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_299": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_300": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_301": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_302": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_303": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_304": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_305": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_306": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_307": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_308": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_309": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_310": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_311": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_312": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_313": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_314": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_315": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_316": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_317": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_318": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "vincent",
+        "werk": "The Alpilles with a hut"
+      }
+    ],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Kritisch (“a little trite”, brief 783), maar schilderde een passage eruit (brief 797)."
+  },
+  "_lit_319": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_320": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_321": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_322": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_323": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_324": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_325": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_326": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_327": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_328": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_329": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_330": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_331": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_332": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_333": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_334": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_335": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_336": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_337": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_338": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_339": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_340": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_341": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_342": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_343": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_344": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_345": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_346": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_347": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_348": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_350": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_351": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_352": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_353": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_354": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_355": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_356": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_357": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_358": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_359": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_360": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_361": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_362": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_363": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_364": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_365": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_366": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_367": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_368": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_369": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_370": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_371": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_372": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "editeurs",
+        "werk": "Avenue of poplars in autumn"
+      }
+    ],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Citeert verzen (brief 659); vergelijkt Coppée met een schilder (brief 430)."
+  },
+  "_lit_373": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_374": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_375": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_376": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_377": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_378": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_380": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_381": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_382": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "editeurs",
+        "werk": "Avenue of poplars in autumn"
+      }
+    ],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Schreef het gedicht over in de brieven 430 en 433."
+  },
+  "_lit_383": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_384": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_385": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_386": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_387": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_388": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_389": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_390": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_391": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_392": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_393": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_394": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_395": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_396": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_397": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_398": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_399": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_400": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_401": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_402": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_403": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_404": {
+    "kop": [
+      {
+        "soort": "techniek of voorbeeld",
+        "wie": "vincent",
+        "werk": null
+      }
+    ],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Haalt Fromentin aan over Ruisdael en Rembrandt (brieven 450, 726); “with great pleasure”."
+  },
+  "_lit_405": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_406": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_407": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_408": {
+    "werken": [
+      "ill_2535"
+    ],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "bronnen": [
+      {
+        "brief": "let574",
+        "noot": 7,
+        "citaat": ""
+      }
+    ],
+    "opmerking": "Raadt Wil de naturalisten aan en noemt ze “masterpieces” (brief 574).",
+    "kop": [
+      {
+        "soort": "in beeld",
+        "wie": "vincent",
+        "werk": "Still life with Bible"
+      }
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)"
+  },
+  "_lit_409": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_410": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_411": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_412": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_413": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "vincent",
+        "werk": "geen specifiek werk (brief 663)"
+      },
+      {
+        "soort": "onderwerp of titel",
+        "wie": "editeurs",
+        "werk": "Head of a woman"
+      }
+    ],
+    "stickers": [
+      "citeert",
+      "vergelijkt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Citeert de openingszin (brief 506); verbindt het lezen met schilderen (brieven 509, 663)."
+  },
+  "_lit_414": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_415": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_416": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_417": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_418": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_419": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_420": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_421": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_422": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_423": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_424": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_425": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_426": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_427": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_428": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_429": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_430": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_432": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_433": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_434": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_435": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_436": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_437": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_438": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_439": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_440": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_441": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_442": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_443": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_444": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_445": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_446": {
+    "kop": [
+      {
+        "soort": "in beeld",
+        "wie": "vincent",
+        "werk": "Stilleven met gipsbeeld, roos en twee romans (1887)"
+      }
+    ],
+    "stickers": [
+      "oordeelt",
+      "raadt aan"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Vergelijkt het begin met zijn caféterras (brief 678); raadt het aan (brief 687)."
+  },
+  "_lit_447": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_448": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_449": {
+    "kop": [
+      {
+        "soort": "in beeld",
+        "wie": "vincent",
+        "werk": "Stilleven met gipsbeeld, roos en twee romans (1887), Doctor Gachet"
+      }
+    ],
+    "stickers": [
+      "raadt aan",
+      "vergelijkt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Raadt het aan (brieven 574, 739) en geeft het weg (753); vergelijkt zijn portret van Gachet ermee (brief 804)."
+  },
+  "_lit_450": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_451": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_452": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_453": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_454": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_455": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_456": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_457": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_458": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_459": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "vincent",
+        "werk": "The Tarascon diligence"
+      }
+    ],
+    "stickers": [
+      "vergelijkt",
+      "oordeelt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Vergelijkt Arles en de mensen met Tartarins zuiden (brieven 622, 630, 829); “that wonderful page” (brief 703)."
+  },
+  "_lit_460": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "editeurs",
+        "werk": "Thistles"
+      }
+    ],
+    "stickers": [
+      "oordeelt",
+      "vergelijkt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "“greatly enjoyed” (brief 583); “Be sure to” lezen (brief 667)."
+  },
+  "_lit_461": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_462": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_463": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_464": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_465": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_466": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_467": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_468": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_469": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_470": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_473": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_474": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_475": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_476": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_477": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_478": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "vincent",
+        "werk": "geen specifiek werk (brief 663)"
+      }
+    ],
+    "stickers": [
+      "vergelijkt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Vergelijkt de boeren en buren met Zola’s personages (brieven 650, 657, 663). Niet De aardappeleters: La terre verscheen pas in 1887."
+  },
+  "_lit_479": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_480": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_481": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "vincent",
+        "werk": "Mousmé"
+      },
+      {
+        "soort": "onderwerp of titel",
+        "wie": "editeurs",
+        "werk": "Self-portrait"
+      }
+    ],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "“Have you read…? Very interesting” (brief 637), ook brieven 650, 707."
+  },
+  "_lit_482": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_483": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_484": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_485": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_486": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_487": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_488": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_489": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_490": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_491": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_492": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_493": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_494": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_495": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_496": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_497": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_498": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_499": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_500": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_501": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "editeurs",
+        "werk": "Starry night over the Rhône"
+      }
+    ],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "“I really urge you to read them … really beautiful” (brief 670, aan Wil)."
+  },
+  "_lit_502": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "vincent",
+        "werk": "Augustine Roulin (La berceuse)"
+      }
+    ],
+    "stickers": [
+      "vergelijkt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Vergelijkt Roulin met Loti’s IJslandvissers (brief 714); idee voor La berceuse (brieven 739, 776)."
+  },
+  "_lit_503": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_504": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_505": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_506": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_507": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_509": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_510": {
+    "kop": [],
+    "stickers": [
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_511": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_512": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "editeurs",
+        "werk": "Self-portrait"
+      }
+    ],
+    "stickers": [],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Alleen een mogelijke bron volgens de editeurs."
+  },
+  "_lit_513": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_514": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_515": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_516": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_517": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_518": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_519": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_520": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_521": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_522": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_523": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_524": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_525": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_526": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_527": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_528": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_529": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_530": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_531": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_532": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_533": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_534": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_535": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_537": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_538": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_539": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_540": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_541": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_542": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_543": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_544": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_545": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_547": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_548": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_549": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_550": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_551": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_552": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_553": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_554": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_555": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_556": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_557": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_558": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_559": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_560": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_561": {
+    "kop": [
+      {
+        "soort": "onderwerp of titel",
+        "wie": "editeurs",
+        "werk": "Self-portrait"
+      }
+    ],
+    "stickers": [
+      "vergelijkt"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Vergelijkt Monticelli met Boccaccio (brief 853). Kop (zelfportret als bonze) is een mogelijkheid volgens de editeurs."
+  },
+  "_lit_565": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_566": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_567": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_568": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_569": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "raadt aan"
+    ],
+    "controleren": true
+  },
+  "_lit_570": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_571": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_572": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_573": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_574": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_575": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_576": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_577": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_578": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_579": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_580": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_581": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_582": {
+    "kop": [],
+    "stickers": [
+      "oordeelt",
+      "vergelijkt"
+    ],
+    "controleren": true
+  },
+  "_lit_583": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_584": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_585": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_586": {
+    "kop": [],
+    "stickers": [
+      "raadt aan",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_587": {
+    "kop": [],
+    "stickers": [
+      "vergelijkt",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_588": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_589": {
+    "kop": [
+      {
+        "soort": "in beeld",
+        "wie": "vincent",
+        "werk": "Plate with onions, Annuaire de la santé, and other objects"
+      }
+    ],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": false,
+    "gecontroleerd": "Claude (ronde 1)",
+    "opmerking": "Raadt Raspails kamfer aan tegen slapeloosheid (brief 735)."
+  },
+  "_lit_590": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_591": {
+    "kop": [],
+    "stickers": [
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_592": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_594": {
+    "kop": [],
+    "stickers": [
+      "citeert",
+      "oordeelt"
+    ],
+    "controleren": true
+  },
+  "_lit_596": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_597": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_598": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_599": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_600": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_601": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_602": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_603": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
+  },
+  "_lit_604": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_605": {
+    "kop": [],
+    "stickers": [
+      "citeert"
+    ],
+    "controleren": true
+  },
+  "_lit_606": {
+    "kop": [],
+    "stickers": [
+      "noemt alleen"
+    ],
+    "controleren": true
+  },
+  "_lit_607": {
+    "kop": [],
+    "stickers": [],
+    "controleren": true
   }
 }

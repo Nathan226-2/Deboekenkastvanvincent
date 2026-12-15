@@ -44,6 +44,31 @@ PERIODES = [
     ("auvers",          "1890-05-01"),    # mei – jul 1890
 ]
 
+# ---------------------------------------------------------------------------
+# Steden: de plaats waar Vincent een brief schreef (placeName in de bron) -> een van onze
+# 14 steden. Kleine plaatsen tellen mee bij de stad of streek ernaast.
+# Een boek krijgt de stad waar hij het in de meeste van zijn eigen brieven noemt
+# (gelijkspel: waar hij het het eerst noemde). Pas je hier iets aan, pas dan ook
+# STEDEN in js/data.js aan.
+# ---------------------------------------------------------------------------
+PLAATS_NAAR_STAD = {
+    "The Hague": "den-haag",
+    "Amsterdam": "amsterdam",
+    "Dordrecht": "dordrecht", "Dordrecht?": "dordrecht",  # zo staat het in de bron
+    "Etten": "etten", "Helvoirt": "etten",
+    "Nieuw-Amsterdam": "drenthe", "Hoogeveen": "drenthe",
+    "Nuenen": "nuenen", "Eindhoven": "nuenen",
+    "London": "londen", "Welwyn": "londen",
+    "Ramsgate": "ramsgate-isleworth", "Isleworth": "ramsgate-isleworth",
+    "Cuesmes": "borinage", "Wasmes": "borinage",
+    "Brussels": "brussel", "Laken": "brussel",
+    "Antwerp": "antwerpen",
+    "Paris": "parijs",
+    "Arles": "arles", "Les-Saintes-Maries-de-la-Mer": "arles",
+    "Saint-Rémy-de-Provence": "saint-remy", "Saint-Rémy": "saint-remy",
+    "Auvers-sur-Oise": "auvers",
+}
+
 # Van Gogh zelf in bio.xml; gebruikt om te zien of een werk van hem is.
 VAN_GOGH_ID = "vg_2000"
 
@@ -349,6 +374,16 @@ def main():
         hoogste = max(per_periode.values())
         # Bij gelijkspel wint de vroegste periode: periode_ids staat op volgorde.
         zwaartepunt = next(p for p in periode_ids if per_periode[p] == hoogste) if hoogste else None
+        # Stad: waar hij het boek in de meeste van zijn eigen brieven noemt (brief_ids staat op
+        # datum, dus bij gelijkspel wint de stad waar hij het het eerst noemde).
+        steden = [PLAATS_NAAR_STAD.get(brieven[b]["plaats"]) for b in brief_ids
+                  if (brieven[b]["afzenderIds"] or [None])[0] == VAN_GOGH_ID]
+        steden = [s for s in steden if s]
+        if steden:
+            tel = Counter(steden)
+            stad = next(s for s in steden if tel[s] == max(tel.values()))
+        else:
+            stad = None
         ontvangers = []
         for b in brief_ids:
             o = brieven[b]["ontvanger"]
@@ -363,6 +398,7 @@ def main():
             "laatsteJaar": max(jaren) if jaren else None,
             "perPeriode": per_periode,
             "zwaartepunt": zwaartepunt,
+            "stad": stad,
             "ontvangers": ontvangers,
             "editeursverbanden": editeursverbanden.get(bid, []),
         })
@@ -411,6 +447,13 @@ def main():
     if onbekend:
         print(f"Let op: {len(onbekend)} verwijzingen naar id's die niet in de bron bestaan, overgeslagen:")
         print("   " + ", ".join(sorted(set(onbekend))))
+    onbekende_plaatsen = Counter(b["plaats"] for b in brieven_uit
+                                 if (b["afzenderIds"] or [None])[0] == VAN_GOGH_ID
+                                 and b["plaats"] not in PLAATS_NAAR_STAD)
+    print("\nBoeken per stad:", ", ".join(f"{s or 'geen'} {n}" for s, n in
+                                       Counter(b["stad"] for b in boeken_uit).most_common()))
+    if onbekende_plaatsen:
+        print(f"Let op: plaatsen zonder stad in PLAATS_NAAR_STAD: {dict(onbekende_plaatsen)}")
     print("\nTop 10 meest genoemde boeken (aantal brieven):")
     for i, b in enumerate(boeken_uit[:10], 1):
         print(f"{i:3}. {b['aantalBrieven']:3}  {b['titel']} — {b['pseudoniem'] or b['schrijverNaam']} "

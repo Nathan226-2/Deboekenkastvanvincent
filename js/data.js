@@ -18,7 +18,56 @@ export const PERIODES = [
   { id: 'auvers',          naam: 'Auvers-sur-Oise',      jaren: '1890' },
 ];
 
-// Soort boek: bepaalt de kleur van de rug.
+// Steden en landen. Een boek krijgt de stad waar Vincent het in de meeste van zijn eigen
+// brieven noemt (veld `stad` in boeken.json, gemaakt door scripts/xml-naar-json.py; de id's
+// komen overeen met PLAATS_NAAR_STAD daar). Het land van die stad bepaalt de kleur van de rug
+// (--land-<id> in css/style.css). De stad zelf gebruikt het filter. Uitleg = concept: checken.
+export const LANDEN = [
+  { id: 'nl', naam: 'Nederland' },
+  { id: 'en', naam: 'Engeland' },
+  { id: 'be', naam: 'België' },
+  { id: 'fr', naam: 'Frankrijk' },
+];
+
+export const STEDEN = [
+  { id: 'den-haag', naam: 'Den Haag', land: 'nl', jaren: '1869–1873, 1881–1883',
+    uitleg: 'Eerst bediende bij kunsthandel Goupil, later beginnend tekenaar. Hier woonde hij met Sien Hoornik.' },
+  { id: 'amsterdam', naam: 'Amsterdam', land: 'nl', jaren: '1877–1878',
+    uitleg: 'Hij woonde bij zijn oom Jan en leerde voor het toelatingsexamen theologie.' },
+  { id: 'dordrecht', naam: 'Dordrecht', land: 'nl', jaren: '1877',
+    uitleg: 'Een paar maanden werkte hij in een boekhandel.' },
+  { id: 'etten', naam: 'Etten', land: 'nl', jaren: '1881',
+    uitleg: 'In de pastorie van zijn ouders begon hij serieus te tekenen.' },
+  { id: 'drenthe', naam: 'Drenthe', land: 'nl', jaren: '1883',
+    uitleg: 'Drie maanden tekende en schilderde hij in het veen, bij Hoogeveen en Nieuw-Amsterdam.' },
+  { id: 'nuenen', naam: 'Nuenen', land: 'nl', jaren: '1883–1885',
+    uitleg: 'Bij zijn ouders schilderde hij boeren en wevers, en De aardappeleters.' },
+  { id: 'londen', naam: 'Londen', land: 'en', jaren: '1873–1875',
+    uitleg: 'Hij werkte bij Goupil in Londen en las Engelse schrijvers als Dickens en George Eliot.' },
+  { id: 'ramsgate-isleworth', naam: 'Ramsgate en Isleworth', land: 'en', jaren: '1876',
+    uitleg: 'Hij was hulponderwijzer op een kostschool en hielp een predikant.' },
+  { id: 'borinage', naam: 'Borinage', land: 'be', jaren: '1878–1880',
+    uitleg: 'Als evangelist tussen de mijnwerkers, in Wasmes en Cuesmes. Hier besloot hij kunstenaar te worden.' },
+  { id: 'brussel', naam: 'Brussel', land: 'be', jaren: '1880–1881',
+    uitleg: 'Hij studeerde anatomie en perspectief en leerde Van Rappard kennen.' },
+  { id: 'antwerpen', naam: 'Antwerpen', land: 'be', jaren: '1885–1886',
+    uitleg: 'Korte tijd aan de academie; hij ontdekte Rubens en Japanse prenten.' },
+  { id: 'parijs', naam: 'Parijs', land: 'fr', jaren: '1875–1876, 1886–1888',
+    uitleg: 'Eerst bij Goupil, later woonde hij bij Theo en leerde hij de impressionisten kennen.' },
+  { id: 'arles', naam: 'Arles', land: 'fr', jaren: '1888–1889',
+    uitleg: 'In het zuiden schilderde hij het Gele Huis en de zonnebloemen, en las hij Daudet, Loti en Zola.' },
+  { id: 'saint-remy', naam: 'Saint-Rémy', land: 'fr', jaren: '1889–1890',
+    uitleg: 'In de inrichting Saint-Paul-de-Mausole schilderde hij veel, ook naar Millet en Delacroix.' },
+];
+
+const STAD_PER_ID = new Map(STEDEN.map((s) => [s.id, s]));
+
+/** De stad van een boek (uit STEDEN), of null als hij het in geen eigen brief noemt. */
+export function stadVan(boek) {
+  return STAD_PER_ID.get(boek.stad) ?? null;
+}
+
+// Soort boek: wat voor verband er met zijn werk is (filter en boekpagina).
 export const SOORTEN = [
   { naam: 'Alleen in de brieven',              kort: 'alleen in de brieven' },
   { naam: 'In de bron gekoppeld aan een werk', kort: 'in de bron gekoppeld aan een werk' },
@@ -45,6 +94,49 @@ async function haal(pad) {
   const antwoord = await fetch(pad);
   if (!antwoord.ok) throw new Error(`Kon ${pad} niet laden (${antwoord.status})`);
   return antwoord.json();
+}
+
+// Kaften: afbeeldingen in images/kaften/ (van Open Library). overzicht.csv zegt per boek-id
+// welk bestand erbij hoort; een lege kolom "bestand" = geen kaft gevonden.
+const KAFTEN_MAP = 'images/kaften/';
+
+// Eén regel uit een CSV met ; als scheiding en "..." rond velden ("" = een aanhalingsteken).
+function csvRegel(regel) {
+  const velden = [];
+  let veld = '';
+  let tussenAanhalingstekens = false;
+  for (let i = 0; i < regel.length; i++) {
+    const teken = regel[i];
+    if (tussenAanhalingstekens) {
+      if (teken === '"' && regel[i + 1] === '"') { veld += '"'; i++; }
+      else if (teken === '"') tussenAanhalingstekens = false;
+      else veld += teken;
+    } else if (teken === '"') tussenAanhalingstekens = true;
+    else if (teken === ';') { velden.push(veld); veld = ''; }
+    else veld += teken;
+  }
+  velden.push(veld);
+  return velden;
+}
+
+/** Map boek-id -> { bestand, bron } uit overzicht.csv. Geen overzicht = geen kaften. */
+async function haalKaften() {
+  try {
+    const antwoord = await fetch(`${KAFTEN_MAP}overzicht.csv`);
+    if (!antwoord.ok) return new Map();
+    const regels = (await antwoord.text()).replace(/^\uFEFF/, '').split(/\r?\n/).filter(Boolean);
+    const kop = csvRegel(regels[0]);
+    const kolom = (naam) => kop.indexOf(naam);
+    const kaften = new Map();
+    for (const regel of regels.slice(1)) {
+      const v = csvRegel(regel);
+      const bestand = v[kolom('bestand')];
+      if (bestand) kaften.set(v[kolom('id')], { bestand: KAFTEN_MAP + bestand, bron: v[kolom('openlibrary')] || null });
+    }
+    return kaften;
+  } catch {
+    return new Map(); // zonder kaften werkt de site gewoon
+  }
 }
 
 function ontvangerVan(brief) {
@@ -91,7 +183,8 @@ function verrijk(boeken, briefPerId, verbanden) {
     ];
     boek.werkIds = [...new Set(werken)];
 
-    if (boek.onderzoek?.soort === 'in beeld') boek.soort = 2;
+    // "Te zien op een werk" als een van onze koppen (verbanden.json) "in beeld" is.
+    if (boek.onderzoek?.kop?.some((k) => k.soort === 'in beeld')) boek.soort = 2;
     else if (boek.werkIds.length) boek.soort = 1;
     else boek.soort = 0;
   }
@@ -128,15 +221,18 @@ function verrijk(boeken, briefPerId, verbanden) {
  *   periodes     PERIODES (zie boven)
  */
 export async function laadData() {
-  const [boeken, brieven, werken, verbanden] = await Promise.all([
+  const [boeken, brieven, werken, verbanden, kaften] = await Promise.all([
     haal('data/boeken.json'),
     haal('data/brieven.json'),
     haal('data/werken.json'),
     haal('data/verbanden.json'),
+    haalKaften(),
   ]);
 
   const briefPerId = new Map(brieven.map((b) => [b.id, b]));
   verrijk(boeken, briefPerId, verbanden);
+  // Kaft per boek: { bestand, bron } of null.
+  for (const boek of boeken) boek.kaft = kaften.get(boek.id) ?? null;
 
   return {
     boeken,
