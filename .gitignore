@@ -1,0 +1,5 @@
+# Mac-systeembestanden
+.DS_Store
+
+# De kaften staan uitgepakt in images/kaften/; de zip zelf hoeft niet in de repo
+images/kaften.zip
